@@ -35,3 +35,7 @@ The original chart under `charts/` points to a CDN. An identical Chart.js 4.4.1 
 - Prior GitHub tag: https://github.com/deantcoombs-maker/490d-unified-chronology/releases/tag/v2026-09-30
 - Book 3 Edition 11: https://doi.org/10.5281/zenodo.24762708
 - Website snapshot and dated article supplement: https://archive.org/details/490d-com-public-website-snapshot-2026-11-30
+
+## Post-deposit maintenance
+
+The [HTTP date repair package](490d-v35-http-date-repair-2026-12-02.zip) restores the publication time on the four active v35 aliases so browsers can refresh cached copies. Their file contents match the registered edition.
