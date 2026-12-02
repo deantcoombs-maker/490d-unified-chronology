@@ -6,12 +6,13 @@ Canonical Markdown source corpus of the **490d Unified Chronology Knowledge Cata
 
 | Path | Contents |
 |---|---|
-| `File_00 ... File_70` and Supplement A | 76 canonical public-clean Markdown research files (including split files) |
+| `File_00 ... File_73` and Supplement A | 80 canonical public-clean Markdown research files, including the split files |
 | `control/` | The four active control documents: Repository Style Guide, Restart Capsule, Project Procedures, State Vocabulary Register |
 | `archive/` | Repository Change Archive (non-controlling revision history) |
-| `manifest/` | Publication Manifest v29 (CSV/XLSX), with earlier manifests retained as historical records |
-| `index.html` | Unchanged canonical source index captured September 30, 2026 |
-| `preservation/2026-09-30/` | Source URLs, capture metadata, repository-path inventory, and SHA-256 checksums |
+| `manifest/` | Publication Manifest v34 in CSV and XLSX, with earlier manifests retained as historical records |
+| `index.html` and `sitemap.xml` | Source index and sitemap as served on December 2, 2026 |
+| `preservation/2026-12-02/` | December source inventory, provenance, and SHA-256 checksums |
+| `preservation/2026-09-30/` | September capture metadata, repository-path inventory, and checksums for that edition |
 
 The Markdown files are the **canonical source layer**; WordPress pages, PDFs, and other formats at 490d.com are derived publication layers.
 
@@ -21,6 +22,8 @@ The separately preserved [October 20, 2026 book collection](published-books/2026
 
 At the author’s direction, the original text, charts and figures in `published-books/` use **CC BY-ND 4.0**, with the same additional, irrevocable posthumous **CC BY 4.0** release as the canonical corpus. The [October 20 rights amendment](PUBLISHED-BOOKS-LICENSE.md) supersedes the conservative licensing language inside the unchanged preservation package; separately credited third-party material retains its own rights. The complete package is also preserved at [Zenodo, DOI 10.5281/zenodo.23510039](https://doi.org/10.5281/zenodo.23510039).
 
+The December 2 [Book 3, Edition 11 release](https://github.com/deantcoombs-maker/490d-unified-chronology/releases/tag/book-3-edition-11) preserves the 539-page reading edition of *The Constants of Biblical Chronology* and its companion files. [Cite the book on Zenodo](https://doi.org/10.5281/zenodo.24762708).
+
 ## Reading order
 
 Start with `File_00` (Repository Foundation, Axiom Engine, and Source Map) and the four control documents in `control/`, which define the reading rules, state vocabulary, and claim-status conventions used throughout the corpus.
@@ -28,6 +31,12 @@ Start with `File_00` (Repository Foundation, Axiom Engine, and Source Map) and t
 ## Editions and archival copies
 
 The live current edition is served at: https://490d.com/source/490d-unified-chronology/
+
+### December 2, 2026 canonical source capture
+
+The December capture includes the 87 downloads indexed on 490d.com: 80 research Markdown files, four control documents, the Repository Change Archive, and Publication Manifest v34 in CSV and XLSX. The newly indexed research files since September are File 52f and Files 71–73. Fourteen previously indexed research files have changed, including File 32’s correction to the explanation of the P23 eleven-year difference. The [dated preservation directory](preservation/2026-12-02/) records the source URLs, file inventory and checksums. The [complete December preservation ZIP](preservation/2026-12-02/490d-canonical-source-corpus-2026-12-02.zip) contains this corpus edition and its provenance.
+
+The separate [public website and research archive](https://archive.org/details/490d-com-public-website-snapshot-2026-11-30) holds the November site capture and the dated December 2 article supplement. For this edition of the canonical Markdown, use the December canonical source package.
 
 ### September 30, 2026 capture
 
@@ -49,7 +58,7 @@ The earlier release and Git history are preserved. The July edition is independe
 - **Wayback Machine**: every canonical URL captured July 2026
 - **archive.today**: structural spine snapshots
 
-Archived copies preserve their recorded editions; the live directory carries the current canonical edition. The July DOI above identifies the July deposit, not the September capture.
+Archived copies preserve their recorded editions; the live directory carries the current canonical edition. The July DOI above identifies the July deposit.
 
 ## License
 

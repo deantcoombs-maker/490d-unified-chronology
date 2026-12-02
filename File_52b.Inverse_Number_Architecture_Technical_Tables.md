@@ -8,7 +8,7 @@ Primary domain: Rounded; Inverse; Regular; Cumulative; Mirror; Comparative; SKL;
 Traditions: MT; LXX; SP by comparison; BJ / Jubilees by dependency; SKL; Berossus; NT / Christological comparison; Enochic / Watchers by dependency
 Canonical source: Markdown
 Primary anchors: 4106 BC; 14006 BC; 1406 BC; 1446 BC; 12026 BC; 13016 BC; 3656 BC; 2414 BC; 6176 BC; 14526 BC; 2006 BC; 2496 BC; 2596 BC; 8836 BC; 9436 BC; 6486 BC; 2906 BC; 2306 BC; 6 BC; AD 35; AD 29515
-Related files: File_00; File_13; File_16; File_17; File_18; File_21; File_34; File_51a; File_51b; File_52a; File_52c; File_52d; File_52e; File_54; Restart Capsule v11.15; State Vocabulary Register v1.17; 490d Repository Style Guide v2.5; Project Procedures v3.2
+Related files: File_00; File_13; File_16; File_17; File_18; File_21; File_34; File_51a; File_51b; File_52a; File_52c; File_52d; File_52e; File_54; Restart Capsule v11.15; State Vocabulary Register v1.17; 490d Repository Style Guide v2.5; Project Procedures v3.2; `File_52f`
 Major operators: base-10 digit reversal; Rounded inverse axiom; placeholder force; no-placeholder compression; reverse-jubilee inversion; same-side BC span; civil cross-axis span `BC + AD − 1`; A-space rounded Mirror display; Key of 23 `25/23`; Prophetic expansion `70/69`; `+30` Apparent Age; regular 2nd Cainan `+310` inverse-begetting overlay; cumulative 2nd Cainan `640` inverse-lifespan insertion; Aaronic `+5` secondary cumulative overlay; SKL `360:1` dependency; Pillar inverse display by dependency
 Major modal states: File_52b technical-supplement state; File_52a architecture dependency state; File_52c second-order closure boundary; regular inverse trunk state; cumulative inverse trunk state; constrained regular inverse begetting chain; constrained cumulative inverse lifespan chain; inverse death-date structural-notation layer; reverse-jubilee register; no-placeholder secondary confirmation register; Cainan overlay non-replacement state; SKL interoperability note; Pillar appendix-only / dependency-controlled state; Mirror compatibility boundary state; apparent-age propagation state
 Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; `File_00` foundation / archive-routing precedent; `File_51a`; `File_52a`; `File_54`; prior `File_52b` Final and post-final pressure-tested source; Repository_Change_Archive (non-controlling history).
@@ -16,6 +16,8 @@ Current refresh note: Public-clean trust-status equalization aligns active contr
 
 Rounded-coordinate clarification: Author-directed September 25 2026; signed mod-5 calculations and symmetric BC/AD display labels are distinguished from literal civil counts; amendment examples and bounded diffs verified; no new full-file pressure test or central-register update claimed.
 Rounded whole-span anchor clarification: Author-directed September 25 2026; 6/1406 BC for Rounded birth/event sources ending in 6 and 1/1401 BC for those ending in 1; segmented chains retain their stated rules; bounded amendment verification only, with no new full-file pressure test or central-register update claimed.
+
+October 7 2026 bounded File_52f integration: Added File_52f as the whole-span study companion while preserving the existing technical chains and File_52c square-gate dependency. Inherited Final and pressure-test status applies to the prior source; this amendment receives focused verification only, with no new full-file pressure test or deployment claimed.
 
 # File_52b — Technical Tables for Inverse-Number Architecture and Structural Notes
 
@@ -94,6 +96,7 @@ File_52a §2.1 defines the operation; File_52b §1.1 supplies the six regular da
 | `File_51b` | Controls formal Cross-Polarity Mirror mechanics where exact Mirror target-generation is opened. `File_52b` does not locally replace File_51b. |
 | `File_52a` | Immediate parent architecture file. `File_52b` supplies dense tables, constrained chains, and secondary corroborations for File_52a without replacing it. |
 | `File_52c` | Second-order closure file. Appendix B supplies raw four-triad mean-field data for File_52c but does not locally interpret the square-gate architecture as File_52c's argument. |
+| `File_52f` | [File_52f — Rounded Whole-Span Inverse Detailed Study](https://490d.com/source/490d-unified-chronology/File_52f.Rounded_Whole_Span_Inverse_Detailed_Study.md): matched-ending whole-span study and LXX/SP Appendix D, distinct from the segment-by-segment chains and second-order File_52c. |
 | `File_52d`; `File_52e` | Downstream subordinate inverse applications for the BJ trunk and LXX inverse. `File_52b` does not replace them. |
 | `File_54` | Later-file exemplar for claim-status restraint, Mirror classification, inverse-number appendix-only handling, and comparative synthesis style. |
 
@@ -106,6 +109,9 @@ Source-history publication references:
 | File_52c public article | `https://490d.com/file_52c-the-inverse-of-the-inverse-second-order-closure-of-the-main-trunk/` |
 | File_52e public article | `https://490d.com/file_52e-the-subordinate-lxx-inverse/` |
 | File_52d source label | `File_52d: The Inverse of the 2450-Year BJ Trunk — Adam, Jared, and the Double 3430` |
+
+Machine Guard [FILE_52B FILE_52F TECHNICAL BOUNDARY]:
+File_52f's 32-source whole-span manifest, two-construction backbone extension, and LXX/SP comparisons form a separate downstream study. They do not add rows to File_52b's begetting or lifespan chains, change those chains' held anchors, or reinterpret Appendix B's four-triad data as File_52f's proof. The tentative whole-span draft name File_52c is a provenance alias now assigned File_52f; the existing File_52c second-order and square-gate routes remain intact.
 
 ## 0. File-function
 
@@ -1664,3 +1670,7 @@ Detailed revision history is preserved in the `Repository_Change_Archive`.
 Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
 
 No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
+
+## Revision note — October 7 2026 File_52f integration
+
+Whole-span application pointer and technical boundary guard; Appendix B File_52c section references retained verbatim. The newly registered whole-span report is File_52f; the existing File_52c second-order study retains its identity. This bounded source amendment is verified by the integration diff and routing checks and does not claim a new full-file pressure test.

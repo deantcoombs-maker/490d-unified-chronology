@@ -1,14 +1,20 @@
-File: State_Vocabulary_Register_v1.55
-Title: 490d State Vocabulary Register v1.55 — September 13 Pre-Pro Canonical Refresh
-Status: v1.55 — September 13 2026 bounded pre-Pro canonical refresh, including a same-day follow-up refinement. §D.44 supersedes the prior Abraham–Levi-only `−33` scope shorthand, withdraws the over-specific `2133 BC = Nahor` assignment, records `2106 BC` only as a qualified symmetric Nahor-birth candidate, registers the Payne provenance distinction for `33 + 397`, and retains the Shem `2558/2556` role-state clarification, cumulative-week ontology, Aaron-before-Moses phase guard, and File_18 LXX Peleg/Reu/Serug table correction. §D.43 Lamech controls remain unchanged. Prior v1.54 retained. Focused amendment verification only; no new full-file pressure test.
+File: State_Vocabulary_Register_v1.58
+Title: 490d State Vocabulary Register v1.58 — Files 71–73 and SP Noah/Shem Reconciliation
+Status: Revised control v1.58 — October 7 2026 combined release; first-upload source/control bytes verified at 2026-10-07T23:18:14.536489Z. Author-authorized Final Files 71–73 are registered at §§D.47–D.49 with paired Capsule v11.57 §§10.34–10.36; separately owned SP reconciliation is §D.50 / §10.37. Independent guard/route verification passed at 2026-10-07T23:22:25.401217+00:00; the scoped SP central-registration debt is complete. Dated recording state: at preparation on 2026-10-07T23:25:04.272061Z, this status-only record had not yet been uploaded; its later served-byte check is recorded separately. Recorded first-upload hashes identify the prior verified served stage, not these edited metadata bytes. Inherited source ownership, trust qualifications, ordinary anchors, Sothic working-amendment status and bounded repair scope remain unchanged. Focused verification only.
+Prior v1.57 status note: v1.57 — October 7 2026 File_52f Revised-source integration at §D.46; September 25 Rounded coordinate and whole-span anchor clarifications registered with bounded qualifications in §§D.12–D.14. Inherited chronology, source identities, and unrelated controls remain intact. Integration verification only; no separate File_52f Finalization or new full pressure test. Local release candidate; deployment pending.
+Prior v1.56 status note: v1.56 — October 6 2026 bounded 2 Esdras supportive-literature integration at §D.45; exact guard registration and focused amendment verification only; no new Primary anchor, operator, global rule, or full-file pressure test. Local release candidate; deployment pending.
+Prior v1.55 status note: v1.55 — September 13 2026 bounded pre-Pro canonical refresh, including a same-day follow-up refinement. §D.44 supersedes the prior Abraham–Levi-only `−33` scope shorthand, withdraws the over-specific `2133 BC = Nahor` assignment, records `2106 BC` only as a qualified symmetric Nahor-birth candidate, registers the Payne provenance distinction for `33 + 397`, and retains the Shem `2558/2556` role-state clarification, cumulative-week ontology, Aaron-before-Moses phase guard, and File_18 LXX Peleg/Reu/Serug table correction. §D.43 Lamech controls remain unchanged. Prior v1.54 retained. Focused amendment verification only; no new full-file pressure test.
 
 Prior v1.54 status note: September 8 2026 author-directed wording clarification of §D.43. `753` is attested LXX and retained as the author-preferred original LXX lifespan; `182` is restored, `571` calculated, and only their combination is component-wise reconstructed. The v1.53 numerical settlement, non-operative `188`, appendix-only MT-derived LXX `777`, and inherited controls remain unchanged. Prior v1.53 retained; focused verification only, no new full-file pressure test or separate source re-Finalization.
 Primary domain: Methodological
 Canonical source: Markdown
-Revision basis: State Vocabulary Register v1.53 frozen parent; September 8 2026 clarified File_18 and bounded File_00 source pointer; Restart Capsule v11.53; Style Guide v2.5; Project Procedures v3.5. Existing archive/manifest entries remain prior publication records, not refreshed release claims.
-Related files: 490d Repository Style Guide v2.5; Project_Procedures v3.5; Restart Capsule v11.53; September 6 amended File_12; September 6 amended File_22; September 6 amended File_70 Supplement A; current Final File_70; File_18 bounded Lamech-`188` correction; Files 00, 01, 05, 06, 08, 09, 10, 11, 12, 13, 14, 16, 17, 18, 20, 21, 22, 29, 34, 36/P19, 43, 45, 46, 50c, 51a, 52e, 53, 54, 67, 68, and 69; Repository_Change_Archive v1.52 and Publication Manifest v24 as prior release controls; September 8 File_18/File_00/File_17/File_46/File_51a Lamech amendment/routing. September 6 Sothic and September 7 calibration trust scopes remain unchanged. Source-hierarchy wording clarification: File_18 / File_00, September 8 2026.
+Revision basis: exact public Register v1.57 and companion parents preserved October 7 2026; exact author-authorized Final Files 71–73; first-upload Register v1.58 / Restart Capsule v11.57 §§10.34–10.37 verified at 2026-10-07T23:18:14.536489Z; Style Guide v2.5; Procedures v3.5; Archive v1.60 / Manifest v32. Current verification record below distinguishes verified first-upload publication from the separately documented preparation of this metadata-only record. No separate Sothic Finalization or new full-repository pressure test is claimed.
+Prior v1.57 revision basis: exact live State Vocabulary Register v1.56 retrieved October 7 2026 as frozen parent; combined September 25–29 whole-span study including LXX/SP Appendix D; explicit user request to integrate the study and update affected files; September 25 author clarifications in current Files 51a/51b/52a/52b; File_52f Revised integration edition; Restart Capsule v11.56; Style Guide v2.5; Project Procedures v3.5; Archive v1.59 / Manifest v31 local candidates.
+Prior revision basis: State Vocabulary Register v1.53 frozen parent; September 8 2026 clarified File_18 and bounded File_00 source pointer; Restart Capsule v11.53; Style Guide v2.5; Project Procedures v3.5. Existing archive/manifest entries remain prior publication records, not refreshed release claims.
+Related files: 490d Repository Style Guide v2.5; Project_Procedures v3.5; Restart Capsule v11.55; September 6 amended File_12; September 6 amended File_22; September 6 amended File_70 Supplement A; current Final File_70; File_18 bounded Lamech-`188` correction; Files 00, 01, 05, 06, 08, 09, 10, 11, 12, 13, 14, 16, 17, 18, 20, 21, 22, 29, 34, 36/P19, 43, 45, 46, 50c, 51a, 52e, 53, 54, 67, 68, and 69; Repository_Change_Archive v1.52 and Publication Manifest v24 as prior release controls; September 8 File_18/File_00/File_17/File_46/File_51a Lamech amendment/routing. September 6 Sothic and September 7 calibration trust scopes remain unchanged. Source-hierarchy wording clarification: File_18 / File_00, September 8 2026. Current integration companions: Files 07/08/15/17/18; File_46 operator controller unchanged; Restart Capsule v11.55; Repository_Change_Archive v1.58 and Publication Manifest v30 (local candidates, deployment pending). Current File_52f integration companions: File_00; File_51a; File_51b; File_52a; File_52b; File_52f; Register v1.57 §D.46; Restart Capsule v11.56 §10.33; Archive v1.59 / Manifest v31 local candidates.
+Current companion clarification (October 7 2026): the Related-files paragraph above is retained verbatim as inherited release context. For this coordinated release, the active companion identities are Register v1.58 §§D.47–D.50, Capsule v11.57 §§10.34–10.37, Style Guide v2.5, Procedures v3.5, Archive v1.60 and manifest v32. See the current verification record for stage-specific evidence and the separately documented status-only recording stage.
 
-# 490d State Vocabulary Register v1.55
+# 490d State Vocabulary Register v1.58
 
 ## 0. File-function
 
@@ -282,7 +288,7 @@ A source-history conversion state in which older website tables are translated b
 
 ### 31.82 SP Shem Superposition
 
-The Samaritan Pentateuch Shem state in which Shem legitimately occupies both Noah-bound and Arphaxad-bound toggle positions. File_18 expresses this through the `599+ / 600` Noah-year issue and the `2990/2991 BC` / `2390/2391 BC` Shem pair. This state may ripple backward toward Adam but must not propagate forward past the Arphaxad-bound post-Flood row unless a local file explicitly opens that effect.
+The Samaritan Pentateuch Noah/Shem field with separately named Noah/Flood-bound and Arphaxad-bound comparisons. The `599+ / 600` distinction requires interval-specific ordinal/completed-year qualification, not a whole-chain toggle. The September 18 correction controls these bindings: the primary/lower companion is a Noah/Shem person-station lookup only, with companion = primary minus one. Native G2 Noah is `3493/3492` and Shem `2993/2992`; the retained `2991/2990` Shem and `2391/2390` death pair is G1 under named bindings. No companion propagates into Adam through Lamech or Arphaxad onward. Native G2 Flood `2893→2892` is an independent event start→close pair; it is not a Noah/Shem companion pair. File_18 §§3.1–3.2.1 and §D.50 supersede the former upstream-ripple interpretation.
 
 ### 31.83 Abraham / Terah four-position field
 
@@ -938,7 +944,7 @@ The following conventions are adopted after the Final and post-final pressure-te
 2. `Minimum baseline table state` names File_18's baseline method: variants derive from the baseline by stated operators.
 3. `Source-table state` prevents LXX regular, LXX cumulative, SP cumulative, and SKL rows from being harmonized merely because they share a tradition label.
 4. `Shared year-label state` protects labels such as `1876 BC` from node-class collapse.
-5. `SP Shem Superposition` preserves the `599+ / 600` Noah-year ambiguity and Shem's `2990/2991 BC` pair.
+5. `SP Shem Superposition` preserves the interval-qualified `599+ / 600` Noah-year distinction and the named G1 Shem `2991/2990 BC` pair. §D.50 / File_18 §§3.1–3.2.1 control the local Noah/Shem companion and independent Flood boundaries; no upstream ripple is licensed.
 6. `Abraham / Terah four-position field` preserves Abraham `1951/2166 BC` and Terah `2021/2081/2236/2296 BC` birth states.
 7. `2nd Cainan variant-boundary state` preserves the rule that 2nd Cainan itself has four possible dates, while Arphaxad / Flood through Adam become eight-position only if restored 2nd Cainan is explicitly opened.
 7A. `Pentateuchal Funnel / all-even structural harmony state` preserves the structural importance of the `12–8–4–2–0` ladder as a mapping of variant mechanics onto Creation → Flood, Flood → Abraham, Abraham → entering Egypt, and Egypt → Conquest / death of Moses.
@@ -981,7 +987,7 @@ Machine Guard [CAINAN 2307 / SOLAR AUDIT]:
 The `2307` inclusive companion and solar `7.5 × 365` comparison remain audit-controlled unless a later controlling file opens the inclusive sanctuary / Hanukkah or phase-resolved solar operator explicitly.
 
 Machine Guard [FILE_18 SHEM STATES]:
-Ordinary regular-localized Shem `±2`, cumulative-propagated Shem `±2`, and SP Shem Superposition are distinct states. SP Shem Superposition uses the Noah-year `599+ / 600` ambiguity and may ripple backward toward Adam, but it must not propagate forward past the Arphaxad-bound row unless locally opened.
+Ordinary regular-localized Shem `±2`, cumulative-propagated Shem `±2`, and SP Noah/Shem one-year companionship are distinct states. The SP companion is primary minus one at Noah/Shem person-stations only, with interval-specific ordinal/completed counts. It does not propagate into Adam through Lamech or Arphaxad onward, does not transfer to MT/LXX, and does not generate Flood close. Current File_18 §§3.1–3.2.1 and §D.50 control the named bindings and ordinary Flood Gears.
 
 Machine Guard [FILE_18 TERAH FOUR-POSITION FIELD]:
 Abraham has two birth states, `1951/2166 BC`. Terah has four birth/death states: `2021–1816 BC`, `2081–1876 BC`, `2236–2031 BC`, and `2296–2091 BC`. The `70/130` begetting-age display is state-dependent. Do not reduce Terah to Abraham's two-date field.
@@ -2290,6 +2296,9 @@ Final File_55 with the June 21 2026 post-final SKL / Berossus and hybrid-Creatio
 
 ### D.12 File_52a / File_52b inverse-number architecture and technical supplement registration
 
+Current-control qualification — October 7 2026:
+The September 25 author amendment in current File_52a §2.1 and File_52b §1.1 distinguishes independent whole-span birth/event inversion from the segmented chains registered below. Select the Nativity or Conquest family first; sources ending in 6 use 6 / 1406 BC and sources ending in 1 use 1 / 1401 BC. Preserve the source, reverse its complete matched-anchor offset with trailing-zero placeholders retained, and rebuild at that same anchor; this subtype needs no post-inverse rounding. Existing begetting/lifespan chains retain their declared anchors and mod-5 normalization; expressly opened Exodus routes retain 1446 BC, with no 1441 BC family. Full current control and the Revised detailed application File_52f are registered at §D.46. Existing File_52c continues to control second-order closure and square/gate-field interpretation. The historical guard bodies below remain readable within those declared subtypes and the current September 25 scope.
+
 Source-control note:
 Final post-final pressure-tested `File_52a` and Final post-final pressure-tested `File_52b` are now the controlling File_52a / File_52b sources. `File_52a` states the inverse-number architecture. `File_52b` supplies dense technical tables, constrained chains, secondary corroborations, no-placeholder and reverse-jubilee material, Cainan overlays, SKL / Pillar interoperability notes, and appendices. The two files are companion files; neither replaces `File_51a`, `File_51b`, or `File_52c`.
 
@@ -2417,6 +2426,9 @@ Final post-final pressure-tested `File_52a` and `File_52b` remain the controllin
 
 ## D.13 File_51a / File_51b Handoff and Rounded Conquest-Block Display Guard
 
+Current-rendering qualification — October 7 2026:
+The September 25 author clarification in current Files 51a/51b/52a/52b governs the pure Rounded rendering. In the retained June 27 table and guard below, “strict Protocol 1 targets” AD 1405 / AD 1400 identify the legacy astronomical/civil rendering of positive coordinates 1405 / 1400; they are not the exclusive current Rounded display labels. Symmetric Rounded rendering displays those same coordinates as AD 1406 / AD 1401. For symmetric opposite-side labels, Rounded coordinate width is `B + A − 2`; an explicitly selected ordinary civil count remains `B + A − 1`. This qualification supersedes only the older exclusive-rendering claim. It does not shift actual or phase-resolved dates, rewrite earlier expressly civil equations, or alter the File_51a / File_51b proof-burden boundary. Retrieve §D.46.2 before executing a Rounded comparison.
+
 Registered June 27 2026 as a bounded public-clean control update after `File_51a` public-clean completion. Source file: `File_51a Public Clean v1.1`.
 
 ### D.13.1 Registered state labels
@@ -2440,6 +2452,9 @@ Machine Guard [FILE_51A / FILE_51B HANDOFF]:
 - Use `File_54` for later comparative claim-status restraint and Mirror role classification where Luke / BJ / Rounded Scaffold synthesis is opened.
 
 ## D.14 File_51b Convention Entry — Cross-Polarity Mirror and Deep-Time Translation Engines
+
+Current-rendering qualification — October 7 2026:
+The A-space / Protocol 1 rows, `1876 BC → AD 1875` row, `5551 BC → AD 5550` row, and `[AD 1406 / AD 1401 DISPLAY]` guard below retain their June 27 astronomical/civil rendering. The September 25 author amendment now controls pure Rounded display: `q(B BC)=1−B`, `q(AD A)=A−1`, reflection `q→−q`, and symmetric printed target `AD B` for source `B BC`. Their old positive-coordinate rendering `AD (B−1)` remains valid when an older calculation explicitly uses that civil rendering. Use `W_R=B+A−2` for symmetric Rounded coordinate width and `C=B+A−1` for an expressly civil elapsed count; do not mix the labels or counts. Actual Year-6, mixed-modal, and phase-resolved rows retain their source states. §D.46.2 registers this bounded supersession and the four source files' amendment; the other File_51b controls below remain unchanged.
 
 Registered June 27 2026 after `File_51b` Finalization and post-final Pressure Test. Source file: `File_51b_Final_Post_Final_Pressure_Tested.md`.
 
@@ -7834,6 +7849,427 @@ No new Shelah patch is required in this refresh. Current File_09 already carries
 ### D.44.7 Verification / publication boundary
 
 This is a bounded author-directed canonical refresh before the next Pro research chat. It changes only the named source-table cells, scope/role-state wording, and control registration. It does not claim a new whole-repository pressure test, change the current research dependency rank `49/66`, alter the 17 residual directions, execute the next File_62 audit, or revise the 80-stage audit archive.
+
+## D.45 2 Esdras Supportive Measured-Time Literature
+
+### D.45.1 Source and proof-burden routing
+
+`File_17` Appendix A controls edition-specific readings of Jewish 4 Ezra (English 2 Esdras 3–14), related transmission evidence, and the distinction between ancient textual statements and modern chronological applications. `File_07` §1.6A controls the declared Creation–Temple comparison; `File_15` §2.2A applies the existing authorized generational units. `File_08` and `File_18` remain date/display controllers. This addition supplies supportive literature, not a new repository axiom or primary chronological epoch.
+
+### D.45.2 Registered source and comparison states
+
+| State | Controller and boundary |
+|---|---|
+| Textual layer and edition | Separate Jewish 4 Ezra, Christian collection additions, named witnesses, transmitted readings, and editorial emendations; do not harmonize version-specific numbers into one quotation. |
+| Narrative scaling | Woman's thirty years → 3000 in the Oriental interpretation is an edition-specific textual correspondence; KJVA/Latin readings differ. |
+| Creation–Temple comparison | Normal MT endpoint `4114 BC` remains primary. The `3000` example opens Minimum-Regular `+60`, equivalently `−215 Sojourn/+60` relative to Standard-Normal; matched `3966–3959 → 966–959 BC` boundaries give `3000`, while endpoint-to-foundation gives `2993`. |
+| Generational-unit application | `400 = 10 × 40`; `1000 = 10 × 100`; the Latin 400 follows Messiah revelation. Measuring units are not counted names or additional authorized generation lengths. |
+| World-parts hypothesis | A `360`-year part is proposed calibration, not a duration stated by 2 Esdras 14. Generated AD dates remain model outputs. |
+| Colophon/counting distinction | Preserve full Syriac AM `5042` and version alternatives; numbered years, completed years, and the proposed separate captivity-era count remain different conventions/hypotheses. |
+| Optional paired expansion | Each `460 × 25/23 = 500` holds its earlier endpoint independently: `1046→546` and `1016→516 BC`. The `1046` input is reconstructed; this is not the restored-Cainan insertion or proof of ancient use of the operator. |
+| Era convention | Ordinary civil spans use `BC + AD − 1`; this projection is not a Mirror reflection. |
+
+### D.45.3 Verbatim Machine Guard
+
+**Machine Guard [2 ESDRAS SUPPORTIVE LITERATURE].** Identify the book’s textual layer, passage, edition, variant, stated unit, chronology state, coordinate class, counting convention, and operator. Preserve the distinction between textual evidence, arithmetic, and interpretation. No unprinted 360-year unit becomes a textual datum; no truncated 5000 becomes the complete colophon; no generated AD 355/362/395/402 becomes a Primary anchor. No era-crossing projection becomes a Mirror reflection. The Messiah-death sequence remains distinct from the Christian Passion. Numbered AM years, completed years, ordinal narrative years, and month/day reconstructions remain separate.
+
+### D.45.4 Affected-only reciprocal disposition
+
+Integrated source destinations: `File_07` §1.6A; `File_15` §2.2A; `File_17` Appendix A and §1/§18 routes; `File_08` end of §1.4; `File_18` end of §2.1.2 and §9.2 route. `File_46` remains the existing operator controller; any separate Appendix B is conditional and must be recorded only if actually installed. Local maps, dependency rows, current metadata, and derived source copies are updated only where affected. The archive's dated Update Record records actual verification and publication status.
+
+### D.45.5 Verification and publication boundary
+
+Verification of this update concerns its edition-specific evidence, stated chronology states, arithmetic, faithful guard registration, and reciprocal links. Record only the checks and deployment actually completed. No new whole-repository pressure test, new primary date, redefinition of a generation, Mirror operator, research stage, or external archival deposit is implied.
+
+## D.46 File_52f Rounded Whole-Span Inverse Detailed Study — Revised Integration
+
+### D.46.1 Identity, source status, and proof-burden routing
+
+`File_52f.Rounded_Whole_Span_Inverse_Detailed_Study.md` is the Revised canonical-source integration of the research study formerly titled `File_52c — Rounded Whole-Span Inverse Detailed Study`, including its full LXX/SP Appendix D and September 29 continuation. The source's File_52c label was expressly tentative. File_52f is used to preserve the existing File_52c identity, its published second-order-closure work, and the active File_52a / File_52b square/gate-field dependencies. The older File_52c is not replaced, renamed, declared unexecuted, or assigned to the new study.
+
+The user requested integration of this study and updates to affected files on October 7 2026. This entry records that **Revised** integration; it does not claim a separate instruction to mark File_52f Final. The original study's September 26 pressure-test record and its later bounded amendment checks remain source-qualified history. Present integration verification does not promote every later addition to full pressure-tested status.
+
+File_51a controls Rounded source chronology; File_51b controls formal Mirror mechanics; File_52a controls inverse architecture and the matching-anchor whole-span definition; File_52b controls the separate technical chains and inverse terminal notation. File_52f supplies the detailed whole-span application, narrative comparisons, bounded target ledger, the 12026 / 14726 BC backbone applications, and secondary LXX/SP study. The actual raw chronology, gear states, textual variants, calendar ratios, and Key operators remain governed by their named source files.
+
+### D.46.2 September 25 operator and rendering clarifications
+
+The following rules are convergence with explicit author amendments already present in current Files 51a/51b/52a/52b, centrally registered here on October 7. They are not first invented by File_52f.
+
+| Operation or convention | Current control |
+|---|---|
+| Whole-span source selection | First choose Nativity or Conquest family. A Rounded BC source ending in 6 uses 6 / 1406 BC; one ending in 1 uses 1 / 1401 BC. These are two routes per survey source, not four independent routes. |
+| Whole-span inversion | Preserve the source; subtract the selected anchor; reverse the complete offset with its trailing-zero placeholders retained; rebuild at the same anchor. The matched offset is a multiple of ten, so no post-inverse mod-5 normalization is needed. |
+| Segmented inversion | Invert the declared begetting, lifespan, or backbone segments separately and combine them under the source construction. Retain the original segment-chain anchors and normalized inverses. Whole-span anchor selection does not re-anchor each segment. |
+| Explicit Exodus route | 1446 BC remains available where a source construction declares it. No 1441 BC anchor is generated by the whole-span selector. The survey's 1446 BC column is a comparison target. |
+| Symmetric Rounded coordinate | `q(B BC)=1−B`; `q(AD A)=A−1`; reflection `q→−q`. Nonzero coordinates display the numeral `abs(q)+1` with era from sign. Coordinates are signed multiples of five; printed Rounded dates end in 1 or 6. |
+| Rounded cross-axis width | For symmetric printed opposite-side labels, `W_R=B+A−2`. Algebraic `q=0` does not introduce a civil year zero. |
+| Ordinary civil count | For the same printed labels, `C=B+A−1=W_R+1`. Use C only where the construction expressly selects the civil elapsed count. It is not silently substituted for Rounded width. |
+| Legacy astronomical/civil rendering | Earlier pure-integer coordinate examples often printed positive q as civil `AD q`; symmetric Rounded display prints `AD (q+1)`. Preserve explicit older civil labels and their counts. The new convention does not globally shift actual, phase-resolved, or no-placeholder results. |
+| Converted-duration reapplication | A selected civil duration may be expanded by a named exact Key and then applied on the Rounded grid only with that operator transition and new held anchor stated. Restore the printed label after q arithmetic. |
+
+The ordinary A-space map in Capsule §1.14a remains correct for civil-coordinate operations. It is distinct from the symmetric Rounded display map. Register §§D.13–D.14 and Capsule §1.20.3 retain older civil-rendering examples subject to this explicit current qualification; their legacy `AD (n−1)` labels are not exclusive current Rounded labels. Protocol 2 remains a phase construction, not a blanket one-year adjustment to Protocol 1.
+
+Examples from the inherited author amendment remain exact: coordinates `−1405,+1405` display `1406 BC, AD 1406`, with `W_R=2810` and `C=2811`; `8606 BC → AD 1446` has `W_R=10050` and chosen `C=10051=19×529`; `41006 BC → AD 14011` has `W_R=55015` and chosen `C=55016=104×529`. The separately declared application `−14005+59800=45795` displays Rounded `AD 45796`; it does not retrospectively change the source span's 41006 BC anchor.
+
+### D.46.3 Registered File_52f state and claim boundaries
+
+| State | Controller, working values, and boundary |
+|---|---|
+| MT Rounded whole-span source | File_51a sources; 32 admitted dates and two matching-anchor routes each. Actual Standard-Normal chronology remains separate. |
+| Shared segmented backbone | MT Conquest-stage 12026 BC and Nativity-stage 14726 BC; alternative regular/cumulative derivations corroborate the same endpoints, not independent extra constructions. |
+| Actual 12026 BC comparison | Actual endpoint bridge `14004−4114=9890`; distinct Year-6 pair `14006/4116`; inverse-derived 12026 partitions 9890 into 1978+7912 before exact expansion. The uninverted Rounded bridge remains 9900. |
+| Selected Jared–Noah–Flood comparison | Actual Jared 3654, selected Noah 3056 Gear 1, and Flood 2458 Gear 2 stand at 14 × 598, 15 × 598, and 16 × 598 from 12026 respectively. The 598 relation is not a replacement lifespan or a gear shift of the preceding genealogy. |
+| Held-Creation interpretation | 14726 BC anchors the declared 25/23 expansion toward later endpoints. 2226 is the +60 Terah firstborn threshold; 726 is the schematic Samaria state. Generated endpoints do not become new historical dates. |
+| 1846 BC structural hub | Retained admitted affliction source and two routes; Abram/Moses inverse midpoint 230+230; outside the five-target list. It remains secondary to the 1876 Nexus under File_16. |
+| Temple 966 BC reference | File_05 / File_08 synchronism and 966/967 boundary controls; signed-offset inverse examples are reference-only and excluded from statistical admission. |
+| Land-rest onset | A selected 1400 BC route refers to the File_06 land-division/Sabbath-rest onset within 1400n–1399n. The 1399 completed/rest-year member remains a distinct source node. |
+| Cainan companion | Preserve MT's base manifest; regular insertion +130, cumulative insertion +460, and inverse-segment effects are different quantities. LXX Appendix D uses its native Cainan state. |
+| Rounded regular Flood seams | Selected MT 2456 / LXX 3236 / SP 3106 seams remain distinct from Actual Gear 2 starts 2458 / 3238 / 3108. The no-Shem+2 selection is local; SP−1 does not become a universal chronology translation. |
+| LXX comparison | Secondary regular heads 10436/13136 and cumulative 10936/13636; native Cainan retained. LXX 182/753 and corrected Peleg/Reu/Serug 339/339/330 remain source-controlled; MT-derived LXX 777 stays appendix-only under §D.43. |
+| SP accepted Fall construction | Select regular 4406=4411−5 and cumulative 13396=13401−5 before segmentation; no post-reversal rounding. Regular heads 11606/14306, cumulative 11416/14116, and intermediate 2736 retain their route labels. |
+| SP shared-label firewall | File_52f's 4406 Fall selection is a different role from File_51a's older alternate Creation 4406. Its 13396 Fall is different from File_18's Actual SP Day-10/lower-envelope 13396. A shared numeral does not collapse these source states. |
+| LXX–SP reciprocal proposal | The exact 8820/7820/6120 and 1700 relations are secondary structural comparisons, not proof of a single inverse map between complete chronologies. |
+| Inverse-Flood continuation | SP 11206 to 1406=9800; SP 11206 to AD 65 uses civil 11270. The 2700 Rounded translation of both endpoints sends LXX 12600, MT 7000, and SP 4900 restoration spans to Rounded AD 2166 with their stated starting nodes. |
+| Legacy Egyptian ratio | Appendix D's 1496/1495 is report-local and explicitly selected; it is not a new universal Key, File_12's 2923/2921 Sothic-adjacent operator, or ordinary 1461/1460. |
+| Original target ledger | 32 sources, 64 whole-span routes, five targets 6 BC/1406 BC/1446 BC/1 BC/AD 6; original 6 BC count 9. |
+| Expanded target ledger | Add only 12026 and 14726 once each: 66 constructions; positive-hit counts 10/2/1/2/3; exclude zero overlaps and preserve misses. LXX/SP Appendix D, Temple, later expansions, inverse deaths, and additional variants do not enlarge the ledger. |
+| Statistical interpretation | Independent-trial binomial tails are conditional benchmarks, not calibrated significance, independence proofs, a joint probability for the narrative system, or probabilities against authorial/providential design. |
+| Partial-exploration status | Strong authorial assessment of the 12026/14726 anchor roles coexists with partial detailed exploration. Inverse terminal dates and the third-axis analogy retain their source qualifications. |
+| Anchor tier | New inverse heads, SP Fall selections, and generated AD labels are local/derived nodes under §D.3. No change to the Capsule Primary anchors inventory. |
+
+### D.46.4 File_52f Machine Guards — verbatim registration
+
+The following 13 guards are copied from the current Revised File_52f integration source. Their named scope is File_52f; changing the research-stage label does not change their substantive source constraints.
+
+Machine Guard [FILE_52F WHOLE-SPAN ANCHORS]:
+Select the anchor from the original source date's ending digit before inversion. Use 6 / 1406 BC for dates ending in 6 and 1 / 1401 BC for dates ending in 1. Preserve the source date. The survey has two routes per source, not four. Its 1446 BC column is a comparison target, not a third inversion route.
+
+Machine Guard [FILE_52F OPERATOR SEPARATION]:
+Whole-span inversion, segmented inversion, Mirror reflection, civil elapsed counting, and subsequent Key-of-23 expansion are separate operations. Record the active operation and held anchor at each transition. Do not count a later expanded landing as a direct inverse hit.
+
+Machine Guard [FILE_52F ROUNDED / CIVIL WIDTH]:
+Use signed q arithmetic for a Rounded coordinate width. Opposite-side symmetric labels give $W_R=B+A-2$. The ordinary civil elapsed count between those printed labels is $C=B+A-1=W_R+1$. Retain the extra year only when the construction expressly chooses the civil count.
+
+Machine Guard [FILE_52F FROZEN COUNT]:
+Preserve the original 32 dates in §2.1 and their 64 whole-span routes. The expanded tally adds only the two declared segmented backbone endpoints, 12026 BC and 14726 BC, once each, giving 66 constructions. Alternative regular / cumulative derivations of these endpoints corroborate them without extra counts. Exclude zero-span overlaps from positive hits. Keep other cumulative examples, reconstructed deaths, additional variants, Mirror doubles, later expansions, and the separately referenced 966 BC Temple routes outside both tallies.
+
+Machine Guard [FILE_52F STRUCTURAL HUB]:
+Treat 1846 BC as a structural hub and proposed expansion anchor, not an additional statistical target. The fixed targets remain 6 BC, 1406 BC, 1446 BC, 1 BC, and AD 6. Retain the already admitted 1846 BC affliction source and its two routes in the 32-date manifest. The shared 115-year grid and the Abram–Moses / Terah relations belong to the narrative and structural discussion.
+
+Machine Guard [FILE_52F CREATION-HELD EXPANSION]:
+In §3.7, hold 14726 BC fixed and expand the positive span toward the later BC endpoint: $X^*=14726-(25/23)(14726-X)$. Preserve each source's original inversion anchor before this separate expansion. The 2226 BC comparison uses the +60 Terah firstborn state; the 726 BC comparison uses the schematic Samaria state. The shared residue class does not supply additional independent hits. The Creation-pillar analogy does not redefine the named SKL / Temple-Time Projective Boundary Pillars.
+
+Machine Guard [FILE_52F ACTUAL 12026 KEY]:
+Keep the Actual 14004 / 4114 BC completion endpoints separate from the Year-6 and Rounded Creation pairs. In §3.15, hold 12026 BC and compute the forward BC result as $12026-r(12026-X)$. Preserve Noah 3056 BC as selected Gear 1 and Flood 2458 BC as Gear 2; do not treat their 598 years as a replacement lifespan or extend gears into the earlier genealogy. Retain the Creation asterisk, the 2276 BC Noah identity, and the civil count for AD 25. The strong authorial anchor assessment and the partially explored interpretive scope coexist; no new statistical admission follows.
+
+Machine Guard [FILE_52F STATISTICAL STATUS]:
+The approximate 1-in-571 baseline and 1-in-1834 expanded tails assume 64 and 66 independent trials respectively, each with probability 1/23. The segmented extension changes the admitted operation set and is correlated with the existing chronology. These figures are not corrected significance levels, probabilities that the system is accidental, or probabilities against authorial or providential design.
+
+Machine Guard [FILE_52F COMPARATIVE SUPPLEMENT]:
+Appendix D retains MT primacy, the LXX native-Cainan source state, and my accepted SP Fall construction. Its new comparison heads and generated dates do not enter the original 32-source / 64-route manifest, the 66-construction extension, or the five-target counts. Preserve the separate regular, cumulative, Rounded, Actual, and civil-count states and the scoped legacy Egyptian operator.
+
+Machine Guard [FILE_52F COMPARATIVE SOURCE SEAMS]:
+The regular segmented comparison seams 2456 / 3236 / 3106 BC are the declared Rounded no-Shem-+2 states for MT / LXX / SP. They do not replace the Actual Gear-2 Flood coordinates 2458 / 3238 / 3108 BC in the full-430 comparative frame. The SP-only adjacent minus-one adjustment belongs to Noah/Shem person-stations and must not propagate through the preceding genealogy. Appendix D retains native LXX second Cainan, Lamech 182 begetting and 753 lifespan, and the rounded cumulative lifespan 755; the MT-derived 777 overlay remains outside this construction.
+
+Machine Guard [FILE_52F SP FALL NODE CLASS]:
+Preserve the source SP Creation blocks 4416/4411 BC regular and 13406/13401 BC cumulative. Appendix D selects their lower members and then moves five years forward to the derived Fall coordinates 4406 / 13396 BC before forming inverse segments. These are accepted local Fall nodes, not corrected Creation inputs, actual event dates, or a universal SP minus-five operator. In particular, the shared numeral 13396 does not identify this Rounded cumulative Fall node with File_18's Actual SP cumulative Day-10 / lower-envelope member.
+
+Machine Guard [FILE_52F LAND-REST ONSET]:
+The chart's unsuffixed 1400 BC arithmetic in §§3.13–3.14 corresponds to File_06's 1400n BC Land Division / Caleb 85 / Sabbath-rest onset. The land-rest envelope is 1400n–1399n BC; 1399n BC remains its endpoint. Preserve the chart's printed ordinal, the six-year 1406-to-1400 comparison, and the distinct seven-year 1406-to-1399 comparison. The unsuffixed chart does not license stripping calendar suffixes from File_06 or replacing the canonical rest endpoint.
+
+Machine Guard [FILE_52F LEGACY EGYPTIAN OPERATOR]:
+Use 1496/1495 only for Appendix D.6.3's expressly selected legacy arithmetic comparison. Keep it distinct from File_12's Sothic-adjacent 2923/2921 companion and the ordinary ideal 1461/1460 relation. Its exact seven-year gain in the stated civil interval does not establish a physical calendar conversion or replace an active calendrical operator.
+
+### D.46.5 Reciprocal-source disposition and source hierarchy
+
+The new identity and detailed study are routed through File_00's source map and the existing inverse/Rounded handoffs in Files 51a/51b/52a/52b. The former File_52c second-order work and its specific §12 dependencies remain intact. File_51a's regular/cumulative lifespan-bifurcation wording now recognizes both Methuselah and Reu where its own tables differ; that is a bounded prose correction, not a changed lifespan.
+
+File_20 receives a bounded Fall-application reciprocal guard and File_54 a bounded identity/dependency pointer. Files 05/06/08/11/12/16/18/21/22/29/34/46/61 remain source controllers for the dependencies they already govern. No new inverse-derived date is inserted into their raw tables merely because File_52f compares it. The SP source roles, LXX source hierarchy, local legacy Egyptian ratio, and actual/Rounded 9890/9900 distinction are stated in the new study and this registration. Reciprocal source edits are limited to the actual affected routes; the release Update Record records exact changed filenames and verification.
+
+### D.46.5A Reciprocal Machine Guards — verbatim registration
+
+The four new reciprocal guards are registered below, followed by the separately amended existing File_51a lifespan-rounding guard.
+
+Source: `File_51a.Rounded_Scaffold_Mod5_Architecture.md`.
+
+Machine Guard [FILE_51A FILE_52F FALL-STATE ROUTING]:
+File_52f's accepted `4406/13396 BC` nodes are derived Rounded Fall coordinates, not replacement SP Creation dates or promotions of File_51a's older appendix-only `4406 BC` Creation alternative. The cumulative `13396 BC` Fall label also remains distinct from File_18's Actual SP lower-envelope / Day-10 member bearing the same numeral. Preserve the source Creation blocks `4416/4411` and `13406/13401 BC`; apply the five-year Fall selection only where File_52f opens it.
+
+Source: `File_20.Jubilees_Fourth_Witness.md`.
+
+Machine Guard [FILE_20 FILE_52F FALL APPLICATION]:
+The five-year Rounded Fall selection belongs to File_52f's local inverse construction. It does not revise File_20's SP/BJ `1307` Creation–Flood or `1300` Fall–Flood source comparisons, change the historical claim status of BJ/SP dependence, or merge File_52f's derived `13396 BC` Fall node with the Actual cumulative SP envelope member that shares that label.
+
+Source: `File_52a.Inverse_Number_Architecture_Rounded_Chronology.md`.
+
+Machine Guard [FILE_52A FILE_52F APPLICATION BOUNDARY]:
+File_52a retains inverse-number architecture, the trunk-first hierarchy, placeholder force, and the matched-ending whole-span selector. File_52f develops their detailed whole-span and declared segmented-spine applications, with its own fixed statistical manifest and local SP Fall selection. File_52c retains the separate second-order closure / square-gate responsibility; File_52b retains technical-chain control. File_52f does not enlarge either parent file's counted evidence or replace its source anchors.
+
+Source: `File_52b.Inverse_Number_Architecture_Technical_Tables.md`.
+
+Machine Guard [FILE_52B FILE_52F TECHNICAL BOUNDARY]:
+File_52f's 32-source whole-span manifest, two-construction backbone extension, and LXX/SP comparisons form a separate downstream study. They do not add rows to File_52b's begetting or lifespan chains, change those chains' held anchors, or reinterpret Appendix B's four-triad data as File_52f's proof. The tentative whole-span draft name File_52c is a provenance alias now assigned File_52f; the existing File_52c second-order and square-gate routes remain intact.
+
+Source: `File_51a.Rounded_Scaffold_Mod5_Architecture.md` §3.4; amended existing guard.
+
+Machine Guard [METHUSELAH BIFURCATION]: Regular chronology: round begetting and remaining independently, then sum. Cumulative chronology: round the total lifespan directly. The two MT divergences in this file are Methuselah, regular `185 + 780 = 965` versus cumulative `969 → 970`, and Reu, regular `30 + 205 = 235` versus cumulative `239 → 240`. Both rules are applied uniformly to the MT rows; preserve the distinct regular and cumulative results without reconciling them into one value.
+
+### D.46.6 Verification, predecessor custody, and publication boundary
+
+This is user-authorized integration of a Revised source, accompanied by current source/identity audits, bounded exact arithmetic and state checks, guard-fidelity checks, and inherited-content diffs. It is not separate Finalization, a new full-file or whole-repository Pressure Test, a new research-stage execution, or an external archival deposit. The original 64-route ledger, its two-construction extension, and the later Appendix D remain distinguishable.
+
+The exact live Register v1.56 predecessor is retained. Companion releases are Capsule v11.56, Style Guide v2.5 pointer edition, Procedures v3.5 pointer edition, Archive v1.59, and Manifest v31. Preserve predecessor control bytes before replacing their stable aliases. This file is a local release candidate; public source installation and verification are recorded only after actually completed.
+
+## D.47 File_71 Regular MT–SP–LXX Creation-to-Noah Comparative Engine — Final Registration
+
+### D.47.1 Identity, Finalization, and source ownership
+
+`File_71.Regular_MT_SP_LXX_Creation_Noah_Comparative_Engine.md` is **Regular MT–SP–LXX Creation-to-Noah Comparative Engine**, finalized by explicit author instruction on **October 7 2026**. It develops the regular comparative geometry of original Report I, with secondary geometric, SKL/Berossus/Pillar, and Actual cumulative comparisons in bounded appendices.
+
+File_71 owns its comparative synthesis of inherited inputs: the `190/405` variant weave, `1250/650` manuscript gaps, `625/325` half-gap hub, named Gear/Key constructions, and candidate compression formulas. It is an **Actual Regular comparative file**, not a new raw chronology, a Rounded Scaffold execution, or an inverse-study controller. Ordinary MT states and the held `1446/1406 BC` anchors retain precedence. Source data, generic operators, calendar phases, and external chronology keep their existing owners.
+
+### D.47.2 Working states and boundaries
+
+| State or object | Registered File_71 scope |
+|---|---|
+| Ordinary MT baseline | No `+60 Terah` or restored Cainan by default; `430` years in Egypt. MT week `4121–4114 BC`, Year-6 opening `4116 BC`, G2 Flood start `2458 BC`, fixed Arphaxad `2456 BC`, Abram `2166 BC`, Exodus `1446 BC`, Conquest/Moses death `1406 BC` retain their inherited roles. |
+| Comparison variants | Terah `60`, regular Cainan `130`, and the selected `215` position change are named alternatives. Native LXX Cainan is not a second insertion; MT/SP Cainan restoration and LXX Cainan-OFF comparison remain distinct. |
+| Position planes | The first plane translates native SP by `+215` and uses LXX Cainan-OFF as its lower comparison base. The later `−215` companion plane opens the other wing of `405`; it does not replace ordinary MT precedence or establish identical textual sojourn statements. |
+| Noah, Shem, and Flood | Main biographies use G2 primary birth→Flood start→death with `600+350=950`. Noah-bound and Arphaxad-bound Shem roles, selected G1/G3 stations, and qualified cross-Gear `598` constructions remain named. A diagonal does not replace a source lifespan. |
+| SP primary/companion | File_18 controls primary/lower Noah–Shem person-stations and each ordinary Flood's start→close. SP `−1` is local to person-stations; it does not propagate upstream or into the fixed Arphaxad suffix. |
+| Creation markers | For close `E`, Year-1 opening `E+7`, Year-6 opening `E+2`, Year-7 start/rest `E+1`, and Year-7 close `E` are different node classes. Same-marker `405`, cross-marker `400`, and boundary `+1` comparisons retain exact endpoints. |
+| Generated geometry | Midpoints, translated tuples, five-year companions, expanded heads, and other comparison outputs remain generated unless an independent source controls a separate event role at the same label. They do not enter the Primary-anchor inventory. |
+| Exact operators/scales | `25/23`, `70/69`, and `300/299` retain their named parent scope. Local `2`, decimal `20`, macro `720`, and distinct `10×`, `100×`, `360:1` comparisons are not interchangeable. Localized Apparent Age `+30` and whole-tuple translation remain different operations. |
+| External corroboration | Files 21/24/34 and Supplement A retain SKL/Berossus source, scale, phase, and Pillar control. Native Short Creation `262086 BC`, computational Berossus Flood projection `34566 BC`, generated `24500`, source Long `24510`, and Projective Pillars retain distinct roles. Civil spans use `BC+AD−1`; a civil span does not open formal Mirror or inverse mechanics. |
+| Actual cumulative preview | Files 09/22 retain week-head/phase control, including `5436/4836 BC` and Actual bridge `9890`; Rounded `9900` stays separate. Regular Cainan `130` and cumulative Cainan `460` are different quantities. No Regular Gear is assigned to the cumulative seven-year week. |
+| Claim levels | Exact arithmetic, generated correspondence, structural inference, and theological/literary interpretation retain separate proof burdens. The proposed compact grammar is conditional on imported source values, states, and held anchors; minimality, unique generation, independent-witness counts, and ancient transmission are not established by the formula list. |
+
+### D.47.3 Inherited controller scope
+
+File_18 controls raw MT/SP/LXX rows and source hierarchy; Files 00/02/11 control anchor, Gear, Flood, and node-class discipline; Files 07/14 control Creation/boundary roles; Files 01/05/06/13/16/60/63 control the Abrahamic, Exodus/Conquest, Christological, Covenant, and related imported targets. Files 17/46 retain exact expansion and precessional grammar; Files 21/24/34 and Supplement A retain external chronology; Files 09/22 retain the Actual cumulative bridge; Files 20/53 retain literal Jubilee/completion and BJ claim controls. Files 51a/54 supply state/claim-status exemplars; century-clean Actual spans do not thereby become Rounded executions.
+
+Inherited Register §§D.43–D.45 retain their source scopes. LXX main `182/753` is component-wise reconstructed, with calculated remainder `571`; the MT-derived LXX `777` is appendix-only. This entry records File_71's use of the published September 18 File_18 SP amendment. It **does not close the separate central Register/Capsule registration debt** recorded in File_18's current header; that source-wide registration remains pending unless separately completed and verified.
+
+### D.47.4 File_71 Machine Guards — verbatim registration
+
+The following six local guards retain their source names `REPORT I` in the assigned File_71 payload. File assignment does not change their substantive scope.
+
+Machine Guard [REPORT I SOURCE AND COMPARISON OWNERSHIP]:
+Use the parent-controlled source rows, anchors, and exact operators. Local comparison tables repeat selected executions; they do not replace native states or create a second raw-data controller.
+
+Machine Guard [REPORT I CREATION MARKERS]:
+Preserve Year-1 opening, Year-6 opening, Year-7 start/rest, and Year-7 close as separate node classes. The same-marker 405, cross-marker 400, and boundary +1 constructions require named endpoints.
+
+Machine Guard [REPORT I NOAH SHEM AND FLOOD]:
+Name the active Gear and primary/companion station beside every qualified comparison. The main G2 primary biography is distinct from cross-Gear 598 constructions. SP person-companion −1 and Flood start→close are separate; Arphaxad remains fixed under ordinary Gear.
+
+Machine Guard [REPORT I GENERATED GEOMETRY]:
+Midpoints, translated tuples, and generated boundary nodes remain generated. Agreement with a sourced civil label does not merge events, variants, or traditions.
+
+Machine Guard [REPORT I SCALE AND AXIS]:
+Local 2, decimal 20, and macro 720 belong to distinct scales. Civil cross-axis spans use BC+AD−1 with no year zero. A civil span alone does not open inverse-number or Mirror operators.
+
+Machine Guard [REPORT I COMPRESSION STATUS]:
+The master formulas compress a declared source-bound field. Retain the provisional minimum-grammar hypothesis and its open questions; do not present it as a proved unique generator, independent witness count, or ancient transmission theorem.
+
+### D.47.5 Verification, deployment, and trust boundary
+
+The prior formal Pass 2 basis comprises **397 exact arithmetic checks passed**, review of **84 original source units**, representation of **549 original display occurrences**, and classification of **129 original-to-candidate changed ranges**. These are different counting units, not independent witness counts. Explicit October 7 Finalization follows that verified basis and preserves its source qualifications.
+
+Final status records the authorized completed revision and verification. **No new full-file or full-repository pressure-test certification is claimed.** Parent pressure-test scopes remain their own inherited, bounded records. Separate inverse-family work retains its existing controls and is not amended by File_71 registration.
+
+Installation status must remain **prepared / registration pending** until Spot installs the File_71 payload, merges this entry and the paired Capsule route against the latest controls, and verifies the deployed retrieval links and actual section references. Only then record registration and publication as completed. The prepared fragment itself is not evidence of public deployment.
+
+## D.48 File_72 Regular MT–SP–LXX Genealogical Comparative Synthesis — Final Registration
+
+### D.48.1 Identity, Finalization, and source ownership
+
+`File_72.Regular_MT_SP_LXX_Genealogical_Comparative_Synthesis.md` is **Regular MT–SP–LXX Genealogical Comparative Synthesis**, finalized by author authorization on **October 7 2026** after no outright canonical contradiction was found in the reviewed edition and its fresh source recheck. File_72 develops original Report II's named-row comparison within File_71's wider Regular Creation–Noah field. The original September 2 report and reviewed edition remain preserved as history.
+
+File_72 owns the generation-resolved synthesis: the seven-position ladder and `3+3+1` grouping, the Kenan/Jared correspondences, the leveled post-Flood countdown, the signed pivot and three named `1656` endpoints, and its bounded calendar, corporate-Adam and biographical-matrix corroborations. It is an **Actual Regular comparative file**, not a second raw chronology, a Cumulative lifespan execution, a Rounded Scaffold, or a generic operator controller. File_71 remains its finalized local comparative parent; public installation of File_71 is separately pending in the checked index and must precede File_72 publication.
+
+### D.48.2 Working states and boundaries
+
+| State or object | Registered File_72 scope |
+|---|---|
+| Ordinary anchors and source rows | File_18 owns the ages and Regular chronology. MT endpoint `4114 BC`, Year-6 opening `4116 BC`, G2 Flood start `2458 BC`, fixed Arphaxad `2456 BC`, Abram `2166 BC` and Conquest `1406 BC` retain their imported roles. Tables repeat named executions rather than replace parent data. |
+| Comparison slice | The selected full-`430` plane translates native SP by `+215`; Terah `+60` is OFF and second Cainan is OFF unless explicitly named. Native LXX Cainan is not inserted twice. Restored MT/SP and LXX Cainan-OFF comparisons retain distinct source states. |
+| Raw and completed primary SP | Raw textual age `53`, running sum `707`, reached Noah companion `3707 BC`, differential `129` and gaps `1|649` remain adjacent to completed primary `52`, sum `706`, Noah `3708 BC`, differential `130` and gaps `0|650`. Raw `22+1` classification and the primary all-decadal path use different bases. |
+| Person-stations and Flood boundaries | G2 primary SP birth/death `3708→2758 BC` and companion `3707→2757 BC` each retain `950`. Flood start `3108 BC` and close `3107 BC` are event boundaries; a person-companion shift does not move a Flood year or propagate to Enoch, Creation or fixed Arphaxad. |
+| Gear and selected biographies | G2 primary is the default. G1, cross-Gear and selected local companions are explicitly named. G1 Arphaxad-bound Shem births are LXX/SP `3206 BC` and MT `2556 BC`; G2 biological births are LXX/SP `3208 BC` and MT `2558 BC`. Qualified `500` and `502` relations retain their exact role-state. |
+| Post-Flood countdown | Cainan all OFF / all ON are separate leveled fields; restored Cainan shifts upstream rows through Arphaxad while the held downstream suffix retains its roles. The named `650,550,450,350,250,150,50` countdown closes at `0` at Terah. It is a declared Regular comparison, not Cumulative lifespan chronology. |
+| Inclusive counts and completed capacities | SP lifespans and capacity-to-close comparisons do not move selected deaths. Fixed G2 Enoch remains `3892→3527 BC`; the `180` half-calendar selects companion Noah, while the sixfold `420` selects Flood close. Historical `653/654` captions retain historical rather than current execution status. |
+| Variant magnitudes and architecture | Cainan/Terah `330+75=405`, Kenan/Jared flanks, signed pivot, and `600|1|349` biography reading retain their named source dependencies. SP architectural Terah `205` does not replace official SP lifespan `145`. Correlated constructions are not independent witnesses. |
+| Generated nodes and corporate projection | Day-13/14 openings and closes derive from the Year-6 envelope. The corporate Eve `930` is a theological projection, not a literally attested individual lifespan. Generated centers, translated heads and matrix corners are not new Primary anchors. |
+| Scales and Keys | `25/23`, `70/69`, `300/299`, calendar days, ordinary years, scalar factors and year-of-years comparisons use their declared scale and parent grammar. Civil spans and shared labels do not merge events or open inverse/Mirror mechanics. |
+| Claim status | Exact conditional arithmetic supports retained positive structural and providential interpretations. Weighted generation `6.5` and its proposed center remain provisional because the full weighting algorithm is unsupplied. Minimality, unique generation, independent confirmation and historical transmission are not proved by the selected patterns. |
+
+### D.48.3 Inherited controllers and source debt
+
+File_18 retains raw MT/SP/LXX chronology and the Lamech hierarchy. Files 00/02/11 retain anchor, Gear, Flood and node-class discipline; Files 07/14 retain Creation and boundary roles; Files 01/05/06/15/16/63/69 retain the imported Abrahamic, Exodus/Conquest, generational, Covenant and related event roles. Files 12/17/46 retain calendar/Key/precessional grammar. Files 20/53 retain bounded BJ/Jubilees corroboration and literal-count qualifications; File_54 supplies claim-status precedent. File_71 owns the preceding macro comparison. Files 09/22/58–60/70 and Supplement A remain cumulative/context owners; Report III is the deferred research route.
+
+Inherited Register §§D.43–D.46 retain their source scopes. LXX operative `182/753` combines restored begetting with attested lifespan; calculated remainder is `571`. The combined biography is component-wise reconstructed, not jointly attested in the reviewed sources. Transmitted `188` remains non-operative; an origin hypothesis is unproved. LXX `777` remains an MT-derived, non-propagating appendix overlay. The published September 18 File_18 SP amendment is recognized without closing **its separate central Register/Capsule registration debt**. File_72 registration does not close that source-wide debt or alter other inherited trust scopes.
+
+### D.48.4 File_72 Machine Guards — verbatim registration
+
+The following six guards retain their source labels `REPORT II` in the assigned File_72 payload. File assignment does not change their substantive scope.
+
+Machine Guard [REPORT II ROW AND SOURCE OWNERSHIP]:
+Local tables execute parent-controlled rows. Running begetting totals are Regular, not Cumulative lifespan chronology. File_71 is the finalized comparative parent, not a replacement raw-data controller. Its Final status alone does not establish public installation; publication state is recorded separately.
+
+
+Machine Guard [REPORT II RAW AND PRIMARY SP]:
+Retain textual 53 / raw sum 707 / difference 129 beside completed primary 52 / sum 706 / difference 130. Raw 22+1 classification and primary completed chronology use different bases. The local Noah/Shem −1 does not propagate to Enoch or Creation.
+
+
+Machine Guard [REPORT II GEAR AND EVENT BINDINGS]:
+G2 primary is the default. Name G1 or cross-Gear comparisons where selected. Keep Noah birth/death, Shem birth/death, fixed Arphaxad, and Flood start/close distinct. Shared civil labels do not merge events.
+
+
+Machine Guard [REPORT II COUNT AND CAPACITY]:
+SP inclusive lifespan counts and completed capacities to Flood close do not move selected deaths. Fixed G2 Enoch is 3892→3527 BC; the 180 half-calendar selects companion Noah, and the sixfold 420 selects Flood close.
+
+
+Machine Guard [REPORT II PROJECTION AND SCALE]:
+Derive Day-13/14 opening and close from the Year-6 envelope. The corporate Eve 930 is a theological projection. A scalar, calendar day, ordinary year, and year-of-years comparison require their declared scale and endpoint roles.
+
+
+Machine Guard [REPORT II CLAIM STATUS]:
+Retain positive structural and providential readings alongside exact conditional arithmetic. Correlated constructions are not independent witnesses. The weighted-center claim awaits a full algorithm; transmission and unique-generator hypotheses remain unproved.
+
+### D.48.5 Verification, deployment, and trust boundary
+
+The consolidated review represents **86 original source units** including the final ledger, **405 original display occurrences**, and **9 original tables**; the actual reviewed edition has **104 display blocks** and **21 tables**, with **452 exact checks passed**. Whole-file argument/context review identified no remaining blocking content finding. These are different counting units, not independent witness counts. Bounded Finalization preserves the reviewed mathematical blocks, table values, six guards and all research qualifications.
+
+Final status records the authorized completed revision and verification. **No new full-file or full-repository pressure-test certification is claimed.** Parent trust scopes remain their own bounded records; separate inverse-family work is unchanged.
+
+Installation status remains **prepared / registration pending** until Spot installs File_71 then File_72, merges the paired latest-control routes, and verifies public retrieval and actual section references. Record actual control versions and registration/publication completion only after deployment succeeds. This prepared fragment is not deployment evidence.
+
+## D.49 File_73 Cumulative MT–SP–LXX Creation–Shem Comparative Synthesis — Final registration
+
+Author-authorized Final October 7 2026; installation pending. Canonical source: `File_73.Cumulative_MT_SP_LXX_Creation_Shem_Comparative_Synthesis.md`. Owns Actual cumulative comparative vectors, lifespan-based offset changes, MT/SP 600±120 rectangle, anchored Key constructions, 430/720 proposals and two separately calibrated flattening charts. Files 09/18/22 retain data and cumulative backbone; Files 46/51a/51b retain operator and Rounded/Mirror grammar. Files 71/72 retain preceding Regular synthesis.
+
+Use the full-430, Terah +60 OFF, common Cainan OFF comparison unless locally stated. Cumulative Cainan is 460; Regular Cainan is 130. Compare corresponding members of seven-year envelopes. Selected Regular Shem 2556→1956 is G1/elected-line; default G2 remains 2558→1958. Derived SP/LXX Shem bands, generated Key coordinates and analytical translations are not new primary anchors. Creation flattening subtracts 9890; Shem flattening subtracts 2880; these do not establish one global map. Positive structural/theological interpretation and provisional historical/minimal-generator hypotheses retain their reviewed limits. File_18 SP registration debt remains separately owned.
+
+### D.49.1 Verbatim guards
+
+Machine Guard [REPORT III SOURCE AND DERIVED ROWS]:
+File_09/File_18 retain cumulative source ownership. SP/LXX Shem birth bands are derived +600 comparison rows; MT birth retains its source status. Files 71/72 retain Regular comparative ownership. Final status does not establish public installation.
+
+Machine Guard [REPORT III ENVELOPE AND GEAR]:
+Cumulative seven-year envelopes retain head, internal Year-6, close and phase distinctions. Name the selected Regular G1/elected-line Shem 2556→1956; default biological G2 is separate. A whole cumulative week has no ordinary Regular Gear imposed upon it.
+
+Machine Guard [REPORT III CAINAN AND SOURCE SELECTION]:
+Regular Cainan is 130; cumulative Cainan is 460. Native LXX is counted once. Operative cumulative LXX Lamech 753 already controls its dates; 777 remains MT or a separately labelled overlay. Actual and Rounded are distinct.
+
+Machine Guard [REPORT III SP PERSON AND EVENT]:
+Textual SP 53/raw 129 and primary 52 completed/remainder 130 remain different bases. The local Noah/Shem adjacent station does not ripple to Creation or Enoch. Flood start→close is independently typed; cumulative and Regular Flood are different nodes.
+
+Machine Guard [REPORT III GENERATED AND LOCAL MAPS]:
+Hold the named endpoint for each Key output. Generated 5556 and 14871–14864 are not source event replacements. Creation subtracts 9890 and Shem subtracts 2880 in two distinct local charts; widths and within-chart differences survive. Co-registration does not prove a global chronology map.
+
+Machine Guard [REPORT III CLAIM STATUS]:
+Exact conditional arithmetic supports the retained structural and providential reading. Repeated or correlated constructions are not independent witnesses. Minimal generators and historical encoding remain unproved; the two local charts do not establish a global map. Preserve all eight candidates and the open agenda.
+
+Reviewed arithmetic/source checks: 322 passed. Final metadata changes preserve mathematical blocks and tables. No new full-repository pressure test or completed deployment is claimed.
+
+### D.49.2 Paired route and current publication disposition
+
+Restart Capsule §10.36 routes this registration. The Final source and the prepared registration wording above remain unchanged; Files 71–73 are staged together in order. The separately owned SP source-wide reconciliation follows at §D.50 / Capsule §10.37 and becomes complete only after its own deployed controls are verified. No current completion or new trust status is inferred from this merged candidate.
+
+## D.50 September 18 SP Noah/Shem Correction — Central Reconciliation October 7 2026
+
+### D.50.1 Scope, authority, and supersession
+
+This bounded entry registers the already author-authorized September 18 File_18 correction. The corrected September 18 SP companion pair supplies exposition; File_18 remains the chronology-table and local-permission owner. This is control reconciliation, not a new chronology operator, additional manuscript state, source-table revision, separate Finalization, or new full-file pressure test. The coordinated v1.58 / v11.57 copies are staged; installation and verification of the live aliases remain separate.
+
+The former §31.82 / §32J permission to ripple the SP companion backward toward Adam is withdrawn. It is not a dormant permission that may be restored by the legacy Toggle ON name. Independent SP Creation displays `4199/4200 BC`, ordinary source variants, actual/cumulative distinctions, and cumulative-propagated Shem `±2` remain under their existing owners. No Sothic equation, guard, registration, or trust status changes.
+
+### D.50.2 Registered state vocabulary and boundaries
+
+| State | Definition / permission | Owner |
+|---|---|---|
+| SP Noah/Shem primary/lower companion | Native G2 Noah birth `3493/3492`, death `2543/2542`; Shem birth `2993/2992`, death `2393/2392`. Companion = primary minus one in the BC display, only at these person-stations. | File_18 §§2.2.1, 3.2.1 |
+| Inclusive endpoint count | `B−F+1` counts endpoint years. Its counting `+1` is distinct from a one-year station lookup. Apply the ordinal/completed distinction once per admitted local path. | File_18 §§3.1, 3.1.3 |
+| G2 Flood event pair | Native `2893→2892`, or full-430 comparison `3108→3107`, is start→close. Close comes from the event-year span, never from the SP person companion. | File_18 §§3.1, 3.1.4 |
+| Named G1 Shem bindings | `2991→2891` is the full-100 Arphaxad-bound relation. G1 companion `2990` remains available only with its named Noah-bound comparison; do not identify it with that full-100 row. | File_18 §3.2.1 |
+| Fixed regular suffix | Native Arphaxad `2891`, full-430 SP `3106`, and MT `2456` remain fixed under ordinary Gear at held variant settings. | File_18 §3.1.4; File_11 |
+| Ordinary cross-tradition Flood Gears | Full-430 starts G3/G2/G1: MT `2460/2458/2456`, native-Cainan LXX `3240/3238/3236`, SP `3110/3108/3106`; each close = start minus one. | File_18 §3.1.4; File_11 |
+| Source-qualified cap | Nine pre-Noah capacities use `birth−FloodStart+1`; capacities are not nine asserted lifespans or nine companion birth stations. Capping and coherent Gear transport preserve current capped data without restoring lost lifespan information. | File_18 §3.1.3 |
+| Distinct Lamech relations | G2 `4414→3760→3106 = 654+654` ends at Arphaxad. G1 Lamech death / Flood start / Arphaxad share `3106` as distinct node classes. | File_18 §3.1.4 |
+
+The full-430 comparison adds `215` to the native SP dates with Terah `+60` OFF and restored Cainan OFF. LXX retains native Cainan ON in the Flood table, with G2 Creation head `5494`; removed-Cainan `5364` must not be combined with native-ON Flood `3238`.
+
+### D.50.3 Current File_18 guard — verbatim central registration
+
+Machine Guard [FILE_18 SP NOAH/SHEM LOCALITY + FLOOD GEAR SEPARATION]:
+
+The SP companion operator is primary minus one for Noah/Shem person-stations only. Native G2 Noah is `3493/3492`, Shem `2993/2992`, Noah death `2543/2542`, and Shem death `2393/2392`. G1 Shem `2991/2990` with deaths `2391/2390` remains available under named bindings; only `2991→2891` is the displayed full-100 Arphaxad-bound relation. Do not propagate the companion into Adam through Lamech or Arphaxad onward, and do not transfer it to MT/LXX. Native G2 Lamech is `3545→2893`, `653` inclusive. Flood `2893→2892` is a start→close event pair, not a companion pair. All three traditions retain ordinary Flood Gears and independent one-year Flood spans; §3.1.4 supplies the exact table. LXX is native Cainan ON in that comparison. Keep the G2 `654+654` midpoint to fixed Arphaxad separate from the G1 Lamech-death / Flood-start / Arphaxad coordinate convergence.
+
+### D.50.4 Affected-only disposition and preserved controls
+
+| Source / control | Disposition |
+|---|---|
+| File_18 | Existing September 18 proof, tables, coordinates, local permissions, and guards preserved; header/status and October 7 registration record only. |
+| Register §§31.82 / 32J | Superseded upstream-ripple clauses replaced by the current local station and event rules; current File_18 guard registered above. |
+| Capsule §§1.5 / 1.7 / 1.12 / 1.16 / 2.2 | Legacy mechanism and unqualified SP Flood examples reconciled; independent Creation `4199/4200` displays and cumulative Shem `±2` preserved. §10.37 / Appendix AA routes this entry. |
+| Style Guide v2.5 / Procedures v3.5 | Header companion pointers only; generic rules and workflow unchanged. |
+| Files 11 / 12 / 22 / Supplement A | No source change. Existing Three-Gear, calendar, cumulative and Sothic ownership/trust scope retained. |
+| File_47 flags and earlier research products | Existing local flags are not silently reidentified with the new station lookup. Flag-level remapping, old execution domains/counts, checkpoints, and dependencies need their own source-qualified review before reuse where they depended on withdrawn propagation. No completed repair is claimed. |
+| Publication / preservation | This staged package changes no live URL, archive, publication manifest, research inventory, WP page or external deposit. A non-controlling update-record insert is supplied for installation. |
+
+### D.50.5 Verification and author-decision boundary
+
+The inherited source coordinates settle this repair; no new substantive author choice is introduced. Focused checks cover baseline identity, allowed edit locations, exact File_18 guard reproduction, current native/comparison coordinates, local counting paths, fixed Arphaxad, ordinary Gears, and protected inherited controls. Sothic separate Finalization remains outside this task. No new full-file or whole-repository pressure test is claimed.
+
+## Current verification record — October 7 2026 — First upload and publication
+
+First-upload raw-source/control/index/manifest retrieval passed at 2026-10-07T23:18:14.536489Z: all 13 served objects exactly matched their uploaded source bytes and SHA-256 values.
+
+Central registration verified by the independent audit at 2026-10-07T23:22:25.401217+00:00: Register v1.58 §§D.47–D.49 / Capsule v11.57 §§10.34–10.36 for Files 71–73, and separately owned SP reconciliation at §D.50 / §10.37. The File_18 SP central-registration debt is complete for these verified controls; downstream execution products are not thereby recertified.
+
+Independent served-source/guard audit verified at 2026-10-07T23:22:25.401217+00:00: 87 indexed source objects were accounted for with exact hashes (12 first-upload indexed objects plus 75 freshly retrieved unchanged objects), no unavailable target or comparison gap; 136 independent preservation/registration checks and 69 focused guard/control checks passed. All eighteen REPORT I–III guards, the File_18 locality/Flood guard, paired Capsule routes and protected inherited controls passed. The first-upload workbook matched the 90-row, 15-column manifest in 4 read-only checks. Receipt: `first-upload-qa/AUDIT-SUMMARY.json`.
+
+WordPress publication verified at 2026-10-07T23:23:43.182753+00:00: the three canonical Files 71–73 landings, Knowledge Catalog, file-index landing list, Control Documents, Publication Manifest and File_00 landing all returned HTTP 200 with the intended active text and links. The public count is 80 research files; both v32 manifest links and all three canonical source links passed. The eight original research pages remain unchanged. All eight edited bodies were saved, reloaded and matched exactly through 2026-10-07T23:21:56.987Z (WP-SAVED-VERIFICATION.json); the navigation menu remains an exact 227-entry match. Receipt: `wordpress-closeout/PUBLIC-VERIFICATION.json`.
+
+Dated recording state: at preparation on 2026-10-07T23:25:04.272061Z, this status-only record had not yet been uploaded; its later served-byte check is recorded separately. Recorded first-upload hashes identify the prior verified served stage, not these edited metadata bytes.
+
+The earlier staged/pending passages and preparation logs remain dated history. This current record supersedes those earlier preparation-status statements only for the stages expressly verified above. Current companion identities are Register v1.58, Capsule v11.57, Style Guide v2.5, Procedures v3.5, Archive v1.60 and manifest v32; this bounded metadata closeout does not allocate new versions.
+
+First-upload receipt: `FIRST-UPLOAD-HASH-VERIFICATION.json` (SHA-256 `f7909feada3cdf02420e79f30b3737eec60346fbf7d831f9d276c5a457b0bf0e`). The final status-only upload receipt must remain separate from the metadata being hashed.
+
+External deposit/recapture is not part of this closeout and no new external custody is claimed. Inherited proof, guards, source ownership, Primary anchors, Sothic working-amendment status and research qualifications remain unchanged; no new full-file/full-repository pressure test or separate Finalization is claimed. File_47 flags, prior execution counts/checkpoints and other products relying on withdrawn SP propagation still require their own source-qualified review.
+
+## Revision Log — October 7 2026 Coordinated Files 71–73 Integration (v1.58)
+
+- Frozen public parent: Register v1.57. This combined candidate supersedes the SP-only v1.58 preparation copy without consuming another live version.
+- Added complete §§D.47–D.49, preserving all eighteen source guards verbatim and retaining original prepared publication/trust qualifications; paired Capsule routes are §§10.34–10.36.
+- §D.50 and its scoped supersession of old SP upstream wording are retained from the independently checked maintenance package; they are a separately verified step in the same proposed release.
+- No Final source byte, proof block, table, original guard, generic operator, inherited registration, Sothic Finalization state or Primary-anchor inventory is changed by the comparative registration.
+- Style Guide / Procedures active pointers, bounded File_00 routing and File_18 registration metadata are coordinated; Archive v1.60 / Manifest v32 are staged non-controlling records. Publication remains pending actual installation and verification.
+
+## Revision Log (v1.58)
+
+- File: `State_Vocabulary_Register_v1.58`; revision date: October 7 2026.
+- Frozen parent: exact public v1.57 preserved in the staged package with SHA-256.
+- Passes completed: bounded intake, five-layer reconciliation and focused diff/arithmetic/source verification under the user-authorized adapted workflow.
+- Changes: §31.82 and §32J SP locality repaired; §D.50 added with the existing File_18 SP locality/Flood guard reproduced verbatim; Capsule v11.57 §10.37 coordinated. No source table or default operator changed.
+- Authorial-direction handling: current September 18 author-authorized File_18 rules applied; no new substantive decision; old dependent execution products remain separately qualified.
+- Trust: inherited Final source and Sothic amendment qualifications unchanged. Focused verification only, no new full-file pressure test or separate Finalization.
+- Cross-file state: five coordinated replacement sources supplied; live installation, publication records and preservation pending. Preserve v1.57 unchanged before alias replacement.
+
+## Revision Log (v1.57)
+
+- October 7 2026: registered the Revised File_52f detailed study and full Appendix D at §D.46; preserved its tentative File_52c research-stage alias and the existing canonical File_52c second-order identity.
+- Registered the September 25 source-ending anchor selector and symmetric Rounded q display; qualified the older §§D.12–D.14 anchor/rendering descriptions without changing valid segmented chains, actual dates, or expressly civil calculations.
+- Registered 13 File_52f Machine Guards verbatim from the integration source; local/source-derived anchor status and the frozen statistical scope remain explicit.
+- Companion controls: Capsule v11.56; Style Guide v2.5 and Procedures v3.5 pointer editions; Archive v1.59 / Manifest v31. Exact v1.56 parent preserved; deployment pending. No new full Pressure Test or separate File_52f Finalization is claimed.
+
+## Revision Log (v1.56)
+
+- October 6 2026: registered §D.45 and the File_17 Appendix A.4 Machine Guard verbatim; added no primary epoch, generational unit, Mirror operation, or expansion operator.
+- Exact payload, arithmetic, insertion boundaries, reciprocal routes, and inherited-content diff checked locally. Files 07/08/15/17/18 and Capsule §10.32 are the affected source routes; File_46 is unchanged.
+- Archive v1.58 / Manifest v30 are prepared candidates. Public source replacement, browser verification, and external archival deposit are not claimed. The exact v1.55 predecessor is retained locally and must be preserved in the public archive before alias replacement.
 
 ## Revision Log (v1.54)
 

@@ -9,11 +9,13 @@ Primary domain: Comparative; Rounded; Regular; Cumulative; Calendar; Theological
 Traditions: MT; LXX; BJ
 Canonical source: Markdown
 Primary anchors: 5326 BC; 5256 BC; 4906 BC; 4836 BC; 4106 BC; 4136 BC; 5486 BC; 3856 BC; 3396 BC; 1406 BC; 6 BC; AD 65; AD 35
-Related files: `File_43`; `File_51a`; `File_51c`; `File_52a`; `File_52d`; `File_53`; `File_59`; `File_61`; `File_62`; Restart Capsule v11.30; 490d Repository Style Guide v2.5; Project Procedures v3.5; State Vocabulary Register v1.31; File_69
+Related files: `File_43`; `File_51a`; `File_51c`; `File_52a`; `File_52d`; `File_53`; `File_59`; `File_61`; `File_62`; Restart Capsule v11.30; 490d Repository Style Guide v2.5; Project Procedures v3.5; State Vocabulary Register v1.31; File_69; `File_52f`
 Major operators: 70-year generational carrier; Key of 23; 25/23; 70/69; Protocol 1 Mirror; +30 Apparent Age; +60 Terah; restored 2nd Cainan; inverse-number reversal; BJ explicit birth-law chronology `7 + 33 = 40` / `14 + 66 = 80` by File_53 dependency; reconstructed BJ spine `100 + 60 + 130` by File_53 / File_62 dependency
 Major modal states: Luke 6 BC hinge; Luke 36 BC rail; Rounded Scaffold; +30 Apparent Age; LXX rounded state; cumulative MT; regular restored 2nd Cainan; cumulative restored 2nd Cainan; BJ macro-50 register; BJ 49-register; BJ endpoint +30; BJ Friday-specific Adam +30; BJ explicit birth-law hermeneutic state by File_53 dependency; BJ reconstructed-spine / surface-ledger divergence method state by File_53 / File_62 dependency; File_62 male/female year-scale comparison state; Protocol 1 Mirror; appendix-only inverse state; AD 65 terminal; AD 35 contraction; AD 33 Passion refinement; File_59 Luke four-point center / bilateral half-week comparison state
 Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.30; State Vocabulary Register v1.31; Project Procedures v3.5; `File_00`; `File_51a`; current `File_53`; corrected Final `File_61`; Final post-final pressure-tested `File_62`; `File_54` pressure-test report; Repository_Change_Archive (non-controlling history); July 16 2026 bounded File_59 Luke-center / bilateral-half-week reciprocal pointer; July 2026 bounded File_62 BJ-hermeneutic / claim-status reciprocal pointer; Final File_69; State Vocabulary Register v1.41; Restart Capsule v11.40; Publication Manifest v22 non-archive release package; Final File_69 August 18 thematic reopening; State Vocabulary Register v1.42; Restart Capsule v11.41; Repository Change Archive v1.51; Publication Manifest v23.
 Current refresh note: Bounded reciprocal routing aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.30, State_Vocabulary_Register v1.31, and Project Procedures v3.5. The File_62 addition supplies only BJ explicit-hermeneutical and claim-status routing through current File_53; it imports no File_61/File_62 coordinate as File_54 proof and changes no pre-existing arithmetic, Primary anchor, Luke rail, BJ macro-register, modal-state logic, node-class, operator, sign convention, slash-pair, range, envelope, Mirror protocol, prior Machine Guard, claim-status hierarchy, theological claim, or dependency boundary. Detailed pass logs, pressure-test records, pointer-refresh history, and replacement-workflow notes remain in Repository_Change_Archive; Bounded File_69 reciprocal routing applied August 17 2026; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary; Bounded File_69 August 18 reciprocal routing applied; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary.
+
+October 7 2026 bounded File_52f integration: Added a File_52f comparison pointer while preserving the older File_52c identity, the Luke/BJ proof spine, and appendix-only inverse classification. Inherited Final and pressure-test status applies to the prior source; this amendment receives focused verification only, with no new full-file pressure test or deployment claimed.
 
 # Luke’s 70-Year Genealogical Lattice, the Rounded Scaffold, and the Book of Jubilees
 
@@ -30,6 +32,7 @@ Current refresh note: Bounded reciprocal routing aligns active control pointers 
 - `File_52a`: Inverse-Number Architecture of the Rounded Chronology
 - `File_52b`: Technical Tables for Inverse-Number Architecture
 - `File_52c`: The Inverse of the Inverse
+- [File_52f — Rounded Whole-Span Inverse Detailed Study](https://490d.com/source/490d-unified-chronology/File_52f.Rounded_Whole_Span_Inverse_Detailed_Study.md): separate whole-span study and LXX/SP comparative appendix; the original tentative File_52c draft name is retained only as provenance.
 - `File_52e`: The Subordinate LXX Inverse
 - `File_53`: The Book of Jubilees as a 22-Fold Creation-Genealogy Witness; controller of the explicit Jubilees 3 birth-law hermeneutic and the spine-first / divergence-second BJ reconstruction method.
 - `File_59`: downstream Numbers census / Revelation matrix using File_54’s Luke `36 BC` rail, `6 BC` hinge, and `AD 35` secondary terminal in an appendix-only civil Cross-Mirror comparison.
@@ -39,6 +42,9 @@ Current refresh note: Bounded reciprocal routing aligns active control pointers 
 - State Vocabulary Register v1.31: current per-file modal-state vocabulary, convention entries, and Machine Guards.
 - 490d Repository Style Guide v2.5; Project Procedures v3.5: canonical Markdown, claim-status control, public-clean source discipline, and workflow controls.
 
+
+File_52f comparative boundary note:
+File_52f reuses declared Rounded MT/LXX coordinates and the ordinary civil `AD 65` comparison under its own inverse-study scope. Its generated inverse heads and accepted SP Fall application do not replace this file's Luke/BJ chronology, source anchors, or comparative claim-status hierarchy. Inverse material remains appendix-only in File_54. The existing File_52c second-order study remains a separate dependency.
 
 File_59 Luke-center / bilateral-half-week note:
 `File_59` uses the File_43 / File_54 `36 BC` rail, the `6 BC` hinge, and the secondary `AD 35` terminal in the composite bracket `36 BC → 6 BC → AD 5 → AD 35 = 30 + 10 + 30 = 70`. It then places equal `458640 = 1260 × 364` arms outside that center as appendix-only providential Mirror corroboration. File_54 remains the controller of the Luke rail and AD 35 comparison state; the construction does not replace the `6 BC → AD 25` bridge or File_13 Passion-date controls.
@@ -1325,3 +1331,7 @@ No arithmetic, anchors, modal states, node-classes, sign conventions, operators,
 Final pressure-test status is preserved in the file header. Detailed pass ledgers and revision-log records are archived rather than repeated in the public file body.
 
 Bounded File_62 reciprocal routing adds only dependency, explicit-BJ-warrant, reconstruction-method, and claim-status notes. It changes no pre-existing File_54 arithmetic, Primary anchor, Luke/BJ node, Mirror result, inverse result, or local proof burden; no new full pressure test is claimed for this pointer-only update.
+
+## Revision note — October 7 2026 File_52f integration
+
+Comparison pointer only; Luke/BJ dates, Mirror roles, inverse appendix status, and old File_52c identity unchanged. The newly registered whole-span report is File_52f; the existing File_52c second-order study retains its identity. This bounded source amendment is verified by the integration diff and routing checks and does not claim a new full-file pressure test.

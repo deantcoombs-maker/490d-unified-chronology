@@ -9,7 +9,7 @@ Primary domain: Rounded; Regular; Cumulative; Mirror; Comparative; Statistical; 
 Traditions: MT; SP; LXX; SOR; SKL; Berossus
 Canonical source: Markdown
 Primary anchors: 4106 BC; 4112 BC; 4114 BC; 4116 BC; 4136 BC; 4166 BC; 2456 BC; 2166 BC; 2006 BC; 1876 BC; 1531n BC; 1526n BC; 1446 BC; 1406 BC; Rounded United Monarchy `1051n→1011n→971n→931n BC`; Rounded Temple comparison `966n BC`; 14006 BC; AD 1405; AD 1406
-Related files: `File_02`; `File_08`; `File_18`; `File_50a`–`File_50e`; `File_51b`; `File_51c`; `File_52a`; `File_52b`; `File_52c`; `File_52e`; `File_53`; `File_54`; `File_63`; `File_51_Supplement_A`; `File_51_Supplement_B`; `File_12`; Restart Capsule v11.30; State Vocabulary Register v1.31; 490d Repository Style Guide v2.5; Project Procedures v3.5; File_67
+Related files: `File_02`; `File_08`; `File_18`; `File_50a`–`File_50e`; `File_51b`; `File_51c`; `File_52a`; `File_52b`; `File_52c`; `File_52e`; `File_53`; `File_54`; `File_63`; `File_51_Supplement_A`; `File_51_Supplement_B`; `File_12`; Restart Capsule v11.30; State Vocabulary Register v1.31; 490d Repository Style Guide v2.5; Project Procedures v3.5; File_67; `File_52f`
 Display-state labels: The September 25 2026 author clarification opens symmetric Rounded BC/AD labels throughout the pure Rounded display layer: -1405 ↔ +1405 displays as 1406 BC ↔ AD 1406. Earlier strict astronomical/civil Protocol 1 rendering uses AD 1405 for +1405; retain that rendering only where its civil equation is explicitly being executed. The distinction applies analogously to the AD 1401 / legacy AD 1400 Conquest-week companion.
 Major operators: mod-5 rounding; Scaffold → Actual MT; Shift = Rounded BC − Actual BC; remaining-years rounding; +60 Terah; +30 Apparent Age; −215 Sojourn; +460 2nd Cainan; Rounded United-Monarchy one-year label shift; `1531n−971n=560`; `1526n−966n=560`; A-space; Protocol 1; Protocol 2; civil-span identity; Key of 23; Priestly 336-day Ledger; `1680 = 5 × 336`; `24 × 7 = 168`; `168 + 168 = 336`
 Major modal states: Actual MT; Rounded Scaffold; Rounded United-Monarchy companion state; literal/Rounded monarchy non-collapse state; shared-`966` state; strict regular comparison base; standard MT regular base; MT Year-6 anchor; localized +30 Apparent Age; +60 Terah; −215 Sojourn; rounded death-date layer; cumulative rounded layer; transmitted SP; alternate SP local option; LXX rounded state; SOR / low-bound MT state; Protocol 1 Mirror; Protocol 2 Mirror; Mirror coordinate-completion; Mirror corroboration; Mirror appendix-only; inverse-number appendix-only; Priestly service-cycle state; File_12-controlled Priestly 336-day Ledger dependency; conquest-week rounded-block display convention
@@ -20,6 +20,10 @@ September 8 2026 bounded Lamech routing: the former §17.4 MT/LXX five-before-Fl
 
 Rounded-coordinate clarification: Author-directed September 25 2026; signed mod-5 calculations and symmetric BC/AD display labels are distinguished from literal civil counts; amendment examples and bounded diffs verified; no new full-file pressure test or central-register update claimed.
 Rounded whole-span anchor clarification: Author-directed September 25 2026; 6/1406 BC for Rounded birth/event sources ending in 6 and 1/1401 BC for those ending in 1; segmented chains retain their stated rules; bounded amendment verification only, with no new full-file pressure test or central-register update claimed.
+
+October 7 2026 bounded File_52f integration: Added the File_52f whole-span route and its distinct SP Fall subtype; corrected the inherited claim that Methuselah is the sole MT regular/cumulative rounding divergence. Inherited Final and pressure-test status applies to the prior source; this amendment receives focused verification only, with no new full-file pressure test or deployment claimed.
+
+November 22, 2026 — Bibliographic update. Section 22 now points to the published Constants synthesis in `File_00` and to the Enoch bisection in `File_51b` §8.1.
 
 # The Rounded Scaffold — Mod-5 Architecture Underlying Biblical Chronology
 
@@ -101,6 +105,7 @@ File_52a §2.1 defines the operation; File_52b §1.1 supplies the six regular da
 - `File_52a`: https://490d.com/file_52a-inverse-number-architecture-of-the-rounded-chronology/
 - `File_52b`: https://490d.com/file_52b-technical-tables-for-inverse-number-architecture/
 - `File_52c`: https://490d.com/file_52c-the-inverse-of-the-inverse-second-order-closure-of-the-main-trunk/
+- [File_52f — Rounded Whole-Span Inverse Detailed Study](https://490d.com/source/490d-unified-chronology/File_52f.Rounded_Whole_Span_Inverse_Detailed_Study.md): downstream whole-span and segmented-spine study, including the bounded target diagnostic and accepted local SP Fall construction in Appendix D.
 - `File_52e`: https://490d.com/file_52e-the-subordinate-lxx-inverse/
 - `File_53`: https://490d.com/file_53-the-book-of-jubilees-as-a-22-fold-creation-genealogy-witness/
 - `File_54`: Luke’s 70-Year Genealogical Lattice, the Rounded Scaffold, and the Book of Jubilees — dependent comparative synthesis file.
@@ -445,7 +450,7 @@ Methodology: To avoid chronological absurdities (e.g., Methuselah dying after th
 
 Machine Guard [MOD-5 THEORETICAL]: All death dates in this table are derived from a secondary rounding operation (rounding the remaining-years value). They must not overwrite the primary baseline death-date nodes in the repository. All rounded death dates carry the tag [MOD-5 THEORETICAL] and exist as a distinct modal layer alongside the Actual MT death dates.
 
-Machine Guard [METHUSELAH BIFURCATION]: Regular chronology: round begetting and remaining independently, then sum (185 + 780 = 965). Cumulative chronology: round total lifespan directly (969 → 970). Both rules are applied uniformly to all patriarchs; Methuselah is the unique case where they diverge. Do not reconcile — preserve as modal states per domain.
+Machine Guard [METHUSELAH BIFURCATION]: Regular chronology: round begetting and remaining independently, then sum. Cumulative chronology: round the total lifespan directly. The two MT divergences in this file are Methuselah, regular `185 + 780 = 965` versus cumulative `969 → 970`, and Reu, regular `30 + 205 = 235` versus cumulative `239 → 240`. Both rules are applied uniformly to the MT rows; preserve the distinct regular and cumulative results without reconciling them into one value.
 
 Note: Actual MT dates (columns 1–2) include Shem’s +2 as per the Actual MT. Rounded dates (columns 3–4) exclude Shem’s +2 as per the Rounded Scaffold convention. Accordingly, the difference between the actual and rounded columns is not reducible to a single uniform offset: it reflects both (1) the propagated Shem +2 and (2) the independent mod-5 rounding adjustments. The +2 component affects the pre-Flood side only; from Arphaxad onward, the comparison is governed only by the Rounded-vs-Actual lifespan/begetting adjustments within the shared post-Flood baseline. This is why Shem’s own rounded and actual row remains 2556 / 1956 in both columns: once Arphaxad is fixed as the post-Flood baseline comparator, the Shem +2 functions as a pre-Flood propagation rule rather than as a new shift applied to Shem’s displayed row itself.
 
@@ -1146,7 +1151,7 @@ The six dates in §10.1 retain their final digit 1 when passed to whole-span inv
 
 For Shelah, the Nativity route is $2421-1=2420\rightarrow2420$, rebuilding 2421 BC. The Conquest route is $2421-1401=1020\rightarrow2010$, rebuilding 3411 BC. For Enosh, $3871-1=3870\rightarrow7830$ rebuilds 7831 BC, while $3871-1401=2470\rightarrow7420$ rebuilds 8821 BC. Each arrow preserves the trailing-zero placeholder; none requires rounding after inversion.
 
-This is a downstream inverse use of the existing Rounded birth dates, not a revision of the begetting ages or of the source dates. The same selection rule applies to explicitly Rounded cumulative birth/event dates. File_52a §2.1 controls the whole-span operator and File_52b §1.1 gives the complete six-patriarch table. Segmented chains and secondary death-date constructions retain their separately stated procedures.
+This is a downstream inverse use of the existing Rounded birth dates, not a revision of the begetting ages or of the source dates. The same selection rule applies to explicitly Rounded cumulative birth/event dates. File_52a §2.1 controls the whole-span operator and File_52b §1.1 gives the complete six-patriarch table. Segmented chains and secondary death-date constructions retain their separately stated procedures. File_52f supplies the detailed whole-span study and Appendix D; its former tentative File_52c draft name does not reassign the existing second-order File_52c.
 
 ## 11. The Lamech–Noah Exile Connection
 Claim-status note: §11 uses arithmetic facts and calendar translation as the primary basis. The exile and judgment readings are typological interpretations anchored to those arithmetic relations.
@@ -1894,6 +1899,13 @@ Thus, the transmitted SP rounded state need not be forced into the same gap-stru
 
 The alternate local SP `4406` comparison is retained in Appendix A.5. The working transmitted rounded state remains `4416/4411 BC`; no Rounded Scaffold coordinate or SP rounding rule changes. The main LXX actual lifespan selection is controlled by File_18 and must not be inferred from a five-before-Flood overlay.
 
+#### File_52f downstream Fall application
+
+File_52f Appendix D retains the transmitted Rounded Creation blocks `4416/4411 BC` regular and `13406/13401 BC` cumulative. For its accepted local inverse-spine construction, it derives a Fall coordinate five years after each lower Creation member: `4411 − 5 = 4406 BC` and `13401 − 5 = 13396 BC`. The source chronology in this file remains unchanged. The new Fall role of `4406 BC` is distinct from the older alternate Creation alignment retained in Appendix A.5.
+
+Machine Guard [FILE_51A FILE_52F FALL-STATE ROUTING]:
+File_52f's accepted `4406/13396 BC` nodes are derived Rounded Fall coordinates, not replacement SP Creation dates or promotions of File_51a's older appendix-only `4406 BC` Creation alternative. The cumulative `13396 BC` Fall label also remains distinct from File_18's Actual SP lower-envelope / Day-10 member bearing the same numeral. Preserve the source Creation blocks `4416/4411` and `13406/13401 BC`; apply the five-year Fall selection only where File_52f opens it.
+
 ### 17.5 The Flood Onward: Trunk Stability with Modal Post-Flood States
 The Noah-to-Flood trunk remains structurally stable across the manuscript traditions, but the immediate post-Flood placement of Arphaxad must still be handled on a tradition-by-tradition basis. Accordingly, patterns from Noah forward are often substantially cross-traditional, yet they are not reducible to a single flat invariant without qualification. Wherever File 51 uses post-Flood nodes, the specific manuscript state remains controlling.
 
@@ -1983,6 +1995,9 @@ File 11: The modular gear logic, Shem ±2 toggle, Gear 3 (+2) producing 4116 BC
 File 31 (The Rod of Enoch): Lamech’s 182 as ½ × 364; File 51 identifies the scaffold layer beneath as 180 (½ × 360)
 `File_50-series`: The mod-30 architecture and naturalized prime system, including `File_50e` appended at the end of the `File_50d` page (separate hypothesis; File 51 does not depend on it)
 Repository passim: Key of 23 ratios; 1876 BC super-anchor; ±720 bracket; 430/215 sojourn variants; Terah +60; SKL 360:1 scaling
+
+For the published synthesis of the regular and cumulative Rounded MT dates with the Mirror, see `File_00`, “Published companion study — The Rounded MT Trunk.” For Enoch’s 4,950 + 4,950 bisection, see `File_51b` §8.1.
+
 ## 23. The 10× Macro-Scalar and the Fractal Creation Matrix
 Claim-status note: §23 is a macro-scalar extension. It is structurally relevant but should be read as secondary expansion of the Rounded Scaffold rather than as the first proof of the scaffold.
 
@@ -2250,19 +2265,6 @@ A clean, mod-10, 10x, Mirror-like, SKL, or harmonically regular value is not aut
 Machine Guard [FILE_51A / FILE_51B HANDOFF]:
 `File_51a` supplies the Rounded Scaffold and its mod-5 mechanics. `File_51b` supplies Cross-Polarity Mirror and deep-time translation mechanics. Do not read `File_51b` Mirror mechanics back into `File_51a` as the scaffold's proof layer, and do not reduce `File_51a` scaffold states to Mirror states when `File_51b` cites them. Where `AD 1406 / AD 1401` are reused from §§16.7–16.8, they are rounded Conquest-week block display labels. Strict Protocol 1 remains `1406 BC → AD 1405` and `1401 BC → AD 1400`; `BC + AD − 1` remains the civil cross-axis span operator.
 
-### Research cross-reference — the 9,900-year Rounded Creation bridge and a π–Φ companion (9 November 2026)
-
-This is a **cross-reference only**, not a change to the canonical Rounded Scaffold. A later, explicitly **noncanonical** π–Φ study observes that the derived **5011/5006 BC** intermediate pair partitions the existing MT *Rounded cumulative-to-regular Creation* comparison in two parallel branches:
-
-- **14011 → 5011 → 4111 BC** = **9000 + 900 = 9900 years**;
-- **14006 → 5006 → 4106 BC** = **9000 + 900 = 9900 years**.
-
-The same result reads **(25 + 2½) × 360**, a **10:1** ratio. The linked research connects these derived intermediate dates to the proposed **15811/15806 BC Fibonacci–Φ origins**, the π midpoint **7706 BC**, and the symbolic **5006 → 6 BC = 5000 years** (five completed millennial days, from the beginning of the first to the beginning of the sixth schematic calendar day). The 5011 BC companion extends the last interval to **5005 years**. The research further notes **15806 → 7706 → 5006 BC = 8100 + 2700 years** and **15806 → 5006 → 1406 BC = 10800 + 3600 years**, both 3:1 subdivisions; **3600 = 60² = 10 × 360** is used as circular/sexagesimal symbolism.
-
-**Detailed linked explanation:** [*Phi and the Biblical Chronology*, §12 supplementary π–Rounded endnote](https://490d.com/phi-and-the-biblical-chronology/#phi-pi-rounded-5006). See also the [π main study](https://490d.com/pi-and-the-biblical-chronology/), [π technical appendix](https://490d.com/pi-biblical-chronology-technical-appendix/), and [Rounded 9,900-year bridge](https://490d.com/the-9900-year-bridge-in-rounded-biblical-chronology/).
-
-**Source-state guard:** The 5011/5006 BC pair is *projected*, not an independently attested creation/flood date. The five-year Aaron/Moses register is distinct from the actual-to-Rounded cumulative Flood adjustment. The 9000 + 900 result follows algebraically from the existing 9900-year difference and previously selected 1800/10800-year projections; it therefore cannot be counted as an independent proof of π, Φ, or divine intentionality. All existing canonical dates, state labels, algorithms, and evidence grades remain unchanged.
-
 ## Revision and archive note
 
 This public-clean Markdown source retains the prior Final and focused-pressure-tested baseline while applying the bounded July 24 2026 Rounded United-Monarchy amendment.
@@ -2276,3 +2278,7 @@ The amendment adds:
 - bounded File_08, File_18, and File_63 routing.
 
 No pre-existing Rounded Scaffold base calculation, statistical scan, Mirror protocol, inverse-number dependency, SKL comparison, SOR state, or cumulative argument is altered. Detailed history belongs in the `Repository_Change_Archive`. The bounded amendment is independently focused-verified; no new full pressure test is claimed.
+
+## Revision note — October 7 2026 File_52f integration
+
+Added File_52f route and SP Fall role guard; corrected only the Methuselah uniqueness wording to include Reu. All pre-existing numeric table cells retained. The newly registered whole-span report is File_52f; the existing File_52c second-order study retains its identity. This bounded source amendment is verified by the integration diff and routing checks and does not claim a new full-file pressure test.

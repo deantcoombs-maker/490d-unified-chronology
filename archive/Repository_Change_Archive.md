@@ -1,3 +1,244 @@
+File: Repository_Change_Archive_v1.62_Addendum
+Title: Repository Change Archive v1.62 — File 32, the P23 difference at 6 BC
+Status: Non-controlling revision record for the author-approved correction to File_32
+Archive version: v1.62
+Parent archive: v1.61, November 22, 2026
+Required parent byte size: 864225
+Required parent SHA-256: 46f7572c9e1b97b38f5ff3bded7b4d07701e855a783c8efe8da9080af644292a
+Revision date: December 2, 2026
+
+# Update Record — December 2, 2026 — File_32, “VII. THE CHRIST PROXIMITY”
+
+Dean Thomas Coombs authorized replacement of the Significance paragraph immediately below the three-row P23 calculation table. The span is 31,710 years and the prime value is 31,721. Their difference of eleven follows wherever the ordinary positive base-date rule gives B = Q − 5 and the endpoint is 6 BC. The first quintuplet runs from 5 to 17, an endpoint span of twelve.
+
+The editorial comparison verified the heading, the three table entries, and all source text outside the paragraph against the previous live Markdown. Publication Manifest v34 records the amendment. The complete v1.61 archive follows this entry.
+
+- File: File_32.Prime_Harmonic.md
+- Revision date: December 2, 2026
+- Style Guide version: v2.5
+- Restart Capsule version: v11.58
+- Passes completed: source comparison and independent arithmetic check
+- Author decision: apply the supplied paragraph verbatim and retain the P23 calculation
+- Unresolved issues: none for this amendment
+- Cross-file review: the exact paragraph occurred only in File_32 among the active sources, published WordPress pages and posts, Prime study downloads, and Book 3 Edition 11 checked
+- Previous File_32 SHA-256: 936138c285ba624ffd68780a54576d9b35584eb6e3e0c9a9119eac60d5bf0109
+- Amended File_32 SHA-256: 6d91eb43cca7020726899db5881c84dea2ba89001bc1221a2909066d8b9df199
+
+---
+
+File: Repository_Change_Archive_v1.61_Addendum
+Title: Repository Change Archive v1.61 — Constants Series Preservation and Source References
+Status: Non-controlling historical addendum covering the November 22, 2026 companion-series deposit and source-reference preparation
+Archive version: v1.61
+Parent archive: live v1.60 retrieved November 22, 2026
+Required parent byte size: 862515
+Required parent SHA-256: d5633d579813d33fd60cfacc86d7d79f27f7387f55ef377218a3fb99f44dfbf4
+Revision date: November 22, 2026
+
+# Update Record — November 22, 2026 — Constants series companion publication
+
+Internet Archive published Dean Thomas Coombs’s *The Constants of Biblical Chronology: The Complete 490d Series and the Rounded MT Trunk* on November 22, 2026. The deposit preserves seven studies and six appendices, including the concluding study, *The Rounded MT Trunk: The Constants of Biblical Chronology from Creation to Christ*. The archive catalog lists the original ZIP at 58,563,007 bytes with SHA-1 `4bbccf5c958a2285babc9be7659504b2ff192911`. Publication Manifest v33, `Deposit_Constants_2026-11-22`, gives the public item link.
+
+At the author’s direction, the November reference package adds the principal bibliographic entry to File_00, a pointer in File_51a §22, and reader links on the raw source index. File_51b §8.1 remains the canonical source of the 4,950 + 4,950 bisection. Restart Capsule v11.58 records the companion deposit under Project Procedures §20.6. The repository continues to contain 80 numbered research-file entries. This record documents external deposit verification and the preparation of the repository references. Installation of those references is a separate event.
+
+---
+
+File: Repository_Change_Archive_v1.60_Addendum
+Title: Repository Change Archive v1.60 — Coordinated Final Files 71–73 and SP Central Reconciliation
+Status: Non-controlling historical addendum; verified first-upload publication event recorded October 7 2026; the separate metadata-record preparation state is dated below
+Archive version: v1.60 (first-upload version verified; bounded status-only closeout retains this identity)
+Parent archive: exact live v1.59 retrieved October 7 2026
+Required parent byte size: 847584
+Required parent SHA-256: 0550be8221e3928a24b9bedc6df8862f733c7079ff4fed057d877449ab904a5b
+Revision date: October 7 2026
+Current integration controls: Style Guide v2.5; Procedures v3.5; Register v1.58; Capsule v11.57; Manifest v32; first-upload bytes verified; status-only record preparation dated below
+
+# Update Record — October 7 2026 — Combined canonical installation candidate
+
+The user requested one coordinated package for the three author-authorized Final reports as Files 71–73, including collective control, archive, manifest and publication effects. The exact Final source bytes are retained. The complete Register additions are assigned §§D.47–D.49 in sequence, the paired compact Capsule routes §§10.34–10.36, with all eighteen source guards registered verbatim. The separately owned, already author-authorized SP source correction is centrally reconciled at §D.50 / §10.37 in the same staged release. File_18 receives registration metadata only; File_00 receives compact routing only; Style Guide and Procedures retain their generic rule versions and bodies.
+
+The proposed Register v1.58 / Capsule v11.57 are combined candidates against the exact live v1.57 / v11.56 parents. They replace the earlier SP-only preparation candidates; they are not claims that any alias has been changed. Archive v1.60 / Manifest v32 are conditional next-version candidates; if any current parent or slot changes, merge against the actual latest parents, choose the actual free slots/versions and regenerate this record. The unchanged dated Finalization records follow; their pending SP debt statements describe preparation history. That debt is closed only after the separately owned repair is deployed and verified.
+
+Focused coordinated checks confirm source hashes, all eighteen guard bodies, registration order, paired routes, exact archive-parent suffix, manifest schema and unchanged unmodified rows, and source-body preservation. Earlier file-specific arithmetic reviews remain their own records; no new full-file/full-repository pressure test or separate Sothic author Finalization is claimed. External deposit and recapture records remain historical until a separate actual action succeeds.
+
+## Actual installation record
+
+### October 7 2026 current verified event and dated recording stage
+
+First-upload raw-source/control/index/manifest retrieval passed at 2026-10-07T23:18:14.536489Z: all 13 served objects exactly matched their uploaded source bytes and SHA-256 values.
+
+Central registration verified by the independent audit at 2026-10-07T23:22:25.401217+00:00: Register v1.58 §§D.47–D.49 / Capsule v11.57 §§10.34–10.36 for Files 71–73, and separately owned SP reconciliation at §D.50 / §10.37. The File_18 SP central-registration debt is complete for these verified controls; downstream execution products are not thereby recertified.
+
+Independent served-source/guard audit verified at 2026-10-07T23:22:25.401217+00:00: 87 indexed source objects were accounted for with exact hashes (12 first-upload indexed objects plus 75 freshly retrieved unchanged objects), no unavailable target or comparison gap; 136 independent preservation/registration checks and 69 focused guard/control checks passed. All eighteen REPORT I–III guards, the File_18 locality/Flood guard, paired Capsule routes and protected inherited controls passed. The first-upload workbook matched the 90-row, 15-column manifest in 4 read-only checks. Receipt: `first-upload-qa/AUDIT-SUMMARY.json`.
+
+WordPress publication verified at 2026-10-07T23:23:43.182753+00:00: the three canonical Files 71–73 landings, Knowledge Catalog, file-index landing list, Control Documents, Publication Manifest and File_00 landing all returned HTTP 200 with the intended active text and links. The public count is 80 research files; both v32 manifest links and all three canonical source links passed. The eight original research pages remain unchanged. All eight edited bodies were saved, reloaded and matched exactly through 2026-10-07T23:21:56.987Z (WP-SAVED-VERIFICATION.json); the navigation menu remains an exact 227-entry match. Receipt: `wordpress-closeout/PUBLIC-VERIFICATION.json`.
+
+Verified public WordPress routes:
+
+- https://490d.com/file-71-regular-mt-sp-lxx-creation-to-noah-comparative-engine/
+- https://490d.com/file-72-regular-mt-sp-lxx-genealogical-comparative-synthesis/
+- https://490d.com/file-73-cumulative-mt-sp-lxx-creation-shem-comparative-synthesis/
+- https://490d.com/knowledge-catalog/
+- https://490d.com/file-index-landing-pages/
+- https://490d.com/control-documents/
+- https://490d.com/publication-manifest/
+- https://490d.com/file-00-repository-foundation-axiom-engine-source-map/
+
+Dated recording state: at preparation on 2026-10-07T23:25:04.272061Z, this status-only record had not yet been uploaded; its later served-byte check is recorded separately. Recorded first-upload hashes identify the prior verified served stage, not these edited metadata bytes.
+
+First-upload receipt: `FIRST-UPLOAD-HASH-VERIFICATION.json`, SHA-256 `f7909feada3cdf02420e79f30b3737eec60346fbf7d831f9d276c5a457b0bf0e`. The following hashes identify the 13 objects retrieved at 2026-10-07T23:18:14.536489Z, before the metadata closeout. They must not be reused as hashes of the edited status-only files.
+
+| First-upload served path | Bytes | SHA-256 |
+|---|---:|---|
+| `File_00.Repository_Foundation_Axiom_Engine_Source_Map.md` | 239994 | `01e25ac276209546fc93b47cc509981dd564a8e575e601f5327a61691be4187b` |
+| `File_18.Chronological_Data_Tables.md` | 224794 | `e7acea29994dad704c91342f43c2f85fb9039c06d043d2c215e462c9b7b45e85` |
+| `File_71.Regular_MT_SP_LXX_Creation_Noah_Comparative_Engine.md` | 61329 | `755e39392b0a4dfb094ca72f40b650223e3d68a27c2805df5755dcf11acebac3` |
+| `File_72.Regular_MT_SP_LXX_Genealogical_Comparative_Synthesis.md` | 78058 | `6843c66ff3b7438c61396cbd9fc51b43cf32720bafba5130310c2ca15e43cbc8` |
+| `File_73.Cumulative_MT_SP_LXX_Creation_Shem_Comparative_Synthesis.md` | 50993 | `1a74da3675b4eb26580a828b2cdcc626d612e060ba0355c2babadeabfebde2cd` |
+| `archive/Repository_Change_Archive.md` | 856820 | `93d81eac46cb74e312954e707e45c452bb23524a687249289d8da92f992da8a5` |
+| `control/490d_Repository_Style_Guide.md` | 109610 | `a772225b114ca6c9c10c06eb8f6e0ac005aadfb4a286ae11413ed9304adbee96` |
+| `control/Project_Procedures.md` | 61453 | `8fa2cfcf51ca8435777a2b38132e29ea4d6639434cbdbb8008e0570c43aa9892` |
+| `control/Restart_Capsule.md` | 292778 | `f990c32501d1e82eb7c18724d0c31c60925db555e11c1e86b12f92c09002c690` |
+| `control/State_Vocabulary_Register.md` | 1000172 | `3eca6a0e5928f68e15fc77842d8d0977c1e9d985c08482ad4537773e0b414e4a` |
+| `index.html` | 18594 | `f9cf74a07fb112f9cc4f8ca20c84e28545cf383a02c190154eae9738f2d81c34` |
+| `manifest/490d_publication_manifest_v32_archive_pointers.csv` | 104870 | `e70792d84866316bcfd3c32f0b2a71a76e4a44d60b60d4943cac7c9b0386354c` |
+| `manifest/490d_publication_manifest_v32_archive_pointers.xlsx` | 39309 | `aab1c6daaafb817403f5f1b2248eacb21c0a27026d1617126cbfbca98ae5abcb` |
+
+Manifest identity: v32, fifteen columns and ninety stable-ID records; eighty unaffected records are retained exactly in this closeout. The first-upload CSV and XLSX hashes above belong to the verified first-upload stage; revised CSV/XLSX record hashes require a separate post-upload receipt.
+
+The original combined-candidate narrative above and preserved preparation records below describe the earlier preparation stage. This dated current record supersedes their pending status only for the specifically verified events above; it does not retroactively rewrite their history. The exact v1.59 parent remains an unchanged suffix.
+
+External deposit/recapture is not part of this closeout and no new external custody is claimed. Inherited proof, guards, source ownership, Primary anchors, Sothic working-amendment status and research qualifications remain unchanged; no new full-file/full-repository pressure test or separate Finalization is claimed. File_47 flags, prior execution counts/checkpoints and other products relying on withdrawn SP propagation still require their own source-qualified review.
+
+## Preserved preparation records for the three Final files and SP maintenance
+
+## October 7 2026 — File_71 Finalization from Report I
+
+The author explicitly instructed: “Make it final. Spot will add it to the website.”
+
+Canonical identity: File_71, **Regular MT–SP–LXX Creation-to-Noah Comparative Engine**. Stable filename: `File_71.Regular_MT_SP_LXX_Creation_Noah_Comparative_Engine.md`. Final source SHA-256: `755e39392b0a4dfb094ca72f40b650223e3d68a27c2805df5755dcf11acebac3`. Original Report I remains preserved as the August 31 2026 study.
+
+The preceding formal verification reviewed 84 source units and 549 source display occurrences, classified 129 pre-Finalization raw changed ranges, and passed 397 exact arithmetic checks. Three omitted or implicit source details were restored before Finalization. Eight current Finalization edits assign the identity, set Final status, clarify metadata/dependency wording and add the Revision Log. All 96 displayed equations, all 21 tables’ numeric data, all six local guards and the research qualifications remain unchanged. The actual Final file again passes the 397-check exact evaluator.
+
+Source status is Final. Register/Capsule additions, catalog/index additions and the publication-manifest row are prepared for Spot. Record actual installed versions, section numbers, URLs and upload verification only after deployment. Preserve existing parent trust scopes and pending File_18 SP registration. No full pressure-test certification or live deployment is claimed by this prepared entry.
+
+## October 7 2026 — File_72 Finalization from Report II
+
+The author authorized making Report II Final if no outright canonical contradiction was found, then proceeding to Report III. The consolidated review and fresh source recheck found no such contradiction; the current source index and controls confirmed File_72 remained available.
+
+Canonical identity: File_72, **Regular MT–SP–LXX Genealogical Comparative Synthesis**. Stable filename: `File_72.Regular_MT_SP_LXX_Genealogical_Comparative_Synthesis.md`. Final source SHA-256: `6843c66ff3b7438c61396cbd9fc51b43cf32720bafba5130310c2ca15e43cbc8`. Original Report II remains preserved as the September 2 2026 study. File_71 is the Final local preceding synthesis, with separate public installation still pending in the checked index; publication proceeds File_71 then File_72.
+
+The reviewed preservation inventory represents 86 original source units including the final ledger, 405 original display occurrences and 9 original tables. The reviewed edition has 104 display blocks and 21 tables; its actual-text exact evaluator passed 452 checks, with no unresolved arithmetic or source-caption conflict. Whole-file argument/context review found no remaining blocking content issue. Ten bounded Finalization edits assign identity and Final status, clarify dated/source-recheck/publication wording, append a Revision Log, and give the source-ownership guard stable publication wording that remains true after installation. All displayed mathematics, table values, six REPORT II guard labels, state/ownership boundaries and meaningful arguments remain unchanged; weighted-center and transmission hypotheses retain their qualifications.
+
+Source status is Final. Register/Capsule additions, catalog/index additions and the manifest row are prepared for Spot. Actual installed versions, section numbers, URLs, served hashes and upload/registration completion are recorded only after deployment. Preserve existing parent trust scopes and the separately pending File_18 SP registration debt. No full pressure-test certification or live deployment is claimed by this prepared entry.
+
+## October 7 2026 — File_73 Finalization
+
+Report III finalized by author authorization. Source `File_73.Cumulative_MT_SP_LXX_Creation_Shem_Comparative_Synthesis.md`, SHA-256 `1a74da3675b4eb26580a828b2cdcc626d612e060ba0355c2babadeabfebde2cd`. Reviewed mathematics and argument unchanged; 322 arithmetic/source checks passed in reviewed basis. Installation and control registration remain pending.
+
+# Prepared update record — September 18 SP central reconciliation
+
+Prepared October 7, 2026. This insert is non-controlling and is not yet merged, installed or a preservation record. Complete the actual installation fields after coordinated verification.
+
+| Field | Prepared disposition |
+|---|---|
+| Source authority | Already author-authorized September 18 File_18 SP locality/Flood correction; October 7 user-authorized recommended routing and bounded maintenance. |
+| Frozen control parents | Public Register v1.57 / Capsule v11.56, freshly retrieved October 7; exact hashes in the staged package. |
+| Proposed controls | Register v1.58 D.50 / Capsule v11.57 10.37; adjust versions/slots to the latest coordinated installation. |
+| Changes | Withdraw obsolete SP upstream ripple; distinguish primary−1 Noah/Shem stations, inclusive counting+1, independent Flood start→close and ordinary Gears; register current File_18 guard verbatim. |
+| Coordinated files | Register; Capsule; File_18 registration header/log; Style Guide and Procedures header pointers only. |
+| Preserved content | Chronology proof and tables, independent Creation display states, cumulative Shem ±2, fixed Arphaxad, ordinary Gears, Sothic arithmetic/status and inherited Final/pressure-test qualifications. |
+| Files 71–73 | Prepared Final fragments preserved; actual merged slots and versions must be recorded without replacing their installed content. |
+| Verification | 107/107 focused exact-baseline checks; no new full-file or repository pressure test, separate source Finalization, live installation or external deposit claimed. |
+| Remaining dependent review | Flag remapping, old execution domains/counts, checkpoints and products relying on the withdrawn propagation are not certified repaired. |
+| Actual installation | Pending: insert date/time, actual control versions, section pair, changed aliases and deployed hashes. |
+| Post-install verification | Pending: insert verified retrieval references, UTF-8/version/hash results, manifest identity and preserved prior versions. |
+| External preservation | No new deposit claimed; record actual preservation separately when completed. |
+
+---
+
+File: Repository_Change_Archive_v1.59_Addendum
+Title: Repository Change Archive v1.59 — File_52f Whole-Span Inverse Integration
+Status: Non-controlling historical addendum; integration release prepared; live deployment pending
+Archive version: v1.59
+Parent archive: v1.58, retrieved from the live stable alias October 7 2026
+Required parent byte size: 841988
+Required parent SHA-256: d96525574bf8038c7eb73d4b94031c106e1f3e20445f07eaa7b711cf7d7081b3
+Revision date: October 7 2026
+Active integration controls: Style Guide v2.5; Procedures v3.5; Register v1.57; Capsule v11.56; Manifest v31
+
+# Update Record — October 7 2026 — File_52f whole-span inverse study
+
+## Requested integration and identity resolution
+
+The user requested admission of the research site's complete File_52c Rounded Whole-Span Inverse Detailed Study, including LXX/SP Appendix D, and all necessary affected-file updates. The exact 300965-byte combined source was retrieved, with SHA-256 8a44894d5006de09e2116236ff95e73803d1ded8cf32c9b273f185aa47b4bf59 matching the study index. The supplied shorter attachment was retained as background, not substituted for the complete study.
+
+The already published File_52c has a different identity: The Inverse of the Inverse — Second-Order Closure of the Main Trunk. Its substantive webpage and active canonical references remain in place. File_52f is the distinct recommended identifier used for this new whole-span admission after the optional naming question returned no selection. The old tentative draft name remains a source-provenance alias. No existing source address is repurposed, no old proof is declared absent or completed, and no historical C-series evidence is overwritten.
+
+## Source and control changes
+
+The new Revised File_52f preserves the entire main study and Appendices A–D, including the MT 64-route and expanded 66-construction ledgers, 529 and 12026 BC analysis, historical report pressure test, both executable Python blocks, LXX spines, and accepted SP Fall solution. Its 13 guards separate whole-span and segmented inverses, exact anchors, Rounded and civil widths, frozen counts, interpretive scope, comparative source seams, derived SP Fall nodes, land-rest onset, and the legacy Egyptian ratio.
+
+Register v1.57 §D.46 and Capsule v11.56 §10.33 register the distinct source and guards. Bounded current notes reconcile central Rounded AD-label wording with the September 25 author-directed amendments already present in Files 51a–52b. The older civil/phase-resolved labels and separate File_52c responsibility are preserved. Style Guide v2.5 and Procedures v3.5 retain their rule bodies; only current companion pointers and maintenance notes change.
+
+Seven reciprocal files are revised: Files 00, 20, 51a, 51b, 52a, 52b, and 54. Original numeric source-table rows remain unchanged. File_51a's inherited Methuselah uniqueness wording is corrected to include Reu, whose regular 235 versus cumulative 240 construction was already present in the source; no table value changes. Files 06, 18, 22, 55, and 61 require no source amendment: they already supply the needed land-rest, chronology, bridge, and genealogical controls.
+
+## Verification and qualifications
+
+The live 83-item source inventory was retrieved and hashed, including all 76 research Markdown files, four controls, current archive, and both manifests. Independent reviews checked source responsibilities and conflicts, all 330 printed target cells, 64 inverse routes and 66 constructions, conditional binomial calculations, inspected source-code assertions, and Appendix D arithmetic. The specific counts and scope are recorded in the included arithmetic audit. Source diffs, numerical-row preservation, exact guard registration, and archive-suffix checks accompany the release.
+
+File_06 resolves the 1400 BC chart label as the 1400n Land Division / Sabbath-rest onset within the 1400n–1399n envelope; 1399n remains the endpoint. Appendix D's 4406/13396 BC are derived Rounded Fall nodes, not replacements for SP Creation or Actual date states. LXX 182/753, rounded 755, and native Cainan remain unchanged. No active arithmetic contradiction was found in the admitted constructions. Interpretation, target-selection dependencies, terminal-date rules, and the proposed reciprocal mapping remain qualified.
+
+This is canonical-source integration and focused verification. The user did not separately request formal Finalization or a new full Pressure Test; File_52f is Revised, while inherited statuses of other files are retained within their stated scopes.
+
+## Publication state and complete prior custody
+
+Manifest v31 updates only the seven affected research rows, four controls, and archive row, and adds one new File_52f row. The remaining 74 manifest rows are preserved unchanged. The active raw-source index becomes 77 research files; historical September 30 counts remain 76 research / 83 indexed originals. The new complete index has 84 indexed source objects. New-file landing and index/catalog insertion material are provided for publication. Live WordPress/source deployment, GitHub release, DOI deposit, and external recapture have not been performed by this package and must not be inferred from preparation.
+
+The complete exact live v1.58 archive follows as an unchanged byte suffix. Its statements of local-candidate status describe their original historical stages; the parent was actually retrieved from the live stable alias on October 7. Prior source editions and the full 83-file retrieved inventory are preserved separately in the package's evidence tree.
+
+---
+
+File: Repository_Change_Archive_v1.58_Addendum
+Title: Repository Change Archive v1.58 — 2 Esdras Supportive-Literature Integration
+Status: Non-controlling historical addendum; local candidate assembled against the exact live v1.57 parent; public deployment pending
+Archive version: v1.58
+Parent archive: v1.57
+Required parent byte size: 837005
+Required parent SHA-256: 92cd3c8e991f95e3aede4f973f760620bc878a4106db2596251ebf80a7e7faf5
+Revision date: October 6 2026
+Active integration controls: Style Guide v2.5; Procedures v3.5; Register v1.56; Capsule v11.55; Manifest v30 (local candidates)
+
+# Update Record — October 6 2026 — 2 Esdras supportive-literature integration
+
+## Scope and adopted insertion IDs
+
+The author-supplied integration handoff is applied without rewriting its insertion language. File_07 gains §1.6A after the whole §1.6; File_15 gains §2.2A after the whole §2.2; File_17 gains Appendix A after its completed §18 cross-reference table and before Audit notes. Exact reciprocal paragraphs appear at the end of File_17 §1, File_08 §1.4, and File_18 §2.1.2. Local maps and precise dependency routes are updated only in the five affected sources.
+
+Register v1.56 §D.45 registers the new convention boundaries and copies Machine Guard [2 ESDRAS SUPPORTIVE LITERATURE] verbatim from File_17 Appendix A.4. Capsule v11.55 §10.32 and its Appendix AA row provide compact routing. Style Guide v2.5 and Project Procedures v3.5 retain their editions and all rule-body text; only current header pointers and one-line maintenance records change.
+
+## File_46 disposition and authority limits
+
+File_46 remains byte-for-byte unchanged. Its required fixed-endpoint / 25/23 dependency route is added in File_17; the paired calculation remains in Appendix A.3. No new File_NN, Primary anchor, generational unit, operator, Mirror reflection, research stage, or external archival deposit is introduced. No prior proof body or raw chronology table is rewritten.
+
+## Verification actually completed for the local candidate
+
+The six live source targets, four controls, current archive, raw-source index, and both v29 manifest files were freshly retrieved and SHA-256 recorded on October 6 2026. Register v1.55 / Capsule v11.54 / Archive v1.57 were confirmed; D.45 and §10.32 were free. Heading landmarks and closing paragraphs match the handoff. The four Creation intervals, 3000 component ledger, authorized-unit comparisons, no-year-zero projections, and independently held 460→500 endpoint calculations pass focused arithmetic review. The two supplied Machine Guard paragraphs are byte-identical. Exact insertion previews reconstruct their complete parent files when the insertions are removed. Final candidate validation and matching CSV/XLSX checks are supplied with the release files.
+
+This is focused amendment verification only. No new full-file or whole-repository pressure test or separate re-Finalization is claimed. The File_15 citation range 7:28–31 is preserved exactly as authorized; File_17 uses 7:28–33 for the fuller narrated sequence.
+
+## Publication and additional-surface disposition
+
+Publication Manifest v30 candidates update only the five affected content rows and the actually changed controls/archive, preserving stable source URLs and external-deposit claims. The raw-source index and existing Publication Manifest page require the v30 CSV/XLSX download links. All six inspected landing pages are synopsis-and-link pages, not full derived source copies. Bounded synopsis updates are prepared for Files 07/15/17; Files 08/18/46 need no page-body change for this integration. The existing navigation item 6029 requires the supplied new label while keeping the original article address. The Knowledge Catalog body and canonical file count remain unchanged.
+
+All candidate source, control, index, manifest, and page edits are local only. No canonical alias, WordPress page, menu, research site, sitemap, redirect, GitHub mirror, or external archive has been modified by this preparation. The authoritative /source/ write route remains to be verified. Research-site access returned HTTP 403 and was not bypassed. The original-address reader article still serves its legacy body at this check; adoption wording is deferred until both the queued detailed replacement and canonical additions are installed. Its historical proposal package is preserved.
+
+## Predecessor custody and publication gate
+
+The complete v1.57 archive follows unchanged below. Before any stable control alias is replaced, preserve the exact superseded Register v1.55, Capsule v11.54, Style Guide v2.5 pointer edition, and Procedures v3.5 pointer edition under unique archive filenames in the authorized source tree. Re-fetch all affected live bytes immediately before publication; abort and rebase if any baseline hash has changed. Record actual deployed versions and public verification only after successful publication; this local record does not make that claim.
+
+---
+
 File: Repository_Change_Archive_v1.57_Addendum
 Title: Repository Change Archive v1.57 — September 6 Sothic/365 and Control Closure
 Status: Non-controlling historical addendum; strict full replacement assembled against exact v1.56 parent

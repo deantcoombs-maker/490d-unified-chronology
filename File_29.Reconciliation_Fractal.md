@@ -872,6 +872,8 @@ The `137` harmonic governs the interaction of the “Light” (`7`) and the “M
 Cross-reference:
 `File_18`, §4, LXX Baseline / Cainan 2; this file, §1.2, Minor Note `130`.
 
+Related study: [1/137 — The Figurative DNA of Light and Matter: Alpha, Creation, and Christ](https://490d.com/alpha-creation-christ-137/).
+
 ## 8. The Mirror Harmonization: The Noahic Triad
 
 Axiom:

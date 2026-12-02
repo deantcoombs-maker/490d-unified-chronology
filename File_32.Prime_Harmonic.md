@@ -1630,7 +1630,7 @@ VII. THE CHRIST PROXIMITY
 | Prime Value | 31721 |
 | Difference | 31721 − 31710 = 11 years |
 
-Significance: The 23rd Prime Quadruple points directly to the era of Christ by its magnitude alone. The Prime Value and the span to Christ differ by only the width of the First Quintuplet (11).
+**Significance:** The Prime Value and the span from the positive base date to `6 BC` differ by `11` years: `31721 − 31710 = 11`. This follows from the ordinary positive base-date rule `B = Q − 5`, since `Q − [(Q − 5) − 6] = 11`. The eleven-year difference is therefore an identity of this mapping and datum wherever the ordinary rule applies; it does not independently distinguish P23. The First Quintuplet `{5, 7, 11, 13, 17}` has endpoint span `17 − 5 = 12`, so its width should not be cited as the source of eleven.
 
 VIII. THE CUMULATIVE LOCK (Key of 23 × 770)
 | Target | Span | Harmonic | Significance |
