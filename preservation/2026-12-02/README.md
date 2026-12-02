@@ -39,3 +39,11 @@ The original chart under `charts/` points to a CDN. An identical Chart.js 4.4.1 
 ## Post-deposit maintenance
 
 The [HTTP date repair package](490d-v35-http-date-repair-2026-12-02.zip) restores the publication time on the four active v35 aliases so browsers can refresh cached copies. Their file contents match the registered edition.
+
+## Additional capture receipts
+
+The Archive.today register lists eleven December 2 captures. The saved source index shows Manifest v35, the Restart Capsule shows v11.59, and the Repository Change Archive shows v1.63. [Archive.today register](archive-today-verified-captures-2026-12-02.csv)
+
+Following registration, all nine source files in the follow-up received additional December Wayback captures that match the deposited bytes. This brings the 89 verified Wayback addresses to 62 December captures and 27 earlier byte-identical replays. [Initial 89-URL audit](wayback-capture-evidence.csv) · [Source-file follow-up](wayback-later-receipts.csv)
+
+The post-registration checks verified the current publication at 4 of seven addresses as of 23:32 UTC on December 2. The CSV, Excel and sitemap copies matched the published bytes. The WordPress article text and its links matched the live page. The source index, Restart Capsule and Change Archive returned the earlier edition. Archive.today captured the updated versions of all three. [Post-registration Wayback checks](wayback-postregistration-receipts.csv)
