@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://490d.com/source/490d-unified-chronology/</loc>
-    <lastmod>2026-08-29</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://490d.com/source/490d-unified-chronology/File_00.Repository_Foundation_Axiom_Engine_Source_Map.md</loc>
@@ -314,7 +314,7 @@
   </url>
   <url>
     <loc>https://490d.com/source/490d-unified-chronology/control/Restart_Capsule.md</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://490d.com/source/490d-unified-chronology/control/Project_Procedures.md</loc>
@@ -326,7 +326,7 @@
   </url>
   <url>
     <loc>https://490d.com/source/490d-unified-chronology/archive/Repository_Change_Archive.md</loc>
-    <lastmod>2026-08-29</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v28_archive_pointers.csv</loc>
@@ -654,6 +654,14 @@
   </url>
   <url>
     <loc>https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v34_archive_pointers.xlsx</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v35_archive_pointers.csv</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v35_archive_pointers.xlsx</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
 </urlset>

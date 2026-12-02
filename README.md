@@ -9,8 +9,8 @@ Canonical Markdown source corpus of the **490d Unified Chronology Knowledge Cata
 | `File_00 ... File_73` and Supplement A | 80 canonical public-clean Markdown research files, including the split files |
 | `control/` | The four active control documents: Repository Style Guide, Restart Capsule, Project Procedures, State Vocabulary Register |
 | `archive/` | Repository Change Archive (non-controlling revision history) |
-| `manifest/` | Publication Manifest v34 in CSV and XLSX, with earlier manifests retained as historical records |
-| `index.html` and `sitemap.xml` | Source index and sitemap as served on December 2, 2026 |
+| `manifest/` | Publication Manifest v35 in CSV and XLSX, with earlier manifests retained as historical records |
+| `index.html` and `sitemap.xml` | December 2 source index and sitemap with the post-deposit archive registration |
 | `preservation/2026-12-02/` | December source inventory, provenance, and SHA-256 checksums |
 | `preservation/2026-09-30/` | September capture metadata, repository-path inventory, and checksums for that edition |
 
@@ -35,6 +35,8 @@ The live current edition is served at: https://490d.com/source/490d-unified-chro
 ### December 2, 2026 canonical source capture
 
 The December capture includes the 87 downloads indexed on 490d.com: 80 research Markdown files, four control documents, the Repository Change Archive, and Publication Manifest v34 in CSV and XLSX. The newly indexed research files since September are File 52f and Files 71–73. Fourteen previously indexed research files have changed, including File 32’s correction to the explanation of the P23 eleven-year difference. The [dated preservation directory](preservation/2026-12-02/) records the source URLs, file inventory and checksums. The [complete December preservation ZIP](preservation/2026-12-02/490d-canonical-source-corpus-2026-12-02.zip) contains this corpus edition and its provenance.
+
+The [December 2 release](https://github.com/deantcoombs-maker/490d-unified-chronology/releases/tag/v2026-12-02) preserves the captured v34 corpus. The [dedicated corpus DOI](https://doi.org/10.5281/zenodo.24763295) and [Internet Archive item](https://archive.org/details/490d-unified-chronology-live-source-2026-12-02) serve the same preservation ZIP. Following deposit, the v35 manifest and associated control records on the main branch register these archive pointers.
 
 The separate [public website and research archive](https://archive.org/details/490d-com-public-website-snapshot-2026-11-30) holds the November site capture and the dated December 2 article supplement. For this edition of the canonical Markdown, use the December canonical source package.
 

@@ -1,3 +1,44 @@
+File: Repository_Change_Archive_v1.63_Addendum
+Title: Repository Change Archive v1.63 — December canonical source preservation
+Status: Non-controlling record of the December deposit and subsequent pointer registration
+Archive version: v1.63
+Parent archive: v1.62, December 2, 2026
+Required parent byte size: 866071
+Required parent SHA-256: 298c92e39789a5598378867145218b1727d84f6ce3be3e7bfe299d45fed3fa5d
+Revision date: December 2, 2026
+
+# Update Record — December canonical archive
+
+Dean Thomas Coombs requested publication of the wider canonical update after the Book 3 release and the website article supplement. The corpus deposit preserves 87 indexed originals: 80 research Markdown files, four controls, the change archive and the CSV/XLSX Manifest v34 pair. The deposit date identifies this capture. Each document retains its own revision date and authority.
+
+- Internet Archive: https://archive.org/details/490d-unified-chronology-live-source-2026-12-02
+- Zenodo edition: https://doi.org/10.5281/zenodo.24763295
+- Zenodo corpus concept: https://doi.org/10.5281/zenodo.21250573
+- GitHub: https://github.com/deantcoombs-maker/490d-unified-chronology/releases/tag/v2026-12-02
+- Tagged commit: 947bc181d36720422158c2b2fa89764ebae601ee
+- SHA-256 of the deposited ZIP: b4831c7335e1b4a40c5f147693630f0db40415e5ff4434822b35f9c104db4f1f
+- GitHub repository software deposit: https://doi.org/10.5281/zenodo.24763687
+- Software Heritage snapshot: swh:1:snp:638ba505a21208b8d7669d46a2f9e20787d0b3bb
+- Software Heritage revision: https://archive.softwareheritage.org/swh:1:rev:947bc181d36720422158c2b2fa89764ebae601ee/
+- December 2 Wayback captures verified against the captured source: 53
+- Additional URLs with earlier Wayback captures verified byte-for-byte against the December source: 36
+- December archive.today spine captures separately verified: 0
+- Per-URL Wayback audit (including replay dates and checksum evidence): https://github.com/deantcoombs-maker/490d-unified-chronology/blob/main/preservation/2026-12-02/wayback-capture-evidence.csv
+- Wayback audit covered 89 URLs. URLs without an exact verified replay: 0.
+- New save submissions stopped when the Wayback service returned HTTP 429. The audit separately records earlier captures that replayed the same bytes.
+- Archive.today accepted the following source for capture. A public short link had yet to be verified at registration: https://490d.com/source/490d-unified-chronology/File_00.Repository_Foundation_Axiom_Engine_Source_Map.md
+
+Additional verified captures of the pre-registration spine and manifests:
+
+- https://490d.com/knowledge-catalog/ — https://web.archive.org/web/20261202224413/https://490d.com/knowledge-catalog/
+- https://490d.com/source/490d-unified-chronology/ — https://web.archive.org/web/20261202224435/https://490d.com/source/490d-unified-chronology/
+- https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v34_archive_pointers.csv — https://web.archive.org/web/20261202224330/https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v34_archive_pointers.csv
+- https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v34_archive_pointers.xlsx — https://web.archive.org/web/20261202224349/https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v34_archive_pointers.xlsx
+
+Restart Capsule v11.59 records the deposit. Manifest v35 distinguishes the December source edition, the published Book 3 Edition 11 and the public website supplement. Historical snapshots retain their dates. The full v1.62 archive follows this entry.
+
+---
+
 File: Repository_Change_Archive_v1.62_Addendum
 Title: Repository Change Archive v1.62 — File 32, the P23 difference at 6 BC
 Status: Non-controlling revision record for the author-approved correction to File_32
