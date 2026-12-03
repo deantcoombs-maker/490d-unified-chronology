@@ -24,6 +24,10 @@ At the author’s direction, the original text, charts and figures in `published
 
 The December 2 [Book 3, Edition 11 release](https://github.com/deantcoombs-maker/490d-unified-chronology/releases/tag/book-3-edition-11) preserves the 539-page reading edition of *The Constants of Biblical Chronology* and its companion files. [Cite the book on Zenodo](https://doi.org/10.5281/zenodo.24762708).
 
+## Public Studies collection
+
+The [December 2 Public Studies supplement](supporting-studies/2026-12-02-public-studies/) preserves the publicly readable material in the 490d.com Studies menu and directory, together with *The Birth and Cross of Christ in Symbolic Time*. The collection index identifies the five password-protected menu entries by their public titles and addresses.
+
 ## Reading order
 
 Start with `File_00` (Repository Foundation, Axiom Engine, and Source Map) and the four control documents in `control/`, which define the reading rules, state vocabulary, and claim-status conventions used throughout the corpus.
@@ -64,7 +68,7 @@ Archived copies preserve their recorded editions; the live directory carries the
 
 ## License
 
-The canonical corpus and the author’s original material in `published-books/` use CC BY-ND 4.0, with an additional, irrevocable posthumous CC BY 4.0 release — see [LICENSE.md](LICENSE.md) and the [published-book rights amendment](PUBLISHED-BOOKS-LICENSE.md). The separate `supporting-studies/` collection remains governed by its [own rights notice](supporting-studies/2026-09-30/RIGHTS-AND-EDITIONS.txt).
+The canonical corpus and the author’s original material in `published-books/` use CC BY-ND 4.0, with an additional, irrevocable posthumous CC BY 4.0 release — see [LICENSE.md](LICENSE.md) and the [published-book rights amendment](PUBLISHED-BOOKS-LICENSE.md). The September supporting studies retain their [September rights notice](supporting-studies/2026-09-30/RIGHTS-AND-EDITIONS.txt). The [December Public Studies supplement](supporting-studies/2026-12-02-public-studies/) identifies the rights that accompany its source materials.
 
 ## Author
 
