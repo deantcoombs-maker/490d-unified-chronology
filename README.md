@@ -22,7 +22,7 @@ The separately preserved [October 20, 2026 book collection](published-books/2026
 
 At the author’s direction, the original text, charts and figures in `published-books/` use **CC BY-ND 4.0**, with the same additional, irrevocable posthumous **CC BY 4.0** release as the canonical corpus. The [October 20 rights amendment](PUBLISHED-BOOKS-LICENSE.md) supersedes the conservative licensing language inside the unchanged preservation package; separately credited third-party material retains its own rights. The complete package is also preserved at [Zenodo, DOI 10.5281/zenodo.23510039](https://doi.org/10.5281/zenodo.23510039).
 
-The December 2 [Book 3, Edition 11 release](https://github.com/deantcoombs-maker/490d-unified-chronology/releases/tag/book-3-edition-11) preserves the 539-page reading edition of *The Constants of Biblical Chronology* and its companion files. [Cite the book on Zenodo](https://doi.org/10.5281/zenodo.24762708).
+The December 5, 2026 [Book 3, Edition 13.10 release](https://github.com/deantcoombs-maker/490d-unified-chronology/releases/tag/book-3-edition-13-10) preserves the 563-page reading edition of *The Constants of Biblical Chronology* and its companion files, including Study 7, *The Rounded MT Trunk*, Edition 10.10. [Internet Archive edition](https://archive.org/details/490d-book-3-the-constants-of-biblical-chronology-edition-13-10) · [Zenodo DOI for the Book 3 series (all versions)](https://doi.org/10.5281/zenodo.24762707).
 
 ## Public Studies collection
 
