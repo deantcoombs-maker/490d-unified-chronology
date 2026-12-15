@@ -1,21 +1,34 @@
 File: File_24
+
 Title: The First Dynasty of Kish Cipher: The En-tarah-ana Bridge and the 23-Kings Arrangement
-Status: Final; post-final pressure tested; File_26 companion dependency update applied and focused pressure tested during trust-status equalization; File_34 post-final citation-control update applied and focused pressure tested June 3 2026; sampled post-equalization pressure test complete
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; sampled post-equalization pressure test complete for the First Dynasty of Kish 23-kings table, hidden-50 partition, SKL Short / Long rail-pair controls, File_21 / File_34 source-boundary routing, File_26 companion bridge states, biblical-interplay examples, and public-clean metadata; prior post-final, File_26 companion, and File_34 citation-control pressure-test results retained.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
-Replacement status: Full replacement-ready Markdown file for bounded File_26 cross-file audit update
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: SKL; Comparative; Prophetic; Theological
+
 Traditions: SKL; Hebrew Bible; MT; Danielic / prophetic by dependency; SP / LXX by background witness reference only
+
 Canonical source: Markdown
-Primary anchors: 262086 BC; 27366/27396 BC; 20886/20916 BC; 20888/20918 BC; 20886 BC; 20916 BC; 27366 BC; 27396 BC; 20888 BC; 20918 BC; 18726 BC; 18766/18756 BC by File_26 dependency; 18600; 1200; 432000; 19800; 2160; 2150 by File_26 dependency; 670; 50; 720; 241200; 17286 BC; 3600; 14400; 18000; 259200; 17980; 24510; 18030; 93.5 days; 2936/2906/2886 BC; 2906/2936 BC; 2856/2886 BC; 10136/10086 BC; 10750; 10800; 7200; 6480; 8640 by File_26 dependency; 8600 by File_26 dependency; 90; 30; 20; 25920; 25800 by File_26 dependency; 15536/15486 BC; 14696/14646 BC; 12600; 11760; 16800; 336; 490; 18056/18086 BC; 18058/18088 BC; 18006 BC; 17636/17638/17666/17668 BC; 17586 BC; 900; 625; 324; 1849; 30; 25; 18; 43; 2166 BC; 1526 BC; 1496 BC; 1446 BC; 6 BC; 966 BC; 1016 BC; 480; 1956/1958 BC; 16560; 1656; 16100; 18000; 19440; 1440; 2300; 270; 72; 71⅔
-Related files: File_00; File_01; File_02; File_05; File_08; File_12; File_13; File_16; File_17; File_18; File_19; File_21; File_23; File_26; File_34; File_51a; File_54; Restart Capsule v11.15; State Vocabulary Register v1.17; 490d Repository Style Guide v2.5; Project Procedures v3.2
-Major operators: same-side BC subtraction; SKL `360:1` scalar; SKL first-three-kings elapsed offset; `1200 × 360`; `18600 + 1200`; `1200 + 960`; hidden `50`-year drop; `670 × 360`; `50 × 360`; `(670 + 50) × 360`; `670 + 30 + 20 = 720`; `420 + 300`; `1200 + 960 + 670 + 50 + 420 + 300 = 3600`; `20886 − 17286 = 3600 = 60 × 60`; `17286 − 2886 = 14400 = 120 × 120`; `3600 + 14400 = 18000`; `20886 − 10136 = 10750 = 150 × 71⅔`; `20886 − 10086 = 10800 = 150 × 72 = 30 × 360`; `10136 − 2936 = 7200 = 20 × 360`; `10086 − 2886 = 7200 = 20 × 360`; `2936 − 2906 = 30`; `2906 − 2886 = 20`; `20916 − 2936 = 17980`; `20886 − 2906 = 17980`; `27396 − 2886 = 24510`; `27366 − 2856 = 24510`; `27366 − 20886 = 6480 = 18 × 360 = 90 × 72`; `27396 − 20916 = 6480`; perfect-square display `900 = 30^2`; `625 = 25^2`; `324 = 18^2`; `900 + 625 + 324 = 1849 = 43^2`; SKL `+30` / one-month straddle display; SKL `+2 local rail`; Kings dual-ledger `+50`; 1 Kings 6:1 `480`-year Temple-to-Exodus count; `966 + 480 = 1446`; `1016 + 480 = 1496`; `18726 − 16560 = 2166`; `18056 − 16560 = 1496`; `18006 − 16560 = 1446`; `46 × 360 = 16560`; `10 × 1656`; `20886 − 1446 = 19440 = 270 × 72`; `16560 × 25/23 = 18000`; `18000 − 16560 = 1440`; `1446 − 6 = 1440`; `18006 − 6 = 18000`; `7 × 2300`; SKL fractional-tail source-control; `27366 − 1446 = 25920`; `25920 = 360 × 72`; Kalumum terminal-alignment displays `15536 − 2936 = 12600`, `14696 − 2936 = 11760 = 24 × 490`, `15486 − 2886 = 12600`, and `14646 − 2886 = 11760 = 24 × 490`; `18000 − 1200 = 16800`; `18000 = 50 × 360`; `16800 = 50 × 336`
-Major modal states: File_24 re-scoped Kish-cipher state; First Dynasty of Kish 23-kings cipher state; conjectural cipher-premise state; First Dynasty of Kish first-four-kings state; Jushur post-Flood repair state; Kullassina-bel precessional-month state; Nangishlishma hidden-50 riddle state; En-tarah-ana fractional-tail state; first-six-boundary / 3600-14400 partition state; terminal square-chain clue state; Kish-to-Uruk transition square state; SKL Short / Long complementary variant state; universal SKL +30 rail state; `6480` three-month scale state; nested SKL scaling-law state; En-tarah-ana bridge example state; SKL Flood / Kish beginning rail-pair state; first-three-kings 2830 offset state; Nangishlishma-start / Abraham lock state; En-tarah-ana coordinate quartet state; En-tarah-ana endpoint / Babum-start quartet state; Alulim-to-Ubara-Tutu 670 × 360 state; 720 × 360 completion state; biblical interplay example state; Abraham / dual-Exodus 16560 triad state; File_26 companion bridge state; Kings +50 non-cascade state; precessional nine-month Exodus state; SKL Long Flood-to-Exodus precessional-year state; File_34 post-final citation-control state; File_34 rail-pair compatibility state; paired slash-display arithmetic by dependency; Kalumum terminal-alignment state; Jushur-subtracted 50-year dual-scale state; non-exhaustive alignment-support state; En-tarah-ana primary Mosaic-lock coordinate state; En-tarah-ana alternate Danielic coordinate state; Kings +50 / Exodus doublet state; schematic +50 Exodus display state; 16560-to-18000 Key-of-23 expansion state; Christological 1440 extension state; Sumerian-Hebrew +50 shared-grammar hypothesis state; Abraham birth state; Mosaic birth state; primary Exodus state; schematic +50 Exodus display; Christological `6 BC` terminal state; Shem death Gear 1/Gear 2 state; Danielic capstone state; no-formal-Mirror local state; no-Residue local state; Rounded Scaffold non-retrojection state
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; `File_00` foundation / archive-routing precedent; `File_51a`; `File_54`; prior finalized source; Repository_Change_Archive (non-controlling history)
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
+
+Revision basis: Repository_Change_Archive · File_24
 
 # File_24 — The First Dynasty of Kish Cipher: The En-tarah-ana Bridge and the 23-Kings Arrangement
+
+**Reading the study.** Sections 3–5 test whether a proposed 50-year gap after Nangishlishma connects the 23 reigns at Kish with the longer SKL spans. Section 6 compares the result with the Exodus.
+
+Use Nisan 1 and whole years unless a passage specifies another setting. In §4 the 23 selected reigns bring us from 20886 BC to 2906 BC. The proposed gap moves that endpoint to 2856 BC. The ideal 18000 years from 20886 BC reach 2886 BC, 20 years after one endpoint and 30 before the other. Section 2 explains the optional fraction.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -35,7 +48,7 @@ Current refresh note: Public-clean trust-status equalization aligns active contr
 | `File_21` | Controls the SKL Unified Protocol, the `360:1` scalar, Sumerian A / SKL Short and Sumerian B / SKL Long states, the `+30 Apparent Mode`, post-Flood Kish / Uruk fractal states, and the En-tarah-ana fractional coordinate state as a SKL source-control / fractional-payload coordinate. |
 | `File_23` | Immediate predecessor and forward companion. It isolates the SKL fractional payload `3 months and 3.5 days` before `File_24` opens the Kish-cipher and biblical-interplay examples. |
 | `File_26` | Forward companion file. It isolates the pre-branching `18726 BC` Nangishlishma-start anchor and extends File_24's `27366 BC → 1446 BC = 25920`, Balih `10086 BC`, hidden-`50`, and `18726 BC` states through the `430/432`, `8640/8600`, `1876 BC` Nexus, Pillar, and remote `434886 BC` circuits. |
-| `File_34` | Final; post-final pressure-tested dependency-controlled source for full SKL / Berossus derivation, month/day textual variants, the full Kish-table rail machinery, En-tarah-ana source metadata, paired slash-display arithmetic, and Appendix B phase-chain / corridor vocabulary where explicitly opened. `File_24` does not locally import File_34 Appendix B Pillar or restoration-corridor machinery unless a section names that state. |
+| `File_34` | Final; post-final pressure-tested dependency-controlled source for full SKL / Berossus derivation, the months and days in the fourth reign and the dynastic summary, the full Kish-table rail machinery, En-tarah-ana source metadata, paired slash-display arithmetic, and Appendix B phase-chain / corridor vocabulary where explicitly opened. `File_24` does not locally import File_34 Appendix B Pillar or restoration-corridor machinery unless a section names that state. |
 | `File_51a` | Procedural and Rounded Scaffold precedent. `File_24` does not open the Rounded Scaffold unless a later pass explicitly does so. |
 | `File_54` | Later-file style-control exemplar for claim-status restraint, Mirror classification, and non-inflated comparative synthesis. |
 
@@ -45,12 +58,11 @@ Dependency note:
 File_34 post-final citation-control note:
 `File_34 Final; post-final pressure tested` controls the post-final SKL / Berossus derivation and the File_34-specific vocabulary for paired slash-display arithmetic, Nisan / Tishri phase-chain arithmetic, the SKL-to-Berossus `2370` corridor, the `30 + 20 + 30` restoration corridor, Pillar / AD target state, Cosmic Pixel state, and Sanctuary Fractal machinery where those states are explicitly opened. `File_24` uses File_34 primarily to keep its Kish-table rails, fractional payload, and Short / Long source relation compatible with the full derivation.
 
-External source-control note:
-The author-approved external source-control link for this Final source is:
+**Sources for the First Dynasty of Kish**
 
-- https://en.wikipedia.org/wiki/Sumerian_King_List
+The author’s [Sumerian King List reference](https://en.wikipedia.org/wiki/Sumerian_King_List) lists En-tarah-ana fourth among the 23 kings and places Mesh-ki-ang-gasher first at Uruk after Kish. Compare [Oxford’s composite edition, ETCSL 2.1.1, lines 40–94](https://etcsl.orinst.ox.ac.uk/section2/tr211.htm) for the reigns and their closing summary.
 
-The external source-control datum is used here only to state the public SKL context: the First Dynasty of Kish `23`-kings sequence, the public `24510` total-state report, the position of En-tarah-ana within that sequence, and Mesh-ki-ang-gasher as the first ruler listed under the First rulers of Uruk after Kish is defeated. It is not treated as the source of the repository's harmonic interpretation, SKL / Berossus derivation, or providential synthesis. Primary SKL / Berossus derivation remains `File_21` / `File_34` controlled.
+The [first-Kish table and source notes, §5](https://490d.com/berossus-babylon-tables-and-source-notes/) give the selected figures and their running sum. `File_34` §4.1 and `File_21` govern their use in the chronology. The cipher and its providential interpretation are the author’s proposals.
 
 LXX source-control note:
 LXX chronology is not locally developed in the active Final argument. Henry B. Smith Jr.'s reconstruction of the LXX Genesis 5 and 11 chronology remains an important external source-reconstruction witness if a later pass opens detailed LXX Genesis chronology. Smith is not the source of `File_24`'s harmonic interpretation, SKL / Berossus integration, Kish-cipher argument, providential synthesis, or theological reading.
@@ -68,9 +80,6 @@ The file now has two layers:
 
 The original File_24 material is therefore preserved but repositioned. The En-tarah-ana bridge is no longer the whole thesis of the file. It is one biblical-interplay example inside a broader argument about the First Dynasty of Kish cipher.
 
-Publication-cleanup note:
-This public-clean source preserves the file's Final, pressure-tested, post-final, focused-pressure-tested, current publication-clean, and dependency-controlled status labels in the header. Detailed pass ledgers, pressure-test records, post-final patch records, pointer-refresh history, and replacement-workflow notes are archived rather than repeated in the public body.
-
 Working theological and source-critical interpretation:
 The authorial working hypothesis is that the basic Kish cipher may have been created by the Sumerians or earlier as a scribal-priestly concealment of mathematical knowledge, while also being unwittingly guided by divine providence. Since no surviving source statement in this local file says that the `23` reigns are a riddle, the file begins with a conjectural cipher-premise state. The available support is internal: if the reigns are treated as a cipher, the hidden `50`, the `3600 + 14400 = 18000` partition, and the terminal square-chain displays allow the parts to scale together and solve the pattern. Human scribal intent therefore remains source-critical hypothesis / structural inference. Divine guidance is preserved as theological note / providential synchronization.
 
@@ -85,10 +94,10 @@ A shared date-label, reign value, hidden-gap value, SKL rail, biblical anchor, o
 | State | Primary values / forms | Node-class / function | Handling in `File_24` |
 |---|---:|---|---|
 | File_24 re-scoped Kish-cipher state | whole file | revised file-function | The `23`-kings Kish arrangement is now the main file subject. Biblical chronology examples are subordinate applications. |
-| First Dynasty of Kish 23-kings cipher state | `23` kings; repository operating total `17980`; hidden-adjusted `18030`; ideal display `18000`; complementary SKL Long total `24510` | post-Flood SKL cipher | Core local state. Preserve Short / Long total-state distinctions and do not collapse `17980`, `24510`, `18030`, or `18000` into one correction sequence. |
+| First Dynasty of Kish 23-kings cipher state | `23` kings; selected whole-year sum `17980`; hidden-adjusted `18030`; ideal display `18000`; whole years in the SKL Long summary `24510` | post-Flood SKL cipher | Core local state. Preserve Short / Long total-state distinctions and do not collapse `17980`, `24510`, `18030`, or `18000` into one correction sequence. |
 | Conjectural cipher-premise state | no explicit source statement that the reigns are a riddle; internal solution-fit through `+50` and square-chain clues | source-critical / methodological premise | Begin with conjecture, then test whether the displayed reigns solve coherently. Do not overstate demonstrable scribal intent. |
 | First-four-kings state | Jushur; Kullassina-bel; Nangishlishma; En-tarah-ana | opening Kish sequence | Establishes the first cipher units and explains why En-tarah-ana becomes active. |
-| Jushur post-Flood repair state | `1200`; `1200 × 360 = 432000`; `18600 + 1200 = 19800 = 55 × 360` | transition from antediluvian terminal king to post-Flood kingship | Source-retained / dependency-supported display. Arithmetic checked; no arithmetic blocker identified. |
+| Jushur post-Flood repair state | `1200`; `1200 × 360 = 432000`; `18600 + 1200 = 19800 = 55 × 360` | transition from antediluvian terminal king to post-Flood kingship | Source-retained / dependency-supported display. |
 | Kullassina-bel precessional-month state | `1200 + 960 = 2160 = 6 × 360` | first-two-kings world-reboot display | Preserved as a structural display. Precessional-month interpretation remains dependency-controlled by `File_21` / `File_17`. |
 | Nangishlishma hidden-50 riddle state | `670`; hidden `50`; `670 + 50 = 720`; `50 × 360 = 18000` | visible reign plus hidden gap | Core cipher state. The hidden `50` is not a local rail, not `+30`, and not a correction of `670`. |
 | En-tarah-ana fractional-tail state | `420` years, `3 months`, `3.5` days | fourth Kish king / fractional-tail carrier | Explains why En-tarah-ana remains important inside the larger Kish-cipher file. |
@@ -97,15 +106,15 @@ A shared date-label, reign value, hidden-gap value, SKL rail, biblical anchor, o
 | Etana / Balih precessional boundary state | Etana endpoint / Balih start `10136/10086 BC`; `20886 − 10136 = 10750 = 150 × 71⅔`; `20886 − 10086 = 10800 = 150 × 72 = 30 × 360` | famous Etana / promised-son boundary | Preserved as author-supplied cipher evidence. Balih's `400` years are noted typologically as an echo of the Abraham / promised-son `400` field, but the arithmetic burden is the Etana-to-Balih boundary span. |
 | `30 + 20` terminal-tail state | `2936 BC → 2906 BC → 2886 BC`; `2936 − 2906 = 30`; `2906 − 2886 = 20`; `10136 − 2936 = 7200 = 20 × 360`; `10086 − 2886 = 7200 = 20 × 360` | SKL +30 terminal perspective and scaled tail | The 23-kings perspective foregrounds `2936/2906/2886 BC` as the terminal split. The older `2856 BC` base rail remains valid as hidden-`50` base state but is not the primary tail breakdown in this section. |
 | `670 + 30 + 20` partition state | `670 + 30 + 20 = 720`; `30 × 360 + 20 × 360 = 50 × 360 = 18000` | subpartition of Nangishlishma's `670 + 50 = 720` pattern | The visible `670` and the hidden `50` now resolve internally as `670 + 30 + 20`, with the terminal local-year split mirroring the scaled `30 × 360 + 20 × 360` field. |
-| Terminal total-state window | `17980`; `18000`; `18030`; `50`; `1/360` | terminal 23-kings total / hidden-gap miniature | Preserved as main synthesis state. Arithmetic checked; no arithmetic blocker identified. |
-| SKL Short / Long complementary variant state | Short: `20916/20886 BC → 2936/2906 BC = 17980`; Long: `27396/27366 BC → 2886/2856 BC = 24510`; both with appended `3 months` and `3.5` days | complementary SKL witness states | Treat Short and Long as harmonious variant states generated by the same cipher field, analogous in function to complementary biblical witness states. Do not collapse them into contradiction or correction. |
+| Terminal total-state window | `17980`; `18000`; `18030`; `50`; `1/360` | terminal 23-kings total / hidden-gap miniature | Preserved as main synthesis state. |
+| SKL Short / Long complementary variant state | Short `20916/20886 BC → 2936/2906 BC = 17980` and Long `27396/27366 BC → 2886/2856 BC = 24510`, each with `3 months` and `3.5` days | complementary chronological constructions | Short sums the selected reigns. Long uses the transmitted summary. The common fraction enters each once (§2). |
 | Universal SKL `+30` rail state | base / `+30` pair for SKL dates; examples: `20886/20916 BC`, `27366/27396 BC`, `2906/2936 BC`, `2856/2886 BC` | SKL Apparent Mode rail | All SKL date displays in this file may carry the `+30` rail where the state is opened. The rail is not an error margin and not an ordinary date correction. |
 | `6480` three-month scale state | `27366 − 20886 = 6480`; `27396 − 20916 = 6480`; `6480 = 18 × 360 = 90 × 72`; `90 = 3 × 30` | Flood-variant gap / precessional three-month display | The Short / Long Flood separation scales to `90` precessional `72`-year units, corresponding to three schematic 30-day months. It complements En-tarah-ana's textual `3 months` without converting the fractional payload into ordinary whole-year arithmetic. |
-| SKL Long Flood-to-Exodus precessional-year state | `27366 BC → 1446 BC = 25920`; `25920 = 360 × 72` | Long Flood variant to primary Exodus | Preserved as a selective alignment display. It supports the complementary-variant frame by showing the Long Flood base rail landing one full precessional-year span from the primary Exodus anchor. Arithmetic checked; no arithmetic blocker identified. |
+| SKL Long Flood-to-Exodus precessional-year state | `27366 BC → 1446 BC = 25920`; `25920 = 360 × 72` | Long Flood variant to primary Exodus | Preserved as a selective alignment display. It supports the complementary-variant frame by showing the Long Flood base rail landing one full precessional-year span from the primary Exodus anchor. |
 | Kalumum terminal-alignment state | Kalumum standard `15536–14696 BC`; hidden-`50` variant `15486–14646 BC`; terminals `2936/2886 BC`; `12600`; `11760 = 24 × 490` | internal reign-to-terminal alignment | Preserved as non-exhaustive solution-fit evidence. The row shows that both Kalumum start states align to `12600`, while both Kalumum endpoint states align to `11760 = 24 × 490`, using the matching terminal rail. |
 | Jushur-subtracted `50`-year dual-scale state | `18000 − 1200 = 16800`; `18000 = 50 × 360`; `16800 = 50 × 336` | full-span minus first-king comparison | Preserved as a secondary scale display. It does not replace the full `18000 = 50 × 360` terminal field; it shows that removing Jushur's `1200` leaves a companion `50 × 336` Priestly-scale display. |
 | Non-exhaustive alignment-support state | representative examples only | argument-scope guard | The new examples are sufficient for local support but are not exhaustive. Later passes should not treat the absence of a listed example as evidence against the cipher premise. |
-| SKL appended `93.5`-day fractional-payload state | `3 months + 3.5 days = 93.5 days` | appended SKL textual payload | Preserved as fractional source payload attached to the SKL total states. Whole-year Short / Long arithmetic remains distinct from this payload unless File_34 opens month/day derivation. |
+| SKL appended `93.5`-day fractional-payload state | `3 months + 3.5 days = 93.5 days` | fourth reign and dynastic summary | In the optional comparison, Short receives the fraction through En-tarah-ana. For Long, read it in the summary. The dated columns use whole years. |
 | Terminal square-chain clue state | Enmebaragesi `900 = 30^2`; Aga of Kish `625 = 25^2`; Mesh-ki-ang-gasher `324 = 18^2`; sum `1849 = 43^2` | Kish-to-Uruk transition clue | Preserved as author-supplied evidence for deliberate arrangement. Mesh-ki-ang-gasher belongs to the next dynasty and must not be counted inside the `23` Kish kings. |
 | SKL Flood / Kish beginning rail-pair state | `20886/20916 BC`; `20888/20918 BC` | SKL Flood / Kish beginning display state | Preserve slash-pairs and rail-state distinctions. |
 | En-tarah-ana coordinate quartet state | `18056/18086 BC`; `18058/18088 BC` | En-tarah-ana arrival after first three kings | Coordinate family preserved; selected examples use individual members. |
@@ -127,7 +136,7 @@ A shared date-label, reign value, hidden-gap value, SKL rail, biblical anchor, o
 | `20916 BC` | one-month / `+30` display member | SKL Flood / Kish beginning `+30` member | `20886 BC`; ordinary date correction. |
 | `20888 BC` | `+2 local rail` base member | SKL Flood / Kish beginning local rail | `20886 BC`; `20918 BC`; `+720 scale-state`. |
 | `20918 BC` | `+2 local rail` plus one-month / `+30` display member | combined local rail / apparent display | `20888 BC`; `20916 BC`; ordinary range. |
-| `17980` | repository SKL Short 23-kings operating total | First Dynasty of Kish cipher state | public-source total `24510`; hidden-adjusted `18030`; ideal `18000`. |
+| `17980` | SKL Short sum of the 23 selected whole-year entries | First Dynasty of Kish cipher state | transmitted summary, `24510` whole years; hidden-adjusted `18030`; ideal `18000`. |
 | `18030` | hidden-`50` adjusted 23-kings total | hidden-50 variant state | `17980`; ideal `18000`. |
 | `18000` | ideal terminal span and `50 × 360` deep-time span | terminal total-state / hidden-gap scalar | `17980`; `18030`; ordinary rounded correction. |
 | `2906 BC` | standard terminal after Aga of Kish | Sumerian A / SKL Short terminal base | `2936 BC`; `2856 BC`; `2886 BC`. |
@@ -137,7 +146,7 @@ A shared date-label, reign value, hidden-gap value, SKL rail, biblical anchor, o
 | `2936/2906/2886 BC` | `+30` terminal-tail perspective | `30 + 20` terminal-tail state | lower/base hidden rail `2856 BC`; ordinary range; public-source total state. |
 | `27366 BC` | Sumerian B / SKL Long Flood base member | SKL Long Flood / Kish beginning base rail | SKL Short `20886 BC`; `27396 BC`; ordinary Flood date. |
 | `27396 BC` | Sumerian B / SKL Long Flood `+30` member | SKL Long Flood / Kish beginning `+30` rail | `27366 BC`; SKL Short `20916 BC`; ordinary correction. |
-| `24510` | SKL Long 23-kings total | complementary variant total-state | SKL Short `17980`; hidden-adjusted `18030`; ideal `18000`. |
+| `24510` | SKL Long whole years in the transmitted summary | complementary variant total-state | SKL Short `17980`; hidden-adjusted `18030`; ideal `18000`. |
 | `93.5 days` | appended fractional payload | `3 months` plus `3.5 days` | whole-year totals `17980` or `24510`; decimalized year conversion unless File_34 opens it. |
 | `6480` | Flood-level Short / Long separation | `18 × 360 = 90 × 72` scale-state | local `50` terminal gap; `+720 scale-state`; En-tarah-ana textual `3 months` unless state is named. |
 | `25920` | full precessional-year display | SKL Long Flood-to-Exodus precessional-year state | `19440` nine-month display; ordinary Exodus anchor replacement. |
@@ -186,7 +195,7 @@ A shared date-label, reign value, hidden-gap value, SKL rail, biblical anchor, o
 | §5 | Synthesizes the terminal total-state window, Etana / Balih tail-split, terminal square-chain clue, SKL Short / Long complementary rail system, and non-exhaustive alignment-support examples | `17980`; `24510`; `18000`; `18030`; `50`; `1/360`; `2936/2906/2886`; `2856`; `6480`; `93.5 days`; `25920`; `15536/15486`; `14696/14646`; `12600`; `11760`; `16800`; `10136/10086`; `10750/10800`; `7200`; `900`; `625`; `324`; `1849` |
 | §6 | Repositions the En-tarah-ana / Moses, Abraham / dual-Exodus, Kings `+50` / Exodus return, and Danielic capstone displays as biblical-interplay examples | `16560`; `2166 BC`; `1496/1446 BC`; `19440`; `18000`; `1440`; `16100` |
 | §7 | Collects claim-status and dependency controls | claim-status and source-control preparation |
-| §8 | Records the arithmetic ledger, argument controls, audit notes, unresolved issues, cross-file updates, and archive note | arithmetic facts; audit retention; publication tracking |
+| §8 | Records the arithmetic ledger, argument controls, audit notes and dependency limits | Arithmetic facts and audit controls |
 
 ### 0.4 Modal-state and protocol controls
 
@@ -197,13 +206,13 @@ Machine Guard [FILE_24 CONJECTURAL CIPHER PREMISE]:
 No local source statement says that the `23` reigns are a riddle. The file may argue from internal solution-fit: the hidden `50`, the `360:1` scalar, the terminal total-state window, and the square-chain display make the parts cohere if the cipher premise is granted. Do not turn solution-fit into direct proof of conscious scribal intent.
 
 Machine Guard [FILE_24 SKL SOURCE-TOTAL DISTINCTION]:
-The First Dynasty of Kish total-state field includes both Sumerian A / SKL Short `17980` years, `3 months`, and `3.5` days and Sumerian B / SKL Long `24510` years, `3 months`, and `3.5` days. `File_24` foregrounds the Short operating state for the `18000` cipher while preserving the Long state as a complementary variant. Do not collapse the two totals into a contradiction, correction, or ordinary range without opening `File_34` / File_21 source-table control.
+Set Kish dates to Nisan 1 using whole years. Sumerian A / SKL Short sums the selected reigns (`17980`), and Sumerian B / SKL Long reads the closing summary (`24510`). Use the Short whole-year sum for the `18000` cipher. For the optional fraction in both counts see §2 and `File_34` §4.1.
 
 Machine Guard [FILE_24 UNIVERSAL SKL +30 RAIL]:
 All SKL date states in this file may carry the `+30 Apparent Mode` rail where that state is opened. The `+30` rail applies to the Short and Long systems alike: `20886/20916 BC`, `27366/27396 BC`, `2906/2936 BC`, and `2856/2886 BC`. Do not treat `+30` as a correction, tolerance, or optional error margin.
 
 Machine Guard [FILE_24 SHORT / LONG COMPLEMENTARY VARIANTS]:
-Sumerian A / SKL Short and Sumerian B / SKL Long are complementary SKL witness states. The Short field uses `20916/20886 BC → 2936/2906 BC = 17980`. The Long field uses `27396/27366 BC → 2886/2856 BC = 24510`. The terminal anchors are separated by `50` years on both base and `+30` rails. Preserve both calculations as harmonious variants unless a later File_34 source-control pass explicitly resolves the source-critical relation differently.
+Sumerian A / SKL Short and Sumerian B / SKL Long are complementary chronological constructions. The Short field uses `20916/20886 BC → 2936/2906 BC = 17980`. The Long field uses `27396/27366 BC → 2886/2856 BC = 24510`. The terminal anchors are separated by `50` years on both base and `+30` rails. Preserve both calculations. Their labels alone establish no distinction between manuscripts.
 
 Machine Guard [FILE_24 6480 THREE-MONTH SCALE]:
 The Short / Long Flood separation `6480` is a nested scale-state: `6480 = 18 × 360 = 90 × 72`, and `90 = 3 × 30`. This allows the Flood-level variant gap to echo the En-tarah-ana `3 months` fractional payload at precessional scale. It does not convert the textual `3 months and 3.5 days` into an ordinary whole-year offset and does not replace whole-year SKL arithmetic.
@@ -313,17 +322,21 @@ The first four kings of the First Dynasty of Kish are the local entry point for 
 | 3 | Nangishlishma / Nangishlisha | `670` years | Third reign; visible half of the `670 + 50 = 720` riddle. |
 | 4 | En-tarah-ana | `420` years, `3 months`, `3.5` days | Fractional-tail carrier and later biblical-interplay bridge figure. |
 
-Source-total note:
-The repository operating state used in this file treats the First Dynasty of Kish total as `17980` years, `3 months`, and `3.5` days, with a hidden-`50` variant total of `18030` and an idealized central display of `18000`. Public translations or summary pages may list `24510` years, `3 months`, and `3.5` days for a different source-state. This file preserves the repository operating state and records the difference as a source-control issue for `File_34`.
+**Optional detail · Why both totals include the same fraction**
 
-Textual source-control datum:
-En-tarah-ana is the SKL figure assigned the anomalous reign form:
+Use `420` whole years for En-tarah-ana in the Nisan table (§4). The months and days can be examined separately without moving any date.
+
+Oxford supplies the selected whole years for kings 3–5 from `P2+L2`. The reading `670` for Nangishlishma is uncertain. En-tarah-ana’s entry gives `420` years and preserves the months and days beside damaged text. Babum follows with `300` years. Combining the selected years with the recorded fraction gives the fourth reign shown below.
 
 ```markdown
 420 years, 3 months, and 3.5 days
 ```
 
-The structural issue is not merely that En-tarah-ana has a long SKL reign. The issue is that the extra `3 months and 3.5 days` are attached to this particular fourth Kish figure and not to the other SKL kings in the same way.
+**Sumerian A / SKL Short.** The other 22 reigns in §4 contribute `17560` whole years. Add En-tarah-ana’s full reign to obtain **`17980` years, `3` months and `3½` days**. The fraction enters the sum with the fourth king.
+
+**Sumerian B / SKL Long.** The summary after Aga gives **`24510` years, `3` months and `3½` days** for the 23 kings. The summary already includes the fraction. Adding it again from the fourth reign would count it twice.
+
+With 30 days to a month, both counts include `3 × 30 + 3.5 = 90 + 3.5 = 93.5` days. Section 5.3 compares the two counts. The proposed `50`-year gap increases the Short whole-year sum to `18030`. The ideal `18000` lies between `17980` and `18030` (§5).
 
 ## 3. The opening cipher movements
 
@@ -407,7 +420,7 @@ The next structural pair is:
 420 + 300 = 720
 ```
 
-En-tarah-ana carries the visible `420` plus the fractional tail `3 months and 3.5 days`. Babum contributes `300`. Together they repeat the completed `720` register immediately after Nangishlishma's hidden `670 + 50 = 720` partition.
+The whole years of En-tarah-ana (`420`) and Babum (`300`) repeat the `720` immediately after Nangishlishma’s `670 + 50 = 720`. Including En-tarah-ana’s fraction gives the pair `720` years, `3 months and 3.5 days` (§2).
 
 Dependency-controlled expansion:
 `File_21` / `File_34` may expand the `420 + 300` pair into Adam / Kenan / Babel deep-time vectors. `File_24` preserves that dependency but does not locally rederive the full SKL / Berossus source machinery in this Final source.
@@ -457,9 +470,11 @@ The file therefore foregrounds `2936 BC`, `2906 BC`, and `2886 BC` as the active
 
 Active state: First Dynasty of Kish 23-kings start-table state; Nangishlishma hidden-50 riddle state.
 
-The reduced table uses start dates only. This removes the redundant end-date column, because each king's end is the next king's start. The terminal row after Aga of Kish is retained because it preserves the total and the hidden-`50` endpoint.
+The reduced table uses start dates only. This removes the redundant end-date column, because the end of one reign supplies the next start except at the proposed gap in the variant column. There the 670 years from 18726 BC end at 18056 BC, and En-tarah-ana starts at 18006 BC. The terminal row after Aga of Kish is retained because it preserves the total and the hidden-`50` endpoint.
 
-| Order | Ruler | Reign | Standard start | Hidden-`50` variant start |
+Both columns use Nisan 1 and the whole years of the Short sequence. Row 4 shows `420` for dating purposes. Retain the additional `3 months and 3.5 days` there when summing the full reigns (§2). The hidden-`50` column shares its terminal year with the Long count but starts at the Short Flood (§5.3).
+
+| Order | Ruler | Reign (whole years) | Standard start | Hidden-`50` variant start |
 |---:|---|---:|---:|---:|
 | 1 | Jushur | 1200 | 20886 BC | 20886 BC |
 | 2 | Kullassina-bel | 960 | 19686 BC | 19686 BC |
@@ -626,12 +641,12 @@ The `2936/2906/2886 BC` terminal-tail perspective should be treated as the prefe
 
 Active state: SKL Short / Long complementary variant state; universal SKL `+30` rail state; `6480` three-month scale state; SKL appended `93.5`-day fractional-payload state.
 
-The terminal-tail discussion must keep the Short and Long SKL calculations in view. The two computations are not treated as contradictions inside `File_24`. They are complementary variant states built on the same cipher field.
+The dates below use Nisan 1 and whole years. The optional `93.5` days in §2 help explain the pattern. In each pair, the `+30` date comes first and the base date second.
 
-| SKL state | Flood / Kish beginning | Terminal anchor for the `23` kings | Whole-year span | Appended payload | Handling in `File_24` |
+| SKL state | Flood / Kish beginning | Terminal anchor for the `23` kings | Whole-year span | Optional detail | Handling in `File_24` |
 |---|---:|---:|---:|---:|---|
-| Sumerian A / SKL Short | `20916/20886 BC` | `2936/2906 BC` | `17980` | `3 months + 3.5 days = 93.5 days` | Foregrounded operating state for the `18000` cipher. |
-| Sumerian B / SKL Long | `27396/27366 BC` | `2886/2856 BC` | `24510` | `3 months + 3.5 days = 93.5 days` | Complementary variant state preserving the same fractional payload. |
+| Sumerian A / SKL Short | `20916/20886 BC` | `2936/2906 BC` | `17980` | `3 months + 3.5 days = 93.5 days` | Sum of the selected reigns, including the fraction from En-tarah-ana. Used for the `18000` cipher. |
+| Sumerian B / SKL Long | `27396/27366 BC` | `2886/2856 BC` | `24510` | `3 months + 3.5 days = 93.5 days` | The transmitted dynastic summary states the fraction explicitly. |
 
 The Short calculation checks by the same active rail on both ends:
 
@@ -647,7 +662,7 @@ The Long calculation does the same:
 27366 − 2856 = 24510
 ```
 
-The two terminal systems are separated by the same hidden `50` already active in the Nangishlishma cipher:
+The identical fractions cancel when comparing the two durations. The difference is `24510 − 17980 = 6530` years. The Long terminal anchor is `50` years later on both pairs, so the Long Flood falls `6530 − 50 = 6480` years earlier. The author connects this offset of `50` with the hidden gap after Nangishlishma.
 
 ```markdown
 2936 − 2886 = 50
@@ -672,11 +687,9 @@ The Flood-side separation between Short and Long is the larger scale of the same
 90 = 3 × 30
 ```
 
-Structural inference:
-The Short / Long Flood separation of `6480` years is `90` standard precessional `72`-year units. Under the rounded 360-day calendar grammar, `90` units corresponds to three 30-day months. This supplies a scaled counterpart to the `3 months` appended to En-tarah-ana's reign. The same textual payload remains `3 months and 3.5 days`; the scale-state explains why that payload participates in the larger cipher without converting it into an ordinary whole-year coordinate.
+**Two uses of the shared fraction.** The `90` days of the three schematic months correspond to `90` precessional units of `72` years, giving `6480` years. For the other `3.5` days, `File_34` §4.5 applies a different scale, `3.5 × 360 = 1260` years. These comparisons give each part a role while leaving the whole-year dates above unchanged.
 
-Witness-state note:
-The Short and Long SKL states are therefore read as complementary, in the same general witness-state sense that MT and LXX can be complementary inside the biblical chronology. They may preserve different total states and terminal anchors while participating in one shared mathematical grammar.
+**Interpretation.** The author compares the complementary roles of Short and Long with those of MT and LXX in biblical chronology. Here the distinction rests on the selected sum and the transmitted summary. It requires no separate manuscript for each count.
 
 Source-context note:
 The author-supplied SKL / Bible merger diagram is retained as source-context for this addendum. It does not replace `File_21` or `File_34` as the controlling source files for the SKL rail system, but it helps identify which rail-pairs and terminal anchors must remain visible during later arithmetic checking.
@@ -862,9 +875,9 @@ This section assigns proof burden without changing arithmetic. Arithmetic facts 
 | Author-decision item | Final handling |
 |---|---|
 | Mesh-ki-ang-gasher source-control | Classified as the first ruler listed under the First rulers of Uruk after Kish is defeated and kingship is taken to E-anna. He remains outside the `23` Kish kings while participating in the Kish-to-Uruk terminal square-chain clue. |
-| En-tarah-ana external citation | Use the public Sumerian King List page as the temporary external source-control link. Primary SKL / Berossus derivation remains `File_21` / `File_34` controlled and may be upgraded later before publication. |
+| En-tarah-ana external citation | Read the author’s Sumerian King List link alongside Oxford’s composite edition (§2 and the source note above §0). Files 21 and 34 control the chronological derivation. |
 | One-month straddle | Treat as local File_24 language for the SKL `+30 Apparent Mode` rail. It is not a separate operator, correction, or tolerance. Full source-critical derivation remains `File_34` controlled. |
-| `17980` versus `24510` | Treat as complementary Short / Long SKL total states from different source streams. The public `24510` report does not contradict the repository operating `17980` state. |
+| `17980` versus `24510` | Short sums the selected reigns. Long uses the transmitted summary. Preserve the additional three months and 3½ days once in each. |
 | File_34 boundary | Keep File_34 as the full source-critical derivation for SKL / Berossus, terminal-pair machinery, and Short / Long source relation. File_24 may state local operating displays only. |
 | LXX source-control | Detailed LXX Genesis 5 / 11 source-control is not opened locally in the Final source. Retain only the one background source-control note in case a later revision reopens LXX chronology. |
 | Non-exhaustive alignment examples | Retain in the main argument as selective corroborative solution-fit evidence. They remain main-body support in the Final source. |
@@ -876,9 +889,9 @@ This section assigns proof burden without changing arithmetic. Arithmetic facts 
 | Scribal-priestly concealment premise | Conjectural cipher-premise state. The local evidence is solution-fit: the parts scale coherently when the hidden `50`, the rail system, and the terminal displays are read together. |
 | Divine providential guidance of the cipher | Theological note / providential synchronization. Preserved as the author's interpretation without making it a replacement for arithmetic proof. |
 | First Dynasty of Kish first-four-kings context | Author-clarified modal state. Source metadata remains dependency-controlled by `File_21` / `File_34`. |
-| Public-source `24510` total versus repository operating `17980` total | Source-state distinction. Short and Long totals are complementary SKL witness states, not contradictions, until File_34 source-control opens the full table mechanics. |
+| Transmitted `24510` versus calculated `17980` whole years | Both figures can be recovered from the same composite edition (§2). Short and Long name the two chronological constructions. |
 | Universal SKL `+30` rail | Modal rail rule. The `+30 Apparent Mode` is not a correction, tolerance, or error margin. |
-| Appended `93.5`-day payload | Textual fractional payload: `3 months + 3.5 days = 93.5 days`. Whole-year arithmetic remains separate unless File_34 opens month/day mechanics. |
+| Appended `93.5`-day payload | `3 months + 3.5 days = 93.5 days` in both counts. Section 5.3 explains how the two components are interpreted separately. |
 | `6480` Flood-level Short / Long separation | Structural inference / nested scaling-law state: `6480 = 18 × 360 = 90 × 72`, with `90 = 3 × 30`. |
 | Full reduced `23`-kings start-date table | Source-retained / author-supplied structural table. Arithmetic-control review verified table continuity under the active hidden-`50` state. |
 | Jushur `1200`, Kullassina-bel `960`, Nangishlishma `670`, En-tarah-ana `420`, `3 months`, `3.5` days | Source-control values and opening cipher states. Their interpretive role is structural inference, not an independent proof of source-critical intent. |
@@ -943,14 +956,15 @@ The claim-status controls above remain active in this Final source. Arithmetic f
 | `18086 − 420 = 17666` | `17666 BC` | Verified. |
 | `18058 − 420 = 17638` | `17638 BC` | Verified. |
 | `18088 − 420 = 17668` | `17668 BC` | Verified. |
-Fractional-tail control:
+
+Fractional-tail control:  
 The endpoint checks above use En-tarah-ana's whole-year `420` component only. The appended `3 months and 3.5 days` remain a fractional textual payload and are not converted into a silent endpoint adjustment.
 
 ### 8.3 Reduced 23-kings table and terminal-window checks
 
 | Display | Arithmetic-control result | Status |
 |---|---:|---|
-| Standard table total | Sum of the `23` visible reigns = `17980`; `20886 − 2906 = 17980` | Verified. |
+| Standard table total | Sum of whole years in the `23` selected reigns = `17980`. `20886 − 2906 = 17980` | Verified. |
 | Hidden-adjusted total | `17980 + 50 = 18030`; `20886 − 2856 = 18030` | Verified. |
 | Ideal terminal member | `20886 − 2886 = 18000`; `18000 = 50 × 360` | Verified. |
 | Total-state window | `18030 − 17980 = 50` | Verified. |
@@ -982,6 +996,9 @@ The standard column checks by subtracting each ruler's reign from the prior star
 | Flood separation, `+30` rail | `27396 − 20916 = 6480` | Verified. |
 | Three-month scale | `6480 = 18 × 360 = 90 × 72`; `90 = 3 × 30` | Verified. |
 | Appended payload display | `3 × 30 + 3.5 = 93.5` days | Verified under the rounded `30`-day month state. |
+| Short count, whole years | `17560 + 420 = 17980` | The remaining `93.5` days enter through row 4. |
+| Long less Short | `24510 − 17980 = 6530` years | The common `93.5` days cancel in the subtraction. |
+| Flood separation from the two durations | `6530 − 50 = 6480` years | The Long terminal anchor is `50` years later. |
 
 ### 8.5 Etana / Balih and non-exhaustive alignment checks
 
@@ -1048,7 +1065,7 @@ Audit note 5:
 The hidden-`50` drop at Nangishlishma remains a solution-fit argument under a conjectural cipher premise. The `+50` allows the table to align with `720`, `18000`, `3600 + 14400`, and related scaled displays. It does not prove direct scribal intent by itself.
 
 Audit note 6:
-Public SKL translation / summary sources may report the First Dynasty of Kish total as `24510` years, `3 months`, and `3.5` days, while this file uses the repository operating state `17980` years, `3 months`, and `3.5` days. The Final source treats these as complementary SKL Short / Long source-state displays, not contradictions.
+The sum of the selected reigns gives `17980` years, `3 months` and `3.5` days through En-tarah-ana (§2). The transmitted summary gives `24510` years, `3 months` and `3.5` days. Section 5.3 uses both counts and preserves the two components of their shared `93.5` days.
 
 Audit note 7:
 The terminal square-chain clue is preserved as structural inference / probable authorial design under the conjectural cipher premise. Mesh-ki-ang-gasher is classified as the first ruler listed under the First rulers of Uruk after Kish is defeated and kingship is taken to E-anna. He must not be counted as a 24th Kish king.
@@ -1075,75 +1092,14 @@ Audit note 14:
 The `18000 − 1200 = 16800 = 50 × 336` display opens a Priestly `336`-day Ledger comparison by dependency. It is a companion scale-state and must not replace `18000 = 50 × 360`.
 
 Audit note 15:
-The final-source external source-control link is the public Sumerian King List page. It is sufficient for public source-context and provisional citation control, but primary SKL / Berossus derivation remains with `File_21` / `File_34`.
+The public Sumerian King List page identifies the fourth king and his reign. The Oxford edition records the individual entries and the closing summary. See the sources above §0 and the derivations in `File_21` and `File_34`.
 
-## Unresolved Issues
+## Cross-file controls
 
-Post-equalization pressure-test note: No author-decision blocker, arithmetic blocker, or publication-clean blocker remains after this sampled File_24 pressure test. The retained items below are dependency-boundary / source-control awareness notes only.
+- Use Files 21 and 34 for SKL source questions, the Short and Long totals, paired coordinates and phases. File_23 treats the En-tarah-ana fractional tail. Keep the conjectural Kish cipher separate from the underlying reign data.
+- Use File_08 for the Kings +50 schematic ledger. The temporary 1496 BC Exodus does not move the chronology back to Adam. File_01 supplies the 2166 BC Abraham comparison. The `16560 = 10 × 1656` comparison here is local to this argument.
+- Compare the precessional scales with File_17. Use File_26 for the 18726 BC bridge, 8640/8600, 18766/18756 BC, the Pillars and the remote 434886 BC display. File_13 controls the 6 BC New Creation setting.
 
-No author-decision blockers remain after Finalization. Remaining source-critical derivation details are dependency-boundary notes for `File_21` / `File_34` and may be tightened only in a later publication-source upgrade or cross-file source-control update.
+## Scope of the argument
 
-## Recommended Cross-File Updates
-
-Author confirmation status:
-The author has confirmed the recommended cross-file updates as accepted carry-forward items. These are not applied to other repository files inside `File_24`; they should be carried to the appropriate glossary, state-register, or dependency-control update pass. Post-equalization pressure-test note: this carry-forward list is not a publication hold for File_24.
-
-- Add `Shem death Gear 1/Gear 2 state` for `1956/1958 BC` as MT no-`+60 Terah` Gear 1 / Gear 2, with `1958 BC` selected for the File_24 Danielic capstone.
-- Add `File_24 re-scoped Kish-cipher state` to the project glossary or state register.
-- Add `First Dynasty of Kish 23-kings cipher state`.
-- Add `File_24 conjectural cipher-premise state`.
-- Add `Jushur post-Flood repair state` for `1200 × 360 = 432000` and `18600 + 1200 = 19800 = 55 × 360`.
-- Add `Kullassina-bel precessional-month state` for `1200 + 960 = 2160`.
-- Add `Nangishlishma hidden-50 riddle state` for the `670 + 50 = 720` partition and the reduced 23-kings table.
-- Add `En-tarah-ana / Babum 720 state` for `420 + 300 = 720`.
-- Add `first-six-boundary / 3600-14400 partition state` for `20886 BC → 17286 BC = 3600` and `17286 BC → 2886 BC = 14400`.
-- Add `30 + 20 terminal-tail state` for `2936 BC`, `2906 BC`, and `2886 BC`, while preserving `2856 BC` as a lower hidden-`50` base rail.
-- Add `SKL Short / Long complementary variant state` for `17980` and `24510` as harmonious SKL total states.
-- Add `universal SKL +30 rail state` for Short and Long SKL date-pairs.
-- Add `SKL appended 93.5-day fractional-payload state` for `3 months + 3.5 days`.
-- Add `6480 three-month scale state` for `6480 = 18 × 360 = 90 × 72` and `90 = 3 × 30`.
-- Add `SKL Long Flood-to-Exodus precessional-year state` for `27366 BC → 1446 BC = 25920 = 360 × 72`.
-- Add `Kalumum terminal-alignment state` for the `12600 / 11760` rows to `2936/2886 BC`.
-- Add `Jushur-subtracted 50-year dual-scale state` for `18000 − 1200 = 16800`, `18000 = 50 × 360`, and `16800 = 50 × 336`.
-- Add `non-exhaustive alignment-support state` as an argument-scope guard for selective Kish-cipher examples.
-- Add `nested SKL scaling-law state` for the relation between the terminal `50`, the `30 + 20` tail, and the Flood-level `6480` separation.
-- Add `Etana / Balih precessional boundary state` for `10136/10086 BC`, `10750`, `10800`, and the `150 × 71⅔` / `150 × 72` boundary displays.
-- Add `670 + 30 + 20 partition state` as a refinement of the Nangishlishma hidden-`50` riddle.
-- Add `First Dynasty of Kish terminal total-state window` for `17980`, `18000`, `18030`, and `50`.
-- Add `terminal square-chain clue state` for Enmebaragesi `900`, Aga of Kish `625`, Mesh-ki-ang-gasher `324`, and the total `1849`.
-- Add `Kish-to-Uruk transition square state` to preserve the cross-dynasty boundary.
-- Add `SKL Flood / Kish beginning rail-pair state` with the displays `20886/20916 BC` and `20888/20918 BC`.
-- Add `En-tarah-ana coordinate quartet state` for `18056/18086 BC` and `18058/18088 BC`.
-- Add `En-tarah-ana endpoint / Babum-start quartet state` for `17636/17638/17666/17668 BC`.
-- Add `Alulim-to-Ubara-Tutu 670 × 360 state` for `262086 BC → 20886 BC = 241200`.
-- Add `720 × 360 completion state` for `262086 BC → 2886 BC = 259200`.
-- Add `En-tarah-ana fractional-tail carrier` as a state label linking `File_23`, `File_24`, `File_21`, and `File_34`.
-- Confirm in `File_21` / `File_34` whether `18056/18086 BC`, `18058/18088 BC`, the hidden-`50` variant `18006 BC`, `17286 BC`, and the endpoint / terminal displays should be indexed as formal En-tarah-ana / Kish-sequence states.
-- Add `Kings +50 / Exodus doublet state` for `966/1016 BC`, `1446/1496 BC`, and the File_08 schematic ledger relation.
-- Add `Abraham / dual-Exodus 16560 triad state` for `18726 BC → 2166 BC`, `18056 BC → 1496 BC`, and `18006 BC → 1446 BC`.
-- Add `Kings +50 non-cascade state` for the claim that `1496 BC` is a temporary schematic Exodus node and not an Adamward cascade.
-- Add `precessional nine-month Exodus state` for `20886 BC → 1446 BC = 19440 = 270 × 72`.
-- Add `Nangishlishma-start / Abraham lock state` for `18726 BC → 2166 BC = 16560`.
-- Add `File_24 16560-to-18000 Key-of-23 expansion state` for `16560 × 25/23 = 18000`.
-- Add `File_24 Christological 1440 extension state` for `18000 − 16560 = 1440`, `1446 BC → 6 BC = 1440`, and `18006 BC → 6 BC = 18000`.
-- Add `Sumerian-Hebrew +50 shared-grammar hypothesis state` as a structural-inference / providential-synchronization label, not as proof of direct scribal dependence.
-- Confirm in `File_08` / `File_18` whether `1496 BC` should be indexed as a schematic +50 Exodus display derived from `1016 BC + 480`.
-- Confirm in `File_01` whether `2166 BC` should be indexed locally in `File_24` as the Abraham landing point of the `18726 BC → 2166 BC = 16560` display.
-- Confirm in `File_17` whether the `19440 = 270 × 72` display should be indexed as a precessional nine-month display or a more generic precessional component display.
-- Confirm in `File_17` whether `10750 = 150 × 71⅔` and `10800 = 150 × 72` should be indexed as alternate / standard precessional-boundary pair displays.
-- Confirm in `File_21` / `File_34` whether the `2936/2906/2886 BC` terminal-tail perspective should be indexed as the preferred `23`-kings tail state, with `2856 BC` retained as the lower hidden-`50` base rail.
-- Confirm in `File_13` whether `File_24` should label `6 BC` specifically as the pre-existent Son / Son-of-God New Creation anchor.
-- Record that `File_24` uses `16560 = 10 × 1656` as a distinct biblical-interplay example state from any other `16560` harmonic elsewhere.
-
-- `File_26 companion bridge state` is now registered in `File_24`; future project-state registers may cite `File_26` for the `18726 BC` pre-branching bridge, `8640/8600`, `18766/18756 BC`, Pillar, and remote `434886 BC` displays.
-- `File_34 post-final citation-control state` is now registered in `File_24`; future project-state registers should cite `File_34 Final; post-final pressure tested` for full SKL / Berossus derivation, paired slash-display arithmetic, phase-chain vocabulary, and File_34-specific corridor controls without importing those systems into File_24 by default.
-
-## Revision and archive note
-
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
+All 23 transitions in both §4 columns agree once the gap is entered at row 4 alone. Section 3.5 stops at the start of reign 6. The square sum in §5.1 crosses into Uruk and adds nothing to Kish’s total. The fit supports the reading proposed in §1 without establishing scribal intent.

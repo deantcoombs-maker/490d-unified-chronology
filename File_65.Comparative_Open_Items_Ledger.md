@@ -1,33 +1,34 @@
 File: File_65
-Title: The Comparative Open-Items Ledger — The Reverse Judah Pincer, the `1876 BC` Triple-`430` Continuity, and the Exile–Rest Field
-Subtitle: The Ahaziah–Athaliah `299/300` Hinge, the `886n BC` Pivot, and Evidence Accounting across Judah, Jacob, Luke, and Ezekiel
-Status: Final; author-invoked Finalization complete August 3 2026; independent Pass 2 Verification complete; post-final pressure test not performed; bounded File_66 reciprocal pointer applied August 8 2026; bounded File_67 reciprocal pointer applied August 10 2026; bounded File_68 `72`-carrier localization update applied August 12 2026; bounded Final File_68 reciprocal pointer applied August 13 2026
-Pressure-test status: Focused reciprocal-routing verification complete August 10 2026 for the bounded File_67 pointer; prior verification status retained; no new full pressure test claimed; focused reciprocal-routing verification complete August 13 2026 for the bounded File_68 pointer; no new full pressure test claimed
-Reciprocal-routing verification status: Bounded Final File_68 pointer applied and focused machine-diff, dependency, guard, and Markdown checks completed August 13 2026; no new full pressure test.
-Register Agreement status: File_67 reciprocal guard registered at State_Vocabulary_Register v1.39 §D.31 and routed through Restart Capsule v11.38; no pre-existing proof-bearing state or Primary anchor changed; File_68 reciprocal guard registered at State Vocabulary Register v1.40 Part D §D.32 and routed through Restart Capsule v11.39; no pre-existing proof-bearing state or Primary anchor changed
-Verification status: Pass 2 complete August 3 2026 — independent exact-rational re-execution `257/257` PASS; machine diff, change-class, phase-state, equation-coverage, dependency, and publication-structure audits complete; not a post-final pressure test
-Publication-cleanup status: Public-clean Final canonical Markdown; File_65 control registration, reciprocal-source replacements, manifest v17, index, sitemap, landing-page, and publication-package artifacts prepared August 3 2026; live upload remains external to this source
-Source-history status: Repository conversion and restructuring of `Open_Items_2026-08-02_v7.md`
-Primary domain: Comparative; Regular; Calendar; Prophetic; Theological
-Traditions: MT; LXX; SP; BJ / Jubilees; Enochian; NT / Luke; Syriac by Ezekiel 33:21 textual-variant comparison only
-Canonical source: Markdown
-Classification: Comparative Companion / Evidence-Accounting Register
-UUID: PROTOCOL_COMPARATIVE_OPEN_ITEMS_REVERSE_JUDAH_PINCER
-Primary textual corpus: Genesis 28–49; Exodus 12; Leviticus 23; Leviticus 25; Judges 11–21; 1–2 Kings; 1–2 Chronicles; Jeremiah 39–43; Ezekiel 1; Ezekiel 24; Ezekiel 33; Daniel 9; Daniel 12; Luke 2–4; Hebrews 4
-Primary dependency-controlled anchors: 2006 BC; 1876 BC; 1446 BC; 1406 BC; 1016 BC; 967/966 BC; 606/605 BC; 589t/588n BC; 587/586 BC; 537/536 BC; 516 BC; 446/445 BC; 4116 BC; 5256 BC; 6 BC; AD 30; AD 65
-Local schematic / derived coordinates: 886n BC; 885n BC; 581 BC; 726/725 BC; 5249n BC; AD 31 by appendix-only `72`-year comparison
-Preferred local historical comparison coordinate: 561 BC; `562/561 BC` accession adjacency retained
-Related files: File_00; File_04; File_05; File_06; File_08; File_12; File_16; File_17; File_22; File_29; File_43; File_51a; File_53; File_54; File_55; File_63; File_64; File_66; File_67; File_68
-Major operators: same-side BC subtraction; civil cross-axis span `BC + AD − 1`; Enochian completion `300/299`; Prophetic expansion `70/69`; Priestly expansion `25/23`; source-duration ledger; completed-duration / boundary-year transfer; terminal quarter-reign phase carrier; schematic `360`-day calendar; Nisan/Tishri phase labels; localized LXX `−33`; SP `−215`; `+60 Terah`; one-in-seven partition; one-third / remaining two-thirds comparison by File_55 dependency; `70`-year generational carrier; File_65-local appendix-only `72`-year generational comparison
-Major modal states: formal Judah reign-notice ledger; Athaliah seventh-year primary schematic state; Athaliah six-completed-year audit state; Ahaziah–Athaliah dynastic seam; terminal `11.25 + 11.25 = 22.5` phase carrier; post-Athaliah `292` whole-year body; reverse Judah `299/300` completion; local schematic `886n BC` node; phase-resolved Jubilee net-surplus state; source-retained `180/190`-day calendar-payload state; regular-MT Jacob Entry / Triple-`430` core; cross-tradition `1876 BC` continuity state; localized LXX final-`70` rail; Jacob-birth-to-Ahaziah outer-`130` frame; exilic-symmetry state; preferred `561 BC` Jehoiachin-release comparison state; Luke `70`-year carrier; File_65 local `5249n BC` Creation-week endpoint; File_65-local appendix-only `72`-year comparison; Ezekiel `589t/588n BC` siege-opening phase pair
-Major claim-status labels: textual datum; source-retained chronology datum; arithmetic fact; conditional arithmetic fact; strong structural inference; plausible scribal-design hypothesis; typological reading; literary-theological synthesis; providential synchronization; dependency-controlled; appendix-only; exploratory note; audit note
-Revision basis: 490d Repository Style Guide v2.5; Project Procedures v3.5; Restart Capsule v11.35; State Vocabulary Register v1.36; Repository Change Archive v1.45 (non-controlling history); Final File_64; File_04; File_05; File_08; File_16; File_17; File_29; File_43; File_54; File_55; author-directed discussion through August 3 2026; Pass 2 verification and author-invoked Finalization; Final post-final pressure-tested File_67; State Vocabulary Register v1.39; Restart Capsule v11.38; Final File_68 after the August 13 2026 Finalization refresh; State Vocabulary Register v1.40; Restart Capsule v11.39
 
-File_68 residual-audit note: File_65’s appendix-only `72` comparison remains recorded-not-adopted only for File_65’s Luke/Samaria proof. Final post-final pressure-tested File_68 independently controls an active Enochic precessional `72` companion whose final translated generation is `8 BC → AD 65 = 72`. No File_65 arithmetic or local appendix result changes; no new full pressure test is claimed.
-Date: August 3 2026
-Edition: Final — August 3 2026
+Title: The Comparative Open-Items Ledger — The Reverse Judah Pincer, the `1876 BC` Triple-`430` Continuity, and the Exile–Rest Field
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
+Primary domain: Comparative; Regular; Calendar; Prophetic; Theological
+
+Traditions: MT; LXX; SP; BJ / Jubilees; Enochian; NT / Luke; Syriac by Ezekiel 33:21 textual-variant comparison only
+
+Canonical source: Markdown
+
+Revision basis: Repository_Change_Archive · File_65
 
 # File_65 — The Comparative Open-Items Ledger
+
+**Reading the study.** File_65 §§2–3 tests whether counting Judah’s reigns backwards locates the schematic boundary at 886n BC and connects it to the 1016 BC sanctuary comparison.
+
+In §§2.2–2.8 Athaliah’s seventh-year boundary gives 292 + 7 = 299, while the six completed years and Ahaziah’s year give 292 + 6 + 1 = 299. The half-year from the two short reigns belongs to the step from 586t back to 586n before the 299 years are extended to 300. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 *The Reverse Judah Pincer, the `1876 BC` Triple-`430` Continuity, and the Exile–Rest Field*
 
@@ -52,14 +53,10 @@ Edition: Final — August 3 2026
 | `File_53` | Controls the Book of Jubilees comparative hierarchy and Jubilee / birth-law hermeneutical restraint. |
 | `File_63` | Controls scale-neutral `480/483/490` carrier comparisons and routes the schematic `1016 BC` Nexus to File_64. |
 | `File_64` | Immediate controlling companion for the forward Jephthah `299/300` movement, the lesser `1016 BC` Judges–Sanctuary Nexus, the Triple-`430`, and the localized LXX Jacob final-`70` / `1290` lattice. |
-| `File_68` | Downstream Final evidence-accounting synthesis. File_68's bounded Enochic `72` carrier and finite `20|50` matrix do not alter File_65's local appendix-only `72` state, A7/A6 hierarchy, or reverse-Judah ledger. |
+| `File_68` | Downstream Final evidence-accounting synthesis. File_68's bounded Enochic `72` carrier and finite `20\|50` matrix do not alter File_65's local appendix-only `72` state, A7/A6 hierarchy, or reverse-Judah ledger. |
 
 Dependency rule:
 `File_65` is locally controlling only for its evidence inventory, derived comparison states, selection-cost accounting, terminology, and claim-status assignments. It does not replace the chronology, anchor, operator, or source-state controls of its parent files.
-
-Verification and Finalization note:
-The High-risk split workflow is complete. Pass 1A fixed Structure, Terminology, and Modal-State; Pass 1B fixed Arithmetic and Argument. Pass 2 independently re-executed all `257` arithmetic rows, audited the Pass 1A → Pass 1B diff by change class, checked phase states and source dependencies, and verified publication structure. Author-invoked Finalization then removed temporary pass language, routed source-history corrections to Repository Change Archive v1.45, registered File_65 vocabulary and Machine Guards at State Vocabulary Register v1.36 §D.29, and prepared the bounded reciprocal and publication artifacts. No full post-final pressure test is claimed.
-
 
 File_66 reciprocal A7 / restoration note:
 Final `File_66` uses File_65's A7-primary/A6-audit hierarchy, preferred `561 BC` Jehoiachin-release comparison, local `581 BC` deportation comparison, and `516 BC` Temple-restoration dependency as inputs to its Hezekiah–Manasseh continuation. File_65 remains controller of those comparative states; File_66's `656 BC`, `693.5 BC`, Appendix F, and Appendix G coordinates are not imported into File_65 as new local proof.
@@ -126,11 +123,11 @@ Secondary parts retain the exilic symmetry, creation-scale rest ledger, Luke / n
 | Exilic symmetry state | `606/586/561/536/516` | comparative restoration ledger | `561 BC` is preferred; `562/561 BC` accession adjacency remains visible. |
 | Famine–tribulation translated window | `1878/1876/1871 → 588/586/581 → 543/541/536` | uniform `1290/1335` translations | Widths remain entailed by translation; `45` is one shared differential. |
 | Luke `70`-year carrier state | `LukeIntervals`; `6 BC → AD 65` | generational comparison | Parent-controlled by Files 43 and 54. |
-| File_65 local Creation-week endpoint | `5256n → 5249n = 7` | local implied endpoint promoted to explicit state | Local only until Finalization and control-document routing. |
+| File_65 local Creation-week endpoint | `5256n → 5249n = 7` | local implied endpoint promoted to explicit state | Registered as local in §D.29.1 of the State Vocabulary Register. Keep this endpoint within File_65. |
 | File_65-local appendix-only `72`-year comparison | `72`; `2520`; `25920` | exploratory precessional comparison | Recorded, not adopted for File_65’s Luke/Samaria proof. File_68’s active Enochic `72` companion is a separate state. |
 | Ezekiel siege-opening phase pair | `589t/588n BC` | January-centered Tishri/Nisan pair | One event; File_17's `588 BC` is the Nisan/default shorthand. |
 | Ezekiel 33:21 MT state | twelfth year | main-text date state | BHS prints the twelfth year; a real eleventh-year variant is recorded and remains visible. |
-| Luke Jubilee lexical state | LXX Lev 25 `λύτρωσις / ἄφεσις`; Luke 2:38 / 4:18 | lexical / literary comparison | Lexical continuity is textual; the two-scene Jubilee mechanism is literary inference. |
+| Luke Jubilee lexical state | LXX Lev 25 `λύτρωσις / ἄφεσις`; Luke 2:38 / 4:18–19 | lexical / literary comparison | Lexical continuity is textual; the two-scene Jubilee mechanism is literary inference. |
 
 ### 0.3 File map
 
@@ -150,7 +147,6 @@ Secondary parts retain the exilic symmetry, creation-scale rest ledger, Luke / n
 | Appendix B | Source-control register | BHS, LXX, Luke scholarship, Jehoiachin chronology, remaining blockers |
 | Appendix C | File_65-local `72`-year comparison | appendix-only for this file; corrected no-year-zero state; `AD 34n/34t` shadow note; File_68 non-collapse |
 | Appendix D | `AD 33t` pivot | secondary phase refinement |
-| Appendix E | Source-history corrections | non-proof-bearing; archive-routing candidate |
 
 ### 0.4 Convention declaration
 
@@ -240,7 +236,7 @@ BHS prints the MT twelfth-year reading. Its apparatus records an eleventh-year a
 
 Machine Guard [FILE_65 LUKE JUBILEE LEXICAL / LITERARY]:
 
-LXX Leviticus 25 uses `ἄφεσις` for Jubilee release and `λύτρωσις` / cognates for redemption. Luke 2:38 uses `λύτρωσις`; Luke 4:18 uses `ἄφεσις` and proclaims the acceptable year. The lexical correspondences are textual data. Reading the two Lucan scenes as coordinated halves of one Jubilee mechanism is literary inference, and broader Luke–Jubilee interpretation remains debated.
+LXX Leviticus 25 uses `ἄφεσις` for Jubilee release and `λύτρωσις` / cognates for redemption. Luke 2:38 uses `λύτρωσις`. Luke 4:18 uses `ἄφεσις` twice. Luke 4:19 proclaims the acceptable year. The lexical correspondences are textual data. Reading the two Lucan scenes as coordinated halves of one Jubilee mechanism is literary inference, and broader Luke–Jubilee interpretation remains debated.
 
 Machine Guard [FILE_65 NISAN DEFAULT / PHASE ECONOMY]:
 
@@ -267,7 +263,7 @@ The Final arithmetic manifest and the independent Pass 2 re-execution each evalu
 | Samaria and restoration termini | `726/725 BC` and `446/445 BC` remain phase or adjacency fields; the selected `726/586/446` display is conditional, not three independently fixed single-year anchors. |
 | `5249n BC` | Adopted as a File_65-local Creation-week endpoint: `5256n − 7 = 5249n`. Final File_65-local state; not promoted to the repository Primary anchors inventory. |
 | Syriac | Used only as an Ezekiel 33:21 eleventh-year textual-variant witness; no Flood-vocabulary proof is retained. |
-| `AD 34n/34t` `72`-year shadow | Retained appendix-only as a non-executable author-directed comparison; excluded from the `257` arithmetic rows and from main-body proof. |
+| `AD 34n/34t` `72`-year shadow | Appendix C.7 gives the two phase calculations. The proposed half-week interpretation remains tentative. Both rows are outside the main argument and Appendix A’s 257 calculations. |
 
 ## 1. Evidence-accounting method
 
@@ -479,7 +475,7 @@ The two quarter-year reigns are distributed across the terminal `22.5`-year sequ
 586t → 586n = 0.5.
 ```
 
-That half-year is not rounded into the `299/300` operation. Chronicles adds ten days to Jehoiachin's notice; that increment belongs to the separate calendar-payload state at §2.12.
+That half-year is not rounded into the `299/300` operation. Chronicles adds ten days to Jehoiachin's notice; that increment belongs to the separate calendar-payload state at §2.13.
 
 ### 2.5 The Ahaziah–Athaliah dynastic seam
 
@@ -759,6 +755,8 @@ Marker terminology:
 - Tishri 10: explicit Jubilee-proclamation marker.
 
 The file must not call Tishri 1 a second explicit Jubilee proclamation.
+
+With thirty-day months counted from the opening of Nisan 1, 180 days have elapsed at the opening of Tishri 1 and 190 at the close of Tishri 10. The openings of those two Tishri dates are nine days apart. The table compares the two calendar markers.
 
 ### 2.14 Sensitivity and selection cost
 
@@ -1203,7 +1201,7 @@ The preferred `561 BC` symmetry is a strong conditional structure with a defensi
 
 **Independence:** once creation is at `4116` and the ratio is `6 : 1`, both `3528` and `588` follow. The non-entailed fact is that the one-in-seven boundary lands on Ezekiel's field rather than anywhere else.
 
-**Claim-status:** arithmetic fact for the partition; providential synchronization for the terminal alignment, per Style Guide §2B.4 — the author's own ranking. The subordinate observation, that a scribe in exile holding a creation date and the `7 × 7` would not easily overlook `72 × 49` landing on his own catastrophe, is a legibility claim, not an authorship claim. The two must not be fused.
+**Claim-status:** arithmetic fact for the partition; providential synchronization for the terminal alignment, following the author’s classification here and the distinction in Style Guide §2B.4. The subordinate observation, that a scribe in exile holding a creation date and the `7 × 7` would not easily overlook `72 × 49` landing on his own catastrophe, is a legibility claim, not an authorship claim. The two must not be fused.
 
 **On `70` and `72`.** Not an either/or. MT gives `70` in the Table of Nations, the LXX enumeration `72`; the repository already runs `70 × 7` throughout, and `72 × 49` is observed alongside it. Complementary readings of the same list; both retained.
 
@@ -1219,7 +1217,9 @@ The preferred `561 BC` symmetry is a strong conditional structure with a defensi
 
 `538n / 537n` is the sixty-ninth year of the exile, not the seventieth: the `73 × 49` terminus and the seventieth year are two different termini and must not be fused.
 
-**The reassignment is a gain, not a loss.** `538t / 537n` is a principal candidate for the going-forth of the word of Dan 9:25, and the first such candidate chronologically. Scholarship divides over whether the first seven sevens *end* or *begin* there, with `587t / 586n` and `538t / 537n` both proposed as the head of the seventy weeks. The seventy-third jubilee from creation lands on that same boundary, so Daniel's first `49` and the seventy-third jubilee coincide rather than compete.
+On the 606–536 BC comparison in File_17, 538n to 537n is year 69 and 537n to 536n is year 70. The pair 538t/537n below covers the last half of year 69.
+
+**The reassignment is a gain, not a loss.** `538t / 537n` is a principal candidate for the going-forth of the word of Dan 9:25, corresponding to the earliest decree in File_17’s list. Scholarship divides over whether the first seven sevens *end* or *begin* there, with `587t / 586n` and `538t / 537n` both proposed as the head of the seventy weeks. The seventy-third jubilee closes at 537n BC. If the first seven sevens start at 587t/586n BC, they end at 538t/537n BC. If they start at the later pair, the shared boundary marks their beginning.
 
 ### 5.3 The rest-ledger reading
 
@@ -1231,7 +1231,7 @@ Two nested magnitudes, the smaller a token of the larger:
 
 ```text
 586 → 537      49 years      Judah's actual exile — one jubilee
-586 → AD 2/3   588 years     12 × 49 — the full arrears
+587t/586n BC → AD 2t/3n   588 years     12 × 49 — the full arrears
 ```
 
 The `588` and the `3528` are Daniel's `70` and `420` at one uniform scale:
@@ -1246,15 +1246,15 @@ The `588` and the `3528` are Daniel's `70` and `420` at one uniform scale:
 
 **The terminus.** The whole creation week of years is in view, not the seventh day alone, so the span terminates across `6t / 5n BC` to `AD 2t / 3n` rather than at a single year. Hebrews 4 supplies the governing concept: the works were finished from the foundation of the world, Joshua did not give them rest, and a sabbath-rest remains. Lamech names Noah for comfort from the toil of the ground the Lord cursed (Gen 5:29, against Gen 3:17); the second Adam is likewise a second Noah, and his birth is the harbinger of the rest the land was denied.
 
-**Claim-status:** typological reading, textually anchored at Gen 3:17, Gen 5:29, Lev 25, 2 Chr 36:21 and Heb 4. Per Style Guide §2B.3 this material does not carry the primary burden and lends no support to the arithmetic of §§2–4. Its function is to state *why* a scribal or providential design would reckon at this scale — a motive account, not evidence.
+**Claim-status:** typological reading, textually anchored at Gen 3:17, Gen 5:29, Lev 25, 2 Chr 36:21 and Heb 4. Here the typology explains the choice of scale and carries no weight in the arithmetic of §§2–4. This local restriction is narrower than Style Guide §§2.3a and 2B.2–3, which allow support from textually grounded typology. Its function is to state *why* a scribal or providential design would reckon at this scale — a motive account, not evidence.
 
 ### 5.4 Anna the prophetess: `7` and `84` at the terminus
 
 Luke 2:36–38 places at the terminus of the `588` a figure carrying both of the relevant counts:
 
 ```text
-84 × 7  =  588      sabbath years in the arrears span
-84 × 49 = 4116      jubilees from creation to the terminus
+84 × 7  =  588      years in 84 seven-year cycles
+84 × 49 = 4116      years in 84 jubilee cycles from creation
 ```
 
 Anna is married seven years and is `84` at the encounter under the age reading. Under the alternative syntax she has been widowed `84` years. The file does not adjudicate the syntax because either reading preserves the narrative prominence of `7` and `84`, though the biographical implications differ.
@@ -1277,14 +1277,14 @@ One numeral therefore stands naturally at the intersection of tribal and sabbati
 | Lev 25:29 | `ἡ λύτρωσις αὐτῆς` | redemption of a house |
 | Lev 25:48 | `λύτρωσις ἔσται αὐτῷ` | redemption of a person |
 | Luke 2:38 | `λύτρωσιν Ἰερουσαλήμ` | redemption of Jerusalem awaited |
-| Luke 4:18 | `ἄφεσις` twice; acceptable year proclaimed | release announced in Jesus' programmatic sermon |
+| Luke 4:18–19 | Two uses of the release noun in v. 18 and the acceptable year in v. 19 | release announced in Jesus' programmatic sermon |
 
 The cognate LXX vocabulary also includes `λύτρα` and `λυτρόω` for ransom and redemption.
 
 The lexical continuity is factual:
 
 - Luke 2:38 uses the Leviticus-25 redemption noun;
-- Luke 4:18 uses the Leviticus-25 release noun and proclaims the acceptable year.
+- Luke 4:18 uses the Leviticus 25 release noun twice. Luke 4:19 proclaims the acceptable year.
 
 The literary conclusion is one level lower:
 
@@ -1320,7 +1320,7 @@ Thus:
 5256n BC → 5249n BC = 7 years.
 ```
 
-`5249n BC` is a File_65-local implied endpoint promoted to an explicit state. It does not become a repository Primary anchor as a repository-wide Primary anchor and control-document routing.
+`5249n BC` is a File_65-local implied endpoint promoted to an explicit state. Its use here leaves the repository’s list of Primary anchors unchanged.
 
 ### 6.2 The half-generation and the `÷ 7` landing
 
@@ -1441,15 +1441,15 @@ Each is `7`. The band equality is arithmetic; the claim that all six belong to o
 
 ### 6.6 The Greek Flood correspondence
 
-The Noahic connection is register-dependent.
+**Which Greek Daniel?** In Daniel 9:26 the Greek version conventionally called **Theodotion** (Θ) reads *ἐν κατακλυσμῷ* (“in a flood”). The Old Greek reads *μετ᾽ ὀργῆς* (“with wrath”). Only the first of these readings supplies the noun used for Noah’s Flood in Greek Genesis and in Luke 17:27.
 
-| Language / register | Daniel 9:26 | Noahic term | Evidentiary force |
-|---|---|---|---|
-| Hebrew | `שֶׁטֶף` — overwhelming flood / invasion | `מַבּוּל` — Noahic Deluge term | typological, not lexical identity |
-| Greek LXX | `ἐν κατακλυσμῷ` | `κατακλυσμός` in Greek Genesis and NT Noah texts | lexical correspondence |
-| Aramaic / Syriac | pending direct source control | pending direct source control | no proof weight in this edition |
+| Text | Daniel 9:26 | Comparison with Noah’s Flood |
+|---|---|---|
+| Hebrew | שֶׁטֶף, an overwhelming flood | Genesis 7:6 uses מַבּוּל. The comparison concerns the image of inundation. |
+| Theodotion (Θ) | ἐν κατακλυσμῷ | κατακλυσμῷ is the dative singular of κατακλυσμός. The same noun occurs in Greek Genesis 7:6–7, Luke 17:27 and Matthew 24:38–39. |
+| Old Greek | μετ᾽ ὀργῆς | This clause supplies no Flood noun. |
 
-The Greek correspondence is relevant because Luke is a Greek text operating in a Septuagintal scriptural environment. It strengthens the literary availability of a Flood–Daniel–Luke comparison without proving Luke's direct dependence on the present chronology.
+Luke explicitly recalls Noah. The shared noun makes a comparison with Daniel possible. It cannot by itself establish which version Luke knew, direct dependence on Daniel, or a chronological intention. Appendix B.2a gives the texts side by side. No Aramaic or Syriac wording is used in this argument.
 
 The AD `65–72` band contains Jerusalem's destruction in AD 70. The Great Fire of Rome in AD 64 and Masada in AD 73/74 lie outside the band and are excluded from the argument.
 
@@ -1463,7 +1463,7 @@ Independent of the arithmetic:
 | Anna belongs to Asher, a northern tribe | Luke 2:36 |
 | The genealogy runs to Adam rather than Abraham | Luke 3:38 |
 | The first-deported territory is first to see the light | Isa 9:1–2; Matt 4:15–16 |
-| Daniel's flood-word is the Noahic Deluge word in the Greek register | LXX Dan 9:26; Greek Genesis; Matt 24:38–39 |
+| Theodotion’s Daniel uses the noun for Noah’s Flood found in Greek Genesis and Luke | Dan 9:26 (Θ), Gen 7:6–7 (Greek), Luke 17:27 and Matt 24:38–39. See Appendix B.2a. |
 
 These are textual inputs with independent content. Reading them through the `72 / 12` partition or the northern-kingdom landing is typological or structural inference.
 
@@ -1473,7 +1473,7 @@ No Jubilee boundary from the active MT Creation nodes lands exactly on the north
 
 ### 6.9 Argument result
 
-The Luke / northern-kingdom section is a secondary investigation. Its best-supported claims are the exact `70`-year carrier arithmetic, the local `5249n BC` Creation endpoint, the selected `726/725` scale landings, and the Greek Flood lexical correspondence. The `/7` chronology reduction and all-Israel synthesis remain model-conditioned structural proposals. The File_65-local `72`-year alternative is segregated to Appendix C; File_68’s separate Enochic `72` companion remains outside this local proof.
+The Luke / northern-kingdom section is a secondary investigation. Its best-supported claims are the exact `70`-year carrier arithmetic, the local `5249n BC` Creation endpoint, the selected `726/725` scale landings, and the shared Flood noun in Theodotion’s Daniel, Greek Genesis and Luke. The `/7` chronology reduction and all-Israel synthesis remain model-conditioned structural proposals. The File_65-local `72`-year alternative is segregated to Appendix C; File_68’s separate Enochic `72` companion remains outside this local proof.
 
 ## 7. Ezekiel items
 
@@ -1654,7 +1654,7 @@ The Watcher-Era `299` material and the full Judges `299/300` architecture remain
 | LXX Leviticus 25 `λύτρωσις / ἄφεσις` distinction | lexical data independent of Luke arithmetic |
 | Luke 2:38 / 4:18 reuse of the two lexical families | Lucan textual data |
 | Anna's tribe of Asher | narrative datum independent of `7/84` |
-| LXX Daniel 9:26 `κατακλυσμός` | Greek lexical datum independent of Flood-span arithmetic |
+| Theodotion’s Daniel 9:26, `ἐν κατακλυσμῷ` | The noun in Luke 17:27 also occurs in this Greek version of Daniel. The Old Greek reads `μετ᾽ ὀργῆς`. |
 | Jehoiachin release under Amēl-Marduk | historical input independent of exilic symmetry |
 
 ### 8.4 Entailed or non-independent displays
@@ -1678,7 +1678,7 @@ The following may be meaningful but must not be counted as separate witnesses:
 1. The standard untranslated Jacob final-life rail does not generate the two flanking `1290` columns. This limits the expanded lattice but leaves the central regular-MT `1290` intact.
 2. No MT Creation-node Jubilee boundary lands exactly on the northern fall field `726/725/722/721 BC`.
 3. The File_65-local `72`-year comparison does not land on the same civil year as the local `70`-year comparison once no-year-zero arithmetic is executed.
-4. The `72`-year `AD 34n/34t` phase shadow is not part of the executed arithmetic manifest because its full independent derivation remains unstated.
+4. Appendix C.7 derives `AD 34n/34t` by adding 3½ calendar years. The choice of a prophetic half-week remains interpretive. The comparison is outside Appendix A.
 5. The selected `726/586/446` frame uses unequal historical state strengths and cannot be counted as three fixed anchors.
 6. The BHS apparatus does not confirm the twelfth year to the exclusion of the eleventh-year tradition.
 7. Syriac is used only as an Ezekiel 33:21 textual-variant witness; no Targum or Syriac Flood-vocabulary argument remains.
@@ -1692,9 +1692,9 @@ The Jacob `1290` correction is not merely local novelty; it restores the proper 
 
 The exile, Luke, and Ezekiel sections remain valuable comparative dossiers, but they do not carry the same proof weight as the Judah–Jacob spine.
 
-## 9. Resolved items and Final routing
+## 9. Interpretations and dependencies
 
-### 9.1 Resolved by author direction, Pass 1B, and Pass 2
+### 9.1 Readings of the comparative ledger
 
 | Question | Final resolution |
 |---|---|
@@ -1718,25 +1718,15 @@ The exile, Luke, and Ezekiel sections remain valuable comparative dossiers, but 
 | How is `5249n BC` handled? | Final File_65-local state: `5249n BC = 5256n − 7`; not promoted to the repository Primary anchors inventory. |
 | How is the siege opening labeled? | `589t/588n BC`, one January-centered phase pair; File_17's `588 BC` remains the Nisan/default shorthand. |
 | Where does the File_65-local `72`-year comparison belong? | Appendix-only and recorded-not-adopted for this file’s Luke/Samaria proof; File_68’s active Enochic `72` companion is separate. |
-| Does the `72`-year half-generation end at AD 30? | No. A full `36`-year cross-axis span from `6 BC` ends at `AD 31`, producing a `725 BC` landing. |
+| Where does the `72`-year half-generation end? | From 6n BC the 36 years end at AD 31n, giving 725n BC. The Tishri companion from 7t BC ends at AD 30t, giving 726t BC (Appendix C.7). |
 | Does the cumulative seven-year band run `AD 30–38`? | No. The band is `AD 30–37`; the terminal comparison is `AD 65–72`. |
-| What replaced source-v7's arithmetic trust claim? | Pass 1B and independent Pass 2 each executed `257` rows; both returned `257/257 PASS`. |
 | Luke 2:37 — aged `84` or widowed `84` years? | Not adjudicated; both readings preserve the local numerical observation but differ biographically. |
 
-### 9.2 Final disposition and bounded routing
+### 9.2 Limits of the evidence
 
-- Pass 2 exact-rational re-execution is complete: `257/257 PASS`; phase, dependency, equation-coverage, diff, and publication-structure audits are complete.
-- The source-history correction ledger is removed from the public-clean Final body and routed verbatim to Repository Change Archive v1.45.
-- Targum is removed from the proof inventory; Syriac is retained only as the Ezekiel 33:21 eleventh-year variant witness.
-- The `AD 34n/34t` shadow remains appendix-only and non-executable, with no main-body proof weight and no manifest row.
-- Bounded reciprocal replacements are prepared for Files 08, 16, 29, and 64; File_55 remains unchanged.
-- No parent-file Primary anchor, historical date, source duration, or operator moved.
-- File_65 is registered at State Vocabulary Register v1.36 §D.29 and routed through Restart Capsule v11.35; Style Guide v2.5 and Project Procedures v3.5 receive pointer-only maintenance.
-- Manifest v17, source index, sitemap, landing-page, release inventory, checksums, and upload-ready package are prepared.
-- Live WordPress/raw-source upload, archive capture, GitHub commit, tagged release, Zenodo deposit, and Software Heritage capture remain external operations and are not claimed here.
-- No full post-final pressure test was performed. Pass 2 does not replace a separately author-invoked pressure test.
+The Targum supplies no proof here. The Syriac witness is used only for the eleventh-year variant of Ezekiel 33:21. Appendix C.7 derives `AD 34n/34t` as a supplementary comparison without independent weight in the main argument.
 
-### 9.3 Completed bounded cross-file updates
+### 9.3 Related chronology controls
 
 | Target | Final update | Restraint |
 |---|---|---|
@@ -1745,29 +1735,12 @@ The exile, Luke, and Ezekiel sections remain valuable comparative dossiers, but 
 | File_29 | Reciprocal guard for `1406 → 886n = 40 × 13` and `886n → 606 = 40 × 7` | File_29 remains controller of the theological `7/13` grammar; companion consequences are not counted separately. |
 | File_64 | Reciprocal forward/reverse pincer guard | File_64 retains its eighteen-row Judges corpus and forward Jephthah proof; File_65 retains its reverse Judah ledger. |
 | File_55 | No change | Avoid unnecessary expansion; the File_65 thirds landing is dependency-controlled providential corroboration. |
-| Control documents | Register v1.36, Capsule v11.35, Style Guide v2.5 pointer refresh, Procedures v3.5 pointer refresh, Archive v1.45 | No workflow rule or repository Primary anchor changed. |
-
-### 9.4 Final status
-
-```text
-Structure:       Pass 1A complete
-Terminology:     Pass 1A complete
-Modal-State:     Pass 1A complete
-Arithmetic:      Pass 1B complete; Pass 2 independent recheck 257/257 PASS
-Argument:        Pass 1B complete; Pass 2 claim-status audit complete
-Source control:  requested checks complete; final boundaries applied
-Pass 2:          complete
-Finalization:    complete
-Control routing: complete in prepared release package
-Publication:     upload-ready derived layers prepared; live upload not performed
-Pressure test:   not performed
-```
 
 ## Appendix A. Executed arithmetic manifest
 
 ### A.1 Execution status and method
 
-Pass 1B executed the local arithmetic surface from zero, and Pass 2 independently re-executed the same `257` rows using exact integer and rational arithmetic. Same-side BC spans were evaluated as earlier BC magnitude minus later BC magnitude. Civil BC/AD spans were evaluated as `BC + AD − 1`. Fractions were retained exactly through Python's rational-number arithmetic before being rendered in the repository's whole-year, half-year, month, or day display state.
+The `257` rows use exact integer and rational arithmetic. Same-side BC spans were evaluated as earlier BC magnitude minus later BC magnitude. Civil BC/AD spans were evaluated as `BC + AD − 1`. Fractions were retained exactly through Python's rational-number arithmetic before being rendered in the repository's whole-year, half-year, month, or day display state.
 
 ```text
 Executed rows: 257
@@ -1776,7 +1749,7 @@ FAIL:            0
 Status:        257/257 PASS
 ```
 
-Pass 2 independently reproduced the complete `257/257 PASS` result. This verification is not a full post-final pressure test. Negative-result rows and sensitivity rows may pass arithmetically while remaining non-evidentiary or cautionary in the Argument layer.
+Negative-result and sensitivity rows may be arithmetically correct but carry no positive evidentiary weight.
 
 The machine-readable companion manifest is:
 
@@ -2102,7 +2075,7 @@ The row identifiers are stable in the Final edition. Any later amendment must pr
 
 ### A.4 Manifest exclusions and non-arithmetic states
 
-The author-directed `AD 34n/34t` phase-refined File_65-local `72`-year shadow remains appendix-only and is **not** included as an executed proof row because the complete head-to-terminal phase derivation has not yet been stated in a form independent of the `AD 33t` comparison. Its one-year displacement may be noted, but Pass 1B does not manufacture a missing operator.
+Appendix C.7 provides a separate check of the `AD 34n/34t` dates using two starting phases and a further 3½ calendar years. Its two rows are outside the 257 calculations counted here.
 
 Text-critical judgments, lexical correspondences, accession-year choices, and claim-status assignments are likewise outside the arithmetic PASS count. Their source-control disposition is stated in Appendix B.
 
@@ -2159,6 +2132,20 @@ Primary text control:
 - Infancy-to-Nazareth Jubilee mechanism: literary-theological hypothesis.
 - Luke-wide Jubilee control: debated; not assumed.
 
+### B.2a The two Greek readings of Daniel 9:26
+
+Section 6.6 follows the two texts printed in Rahlfs–Hanhart, *Septuaginta*, second corrected edition (2006). The links open the relevant chapters in the German Bible Society editions.
+
+| Verse | Witness | Wording or point of comparison |
+|---|---|---|
+| Daniel 9:26 | [Theodotion (Θ)](https://www.die-bibel.de/bibel/LXXA/DAG.9) | ἐν κατακλυσμῷ, “in a flood” |
+| Daniel 9:26 | [Old Greek](https://www.die-bibel.de/bibel/LXX/DAG.9) | μετ᾽ ὀργῆς, “with wrath” |
+| Daniel 9:26 and Genesis 7:6 | [Hebrew Daniel](https://www.die-bibel.de/bibel/BHS/DAN.9) and [Hebrew Genesis](https://www.die-bibel.de/bibel/BHS/GEN.7) (BHS) | Distinct nouns, שֶׁטֶף and מַבּוּל |
+| Genesis 7:6–7 | [Greek Genesis](https://www.die-bibel.de/bibel/LXX/GEN.7) | The noun κατακλυσμός in the account of Noah |
+| Luke 17:27 and Matthew 24:38–39 | [Luke](https://www.die-bibel.de/bibel/NA28/LUK.17) and [Matthew](https://www.die-bibel.de/bibel/NA28/MAT.24) (NA28) | Both Gospel passages use the same noun for the Flood |
+
+For a parallel English translation, see R. Timothy McLay, [*A New English Translation of the Septuagint*, Daniel 9:26, p. 1017](https://ccat.sas.upenn.edu/nets/edition/40-daniel-nets.pdf#page=27). The distinction here concerns the two edited Greek texts. It leaves the date and transmission of the wording open.
+
 ### B.3 Representative Luke–Jubilee scholarship
 
 A substantial line of interpretation reads Luke 4 as an inaugurated eschatological Jubilee. A representative positive treatment is:
@@ -2211,10 +2198,9 @@ Canonical source:
 | LXX Leviticus 25 / Luke vocabulary | Resolved: `ἄφεσις` release and `λύτρωσις` redemption are textually distinguished; literary coordination remains inference. |
 | Jehoiachin elevation | `561 BC` preferred; `562/561 BC` accession adjacency and `562 BC` audit alternative retained. |
 | File_55 thirds operator | Verified by dependency; File_65's exact `560 + 280 = 840` landing remains providential / corroborative, not a new File_55 proof. |
+| Daniel 9:26 | Theodotion supplies the shared noun. The Old Greek has a different reading. See §6.6 and Appendix B.2a. |
 | Targum / Syriac Flood vocabulary | Removed from the File_65 proof. Syriac remains only as the Ezekiel 33:21 textual-variant witness. |
-| `AD 34n/34t` shadow | Appendix-only, non-executable, and excluded from main proof and the arithmetic manifest. |
-| Source-history corrections | Routed verbatim to Repository Change Archive v1.45 and removed from the public-clean Final body. |
-| Live source links and archival captures | Publication package records the current source-control references; live upload and later archive capture remain external operations. |
+| `AD 34n/34t` shadow | Appendix C.7 derives both dates. The half-week interpretation remains tentative. The original manifest and main argument are unchanged. |
 
 ## Appendix C. The File_65-local `72`-year comparison — recorded, not adopted for the main proof
 
@@ -2267,7 +2253,7 @@ Scale reduction gives:
 725 BC → AD 31 = 755.
 ```
 
-The earlier `AD 30 / 726 BC` landing was a no-year-zero error when applied to the full `36`-year half-generation.
+From 6n BC, AD 30n gives only 35 years. The 36-year calculation requires AD 31n and yields 725n BC. The distinct pair AD 30t and 726t BC belongs to the Tishri calculation from 7t BC in Appendix C.7.
 
 ### C.4 Quotient identity and civil-date distinction
 
@@ -2303,7 +2289,7 @@ The invariant quotient does not create an invariant date.
 70 × 72 / 2 = 2520.
 ```
 
-This exact reciprocity is independent of the disputed civil landing.
+This reciprocity holds for either starting phase.
 
 A related rail is:
 
@@ -2321,28 +2307,31 @@ A related rail is:
  726 →    6 = 720.
 ```
 
-This is an independently established progression. It should not be used to repair the `72`-year half-generation's distinct `725 BC` landing.
+The three 720-year intervals pass through 726n BC under the Nisan default. In the separate 72-year calculation, the Nisan start gives 725n BC and the Tishri start gives 726t BC (Appendix C.7).
 
 ### C.7 Author-directed `AD 34n/34t` shadow
 
-The author retains a phase-refined `AD 34n/34t` shadow one year beyond the corresponding `70`-year refinement. Its intended conceptual basis is the same `35 → 36` half-generation increment that distinguishes the `70`- and `72`-year carriers.
+**Add 3½ calendar years after the 36-year half-generation.** The Nisan calculation begins at 5406n BC. Its Tishri companion begins half a year earlier, at 5407t BC. Here `n` means Nisan and `t` means Tishri.
 
-Pass 1B does **not** promote this to an executed arithmetic state because the complete phase head, terminal, and divisor chain have not yet been supplied independently of Appendix D's `AD 33t` structure.
+| Starting phase | After 75 × 72 = 5400 years | After a further 36 years | After a further 3½ years |
+|---|---|---|---|
+| 5406n BC | 6n BC | AD 31n | **AD 34t** |
+| 5407t BC | 7t BC | AD 30t | **AD 34n** |
 
-Current handling:
+The first row runs from Nisan through three full years to AD 34n, then another half-year to AD 34t. The second runs from Tishri through three full years to AD 33t, then another half-year to AD 34n. The second endpoint remains half a year earlier.
 
-- appendix-only;
-- author-directed;
-- non-proof-bearing;
-- excluded from Appendix A's `257` executed rows;
-- eligible for Pass 2 only if the complete derivation is stated.
+**Where the divisor applies.** With no civil year zero, the equal-phase spans are `5406 + 31 − 1 = 5436` and `5407 + 30 − 1 = 5436` years. At this stage `5436 ÷ 7.2 = 755`. Counting back 755 years from AD 31n reaches 725n BC. Counting back the same span from AD 30t reaches 726t BC.
+
+Each full span to AD 34 is `5436 + 3.5 = 5439.5` years. Half a unit of 7.2 would add 3.6 years and yield `755.5 × 7.2 = 5439.6`. The extra 0.1 year is why the exact half-unit quotient in Appendix D cannot be transferred to this comparison.
+
+**Interpretation.** The author suggests that the 3½ years may mark the division of a prophetic week, as in Appendix D.2. The arithmetic establishes the dates given that choice. It does not establish the interpretation. From the same 6n BC starting point, a half-generation of 36 years carries the result one year beyond the 35-year calculation in Appendix D, from AD 33t to AD 34t. This comparison leaves the main 70-year argument and the preferred Passion chronology intact. Both rows belong to Appendix C alone, outside Appendix A’s 257 calculations.
 
 ### C.8 Claim-status
 
 - Arithmetic fact: `72 × 360 = 25920`, `35 × 72 = 2520`, the corrected `AD 31 / 725 BC` route.
 - Structural comparison: the `70/72` reciprocity and `40` wilderness differential.
 - Appendix-only exploratory note: the File_65-local `72`-year comparison as an active Luke/Samaria genealogy measure; File_68’s separately controlled Enochic `72` state is not imported.
-- Non-executable author state: `AD 34n/34t` until its full derivation is supplied.
+- The two `AD 34n/34t` dates follow from the stated phases and 3½-year extension. Reading this extension as half a prophetic week remains a proposal.
 
 ## Appendix D. The `AD 33t` pivot
 
@@ -2363,7 +2352,7 @@ Current handling:
 723n BC → AD 33t = 755.5.
 ```
 
-All arithmetic rows above are included in Appendix A and passed both the Pass 1B execution and Pass 2 re-execution and the independent Pass 2 re-execution.
+Appendix A contains the arithmetic rows above.
 
 With §6.2's `AD 30` landings at `726/725 BC`, the four results span the selected Samaria siege / fall field. The parameter space is therefore wider than the main `AD 30` construction and must be priced accordingly.
 
@@ -2381,7 +2370,7 @@ The seven-year incarnation window remains a parent-controlled comparison state. 
 | `77 / 2 = 38.5` | Numeric equality only; **unit collapse if treated as years**. `77` is a generation count. |
 | Correct generation conversion | `77 × 70 / 2 = 2695 years`. |
 | `5390 / 140 = 38.5` | Entailed ratio; no independent chronological warrant. |
-| Relation to Appendix C | `AD 33t` does not derive the author-directed `AD 34n/34t` shadow; that state remains separately unresolved. |
+| Relation to Appendix C | Appendix C.7 calculates both AD 34 dates from their own starting phases. The extra year in the Nisan comparison follows from using 36 years for a half-generation in place of 35. |
 
 ### D.4 Claim-status
 
@@ -2390,35 +2379,6 @@ The seven-year incarnation window remains a parent-controlled comparison state. 
 - Providential synchronization at most for the `722n/723n` landings.
 - Not a plausible-scribal-design candidate and not permitted to raise the status of §6.2.
 
-## Revision Log
+## Scope of the argument
 
-| Date | Pass | Changes | Outstanding |
-|---|---|---|---|
-| August 3 2026 | Pass 1A — Structure + Terminology + Modal-State | Recast source v7 as provisional File_65; defined local-control boundary; promoted the reverse Judah pincer; separated Athaliah six-completed and seventh-year states; registered the Ahaziah–Athaliah seam, terminal `22.5` phase carrier, `292`, two `299` decompositions, unsuffixed working `886 BC`, net surplus / payload, regular-MT `1290`, cross-tradition `1876 BC` continuity, Jacob outer frame, appendix-only `72`-year state, and `589t/588n BC` siege pair; removed source-v7 `146/146` trust claim | Pass 1B arithmetic and Argument calibration |
-| August 3 2026 | Pass 1B — Arithmetic + Argument | Made A7 primary and A6 subordinate; adopted `886n BC`; integrated author chart; executed `257` arithmetic rows with `257/257 PASS`; rebuilt Appendix A and emitted CSV companion; calibrated the reverse pincer, `40×13 → 40×7`, File_55 thirds corroboration, and `16×70`; adopted preferred `561 BC` with `562/561` adjacency; integrated full `1290/1335` famine field; verified Ezek 33:21 BHS main text and apparatus state; verified LXX Lev 25 / Luke `λύτρωσις–ἄφεσις` inventory and balanced scholarship; registered local `5249n BC`; corrected `AD 30→37`, `AD 65→72`, and `72`-year `AD 31 / 725 BC`; updated evidence inventory, source-control register, Machine Guards, and correction ledger | Independent Pass 2 Verification |
-| August 3 2026 | Pass 2 — Independent Verification | Independently re-executed all `257` arithmetic rows with exact rational arithmetic; verified `257/257 PASS`; completed Pass 1A → Pass 1B and Pass 1B → Final machine diffs, change-class audit, equation coverage, phase-state audit, dependency audit, table/fence/heading/guard checks, and source-state closure; no proof-bearing arithmetic correction required | Author-invoked Finalization |
-| August 3 2026 | Finalization | Set Final status; removed temporary pass language and Appendix E from the public body; routed source-history corrections to Repository Change Archive v1.45; registered File_65 at Register v1.36 §D.29 and Capsule v11.35; prepared bounded reciprocal Files 08/16/29/64, manifest v17, index, sitemap, landing-page, release inventory, checksums, and upload-ready publication package | Live upload, external archival capture, and any separately requested post-final pressure test |
-
-### Finalization and verification state
-
-- Pass 0 complete.
-- Pass 1A complete.
-- Pass 1B complete.
-- Pass 2 complete: `257/257 PASS`.
-- Finalization complete.
-- Register / Capsule routing complete in the prepared release package.
-- Reciprocal replacements for Files 08, 16, 29, and 64 prepared and verified.
-- Manifest, index, sitemap, landing-page, and release-package artifacts prepared.
-- No full post-final pressure test was performed.
-- Live publication, repository commit, tagged release, and external archival capture remain external operations.
-
-```text
-Current file status: Final
-Pass 1A: complete
-Pass 1B: complete
-Pass 2: complete — 257/257 PASS
-Finalization: complete
-Control registration: complete in prepared package
-Pressure test: not performed
-Publication: upload-ready package prepared; live upload not performed
-```
+Sections 2.13 and 7.1 distinguish a schematic whole 430 years from the ledger of 430.5. The two decompositions reuse the same reigns. Neither supplies an independent date for an actual Jubilee. The 1876–586 BC interval in §3.4 stands without the LXX flanks. Section 4.1 prefers 561 BC but admits 562 BC, which breaks the paired 25s. In §§5–7 Anna’s 84 admits two biographical readings and Ezekiel 33:21 retains the eleventh-year variant beside the twelfth. All 257 listed calculations balance. Appendix C.7 is outside that count.

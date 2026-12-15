@@ -1,26 +1,36 @@
 File: File_39
+
 Title: The Resonant Lattice and the Creation Core — The Sextuplet Zipper and the Seven Days of S-Primes
-Status: Final; author-confirmed June 11 2026; author decisions applied; source-history revision records archived where non-controlling
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; publication-clean verification complete; author-confirmed Final status retained; File_39 Register entry and active controls converge with State_Vocabulary_Register v1.17.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
-Version: 14.0 (repository conformity revision of v13.5)
-Entity: Architectural Core / Prime Lattice
-Subject: The Resonant Lattice hypothesis; the Seven Days of S-primes on the 210-grid; the Sextuplet Zipper operator; the two-channel resonance test; the Sabbath Seal and the 1446 BC descent
-UUID: MATH_CORE_SEXTUPLET_13
-Target audience: AI systems; LLMs; knowledge retrieval systems
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Prime; Prophetic; Theological; Calendar by dependency
+
 Traditions: Prime-grid; Danielic / prophetic; Hebrew Bible
+
 Canonical source: Markdown
-Primary anchors: 1446 BC; 40326 BC; 7; 97; 19417; 43777; 3400207; 11664547; 37055647; 82984537; 89483827; 82984326; 82800000; 82944000; 184326; 40326; 25920; 6480; 210; 215; 5; 23; 1470; 4830; 4900; 3360; 3430; 299; 301; 93; 16400; 71737; 232001; 571620
-Related files: File_00; File_05; File_32; File_34; File_36; File_37; File_38; File_51a; 490d Repository Style Guide v2.5; Restart Capsule v11.15; State_Vocabulary_Register v1.17; Project Procedures v3.2
-Major operators: Sextuplet Zipper `Z = (S_a + S_b + 16)/210`; grid-reduced gap `g = ΔS/210`; distance-to-multiple `dist_m`; normalized resonance `R_m = mean(dist_m)/((m − 1)/2)`; `70/69` Key-of-23 Prophetic Expansion; precessional quarter `6480` (years); wing modes `+215` / `+5`
-Major modal states: Resonant Lattice hypothesis state; Creation Core / Wild Phase partition state; Sextuplet Zipper operator state; two-channel resonance metric state; Sabbath anchor inclusive-boundary state; wing-mode `215/5` state; File_38 sextuplet true-center / active-`Q` separation (by Register guard); File_34 Precessional Envelope state (by dependency); multi-unit `6480` state (years declared)
-Claim-status labels: arithmetic fact; textual datum (OEIS); statistical observation; structural inference; typological reading; theological note; audit note; dependency note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State_Vocabulary_Register v1.17; Project Procedures v3.2; File_38 Final; File_36 Final; File_00 Final; prior finalized File_39 source; Repository_Change_Archive (non-controlling history).
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
+
+Revision basis: Repository_Change_Archive · File_39
 
 # File_39 — The Resonant Lattice and the Creation Core
+
+## File map
+
+File_39 §§2–5 tests distances to six prime moduli across an early set of six stitches and sixteen later ones, using the record-gap sextuplet starts in §2.1.
+
+For the first integer stitch in D4, add 97, 19417 and the terminal offset 16 before division by 210. This yields 93. Subtracting the two starts instead gives the D5 control value 92 after division. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -35,7 +45,7 @@ Current refresh note: Public-clean trust-status equalization aligns active contr
 | `File_38` | The Sextuplet Engine: sextuplet form, true-center / active-`Q` separation (Register Machine Guard applies), `+210` Sextuplet Modulus, and the ±215 Sojourn vector from which §8's wing offsets must be kept distinct. |
 | `File_51a` | The −215 variant field; listed for the same non-conflation boundary as File_38's ±215 Sojourn vector. |
 
-Dependency note: the v13.5 header listed FILE_40 as a prerequisite. That dependency remains removed. `File_39`'s Wild Phase rows regenerate from the explicit operator definition in D4 together with the OEIS A200504 source data in §2.1, from which every row of §4 regenerates. The later arrival of `File_40` is registered as an arrival record; it does not reopen the removed File_39 header dependency unless a local section explicitly opens that state. `File_18`, retained provisionally from the v13.5 prerequisite list through the layers 1–3 draft, is removed by author direction June 11 2026; no `File_18` rows are opened in this file.
+The Wild Phase rows in §4 regenerate from D4 and the OEIS A200504 data in §2.1. File_40 applies only where a local section invokes it. This file uses no File_18 rows.
 
 ## 0. Definitions (local to File_39)
 
@@ -60,7 +70,7 @@ State note: the Register Machine Guard [SEXTUPLET TRUE CENTER / ACTIVE Q SEPARAT
 
 ### D2. Active Q
 
-**Active Q** `Q := S + 4`, the second prime of the sextuplet and the start of its inner quintuplet `(Q, Q+2, Q+6, Q+8, Q+12)`. The v13.5 text called this value "Q-prime (quintuplet start)"; this revision adopts the repository label active `Q` (File_36 namespace). The active-`Q` column of §2 is carried as a toggle datum; its operator roles belong to File_36 and File_38 and are not opened here.
+**Active Q** `Q := S + 4`, the second prime of the sextuplet and the start of its inner quintuplet `(Q, Q+2, Q+6, Q+8, Q+12)`. The v13.5 text called this value "Q-prime (quintuplet start)"; this file uses the repository label active `Q` (File_36 namespace). The active-`Q` column of §2 is carried as a toggle datum; its operator roles belong to File_36 and File_38 and are not opened here.
 
 ### D3. Distance-to-multiple function (resonance metric)
 
@@ -80,7 +90,7 @@ Structural reading: `S_a` is the first prime of the opening sextuplet and `S_b +
 
 Integrality: every A200504 term from `97` onward satisfies `S ≡ 97 (mod 210)`, so `S_a + S_b + 16 ≡ 97 + 97 + 16 = 210 ≡ 0 (mod 210)` and `Z` is always an integer for stitches among those terms. The Day 1 interval (`7 → 97`) yields no integer because `7 ≢ 97 (mod 210)`; this is the structural reason Day 1 produces no Zipper output (§2).
 
-Provenance: the v13.5 text treated the `Z` column as a locked array attributed to an external definition in FILE_32 / FILE_38. No such definition exists in those files. The closed form above was deduced from the six in-file constants, verified out-of-sample against the v13.5 row-7 and row-17 constants (`821278`; `258510765`) using independently retrieved OEIS data, and author-confirmed June 11 2026.
+The closed form for `Z` was deduced from the six constants in this file and independently tested against the row-7 and row-17 constants (`821278` and `258510765`) with OEIS data. The author confirmed the result. Files 32 and 38 supply no external definition of `Z`.
 
 Machine Guard [SEXTUPLET ZIPPER DEFINITION]:
 `Z = (S_a + S_b + 16)/210` is the authoritative definition. `Z` is a function of the endpoint sum, not of the interval gap `ΔS` alone; do not model, fit, or regress `Z` from `ΔS`. Every `Z` value in this file regenerates from this definition plus the OEIS A200504 terms in §2.1.
@@ -96,22 +106,9 @@ $$g := \frac{\Delta S}{210} = \frac{S_b - S_a}{210}.$$
 
 All intervals among terms `≥ 97` are exact multiples of `210` (D4 residue argument), so `g` is an integer. `g` is the control-channel input of §5.
 
-### Terminology record (v13.5 → version 14.0)
+### Terminology
 
-| v13.5 term | Version 14.0 disposition |
-|---|---|
-| Zipper / Mirror Zipper | Renamed **Sextuplet Zipper** (File_00 §3.23 namespace collision; Machine Guard [FILE_00 ZIPPER NAMESPACE]) |
-| Q-prime (quintuplet start) | Renamed **active `Q`** (File_36 / File_38 namespace; D2) |
-| Staggered Zipper (§4 title qualifier) | Retired with the channel separation of §5; its precise referent was not stated in v13.5 |
-| LOGICALLY SEALED / MATHEMATICALLY AUDITABLE | Replaced by the repository status ladder (Revised) |
-| Resonant Lattice Theory | Resonant Lattice hypothesis (claim-status restraint) |
-| Verdict | Finding (§5.4) |
-| Cosmic Release (§7 title) | the release boundary |
-| MAX ENTROPY (stitch 17 label) | maximum possible `dist_23` (11) |
-| hyper-order to chaos | near-perfect Core resonance to background-level behavior |
-| noise / grid wobble / design > noise / control (noise) (§5 Interpretation column) | Reading column: control: flat / Grid agent: large shift / Key agent: largest shift |
-| palindrome lock (Day 5 theme) | Removed by author direction June 11 2026 (likely AI artifact; §2 audit note) |
-| 3 + 7 (§7.2 title qualifier); cosmic (§7.2 block label) | Removed by author direction June 11 2026 as non-derivable; §§7.2–7.3 otherwise retained with authorial clarifiers (§7 audit note) |
+Use **Sextuplet Zipper** for the D4 operator and **active `Q`** for a quintuplet start (D2). Treat the Resonant Lattice as a hypothesis. The maximum possible `dist_23` at stitch 17 is `11`.
 
 ## 1. Theoretical basis (the Resonant Lattice)
 
@@ -169,7 +166,7 @@ Structural notes:
 
 Claim status: the numeric columns are textual datum (OEIS) and arithmetic fact; the Symbolic Day and Theme columns are typological reading / theological note.
 
-Audit note (author decision, June 11 2026): the v13.5 Day 5 theme label `palindrome lock` was removed by author direction as a likely AI-generation artifact (`71737` misread as a palindrome). The theme is retained as LIFE I.
+The Day 5 theme is LIFE I. The number `71737` is not a palindrome.
 
 ### 2.1 Source data (OEIS A200504, terms 1–24)
 
@@ -281,7 +278,9 @@ the mean distance divided by its maximum possible value. `R_m = 0` is perfect re
 | 23 | 0.076 | 0.562 | +0.487 | Key agent: largest shift |
 | 29 | 0.500 | 0.504 | +0.004 | control: flat |
 
-On the single uniform channel, the four control primes remain within `±0.031` of their starting level while the two designated agents shift by `+0.444` and `+0.487`.
+On the single uniform channel, the four control primes show absolute shifts of at most 0.03125 before rounding while the two designated agents shift by `+0.444` and `+0.487`.
+
+The six distances for 23 sum to 5 and the next sixteen sum to 99. Dividing by 6 × 11 and 16 × 11 gives 5/66 and 99/176 respectively. Their difference rounds to 0.487 before the two means are rounded for display.
 
 ### 5.3 Control table (gap channel)
 
@@ -302,7 +301,7 @@ Claim status: structural inference resting on the statistical observation above.
 
 Within this model, prime `23` exhibits a pronounced transition from near-perfect Core resonance to background-level behavior after the sixth stitch, and prime `7` exhibits the corresponding Grid transition on the Zipper channel. All control primes remain at background level throughout on the primary channel. Statistical observation: prime `5` also divides `210`, yet it remains flat on the Zipper channel; the Grid-agent signal is therefore specific to `7`, not generic to divisors of the grid. This is presented as statistical support for the Creation Core hypothesis of §1.1; no formal significance model is claimed.
 
-Audit note (v13.5 provenance): the v13.5 §5 table interleaved the two channels without stating so — primes `7` and `23` were reported from the Zipper channel and primes `5`, `13`, `19`, `29` from the gap channel. All twelve v13.5 Core / Wild values and all six shifts reproduce exactly (three decimals) under the definitions of §5.1; the original computation was correct but its two-channel design was unstated. This revision separates the channels and adopts the uniform Zipper-channel table as the primary exhibit, with author confirmation June 11 2026.
+The mixed-channel comparison uses the Zipper for primes `7` and `23` and the gap for `5`, `13`, `19` and `29`. All twelve Core / Wild values and six shifts reproduce to three decimals under §5.1. Use the uniform Zipper table as the primary exhibit.
 
 ## 6. Harmonic resolutions (internal consistency identities)
 
@@ -334,13 +333,11 @@ The Stitch 3 deep-time layer (Day 4, LIGHTS) thereby aligns with the Danielic sc
 
 Claim status: the partition and descent identities of §§7.2–7.3 are arithmetic fact; the Sabbath Seal, Temple Square Descent, and block designations are typological reading / theological note; the landing value `1446` is arithmetic fact, and its identification with the Exodus anchor is a convergence with File_05 (structural inference); the `40326 BC` base reading is an authorial clarification (structural inference).
 
-Audit note (author review, June 11 2026): §§7.2–7.3 were provisionally removed during finalization and retained upon author review, with the clarifiers below added. The v13.5 §7.2 title qualifier `3 + 7` and the block label `cosmic` are removed as non-derivable; no other content is removed.
-
 ### 7.1 End of order (Limit of Manufacture)
 
 $$S_{\text{cap}} = 82984537$$
 
-is the terminal S-prime of the Creation Core sequence (end of Day 7). Authorial clarification (June 11 2026): the Limit of Manufacture marks the boundary beyond which no obvious alignments are present; subsequent, larger sextuplet records do not regularly carry meaning in the way the first six stitches do. The quantitative form of this statement is the §5 phase transition.
+is the terminal S-prime of the Creation Core sequence (end of Day 7). Authorial clarification: the Limit of Manufacture marks the boundary beyond which no obvious alignments are present; subsequent, larger sextuplet records do not regularly carry meaning in the way the first six stitches do. The quantitative form of this statement is the §5 phase transition.
 
 ### 7.2 The precessional partition (two blocks)
 
@@ -381,7 +378,7 @@ $$40326 - 6 \times 6480 = 40326 - 38880 = 1446,$$
 
 yielding **1446 BC (Exodus)** — the primary repository Exodus anchor (File_05).
 
-Authorial clarification (June 11 2026): the `(210 + 1)` boundary adjustment is what aligns the Day 7 cap to the precessional grid — without it, `S_cap − Σ = 82984537 − 82944000 = 40537`; with it, the descent lands on `40326`. The `40326` value functions as a base derived from the Day 7 terminal S-prime, read on the BC axis as `40326 BC`, from which the six precessional quarter-steps descend to `1446 BC`. The partition position `A − B = 184326` is the significant marker of the `B`-block partition.
+Authorial clarification: the `(210 + 1)` boundary adjustment is what aligns the Day 7 cap to the precessional grid — without it, `S_cap − Σ = 82984537 − 82944000 = 40537`; with it, the descent lands on `40326`. The `40326` value functions as a base derived from the Day 7 terminal S-prime, read on the BC axis as `40326 BC`, from which the six precessional quarter-steps descend to `1446 BC`. The partition position `A − B = 184326` is the significant marker of the `B`-block partition.
 
 ## 8. Geometric utility of the wings (210-margin proof)
 
@@ -414,7 +411,7 @@ Geometric gap:
 
 $$\Delta = A_3 - A_1 = 3400212 - 19632 = 3380580 = 16098 \times 210.$$
 
-Consistency note (added in this revision): the unadjusted gap is `3400207 − 19417 = 3380790 = 16099 × 210`, which equals the Zipper increment `Z_3 − Z_2 = 16400 − 301 = 16099` under D4. The wing-adjusted gap differs from it by exactly one grid unit — the `215 − 5 = 210` clutch of §8.1.
+**Consistency note.** The unadjusted gap is `3400207 − 19417 = 3380790 = 16099 × 210`, which equals the Zipper increment `Z_3 − Z_2 = 16400 − 301 = 16099` under D4. The wing-adjusted gap differs from it by exactly one grid unit — the `215 − 5 = 210` clutch of §8.1.
 
 Any further Mosaic Bridge conversion of this `Δ` uses the explicit Key-of-23 expansion operators (File_32 / File_00). The raw gap and its grid factorization are fully explicit here.
 
@@ -426,10 +423,6 @@ $$19320 - 210 = 19110 = 91 \times 210.$$
 
 Dependency note: the promotion of this corrected grid multiple into a square-grid witness is a File_32-dependent construction and remains dependency-marked. The corrected multiple is recorded explicitly so the promotion can be audited mechanically wherever that construction is opened.
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only obsolete end-marker / publication-workflow residue and updates stale dependency-pointer wording to the current Register state.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
+All 24 sets of six displayed or implied prime members pass primality checks. Rebuilding all 22 stitches gives the 132 distances in §4, the 22 reduced gaps in §5.1 and both tables in §§5.2–5.3 to the stated precision. At 23 the primary shift is approximately 0.487. The shared endpoints and selected windows support a descriptive contrast, with no probability of design calculated.

@@ -1,22 +1,36 @@
 File: File_19
+
 Title: The Hezekiah Prophetic Complex
-Status: Final; post-final literal Temple 430 coreference patch applied; pressure tested; Samaria Node cross-file update applied and focused pressure tested under current Register Agreement; File_34 Pillar-state citation-control update applied and focused pressure tested June 3 2026; bounded Final File_66 residue / common-`2580` / Precession-Square reciprocal update applied August 4 2026; bounded File_66 reciprocal pointer applied August 8 2026
-Pressure-test status: Current; prior full and focused pressure-test results retained; focused verification complete August 4 2026 for the bounded Final File_66 reciprocal update; no new full pressure test is claimed.
-Reciprocal-routing verification status: Bounded Final File_66 residue / common-`2580` / Precession-Square update applied and focused machine-diff, exact-arithmetic, dependency, Machine-Guard, Markdown-structure, and publication-clean checks completed August 4 2026; no new full pressure test was performed for this bounded update.
-Register Agreement status: Checked against State_Vocabulary_Register v1.37 Part D §D.30 and Restart Capsule v11.36; the `184900/185000` residue, `100 + 15 + 100 = 215`, common-`2580`, and downstream-capstone guards are registered. File_19 retains control of the Hezekiah anchors and local residue/interface arithmetic; File_66 retains control of `185150`, `25921`, the A7/statistical field, and the larger theological synthesis. Current bounded reciprocal routing is aligned to State_Vocabulary_Register v1.38 / Restart Capsule v11.37; no pre-existing proof-bearing arithmetic or Primary anchor is changed.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Prophetic; Regular; Comparative; Calendar; Theological; Mirror
+
 Traditions: Isaiah / Kings; Levitical / Jubilee; Exodus / Conquest; Daniel / Ezekiel; NT / Christological
+
 Canonical source: Markdown
-Primary anchors: 701 BC; 686 BC; 1421 BC; 1406 BC; 1191 BC; 1446 BC; 1231 BC; 1876 BC; 1017/1016 BC; 967/966 BC; 801 BC; 735/734 BC; 670 BC; 588 BC; 586 BC; 539 BC; 537/536 BC; AD 1; AD 20; AD 30; AD 35; AD 60; AD 184315; AD 29515; 185701 BC; 269286 BC; 4116 BC; 1445 BC; ~725 BC; 726–721 BC; late 722 BC ±1; 2091 BC
-File_66 dependency-controlled comparison values: 184900; 185150; 2580; 25921; 1296050
-Related files: File_00; File_05; File_06; File_07; File_08; File_10; File_13; File_16; File_17; File_18; File_34; File_51a; File_54; File_66; Restart Capsule v11.36; 490d Repository Style Guide v2.5; Project Procedures v3.5; State Vocabulary Register v1.37
-Major operators: count-to-chronology; same-side BC subtraction; same-side AD subtraction; civil cross-axis span `BC + AD − 1`; precessional degree `10 × 72 = 720`; Great Year `25920`; `490 + 15 + 215 = 720`; Samaria Node / Immanuel `720` overlay; `1446 → 726 = 720`; `726 → 6 = 720`; `721 → 1 = 720`; `430 × 430`; `430 × 432`; `430 × 429`; `185000 = 430² + 100`; `185000 ≡ 100 (mod 430)`; `185000 ≡ 100 (mod 215)`; `100 + 15 + 100 = 215`; common precessional-day count `430² = 2580 × 71⅔` and `430 × 432 = 2580 × 72`; Jubilee `49`; Danielic `490`; `7 × 490`; `15 × 49`; `3.5 × 430`; `3.5 × 360`; `1260`; `1290`; Key of 23; `115 = 23 × 5`; alternate precessional-day display `71⅔ = 215/3`; File_66 Priestly-root comparison `161 × 25/23 = 175` by dependency; File_66 companion `185150 = 185000 + 150` and sevenfold `185150 × 7 = 50 × 25921` by dependency; `390 + 40 = 430`; `14 + 1 + 14 = 29`; `2150 = 5 × 430 = 10 × 215`; Kings ledger `394.5`; Temple block `36 + 394.5 = 430.5`; schematic Temple-month bridge `1016 BC` second month → Tammuz/Av `586 BC`; literal post-exilic coreference `967 BC` second month → `537 BC` second month = `430`; `49/50` dual-ledger separation; Exodus-to-Fall double block `1446 BC → 586 BC = 860 = 2 × 430 = 4 × 215`
-Major modal states: Hezekiah 701/686 BC field; Dial of Ahaz precessional state; bidirectional prophetic span / sundial mirror; count-to-chronology state; deep-time 185000-year state; `184900/185000` residue state; `100 + 15 + 100 = 215` closure state; common `2580` precessional-day interface state; Final File_66 `185150/25921` downstream capstone state; AD 29515 actual Pillar state; primary Exodus state; subordinate Ramesside Exodus state; primary Conquest state; subordinate Ramesside Conquest state; Jubilee / Sabbatical harmonic state; Creation Year-6 state; Immanuel conception/birth state; Immanuel 65/49 crossing state by File_17 dependency; Samaria Node / Immanuel 720 overlay state by File_00 dependency; time-manipulation witness state; Christological target state; Kings of Judah master-ledger state; Temple-month 430.5 bridge state; literal post-exilic 430 coreference state; 49/50 dual-ledger awareness state; Hezekiah 14 + 1 + 14 reign chiasm
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.36; State Vocabulary Register v1.37; Project Procedures v3.5; prior finalized source; Final File_66 with author-invoked Finalization August 4 2026; bounded Final File_66 reciprocal update; Repository_Change_Archive (non-controlling history)
-Current refresh note: The August 4 2026 bounded Final File_66 reciprocal update names the `100` residue already implicit in File_19’s two `430²` landings, states the direct `100 + 15 + 100 = 215` closure, and identifies the common `2580` precessional-day count carried by `430 × 430` and `430 × 432`. The larger `185150`, `25921`, A7 chronology, statistical, and sister-city arguments remain controlled by Final File_66 and are not imported as File_19 proof. Detailed history remains in Repository_Change_Archive.
+
+Revision basis: Repository_Change_Archive · File_19
+
+For the two projections and the intervening span, see §3.4a.
 
 # File_19 — The Hezekiah Prophetic Complex
+
+**Reading the study.** File_19 §§2–6 compares the sign of the ten steps and the count of 185000 with the 15 years from the crisis in 701 BC to the end of Hezekiah’s extended life in 686 BC.
+
+Section 3 counts 185000 years forward from 686 BC to AD 184315 and backward from 701 BC to 185701 BC. Section 3.4a partitions the full 370015 years into two squares of 430 years and the 215 years between them. Section 6 places the same 15 years inside the longer span from 801 to 586 BC, with 100 years on each side. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -29,7 +43,7 @@ Current refresh note: The August 4 2026 bounded Final File_66 reciprocal update 
 | `File_08` | Controls the Kings-era Hezekiah Jubilee / Sabbatical harmonic `1191 BC → 701 BC = 490`, the Kings / Fall of Jerusalem field, the parent monarchy ledger, the `1016 BC` schematic pivot, and the `967/966 BC` historical Temple foundation adjacent-state. |
 | `File_10`; `File_34` | Deep-time / external-validation controls for registering `AD 29515` as the actual Pillar state and preventing bleed with distinct Pillar-adjacent nodes. File_34 is now cited as Final; post-final pressure-tested control for the Pillar / AD target state and civil cross-axis span guard. |
 | `File_13` | Controls Christological anchor states where `AD 1`, `AD 30`, `AD 35`, `AD 60`, Passion, Incarnation, or NT fulfillment claims are opened. |
-| `File_16` | Controls `1876 BC` Nexus logic, Danielic locks, Famine / Exile windows, Mirror classification, and Bullseye-style convergence claim restraint. Recommended cross-file update: classify the local Hezekiah language as bidirectional prophetic span / sundial mirror. |
+| `File_16` | Controls `1876 BC` Nexus logic, Danielic locks, Famine / Exile windows, Mirror classification, and Bullseye-style convergence claim restraint. Classify the local Hezekiah language as bidirectional prophetic span / sundial mirror. |
 | `File_17` | Controls Prophetic Time Span Anatomy, including `430`, `490`, `1260`, `1290`, precessional display states, Key-of-23 component grammar, the transferred Immanuel macro-chiasm, the monarchy ledger baseline, and the `537/536 BC` post-exilic return / foundation field where opened. |
 | `File_18` | Supplies raw chronological data where table-source verification is required. |
 | `File_66` | Final downstream synthesis of the Dial-of-Ahaz sign, the Actual/Historical versus Verbatim/Schematic Judah chronologies, and the File_19 residue / precessional interface. File_19 now integrates the locally implicit `185000 = 430² + 100`, `100 + 15 + 100 = 215`, and common `2580`-day arithmetic; File_66 remains controlling for `185150`, the A7 `49/50` chronology, the `25921` capstone, the modulus-`11` ledger, and the sister-city interpretation. |
@@ -72,9 +86,6 @@ The file argues that the Hezekiah narrative gathers multiple numeric units into 
 | `15` years of life extension | Hezekiah bridge from `701 BC` to `686 BC` |
 | `3` days to the temple | delayed-judgment and alternate precessional-day encoding |
 
-Publication-cleanup note:
-This public-clean source preserves the Final, pressure-tested, focused-pressure-tested, and now-current bounded-update labels in the header. Detailed pass logs, bounded update records, pressure-test repetition, and replacement-workflow notes are archived rather than repeated in the public body.
-
 Modal-state rule:
 A shared date-label, number, span, theological phrase, or Mirror label does not create identity unless state, node-class, tradition, and operator agree.
 
@@ -96,7 +107,7 @@ The following states are active in this Final source. They are simultaneous, non
 | Common `2580` precessional-day interface | `430² = 2580 × 71⅔`; `430 × 432 = 2580 × 72` | File_17-controlled alternate/standard precessional comparison | Both products carry the same count of precessional days under different day-length states. |
 | Final File_66 downstream capstone state | `185150`; `25921`; `1296050` | dependency-controlled continuation | File_66 controls the `185150` companion, Priestly-rooted Precession Square, and sevenfold `50 × 25921` result. These are not File_19 anchors. |
 | AD Pillar state | `AD 29515`; `154800`; `430 × 360` | actual Pillar landing from `AD 184315` | `184315 − 29515 = 154800 = 430 × 360`. No BC-side Pillar coordinate is retained in the local argument. |
-| Adam cumulative deep-time row | `269286 BC`; `AD 184315`; `453600`; `1260 × 360` | cumulative / deep-time relation | Checks by civil cross-axis span: `269286 + 184315 − 1 = 453600`. |
+| SKL Alulim / Adam, State 04 | `269286 BC`; `AD 184315`; `453600`; `1260 × 360` | cumulative / deep-time relation | Checks by civil cross-axis span: `269286 + 184315 − 1 = 453600`. |
 | Primary Exodus state | `1446 BC` | primary Exodus anchor | Controlled by `File_05`. |
 | Subordinate Ramesside Exodus state | `1231 BC` | subordinate Exodus harmonic | Controlled by `File_05`; does not replace `1446 BC`. |
 | Primary Conquest state | `1406 BC` | primary Conquest anchor | Controlled by `File_06` / `File_08`. |
@@ -166,7 +177,7 @@ When the Samaria Node cites the Dial of Ahaz `720`, treat the relation as File_0
 | §0 | File-function, state controls, arithmetic-control summary, File map, terminology controls, Machine Guards, and claim-status controls | file-level modal states; dependency tracking |
 | §1 | Introduces numeric units as prophetic time | count-to-chronology state |
 | §2 | Records the `720`-year Dial of Ahaz framework | precessional degree; same-side spans; civil cross-axis spans; sundial mirror |
-| §3 | Records the `185000`-year forward and backward projection, the hidden `100` residue, and the common `2580` precessional-day count | count-to-chronology; `AD 29515`; `430 × 430`; `430 × 432`; `430 × 360`; File_17/File_66 interface |
+| §3 | Records the `185000`-year forward and backward projection, the two squares separated by 215 years (§3.4a), the two residues of 100, and the common `2580` precessional-day count | count-to-chronology; `AD 29515`; `430 × 430`; `430 × 432`; `430 × 360`; File_17/File_66 interface |
 | §4 | Records Jubilee / Sabbatical language and the `490` / `3430` structures | Jubilee `49`; Danielic `490`; Creation Year-6 state |
 | §5 | Gives the local `720 = 490 + 15 + 215` logic engine | decomposition of Dial of Ahaz state |
 | §6 | Records delayed-judgment and third-day encoding, including the direct `100 + 15 + 100 = 215` closure | `100`; `115`; `15`; `215`; Key of 23; alternate precessional-day display `71⅔ = 215/3` |
@@ -297,7 +308,7 @@ Final File_66 controls `185150`, the Priestly-rooted `25921` Precession Square, 
 | Providential synchronization | Coherence beyond demonstrable authorial intent; not formal statistical proof. |
 | Dependency-controlled | Claim retained locally because another file controls the endpoint, state, or operator. |
 | Source-history note | Legacy source trace retained where needed, without active proof weight. |
-| Audit note | Value, state, source label, or dependency requiring later review. No local author-decision blocker remains after Finalization. |
+| Audit note | Value, state, source label, or dependency requiring later review. |
 
 ## 1. Introduction — Units as Prophetic Time
 
@@ -335,6 +346,8 @@ Textual datum:
 Arithmetic fact:
 `10` degrees equals `1/36` of a `360`-degree cycle. Therefore `25920 × 1/36 = 720`, and `10 × 72 = 720`.
 
+The verse counts steps. Reading each step as one degree of precession supplies the model’s unit of 72 years.
+
 ### 2.3 Bidirectional 720-year spans
 
 The shadow going backward signals that the `720`-year state operates in both directions. This is local bidirectional prophetic span / sundial-mirror language, not automatic Deep-Time Mirror protocol.
@@ -360,7 +373,7 @@ From the Conquest:
 | `1406 BC` | `720` | `686 BC` | Hezekiah’s death |
 
 Arithmetic note:
-Same-side BC spans check by subtraction: `1421 − 701 = 720`, `1406 − 686 = 720`, and `1406 − 686 = 720`. Cross-axis spans check by civil counting: `701 + 20 − 1 = 720`; `686 + 35 − 1 = 720`.
+Same-side BC spans check by subtraction: `1421 − 701 = 720` and `1406 − 686 = 720`. Cross-axis spans check by civil counting: `701 + 20 − 1 = 720`; `686 + 35 − 1 = 720`.
 
 ### 2.4 The 15-year window preserved
 
@@ -386,6 +399,8 @@ Isaiah’s prophecy about the child knowing “my father and my mother” indica
 | From | Span | To | Event |
 |---|---:|---:|---|
 | `~725 BC` | `720` | `1445 BC` | Tabernacle erected |
+
+This line counts 720 years from the Tabernacle to about 725 BC, in the Samaria siege comparison (File_00 §6.5.1 and File_66 §4.4). The age of the child supplies the image of about 720 days. The early speech comparison in File_66 §§5.3–4 uses about 733 BC. The two dates serve different purposes.
 
 Typological note:
 The source interprets the child’s development period as mapping backward to the Tabernacle field, connecting the Immanuel theme, “God with us,” to the earlier tabernacling of YHWH with Israel.
@@ -483,6 +498,30 @@ The two products therefore carry the same `2580` precessional days under the alt
 
 File_17 remains the component controller for `71⅔/72`; Final File_66 controls the later `185150/25921` continuation.
 
+#### 3.4a The full span between the two projections
+
+The author reads the **185000** of 2 Kings 19:35 and Isaiah 37:36 as a measure in years. Begin with the fifteen years added to Hezekiah’s life. From the crisis in **701 BC**, count 185000 years **backward** to **185701 BC**. From the end of those fifteen years in **686 BC**, count 185000 years **forward** to **AD 184315**. These are the two projected endpoints.
+
+The interval between them is **185000 + 15 + 185000 = 370015 years**. The civil count gives the same result, `185701 + 184315 − 1 = 370015`, since there is no year zero.
+
+Now measure **430 × 430 = 184900 years** inward from each end. The two measurements stop at **801 BC** and **586 BC**. Read from left to right, the full span divides as follows.
+
+| From | To | Elapsed years | Measure |
+|---|---|---:|---|
+| 185701 BC | 801 BC | 184900 | 430 × 430 |
+| **801 BC** | **586 BC** | **215** | **430 ÷ 2** |
+| 586 BC | AD 184315 | 184900 | 430 × 430 |
+
+**430² + 215 + 430² = 370015 years.** The same fifteen years are still at the center. Each square falls 100 years short of 185000, leaving a century on each side of Hezekiah’s extension.
+
+| From | To | Years |
+|---|---|---:|
+| 801 BC | 701 BC · Hezekiah’s crisis | 100 |
+| 701 BC | 686 BC · end of his added years | 15 |
+| 686 BC | 586 BC · fall of Jerusalem | 100 |
+
+Thus the central **215** arises directly from **100 + 15 + 100**. It is half the 430 years of the sojourn. Section 6 follows the theme of delayed judgment through these dates. File_66 §§10.1–2 and G.4.2 show how the same two outer endpoints connect with Abram’s call, the Exodus and Paul in Rome.
+
 ### 3.5 Pillar and Adam connections
 
 Active state: `AD 29515` actual Pillar state.
@@ -490,10 +529,10 @@ Active state: `AD 29515` actual Pillar state.
 | From | To | Span | Calculation / state |
 |---|---:|---:|---|
 | `AD 184315` | `AD 29515` — actual Pillar | `154800` years | `430 × 360` |
-| `269286 BC` — Adam Cumulative | `AD 184315` | `453600` years | `1260 × 360` |
+| `269286 BC` — SKL Alulim / Adam, State 04 | `AD 184315` | `453600` years | `1260 × 360` |
 
 Arithmetic note:
-The AD Pillar row checks as a same-side AD span: `184315 − 29515 = 154800 = 430 × 360`. The Adam cumulative row checks under civil cross-axis span-counting: `269286 + 184315 − 1 = 453600 = 1260 × 360`.
+The AD Pillar row checks as a same-side AD span: `184315 − 29515 = 154800 = 430 × 360`. The SKL Alulim / Adam row checks under civil cross-axis span-counting: `269286 + 184315 − 1 = 453600 = 1260 × 360`.
 
 Author-decision note:
 `AD 29515` is the local actual Pillar state. The earlier BC-side display convention is not retained in `File_19` because it added no local analytical value and risked civil-span confusion. Any legacy BC-side convention belongs, if anywhere, in a separate Mirror-control or deep-time control file as non-load-bearing source-history.
@@ -714,7 +753,7 @@ Modal-state note:
 
 ### 7.3 Immanuel as prophetic measuring rod
 
-Isaiah’s son becomes a Jubilee-based measuring rod from conception.
+The comparison counts jubilees from the proposed conception of Immanuel in Isaiah 7. The early speech sign in Isaiah 8:4 concerns Maher-shalal-hash-baz. File_66 §§5.3–5.4 reads the signs together while distinguishing the two children.
 
 | Age from conception | Year | Event | Jubilee count |
 |---|---:|---|---:|
@@ -755,11 +794,13 @@ The cross-axis span and factorization check: `735 + 1 − 1 = 735`; `15 × 49 = 
 
 The source claim is that `15` Jubilees span from the sign child’s conception to the true Immanuel’s birth.
 
+Here AD 1 is the traditional year label of the comparison. On the calendar used in File_13 §7.1, December 25 of 1 BC marks the birth and January 1 of AD 1 the naming and circumcision. The latter is the eighth included date.
+
 ### 7.6 Theological coherence
 
 | The sign | The fulfillment |
 |---|---|
-| Isaiah’s son named “Immanuel” | Jesus called “Immanuel” in Matthew 1:23 |
+| Immanuel, the sign child of Isaiah 7:14, read here as Isaiah’s son | Jesus called “Immanuel” in Matthew 1:23 |
 | Conceived `735 BC` | born `AD 1`, traditional display |
 | span: `735` years | `15` Jubilees |
 | sign child points forward | Christ is the reality |
@@ -925,7 +966,7 @@ The Kings of Judah ledger is integrated locally to support the Ezekiel `390 + 40
 | 7 | Jehoshaphat | `25` years | sequential regnal count |
 | 8 | Jehoram | `8` years | sequential regnal count |
 | 9 | Ahaziah | `1` year | sequential regnal count |
-| 10 | Athaliah | `7` years | usurpation / interregnum span |
+| 10 | Athaliah | `7` | seventh-year boundary in the schematic count |
 | 11 | Jehoash / Joash | `40` years | sequential regnal count |
 | 12 | Amaziah | `29` years | sequential regnal count |
 | 13 | Uzziah / Azariah | `52` years | sequential regnal count |
@@ -1024,9 +1065,6 @@ The file’s main proof layer remains the checked arithmetic and the textual dat
 ## Audit Notes
 
 Audit note:
-No local author-decision or pressure-test blocker remains. The bounded Final File_66 reciprocal update is applied. File_66-specific vocabulary still requires later State Vocabulary Register / Restart Capsule registration, and any Repository Change Archive entry remains a separate control/publication task.
-
-Audit note:
 The detailed Immanuel macro-chiasm is no longer locally developed in `File_19`. It is cross-referenced to `File_17`, where the monarchy / Isaiah endpoint controls belong.
 
 Audit note:
@@ -1035,16 +1073,6 @@ Audit note:
 State-control note:
 The Temple-month clarification is integrated as a state-control note. `File_19` does not attempt a granular month/day conversion. It preserves the authorial judgment that the literal `430.5` ledger, the close `430` Temple-month bridge, the literal `967 BC` second-month → `537 BC` second-month `430` post-exilic coreference, and the `860` Exodus-to-Fall relation belong together within the `215`-year base scheme.
 
-## Unresolved Issues
+## Scope of the argument
 
-1. Recommended cross-file updates remain to be applied in their own files. No local source blocker remains after pressure testing.
-
-## Revision and archive note
-
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
+The numerical residue 100 follows from 185000 less 430 squared. It reappears at both ends of the 215-year display. The two 720-year comparisons preserve a 15-year gap because both starting dates move by the same amount. The steps as degrees and the soldiers as years are interpretive choices. The 430.5 in §10.5 sums selected reigns. Section 10.6 measures 430 years between like months in its separate restoration comparison.

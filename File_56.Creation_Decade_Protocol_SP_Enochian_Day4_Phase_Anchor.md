@@ -1,23 +1,34 @@
 File: File_56
+
 Title: Creation Decade Protocol — The Enochian Day-4 Phase-Anchor of the SP Cumulative Creation
-Entity: CREATION DECADE / SP DAY-4 PHASE-ANCHOR
-Classification: Structural System / Comparative Chronology / Calendar
-UUID: SYS_CREATION_DECADE
-Status: Final; authored July 2 2026 from the author-directed Creation-decade discussion record; author-invoked Finalization July 2 2026 with the §6A Mirror-test landing section and §11 resolved-items closure applied at Finalization; full pressure test complete July 6 2026; composite-head Joshua lock bounded update applied (July 2026)
-Pressure-test status: Current; full pressure test complete July 6 2026 — the §0.6 arithmetic-control ledger, the §7A composite-head Joshua lock, the 12000 transposition overlay, the decade weekday ladders, and the quoted dependency values machine-verified 40/40; the §0.6 arithmetic-control ledger, including the §6A Mirror rows, was machine-verified at drafting and Finalization. The composite-head Joshua lock bounded addition (§7A) is included in the completed scope. The §10 routed amendments verified applied July 6 2026.
-Register Agreement status: Checked against State_Vocabulary_Register v1.19 (File_56 Convention Entry registered at v1.18, Part D §D.17) and active companion controls. Bounded composite-head Joshua lock addition (§7A; §10 routing line) applied after the Convention Entry; no pre-existing arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
-Publication-cleanup status: Public-clean Markdown source at Finalization; archival history begins with the Finalization record
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Cumulative; Comparative; Calendar; Prophetic; Theological
+
 Traditions: MT; SP; LXX; BJ / Jubilees; 1 Enoch / Enochic; NT comparison
+
 Canonical source: Markdown
-Primary anchors: 13406 BC; 13406n BC; 13407t BC; AD 1406t; AD 1407n; 13403–13396 BC; 13403 BC; 13401 BC; 13398 BC; 13396 BC; 13866 BC; 14011–14004 BC; 14011 BC; 14006 BC; 14004 BC; 14001 BC; 14471 BC; 14901–14894 BC; 14901 BC; 14896 BC; 14894 BC; 14891 BC; 1446 BC; 1406 BC; 1411 BC; 1401 BC; 1296 BC; 966 BC; 516 BC; 1266 BC; 6 BC; 4206–4199 BC; 13896 BC
-Related files: File_00; File_06; File_07; File_08; File_11; File_12; File_18; File_20; File_22; File_25; File_33; File_53; File_55; Restart Capsule v11.18; State Vocabulary Register v1.19; 490d Repository Style Guide v2.5; Project Procedures v3.3
-Major operators: same-side BC subtraction; decade boundary ladder `Day n start = Day-1 start − (n − 1)`; `Day n end = Day-1 start − n`; `+3` Day-1 ↔ Day-4 phase shift; Enochian solar conversion `300/299`; Prophetic expansion `70/69`; Key of 23 `25/23`; cumulative restored 2nd Cainan `+460`; DecNorm `10`; DecSpread `10.5 = 3.5 + 7 = 3.5 × 3`; `12000`; `12600`; `12100 = 110 × 110`; `10 × 1290 = 12900`; `10 × 1335 = 13350`; `605` phase-invariant gap; `890 = 460 + 430`; civil cross-axis span `BC + AD − 1`; Mirror span `14812 = 23 × 23 × 28`; `14812 × 25/23 = 16100 = 7 × 2300`; `+30 Apparent Age` by File_00 dependency; `13896 − 1296 = 12600`
-Major modal states: SP Enochian Day-4 phase-anchor state, cumulative-only; Creation decade envelope, Days 1–10; Day-10 terminus node-class; implied Day-1 label state; Aaron-member Adam selection, SP; decade segment-marking states `3+7` / `7+3`; 299-multiple Exodus lock state; 1495 dual-expansion state; SP restored-Cainan Day-1 state; 605 phase-invariant gap state; 12000 Creation–Conquest transposition state; Priestly Day-1 origin state; Solar Day-4 origin state; 12600 dual-convergence boundary state; antediluvian 364 presupposition state; Egyptian-refinement etiology state; pre-exilic solar-priority hypothesis state; Mirror-test landing state; Mirror-test principle; composite-head Joshua lock state
-Major claim-status labels: textual datum; arithmetic fact; structural inference; typological reading; providential synchronization; historical-critical inference; theological claim; dependency-controlled; exploratory note; audit note
-Revision basis: author-directed Creation-decade discussion record, July 2026; 490d Repository Style Guide v2.5; Restart Capsule v11.18; State Vocabulary Register v1.19; Project Procedures v3.3; File_07, File_11, File_12, File_18, File_20, and File_53 Final sources as dependencies; File_00 foundation / archive-routing precedent
+
+Revision basis: Repository_Change_Archive · File_56
 
 # File_56 — Creation Decade Protocol: The Enochian Day-4 Phase-Anchor of the SP Cumulative Creation
+
+**Reading the study.** Sections 2–3 and 5 test a proposed Wednesday opening for the SP Cumulative week by comparing the placement of Adam and the spans to the Exodus in three traditions.
+
+The SP interval 13403–13396 BC remains seven years. In §2.3 it covers Days 4–10 of the decade beginning 13406 BC. The sixth-day label falls at 13401 BC on the Aaron line, while 13398 BC stays on the Moses line for lifespan sums. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -29,7 +40,7 @@ Revision basis: author-directed Creation-decade discussion record, July 2026; 49
 | `File_08` | Kings-controlled historical anchors `966 BC` and `516 BC` where the restored-Cainan temple pair is displayed. |
 | `File_11` | SP cumulative Adam row `13401–13398 BC` / `13403–13396 BC`; the `9200 × 25/23 = 10000` Watcher Bridge, which this file leaves unchanged; the `301 / 299 / 300` gap theorem. |
 | `File_12` | Enochian Wednesday-morning solar vector; Priestly Saturday-evening / Sunday-onset vector; `3.5`-day liturgical straddle; epagomenal exclusion `364 − 4 = 360`; `300/299` Enochian gearbox. |
-| `File_18` | Table-source for the MT (§6B), SP (§6C), and LXX (§6D) cumulative chronologies; §6C.1 phase-anchor amendment routed from this file. |
+| `File_18` | Table-source for the MT (§6B), SP (§6C), and LXX (§6D) cumulative chronologies; §6C.1 phase-anchor comparison. |
 | `File_20` | BJ / Jubilees fourth witness; Jubilees 6:23–38 calendar polemic embedded in the Flood narrative; §11 SP cumulative / Watcher-binding arithmetic. |
 | `File_25` | Law of Decimal Invariance; the `13406 ↔ 1406` decimal echo register. |
 | `File_33` | P23–P46 `125580 = 12558 × 10` encoding; this file supplies the `12558 = 299 × 42` derivation as a converging witness. |
@@ -38,7 +49,7 @@ Revision basis: author-directed Creation-decade discussion record, July 2026; 49
 
 ## 0. File-function
 
-`File_56` records the Creation Decade Protocol: the proposal, developed in the author-directed discussion record of July 2026, that the three cumulative Creation envelopes of MT, SP, and LXX all stand inside a common ten-year Creation decade (Days / Years 1–10), and that the traditions differ only in which segment of the decade each officially marks. MT and LXX mark Days 1–7 (Sunday through Sabbath), anchored to the Day-1 epoch of the Priestly reckoning. The SP marks Days 4–10 (Wednesday through Tuesday), anchored to the Day-4 epoch of the Enochian solar calendar, the day the luminaries were appointed.
+`File_56` records the Creation Decade Protocol: the proposal that the three cumulative Creation envelopes of MT, SP, and LXX all stand inside a common ten-year Creation decade (Days / Years 1–10), and that the traditions differ only in which segment of the decade each officially marks. MT and LXX mark Days 1–7 (Sunday through Sabbath), anchored to the Day-1 epoch of the Priestly reckoning. The SP marks Days 4–10 (Wednesday through Tuesday), anchored to the Day-4 epoch of the Enochian solar calendar, the day the luminaries were appointed.
 
 The file establishes the decade boundary ladder, the three tradition tables, the Aaron-member Adam selection that resolves the sixth-day placement inside the SP week, the dual-origin calendar etiology (Priestly from Day 1; Solar from Day 4), the 299-multiple solar ladder to the Exodus, the 12000-year Creation–Conquest transposition, the restored-Cainan decade states, and the bounded historical-theological tiers that motivate but do not carry the arithmetic.
 
@@ -99,8 +110,8 @@ Argument-control result: the file's proof burden rests on the arithmetic-fact la
 | §7 | Restored-Cainan decade states | `+460`; `70/69`; temple pair; `605` invariant |
 | §8 | The `3+7` / `7+3` segment-marking pattern and the BJ bridge | decade segment-marking states |
 | §9 | Historical-theological tiers | tier firewall; historical-critical inference |
-| §10 | Cross-file amendment routing | File_07 / File_18 / File_12 amendments |
-| §11 | Open items | audit notes |
+| §10 | Related studies | Phase anchors, calendar witnesses and Joshua |
+| §11 | Standing interpretations | Evidence and limits |
 | §12 | Cross-reference index | dependency mapping |
 
 ### 0.4 Machine Guards
@@ -219,7 +230,7 @@ Active state: MT / LXX Day-1 set; SP Enochian Day-4 phase-anchor state; File_18 
 
 ### 2.1 MT Cumulative — Day-1 (Sunday) set
 
-Anchor: Moses' death `1406 BC`; envelope `14011–14004 BC` (File_18 §6B; File_07 §1.2).
+Anchor: Moses' death `1406 BC`; envelope `14011–14004 BC` (File_18 §6A; File_07 §1.2).
 
 | Decade day | Weekday | Boundary span (BC) | Node |
 |---|---|---|---|
@@ -262,7 +273,7 @@ State-control note: under the default File_18 §6C reading, `13403 BC` is Day-1 
 
 Active state: Aaron-member Adam selection, SP; Aaron/Moses gap `3`.
 
-All three cumulative traditions place the Adam anchor at envelope-start minus `5`:
+All three cumulative traditions place the Moses member five years after the opening of the displayed week.
 
 | Tradition | Envelope head | Moses member (head − 5) | Aaron member (head − 2) |
 |---|---:|---:|---:|
@@ -354,7 +365,7 @@ Under the Mirror axiom, the SP implied Day-1 boundary lands across the civil axi
 14812 × 25/23 = 16100 = 7 × 2300
 ```
 
-The span is a Key-of-23 double-square (`23 × 23`) carried by `28 = 4 × 7`, and its Priestly expansion yields seven `2300`s — the Daniel 8 sanctuary span at sevenfold. The landing `AD 1406/1407` is the civil Mirror counterpart of the Conquest year `1406 BC`: the same coordinate the Day-1 boundary reaches by the same-side `12000` transposition of §6. The two operators are distinct by Machine Guard, yet they deliver the Day-1 boundary onto the same civil label from opposite sides of the axis — forward twelve millennia to the Conquest, and across the Mirror to the Conquest's AD counterpart.
+The span is a Key-of-23 double-square (`23 × 23`) carried by `28 = 4 × 7`, and its Priestly expansion yields seven `2300`s — the Daniel 8 sanctuary span at sevenfold. Section 6 reaches the Conquest at 1406 BC by counting 12000 years on the BC side. The two matched civil intervals here reach AD 1406t and AD 1407n. Their association with the Conquest is interpretive. Reflecting the single year 1406 BC under the earlier civil convention would give AD 1405.
 
 Mirror-test principle (registered by author direction): all patterns of this file must logically land meaningfully in the Mirror. This single landing is recorded as the sufficient demonstration of the test for the decade field; further Mirror landings may be added under the same state without reopening the principle.
 
@@ -452,27 +463,13 @@ Scholarly witness field (source-control note): the antiquity question is divided
 
 Closing theological note: whereas the Essene use of the 364-day calendar was schismatic, this file's reading holds that in the earliest period the sun, moon, and stars with their several calendrical systems were acknowledged in unity, becoming a cause of division only later — all beside the divine influence guiding the whole toward the summing up of all things in Christ (Ephesians 1:10). This note carries no arithmetic burden.
 
-## 10. Cross-file amendment routing
+## 10. Related studies
 
-Active state: author-directed post-final amendment routing; pressure tests pending.
+For the Samaritan Day 4 phase anchor, see File_07 §1 and File_18 §6C.1. For the calendar witnesses, including Jaubert, see File_12. The Joshua comparison in §7A belongs with the Joshua family of dates in File_22 §9A.3. The comparison preserves the Moses bridge of File_11 §9 and the protected `1411 BC` endpoint in File_06.
 
-| File / locus | Prior statement or state | Action taken (July 2 2026) |
-|---|---|---|
-| File_07 §1 | "All dates represent the end of the Creation-week, Day 7 complete / Year 7 complete..." | Amended with the SP Day-4 phase-anchor exception: under the File_56 state, the SP cumulative envelope foot `13396 BC` is Day 10 complete; the default reading remains active for MT, LXX, and all SP regular chronology. |
-| File_18 §6C | SP cumulative table, Day-1 implicit | §6C.1 added: Day-4 phase-anchor display (implied Day 1 `13406`; Aaron / Adam member `13401`; Day-10 terminus `13396`), coexisting with the default table. |
-| File_12 bibliography vector | Talmon; VanderKam; Elior; Ben-Dov; Ratzon and Johnson | Jaubert added; divided-witness note recorded; File_56 hypothesis classified as historical-critical inference under that field. |
-| File_11 §9 | `13398` Moses-member bridge | No change; cross-reference only, per Machine Guard. |
-| File_53 §18; File_20 §11 | SP cumulative / BJ and Watcher arithmetic | No change; the Day-10 relabel enriches without altering. |
-| File_06 Track A | `1411 BC` protected target | No change; protection extended by this file's Machine Guard to the new `14001 / 1401` register. |
-| State_Vocabulary_Register | — | v1.18 Part D §D.17 File_56 Convention Entry registered. |
-| Restart Capsule | — | v11.16 File_56 integration update; Appendix AA row; no Primary anchors inventory change (decade labels are derived display states under Register §D.3). |
-| 490d Repository Style Guide | — | Pointer refresh to Register v1.18 / Capsule v11.16. |
+## 11. Standing interpretations
 
-Routing addition (bounded): the §7A composite-head Joshua lock cross-registers with `File_22` §9A.3 (Joshua node family); no other routing change. The three routed amendments (File_07 §1; File_18 §6C.1; File_12 bibliography vector) were found unapplied at the July 6 2026 pressure test and applied July 6 2026.
-
-## 11. Resolved items and standing notes
-
-Active state: Finalization closure, July 2 2026; author-directed resolutions applied per the sense of the wider corpus; item 2 flagged as author-intent inference.
+Item 2 remains an inference about authorial intent.
 
 | # | Item | Resolution |
 |---|---|---|
@@ -480,8 +477,6 @@ Active state: Finalization closure, July 2 2026; author-directed resolutions app
 | 2 | LXX Day-10 same-tradition lock (`14891 BC`) | Closed as structural datum: the LXX requires no Day-10 lock because it stands on its own `299 × 45 / 13500` rail and is excluded from the `12600` convergence by Machine Guard [12600 DUAL-CONVERGENCE BOUNDARY]. The cross-tradition observation `14891 − 2891 = 12000` (SP regular Arphaxad) is retained as exploratory note only. This closure is an author-intent inference; reopen on author direction. |
 | 3 | `605 = 600 + 5` fives-block fitting | Closed as display decomposition: the `5` reads as the transitional five, matching the `+5` gain of `1495 × 300/299 = 1500`, and `11 × 11` as the `1/100`-scale echo of the SP `110 × 110` scalar. Structural-inference display; no further fitting required. |
 | 4 | Chronicles-lists 360-day mapping analysis | Reclassified from audit note to author-side future witness (Tier-2 evidence pointer). Its absence does not affect the Tier-3 arithmetic per Machine Guard [TIER FIREWALL]. |
-| 5 | Finalization and pressure test | Author-invoked Finalization July 2 2026; Draft marking removed; full pressure test complete July 6 2026. |
-| 6 | Repository_Change_Archive update | Standing repository-wide item; pending until the current Archive source is supplied or explicitly authorized. |
 
 ## 12. Cross-reference index
 
@@ -502,4 +497,8 @@ Active state: Finalization closure, July 2 2026; author-directed resolutions app
 | Protocol Mirror control; civil cross-axis span `BC + AD − 1`; suffix conventions | File_00; File_07 operator field |
 | AD 1446 Cross-Mirror precedent for AD-side Conquest-field landings | File_20 |
 
-END OF FILE_56 (Final — author-invoked Finalization July 2 2026; full pressure test complete July 6 2026; convention entry: registered at State_Vocabulary_Register v1.18 §D.17).
+For the conventions, see State Vocabulary Register §D.17.
+
+## Scope of the argument
+
+Section 5 uses the SP implied opening, the MT close and the LXX opening. Expansion by 300/299 adds 40, 42 and 45 respectively. Those chosen boundaries explain how each total is obtained. The SP weekday origin is an inference from the comparison with Jubilees in §8. The SP text supplies no explicit Day 4 declaration.

@@ -1,30 +1,46 @@
-File: State_Vocabulary_Register_v1.58
-Title: 490d State Vocabulary Register v1.58 — Files 71–73 and SP Noah/Shem Reconciliation
-Status: Revised control v1.58 — October 7 2026 combined release; first-upload source/control bytes verified at 2026-10-07T23:18:14.536489Z. Author-authorized Final Files 71–73 are registered at §§D.47–D.49 with paired Capsule v11.57 §§10.34–10.36; separately owned SP reconciliation is §D.50 / §10.37. Independent guard/route verification passed at 2026-10-07T23:22:25.401217+00:00; the scoped SP central-registration debt is complete. Dated recording state: at preparation on 2026-10-07T23:25:04.272061Z, this status-only record had not yet been uploaded; its later served-byte check is recorded separately. Recorded first-upload hashes identify the prior verified served stage, not these edited metadata bytes. Inherited source ownership, trust qualifications, ordinary anchors, Sothic working-amendment status and bounded repair scope remain unchanged. Focused verification only.
-Prior v1.57 status note: v1.57 — October 7 2026 File_52f Revised-source integration at §D.46; September 25 Rounded coordinate and whole-span anchor clarifications registered with bounded qualifications in §§D.12–D.14. Inherited chronology, source identities, and unrelated controls remain intact. Integration verification only; no separate File_52f Finalization or new full pressure test. Local release candidate; deployment pending.
-Prior v1.56 status note: v1.56 — October 6 2026 bounded 2 Esdras supportive-literature integration at §D.45; exact guard registration and focused amendment verification only; no new Primary anchor, operator, global rule, or full-file pressure test. Local release candidate; deployment pending.
-Prior v1.55 status note: v1.55 — September 13 2026 bounded pre-Pro canonical refresh, including a same-day follow-up refinement. §D.44 supersedes the prior Abraham–Levi-only `−33` scope shorthand, withdraws the over-specific `2133 BC = Nahor` assignment, records `2106 BC` only as a qualified symmetric Nahor-birth candidate, registers the Payne provenance distinction for `33 + 397`, and retains the Shem `2558/2556` role-state clarification, cumulative-week ontology, Aaron-before-Moses phase guard, and File_18 LXX Peleg/Reu/Serug table correction. §D.43 Lamech controls remain unchanged. Prior v1.54 retained. Focused amendment verification only; no new full-file pressure test.
+File: State_Vocabulary_Register_v1.59
 
-Prior v1.54 status note: September 8 2026 author-directed wording clarification of §D.43. `753` is attested LXX and retained as the author-preferred original LXX lifespan; `182` is restored, `571` calculated, and only their combination is component-wise reconstructed. The v1.53 numerical settlement, non-operative `188`, appendix-only MT-derived LXX `777`, and inherited controls remain unchanged. Prior v1.53 retained; focused verification only, no new full-file pressure test or separate source re-Finalization.
-Primary domain: Methodological
+Title: 490d State Vocabulary Register v1.59 — Final Study Vocabulary and Machine Guards
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
+Primary domain: Methodological, Regular, Cumulative, Rounded, Calendar, Mirror and Comparative
+
 Canonical source: Markdown
-Revision basis: exact public Register v1.57 and companion parents preserved October 7 2026; exact author-authorized Final Files 71–73; first-upload Register v1.58 / Restart Capsule v11.57 §§10.34–10.37 verified at 2026-10-07T23:18:14.536489Z; Style Guide v2.5; Procedures v3.5; Archive v1.60 / Manifest v32. Current verification record below distinguishes verified first-upload publication from the separately documented preparation of this metadata-only record. No separate Sothic Finalization or new full-repository pressure test is claimed.
-Prior v1.57 revision basis: exact live State Vocabulary Register v1.56 retrieved October 7 2026 as frozen parent; combined September 25–29 whole-span study including LXX/SP Appendix D; explicit user request to integrate the study and update affected files; September 25 author clarifications in current Files 51a/51b/52a/52b; File_52f Revised integration edition; Restart Capsule v11.56; Style Guide v2.5; Project Procedures v3.5; Archive v1.59 / Manifest v31 local candidates.
-Prior revision basis: State Vocabulary Register v1.53 frozen parent; September 8 2026 clarified File_18 and bounded File_00 source pointer; Restart Capsule v11.53; Style Guide v2.5; Project Procedures v3.5. Existing archive/manifest entries remain prior publication records, not refreshed release claims.
-Related files: 490d Repository Style Guide v2.5; Project_Procedures v3.5; Restart Capsule v11.55; September 6 amended File_12; September 6 amended File_22; September 6 amended File_70 Supplement A; current Final File_70; File_18 bounded Lamech-`188` correction; Files 00, 01, 05, 06, 08, 09, 10, 11, 12, 13, 14, 16, 17, 18, 20, 21, 22, 29, 34, 36/P19, 43, 45, 46, 50c, 51a, 52e, 53, 54, 67, 68, and 69; Repository_Change_Archive v1.52 and Publication Manifest v24 as prior release controls; September 8 File_18/File_00/File_17/File_46/File_51a Lamech amendment/routing. September 6 Sothic and September 7 calibration trust scopes remain unchanged. Source-hierarchy wording clarification: File_18 / File_00, September 8 2026. Current integration companions: Files 07/08/15/17/18; File_46 operator controller unchanged; Restart Capsule v11.55; Repository_Change_Archive v1.58 and Publication Manifest v30 (local candidates, deployment pending). Current File_52f integration companions: File_00; File_51a; File_51b; File_52a; File_52b; File_52f; Register v1.57 §D.46; Restart Capsule v11.56 §10.33; Archive v1.59 / Manifest v31 local candidates.
-Current companion clarification (October 7 2026): the Related-files paragraph above is retained verbatim as inherited release context. For this coordinated release, the active companion identities are Register v1.58 §§D.47–D.50, Capsule v11.57 §§10.34–10.37, Style Guide v2.5, Procedures v3.5, Archive v1.60 and manifest v32. See the current verification record for stage-specific evidence and the separately documented status-only recording stage.
 
-# 490d State Vocabulary Register v1.58
+Related files: File_00 for source ownership, File_11 for the Gears, File_18 for dates and the studies named in each entry.
+
+Revision basis: Repository_Change_Archive · State_Vocabulary_Register
+
+For the distinction between tribal names and territorial shares, see §D.34.3.
+
+# 490d State Vocabulary Register v1.59
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular chronology.** Use the three Gears for Noah and Shem alone. Their matched Flood dates follow the selected row. A local change in Shem’s reference can leave Noah and the Flood fixed. With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the MT G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC.  
+> **Earlier generations.** Keep Adam through Lamech on the ordinary dates. Dean considers backward extension likely intended but too complex for routine use. Identify it explicitly in a side comparison such as Kenan and second Cainan (Capsule §1.16). Adam’s Year 6 opens normally at 4116 BC or, with −215, at 3901 BC (Capsule §1.3a).  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry one chosen position back to Adam and forward through Moses. Each patriarch has an ordinary width of 2 + 3 + 2 = 7 years. The middle three come from Aaron’s 123 years and Moses’ 120. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** The MT ±2 years at 360 days per year give ±720 literal **days**. The day-for-year comparison gives the Sumerian King List (SKL) −720, 0, +720 literal **years** about the primary. Each ruler has the local ±2 comparison, without the three Aaron–Moses years. Select any expressly used local position separately from the larger scale and the optional +30, before rounding (Files 78–79).
 
 ## 0. File-function
 
-This Register is the single active home for per-file modal-state vocabulary, per-file convention updates, and per-file Machine Guards that were previously accreted into the 490d Repository Style Guide. The Style Guide v2.5 retains generic, repository-wide rules and the generic glossary entries (former §31.1–§31.37); this Register holds everything file-specific.
+Use this Register to identify what a term means in a particular file, when a comparison applies and which source controls the calculation. The Style Guide v2.5 retains repository-wide rules and the generic glossary (§§31.1–31.37). The Register holds the file-specific entries and Machine Guards.
 
-Numbering from the Style Guide v2.4 source is preserved exactly so that any existing cross-reference of the form `Style Guide §31.x` or `Style Guide §32x` resolves here without renumbering. A reference to `Style Guide v2.4 §31.139` is now read `State Vocabulary Register §31.139`.
+Older references to Style Guide v2.4 §31.x or §32x retain their original identifiers here. For example, read `Style Guide v2.4 §31.139` as `Register §31.139`. For a repeated identifier, use the section title as well (§0.1).
 
 Control status: the entries in Parts A, B, and C are active controls, equal in authority to their former placement in the Style Guide. The Repository_Change_Archive holds historical records only and is non-controlling.
 
 When new files are finalized, their state vocabulary, convention updates, and Machine Guards register here. The Style Guide and Project Procedures receive at most a one-line pointer.
+
+**How to read this edition.** Start with the file that owns the event or operation. Identify the tradition, the Regular or Cumulative count, the event, its phase and the boundary held fixed. A repeated year can belong to several events. For example, 2556 BC can denote the Actual MT elected-line Shem, the mod-5 MT Shem or the Regular MT mod-50 Flood and Arphaxad. Regular MT Shem at mod-50 is 2656 BC (File_78 §2.3).
+
+The entries in Part D record later registrations and specific changes to earlier instructions. Apply the later ruling only to the issue it names. Treat earlier verification records as evidence only for the edition and scope they identify.
+
 
 ## 0.1 File map
 
@@ -35,16 +51,41 @@ When new files are finalized, their state vocabulary, convention updates, and Ma
 | Part C | File_36, File_41, File_45 glossary additions and Machine Guards | Style Guide v2.4 update-record subsections |
 | Part D | Post-migration file registrations | Post-final file-specific entries |
 
+**Active reading.** The inherited map identifies the original migration. Part A now extends through §31.167b. Part B keeps the inherited gaps and order. Cite the full titles for the following six destinations.
+
+| Inherited citation | First destination | Second destination |
+|---|---|---|
+| §31.91 | [Source-retained design claim](#3191-source-retained-design-claim) | [Dependency-controlled SKL textual datum](#3191-dependency-controlled-skl-textual-datum) |
+| §32M.1 | [File_20 state labels](#32m1-file_20-state-labels) | [File_20 Capsule absorption](#32m1-capsule-absorption) |
+| §32O.1 | [File_22 state labels](#32o1-file_22-state-labels) | [File_22 Capsule absorption](#32o1-capsule-absorption) |
+
+| Subject | Start here | Scope to carry forward |
+|---|---|---|
+| Meaning in a named source | [Part A](#part-a-per-file-modal-state-glossary-migrated-style-guide-313831167), [Part B](#part-b-per-file-convention-updates-and-machine-guards-migrated-style-guide-32a32u), [Part C](#part-c-file_36--file_41--file_45-glossary-additions-and-machine-guards-migrated-from-style-guide-v24-update-record-subsections) | Check the named file, then any specific later qualification in [Part D](#part-d-post-migration-registrations). |
+| Gears and the SP count | [§32E](#32e-file_11-three-gear-cross-file-convention-update), [§D.38](#d38-nested-2--720-three-gear-control-correction), [§D.44](#d44-terah-through-levi-shem-and-the-cumulative-week), [§D.50](#d50-sp-noah-shem-and-the-flood) | File_11 defines the Gears. File_18 supplies the dates. Select one binding of Shem at a time. |
+| Calendar and coordinates | [§D.13](#d13-file_51a--file_51b-handoff-and-rounded-conquest-block-display-guard), [§D.14](#d14-file_51b-convention-entry--cross-polarity-mirror-and-deep-time-translation-engines), [§D.46.2](#d462-operator-and-rendering-clarifications) | State the season, origin and operation. Keep civil elapsed time, Rounded width, phase comparison and digit reversal separate. |
+| Resolution and rounding | File_00, Book 3 method. File_78 §§1–2 and File_79 §1 | A half-day represents 0.5, 5, 50 or 500 years. A whole day represents 1, 10, 100 or 1000 years respectively. |
+| Comparative studies | [§D.47](#d47-file_71-regular-mtsplxx-creation-to-noah-comparative-engine--final-registration), [§D.48](#d48-file_72-regular-mtsplxx-genealogical-comparative-synthesis--final-registration), [§D.49](#d49-file_73-cumulative-mtsplxx-creationshem-comparative-synthesis--final-registration) | Files 71–72 compare Regular rows. File_73 compares Cumulative envelopes. Check §D.50 separately for SP. |
+
+**Current sources.** Use the Restart Capsule and the named Final studies. Register §§D.51–56 correspond to Capsule §§10.38–43 and File_00 §C.5. For subsequent rulings on earlier entries see §D.57. For the study index see §D.58. Follow File_78 §1 and Capsule §1.11a from the day-year principle to seasonal rounding. Files 78 and 79 govern Mod50 and Mod500. **Quick links.** [74 · Cross](#d51-file_74--the-cross-at-the-center-of-time--gospel-calendars-the-hour-and-the-day-year) · [75 · Constants](#d52-file_75--constants-prime-quadruplets-and-the-basel-sum) · [76 · Geometry](#d53-file_76--square-circle-and-rainbow-geometry) · [77 · Trunk](#d54-file_77--the-rounded-mt-trunk-and-its-branches) · [78 · Four resolutions](#d55-file_78--four-resolutions-of-the-chronology--regular-and-cumulative-mt-sp-and-lxx) · [79 · King lists](#d56-file_79--the-sumerian-king-list-berossus-and-the-gospel-generations-at-mod-500) · [Later rulings](#d57-later-rulings-on-previously-registered-studies) · [All studies](#d58-index-of-local-state-vocabulary-and-machine-guards)
+
+> **Order of operations.** Identify the year a day represents before rounding the dated event to Nisan or Tishri. For genealogies derive Mod5 and Mod50 separately from the original ages. For Mod500 project each selected Mod50 event from the 6 BC origin, then measure between projected positions. A tie in distance goes toward the origin. For SKL and Berossus select any source offsets before projection (§D.38, Files 78 §§1–2 and 79 §1). File_52f’s symmetric AD 6 width uses a different origin (§D.46.2).
+
+> **Scope of the migration guard.** “All entries below” refers to the material relocated from Style Guide v2.4. Read later registrations and qualifications with their named sources. The Repository Change Archive preserves dated records.
+
+
 Machine Guard [REGISTER MIGRATION FIDELITY]:
 All entries below are verbatim relocations from Style Guide v2.4. Do not treat relocation as revision. If an entry appears to conflict with a repository file, resolve it exactly as it would have been resolved when the entry lived in the Style Guide.
 
 ---
 
-# Part A. Per-File Modal-State Glossary (migrated Style Guide §31.38–§31.167)
+## Part A. Per-File Modal-State Glossary (migrated Style Guide §31.38–§31.167)
 
 ### 31.38 Three-Gear Protocol state
 
 A File_11 state in which Gear 1 / Japheth, Gear 2 / Shem, and Gear 3 / Ham function as simultaneous Gear settings under Shem Superposition. Gear 1 is `+0`, Gear 2 is `+2`, and Gear 3 is `+4` from Gear 1 / `+2` from Gear 2. These settings are not corrections of one another. The active Gear, figure, operator, and dependency must be stated before applying a Gear shift.
+
+> **Scope of the Regular Gears.** Apply the three Regular Gears to Noah and Shem. Their matched Flood openings remain available. The author considers backward propagation likely and uses it conditionally in the Kenan and second Cainan comparison. Keep that exception separate from the Cumulative Filling Protocol in §31.40 (File_11 §§1.1–1.6, Restart Capsule §§1.5 and 1.16).
 
 ### 31.39 Flood-Gear rail state
 
@@ -101,6 +142,8 @@ A Christological Passion-date pair state. `AD 33n` is the preferred Friday Nisan
 ### 31.52 File_13 day-year purification display
 
 A birth-of-Christ day-year state in which Dec 25, 1 BC is Day -6, the inclusive eighth-day circumcision reaches Jan 1, AD 1, and the traditional 40th-day purification reaches symbolic AD 33 by 39 full days. AD 34 may be retained only as a completed-period / exclusive-end purification display state. AD 34 is not a Passion-date state.
+
+> **Which days are counted.** File_13 §7 assigns December 25 the signed label Day −6, symbolic 7 BC. Seven Julian days reach Day +1, the eighth day inclusively. For purification, 39 elapsed days give the inclusive fortieth day (AD 33) and 40 give the completed period (AD 34). On the local 360-day map, Day 265 to the opening of Day 271 spans six steps with five intervening days. Here December 25 projects to 6n BC, or 7t BC at the preceding evening, before Mod0.5 (File_78 §1.1 and Register §32G).
 
 ### 31.53 Matthew exile-bearing Abraham head bracket
 
@@ -207,6 +250,8 @@ The File_14 display `60 + 215 = 275`. It is a compressed boundary form used in T
 
 A File_14 boundary-envelope state generated by adding one full Creation year to the `275` variant gap. The controlling Year-6 example is `4176n BC → 3901n BC = 275`; `3901n BC → 3900n BC = 1`; therefore `4176n BC → 3900n BC = 276`. This preserves `275` as the variant gap and permits the exact conversion `276 × 70/69 = 280`.
 
+> **Year 6 at 3901n BC.** In the shorter MT, 4116n BC shifted by −215 gives Adam’s ordinary Year 6 at 3901n BC. A hypothetical Gear 3 shift from 3899 BC would occupy the same position. Count it once. The step to 3900n BC completes Year 6 (File_14, Restart Capsule §1.3a).
+
 ### 31.63 Triple-1656 Spine
 
 A File_14 structural state in which LXX Maximum, MT Minimum, Flood, and Fall-of-Jerusalem date-states align through repeated `1656` spans. This state must preserve its active endpoint and boundary labels, especially `5555 BC`, `5554 BC`, `3899 BC`, `3898 BC`, `2243 BC`, `2242 BC`, `587 BC`, and `586 BC`.
@@ -217,7 +262,7 @@ A reciprocal or reflected typological structure that uses mirror-like language w
 
 ### 31.65 LXX Maximum node-label state
 
-A File_14 state separating the LXX Maximum Creation labels by node-class: `5561 BC` as Creation Week opening / Year-1 display; `5560 BC` as Year-1-end display; `5556 BC` as Year-6 / Adam-state display; `5555 BC` as Year-7-start boundary; and `5554 BC` as endpoint / Year-7-end display. Do not collapse these labels into one LXX Maximum date.
+A File_14 state separating the LXX Maximum Creation labels by node-class: `5561 BC` as Creation-week opening / Year-1 display; `5560 BC` as Year-1-end display; `5556 BC` as Year-6 / Adam-state display; `5555 BC` as Year-7-start boundary; and `5554 BC` as endpoint / Year-7-end display. Do not collapse these labels into one LXX Maximum date.
 
 ### 31.66 `587/586 BC` adjacent Fall of Jerusalem date states
 
@@ -288,15 +333,21 @@ A source-history conversion state in which older website tables are translated b
 
 ### 31.82 SP Shem Superposition
 
-The Samaritan Pentateuch Noah/Shem field with separately named Noah/Flood-bound and Arphaxad-bound comparisons. The `599+ / 600` distinction requires interval-specific ordinal/completed-year qualification, not a whole-chain toggle. The September 18 correction controls these bindings: the primary/lower companion is a Noah/Shem person-station lookup only, with companion = primary minus one. Native G2 Noah is `3493/3492` and Shem `2993/2992`; the retained `2991/2990` Shem and `2391/2390` death pair is G1 under named bindings. No companion propagates into Adam through Lamech or Arphaxad onward. Native G2 Flood `2893→2892` is an independent event start→close pair; it is not a Noah/Shem companion pair. File_18 §§3.1–3.2.1 and §D.50 supersede the former upstream-ripple interpretation.
+The Samaritan Pentateuch Noah/Shem field with separately named Noah/Flood-bound and Arphaxad-bound comparisons. The `599+ / 600` distinction requires interval-specific ordinal/completed-year qualification, not a whole-chain toggle. Under File_18 §§3.1–3.2.1, the primary/lower companion is a Noah/Shem person-station lookup only, with companion = primary minus one. Native G2 Noah is `3493/3492` and Shem `2993/2992`; the retained `2991/2990` Shem and `2391/2390` death pair is G1 under named bindings. No companion propagates into Adam through Lamech or Arphaxad onward. Native G2 Flood `2893→2892` is an independent event start→close pair; it is not a Noah/Shem companion pair. File_18 §§3.1–3.2.1 and §D.50 supersede the former upstream-ripple interpretation.
+
+> **Samaritan ordinal check.** At the G2 Flood opening in 2893 BC, Noah’s 3493 BC primary gives 600 completed years. The 3492 BC companion gives 599 completed years, placing him in his 600th year. From that companion a full 600 years reaches the independent Flood close in 2892 BC (File_18 §3.1, §D.50).
 
 ### 31.83 Abraham / Terah four-position field
 
 The File_18 variant field in which Abraham has two birth states, `1951/2166 BC`, while Terah has four birth/death states because the `+60 Terah` state doubles the `±215 Sojourn` field. The four Terah states are `2021–1816 BC`, `2081–1876 BC`, `2236–2031 BC`, and `2296–2091 BC`. Terah's begetting display is `70/130 state-dependent`. This field remains four-position through 2nd Cainan if restored 2nd Cainan is inserted; the eight-position field begins at Arphaxad / Flood and propagates back to Adam.
 
+> **Terah’s lifespan by witness.** The four listed lives of 205 years apply to MT and LXX. In full-430 Regular SP, Terah lives 145 years from 2236 to 2091 BC on the textual track and 205 years from 2296 to 2091 BC on the +60 track. Abram’s birth stays at 2166 BC and his call at 2091 BC. Terah’s age at Abram’s birth changes from 70 to 130. Cumulative SP retains 145 (File_18 §§3.2.2 and 6C, Restart Capsule §1.12).
+
 ### 31.84 2nd Cainan variant-boundary state
 
 The File_18 state in which restored 2nd Cainan is inserted between Arphaxad and Shelah without making 2nd Cainan himself an eight-position row. 2nd Cainan retains four possible dates, like Terah: births `2611/2551 BC` and `2396/2336 BC`; deaths `2151/2091 BC` and `1936/1876 BC`. The eight-position field begins with Arphaxad / Flood and propagates back to Adam only when restored 2nd Cainan is explicitly opened. The resulting generational variant-count ladder is `12–8–4–2–0`: Adam through Arphaxad / Flood have eight possible dates; 2nd Cainan through Terah have four; Abraham through Joseph / Levi have two; Kohath and Amram have zero direct regular pivot dates; Aaron / Moses onward remain fixed / unaffected.
+
+> **How to read the ladder.** Pair the generation count with the number of possible dates in each successive arc. The four pairs are 12 with 8, 8 with 4, 4 with 2, and 2 with 0. The last zero refers to direct Regular pivot dates for Kohath and Amram. See §31.84a.
 
 ### 31.84a Pentateuchal Funnel / all-even structural harmony state
 
@@ -334,6 +385,8 @@ A dependency-controlled display-state in which cumulative Flood and SKL Long Day
 
 A File_34-controlled SKL / Berossus span. File_18 may preserve `360 × 360 = 129600` as a table datum, but dependent files must not locally rederive it unless the File_34 operator field is opened.
 
+> **Tammuz in the chart.** In File_34 §5 the Short reign begins at 125286 BC and lasts 36000 years. Its midpoint is 107286 BC. The Long opening is 125286 + 6480 = 131766 BC (File_21 §8.2). These dates have different roles in File_18 §7.6. The chart resolves the midpoint without altering the separate 129600-year dependency.
+
 ### 31.90 Total SKL span +720 rail
 
 A display-state in which the total SKL span `453600 = 1260 × 360` checks only when the SKL Short Pre-Creation `+720` rail is active. Do not use this value as a generic SKL total without naming the active rail.
@@ -349,6 +402,8 @@ An SKL / Berossus datum preserved in a local file because the table requires it,
 ### 31.92 Author-resolved Etana SKL row
 
 The File_18 SKL row where Etana displays `1500` years and `11696–10136 BC`, while ordinary same-side subtraction gives `1560`. File_21 resolves the row by preserving `1500` as the source-retained reign value, preserving `11696–10136 BC` as the visible variant range, and making the proof-bearing harmonic the opening-anchor relation: `11696 − 1406 = 10290 = 210 × 49`. Do not develop the row around `49 × 40`, and treat `116936 BC` as a typo for `11696 BC` if that malformed label appears in legacy material.
+
+> **Two Etana openings.** File_24 §4 uses 11636 BC in the standard column. Its 1500 years end at 10136 BC. File_21 Table 6.2 instead displays 11696 BC to the same endpoint. Only the latter opening gives the 10290 years to the Conquest.
 
 ### 31.93 Rounded Scaffold non-retrojection state
 
@@ -382,13 +437,15 @@ A Creation-week node-class distinction used in File_22. `14004/4114` is the Nisa
 
 A File_22 phase-sensitive display in which the ordinary Aaron/Moses `3`-year branch and the Tishri/Nisan phase-resolved `3.5`-year branch remain simultaneous. Decimal-looking values such as `1446.5 BC` must be treated as phase-state displays, not ordinary decimal chronology.
 
+> **Counting the Cumulative span.** Carry the selected two-year displacement once along the linked Cumulative lives from Adam through Moses. The two flanks and the difference between Aaron’s 123 and Moses’ 120 give 2 + 3 + 2 = 7 whole years. Use 7.5 only when the named Tishri and Nisan endpoints give the 3.5-year middle span (§D.44.3–4, Restart Capsule §1.11).
+
 ### 31.101 Jared / 2nd Cainan `460` ladder
 
-A File_22 Watcher / Cainan state connecting Jared and restored 2nd Cainan through `460`, `2300`, `4600`, and related scalar forms. Preserve whether a row is cumulative, regular, lifespan, birth-transfer, or dependency-controlled.
+In File_18 §§6A–B and File_22 §6.1, select Jared’s original position or his position 460 years earlier. Measure from each to the birth and death of restored Cainan. The respective **completed** lengths are 4600 and 5060 from original Jared, 5060 and 5520 from the earlier position. These give 10, 11 and 12 units of 460. The corresponding label differences are one greater in this comparison. Preserve the separate Regular lifespan, Cumulative restoration and birth transfer.
 
 ### 31.102 Birth-transfer composite `6900` state
 
-A File_22 composite harmonic state in which `4600 + 2300 = 6900 = 15 × 460` joins Jared and regular restored 2nd Cainan's birth through birth-transfer structure. It is not a direct same-side span to the death of 2nd Cainan at `2091 BC`.
+In File_22 §7.10 the completed 4600 and birth transfer of 2300 give **6900 = 15 × 460** to Regular second Cainan’s birth in 2551 BC. Dean also expresses the result as `9451 − 2551`. Ending 4600 years at 4851 BC implies 9451 BC as a comparison point. The original Jared range remains 9459–9452 BC. The distinct death calculation gives `9459 − 2091 = 7368`.
 
 ### 31.103 File_22 Residue Protocol state
 
@@ -578,6 +635,8 @@ The File_37-dependent state in which the terminal member of P23 is used: `31729 
 
 The File_32 pairwise `k`-difference enrichment scan. The recomputed Direction Summary value for P23 is `+50.669% ≈ +51%` over n = `10` to `30`, with peak `+153.333%` at n = `10`. Treat the Wobble as a freshly recomputed statistical result under the reconstructed File_32 metric, not as a formal probability model for providential design by itself.
 
+> **The sample behind the peak.** Here 23 is the divisor tested on pairs of k values. P23 as an indexed quadruplet starts at 31721 (§31.136). The sample starts at P2. For n = 10, six of 45 pairs meet the test. Relative to 1/19 this gives +153.333%, the largest value **within n = 10–30**. The mean over those 21 sample sizes is +50.669%. At n = 9, outside that window, five of 36 give +163.889%. See File_32 §§3.1–3.4 and §D.8.2.
+
 ### 31.139 File_33 Ordinal Lock / Ordinal Authentication state
 
 A File_33 state in which a prime-grid target is tested by both Value Lock and Ordinal Lock. The Value Lock uses the Prime Quadruple value or rail-derived anchor. The Ordinal Lock uses the ordinal `n` of the Prime Quadruple through patterns such as `n² × Unit` or `n × Constant`. This state is final in File_33, but it remains non-retrojected into File_32 as File_32's ordinary local base operator.
@@ -644,10 +703,12 @@ The Coordinate Mirror of the P2 rails-window: P2 `B = 6`, `M = 36`; coordinate c
 
 A File_32 / File_24 dependency state in which the SKL Enmenduranan / Enoch-figure pair `45996/45966 BC` lands on the Coordinate Mirror of the P2 `36/6 BC` rail-window: `45996 BC → AD 5 = 46000` and `45966 BC → AD 35 = 46000`. It is not a direct P46 civil-span claim.
 
-### 31.151 Full P31 bisection audit state
+### 31.151 P31 midpoint on the File_50a Base-90 grid
 
-The File_32 audit state preserving the source statement `72000 + 72000 = 144000` without promoting it under ordinary rails. The checked ordinary-rail facts are `P31 B − P4 M = 72216 − 216 = 72000` and `P45 M − P4 B = 144186 − 186 = 144000`. The full bisection requires a separately named second-side operator.
+**Ordinary dates (File_32 §1.8).** `P31 B⁺ − P4 M⁺ = 72216 − 216 = 72000`. The full `144000` starts at P4 B⁺, `186 BC`. Measured from that date, P31 B⁺ gives `72030` years and leaves `144186 − 72216 = 71970` to P45 M⁺. Preserve both ordinary rails.
 
+
+**Civil dates (File_50a §§1.1–1.1b and File_32 §1.8a).** For P4, P31 and P45 apply §D.16 to every row. `Civil = V + 6 = B⁺ − D` with `D = 0, +30, −30` respectively. The midpoint is P31 at `72186 BC`. Both `72186 − 186 = 72000` and `144186 − 72186 = 72000` hold on this grid. The signed difference is fixed. No ordinary `+60` rail or additional anchor is authorized.
 
 ### 31.152 File_34 post-final citation-control state
 
@@ -668,6 +729,8 @@ The File_34 SKL / Berossus unification state using `72`, `6480`, `12960`, `13680
 ### 31.156 Cosmic Pixel state
 
 The File_34 scale-state in which `720 = 2 × 360` expresses the scaled Shem anomaly. It is related to the `+2 local rail`, but it is not interchangeable with the local two-year rail unless the active file explicitly shifts from local date scale to SKL / Berossus scale-state.
+
+> **Scale and sign.** The +720 label selects the positive SKL member. Section D.38 gives both directions. First distinguish the literal 720 days in two 360-day years from the 720 years in the scaled comparison. A ruler’s local ±2 years is a separate selection.
 
 **Active supersession (v1.47):** §D.38 supplies the complete topology. The local state is `−2/0/+2` about Gear 2 / Shem, and the SKL state is its exact `360:1` dilation `−720/0/+720`. The older sentence remains migrated source history, not the complete current guard.
 
@@ -726,11 +789,11 @@ A dependency state in which File_55 applies its Moses-node primer to the File_34
 
 ---
 
-# Part B. Per-File Convention Updates and Machine Guards (migrated Style Guide §32A–§32U)
+## Part B. Per-File Convention Updates and Machine Guards (migrated Style Guide §32A–§32U)
 
-## 32A. File_00-Derived Convention Update
+### 32A. File_00-Derived Convention Update
 
-The following repository-wide conventions are adopted from the finalized `File_00` revision.
+> **Default year opening.** Use Nisan for every chronology unless the source specifies another opening. Preserve an explicit Tishri phase and any finer event date. The suffix in 6n BC marks a year opening. Nisan 6 names a day of the month (File_00, Restart Capsule §1.1).
 
 1. `n` and `t` are calendar-state display labels: `n = Nisan-state label`; `t = Tishri-state label`.
 2. A suffixed date must preserve its suffix unless a controlled revision explicitly converts it into an exact phase-resolved computational state.
@@ -743,16 +806,18 @@ The following repository-wide conventions are adopted from the finalized `File_0
 9. Residual day-year lift may explain displays such as `6.9 days → 7.0 days` and `172.5 physical residue-days → 175 residual-display days`, but those display constants must not be fed back into civil-date arithmetic.
 10. The `294/293` ratio is an Enochian side ratio, not a Key-of-23 operator.
 
-## 32B. File_02-Derived Flood / SKL Convention Update
+### 32B. File_02-Derived Flood / SKL Convention Update
 
-The following conventions are adopted from the pressure-tested `File_02` revision and its post-pressure SKL textual-datum, Enochian 1260 / 1274, and File_34 citation-control patches.
+Read File_02 with the SKL textual datum, the Enochian 1260 / 1274 comparison and the File_34 citation rule.
+
+> **Units of the selected displacement.** Read +2 and +720 below as selected members of the two ranges in §D.38. The local MT shift of ±2 years equals ±720 days on a 360-day calendar. The corresponding SKL displacement is ±720 years. Select the member in its own units before projecting a date (File_79 §1.2).
 
 1. Use `MT Minimum-Regular` for the forward-most regular MT comparison state.
 2. Use `MT Standard-Normal` for the normative operating MT state under the full 430 years in Egypt and without `+60 Terah`.
 3. Do not use bare `MT Regular` when the minimum and standard-normal states could be confused.
-4. Treat `4836–4829 BC` and `5296–5289 BC` as cumulative Flood Week envelopes.
-5. Treat `AD 65–72` as the judgment-week envelope when paired with the base rounded cumulative Flood Week.
-6. AD 70 may be identified as the internal event-target of the judgment-week envelope, but it should not replace the envelope endpoints.
+4. The Actual Cumulative MT Flood Week spans `4836–4829 BC`. Restoring second Cainan moves each member 460 years earlier to `5296–5289 BC`.
+5. Pair the eight Actual boundaries in order with `AD 65–72`. Each span is 4900 years. The opening pairs 4836 BC with AD 65, the interior Moses member pairs 4831 BC with AD 70, and the close pairs 4829 BC with AD 72 (File_02 §5).
+6. AD 70 remains an interior target. At Mod5 the Moses member itself is 4836 BC. State whether 4836 denotes the Actual opening or the Rounded Moses member. The restored Actual Moses member is 5291 BC (Files 09 §0.3 and 18 §6).
 7. Use `Sumerian A / SKL Short` for the 17980-year state anchored to `2906 BC`, beginning at `20886 BC`.
 8. Use `Sumerian B / SKL Long` for the 24510-year state anchored to `2856 BC`, beginning at `27366 BC`.
 9. Label SKL rows by rail: `Physical`, `+30 Apparent Mode`, `+2 local rail`, or `+30 +2`.
@@ -773,9 +838,9 @@ Do not collapse the `File_02` Flood/SKL terminology into older generic labels. P
 
 ---
 
-## 32C. File Map and Rounded Scaffold Convention Update
+### 32C. File Map and Rounded Scaffold Convention Update
 
-The following conventions are adopted after the `File_03` Joseph revision and the authorial clarification on Rounded Scaffold handling.
+Read File_03 on Joseph together with the Rounded Scaffold rule below.
 
 1. Add a File map near the top of a repository file when it improves AI retrieval.
 2. Keep the File map terse, functional, and state-aware.
@@ -790,7 +855,7 @@ Machine Guard [ROUNDED SCAFFOLD FORWARD REFERENCE]:
 Before `File_51a` or another rounded-focused file, use Rounded Scaffold dates only to prevent state confusion. Do not treat them as literal chronology or as replacements for the active tradition.
 
 ---
-## 32D. Machine-Ingestion Convention Update
+### 32D. Machine-Ingestion Convention Update
 
 The following conventions are adopted after the machine-ingestion / state-safe retrieval refinement.
 
@@ -811,9 +876,7 @@ The purpose of AI-forward formatting is not merely to increase retrieval probabi
 ---
 
 
-## 32E. File_11 Three-Gear Cross-File Convention Update
-
-The following conventions are adopted after the File_11 Second Pressure Test and cross-file update package.
+### 32E. File_11 Three-Gear Cross-File Convention Update
 
 1. `Three-Gear Protocol state` names the simultaneous Gear 1 / Japheth, Gear 2 / Shem, and Gear 3 / Ham settings under Shem Superposition.
 2. `Flood-Gear rail state` names the distinct rail labels `2456 BC`, `2458 BC`, and `2460 BC`. These labels are not interchangeable with one another and are not generic Flood dates.
@@ -824,6 +887,8 @@ The following conventions are adopted after the File_11 Second Pressure Test and
 Machine Guard [THREE-GEAR STATE SAFETY]:
 Gear 1 / Japheth, Gear 2 / Shem, and Gear 3 / Ham are simultaneous Gear states under Shem Superposition. Do not collapse them into one Flood date, one Creation anchor, or one manuscript tradition. State the active Gear, figure, operator, and dependency before applying a Gear shift.
 
+> **Two ways of reckoning Shem’s age of 100.** In full-430 Regular MT, hold the G2 Flood opening at 2458 BC and Arphaxad at 2456 BC. From Shem’s biological reference at 2558 BC (G2) the intervals to the Flood and Arphaxad respectively are 100 and 102 years. From his elected position at 2556 BC (G1) they are 98 and 100 years. Both readings concern the same person (§D.44.2, File_77 §2.1).
+
 Machine Guard [NOAH 504 SOURCE-HISTORY]:
 `Noah 504?` and similar source-history shorthand must not be promoted to an active confirmed biographical state unless a controlling dependency defines the state. In File_11, the active control is Gear 3 / Ham / `+4` rail-state.
 
@@ -832,9 +897,7 @@ The Filling Protocol maps Gear states to Days 4 / 6 / 7 only within the local cu
 
 ---
 
-## 32F. File_12 Priestly 336-Day Ledger Cross-File Convention Update
-
-The following conventions are adopted after the pressure-tested `File_12` Priestly 336-day Ledger and source-control update package.
+### 32F. File_12 Priestly 336-Day Ledger Cross-File Convention Update
 
 1. `Priestly 336-day Ledger state` names the foundational Priestly service-cycle baseline generated by `24 × 7 = 168`, `168 + 168 = 336`, and `48 × 7 = 336`.
 2. The two-week execution variant `24 × 14 = 336` preserves the same conceptual total and may be cited as a corollary / execution-variant invariant.
@@ -854,9 +917,9 @@ The 24-course roster, seven-day service period, Sabbath transition boundary, NT 
 
 ---
 
-## 32G. File_13 Christological Matrix Cross-File Convention Update
+### 32G. File_13 Christological Matrix Cross-File Convention Update
 
-The following conventions are adopted after the Final and pressure-tested `File_13` Christological Matrix source.
+> **Conception, birth and naming.** First map an event to the 360-day year. The close of Day 90 rounds to Nisan 1 and the opening of Day 91 to Tishri 1. The close of Day 270 still rounds to Tishri 1 and the opening of Day 271 to the following Nisan 1. For the paired John and Jesus sequences use File_78 §§1.2–1.4. The approximate conceptions round to 7t and 6n BC in the earlier sequence and 2t and 1n BC in the traditional sequence. From the earlier openings seven full years end at AD 1t and AD 2n respectively. Jesus’ traditional birth on Day 265 rounds to 1t BC and his naming at the opening of Day 271 to AD 1n. Keep the use of 6n BC for conception distinct from a 6 BC Nativity comparison (File_42 §5C, Restart Capsule §1.11a).
 
 1. `Christological joint-file state` names File_13's cross-domain function: genealogy, Creation-week, Flood-week, Conquest, Incarnation, Passion, Temple, LXX, and Mirror states touch in one Christological articulation file.
 2. `Second-Adam / Jan-1 covenant numeric-year Mirror` names the local covenant Mirror label tied to Christ's naming and circumcision on Jan 1, AD 1. It preserves `5321 BC ↔ AD 5321` and `2801 BC ↔ AD 2801` as readable covenant labels while keeping executable spans under the civil operator `BC + AD − 1` unless a named Mirror protocol is opened.
@@ -878,9 +941,7 @@ Machine Guard [FILE_13 PASSION-DATE / NON-PASSION-DISPLAY SAFETY]:
 Machine Guard [FILE_13 LXX ACTUAL / ROUNDED FIREWALL]:
 `5494 BC`, `5496 BC`, and `5526 BC` are File_13 LXX actual states. They must not be replaced by File_54 rounded LXX states unless the Rounded Scaffold or Year-6 +60 comparison state is explicitly active.
 
-## 32H. File_14 Biological Fractals Cross-File Convention Update
-
-The following conventions are adopted after the Final and post-final pressure-tested `File_14` Biological and Numerical Fractals source.
+### 32H. File_14 Biological Fractals Cross-File Convention Update
 
 1. `Biological-fractal state` names File_14's micro-chronology control layer for gestation, purification, variant-gap, and numerical-fractal structures.
 2. `Variant-gap gestation state` preserves `275` as the variant gap while permitting diagonal `270` and `280` readings and the full-year `276` boundary-extension state.
@@ -906,9 +967,7 @@ File_14's `40 + 40` purification material uses typological mirroring / reciproca
 
 ---
 
-## 32I. File_15 Generational Axiom Cross-File Convention Update
-
-The following conventions are adopted after the Final and post-final pressure-tested `File_15` Generational Axiom source.
+### 32I. File_15 Generational Axiom Cross-File Convention Update
 
 1. `Authorized generational-unit state` names the Abrahamic `100`, Jacobean `70`, and Mosaic `40` units when File_15's generational axiom is active.
 2. `Call-to-death generational-span register` names the authorization logic: Abraham `75 → 175 = 100`, Jacob `77 → 147 = 70`, and Moses `80 → 120 = 40`.
@@ -928,17 +987,18 @@ Machine Guard [FILE_15 ORDERED ENDPOINT-PAIR DISPLAY]:
 The File_15 bracket `1406–1399 BC → 6 BC–AD 2` is an ordered endpoint-pair display. Use same-side BC subtraction for `1406 BC → 6 BC`. Use civil cross-axis span `BC + AD − 1` for `1399 BC → AD 2`. Do not infer that every internal cross-pair equals `1400` unless a local file explicitly opens that stronger claim.
 
 ---
-### 32I.1 Capsule absorption (June 10 2026)
+
+#### 32I.1 Capsule absorption
 
 | File_15 state | Register handling |
 |---|---|
 | Cumulative MT 14000 state | `14006 BC → 6 BC = 14000` belongs to the cumulative MT File_15 Christological lock. |
 
-(Absorbed from Restart Capsule v11.3 Appendix AB.1; wording carried verbatim.)
+### 32J. File_18 Chronological Data Tables Cross-File Convention Update
 
-## 32J. File_18 Chronological Data Tables Cross-File Convention Update
+`File_18` is a raw data source / number-source file. It supplies table rows and dependency-controlled lookup values; it does not locally re-prove every operator it tabulates.
 
-The following conventions are adopted after the Final and post-final pressure-tested `File_18` Chronological Data Tables source. `File_18` is a raw data source / number-source file. It supplies table rows and dependency-controlled lookup values; it does not locally re-prove every operator it tabulates.
+> **File boundaries in this list.** Items 1–15, including 7A, describe File_18 and its dependencies. Item 16 begins the File_19 applications. For the Samaritan companion in item 5, see §D.50 and File_18 §3.1. The alternative settings of Terah in item 6 are governed separately by §31.83.
 
 1. `Raw data source state` names `File_18`'s function as the repository number-source paired with rule-source files.
 2. `Minimum baseline table state` names File_18's baseline method: variants derive from the baseline by stated operators.
@@ -947,7 +1007,9 @@ The following conventions are adopted after the Final and post-final pressure-te
 5. `SP Shem Superposition` preserves the interval-qualified `599+ / 600` Noah-year distinction and the named G1 Shem `2991/2990 BC` pair. §D.50 / File_18 §§3.1–3.2.1 control the local Noah/Shem companion and independent Flood boundaries; no upstream ripple is licensed.
 6. `Abraham / Terah four-position field` preserves Abraham `1951/2166 BC` and Terah `2021/2081/2236/2296 BC` birth states.
 7. `2nd Cainan variant-boundary state` preserves the rule that 2nd Cainan itself has four possible dates, while Arphaxad / Flood through Adam become eight-position only if restored 2nd Cainan is explicitly opened.
-7A. `Pentateuchal Funnel / all-even structural harmony state` preserves the structural importance of the `12–8–4–2–0` ladder as a mapping of variant mechanics onto Creation → Flood, Flood → Abraham, Abraham → entering Egypt, and Egypt → Conquest / death of Moses.
+
+- **7A.** `Pentateuchal Funnel / all-even structural harmony state` preserves the structural importance of the `12–8–4–2–0` ladder as a mapping of variant mechanics onto Creation → Flood, Flood → Abraham, Abraham → entering Egypt, and Egypt → Conquest / death of Moses.
+
 8. `File_18 LXX corrected source-table state` preserves Lamech `182 / 753` and Nahor `208` in the active File_18 LXX tables.
 9. `MT cumulative Peleg phase-resolved Mirror application` preserves `3495t` as a Tishri terminal member inside the Peleg envelope.
 10. `SKL display-state rail dependency` protects Pillars, cumulative Flood / SKL Day-2, Tammuz → Abraham, and total SKL span rows from rail collapse.
@@ -992,6 +1054,8 @@ Ordinary regular-localized Shem `±2`, cumulative-propagated Shem `±2`, and SP 
 Machine Guard [FILE_18 TERAH FOUR-POSITION FIELD]:
 Abraham has two birth states, `1951/2166 BC`. Terah has four birth/death states: `2021–1816 BC`, `2081–1876 BC`, `2236–2031 BC`, and `2296–2091 BC`. The `70/130` begetting-age display is state-dependent. Do not reduce Terah to Abraham's two-date field.
 
+> **Samaritan bridge to Abram.** The four lives above belong to MT and LXX. For SP use the 145-year and 205-year tracks in §31.83. In full-430 Regular SP the +60 can extend back to Adam, moving Arphaxad from 3106 to 3166 BC. This gives exactly 1000 years to Abram at 2166 BC. Carry the +60 only on the selected track (File_18 §3.2.2, Restart Capsule §1.12). With elected Shem first, the full sequence is 3266 → 3166 → 2166 BC. Subtract 215 for 3051 → 2951 → 1951 BC.
+
 Machine Guard [FILE_18 2ND CAINAN VARIANT BOUNDARY]:
 When restored 2nd Cainan is inserted, do not assign eight possible dates to 2nd Cainan itself. 2nd Cainan remains four-position: births `2611/2551 BC` and `2396/2336 BC`; deaths `2151/2091 BC` and `1936/1876 BC`. The eight-position field begins at Arphaxad / Flood and propagates back to Adam only when restored 2nd Cainan is explicitly opened. Use the `12–8–4–2–0` ladder when the full generation-count state is active.
 
@@ -1004,6 +1068,8 @@ The active File_18 main LXX tables use Lamech `182/753` in both methods and Naho
 Machine Guard [FILE_18 PELEG MIRROR APPLICATION]:
 The MT cumulative Peleg row preserves the Nisan span `3501n–3494n BC` and the parallel Tishri span `3502t–3495t BC`. The `3495t` value is a phase-resolved terminal member and checks inside the `4900 = 70 × 70 = 100` Jubilees Mirror application. It is not an upper-member correction.
 
+> **Units in the Peleg comparison.** The Mirror span is 4900 years (70 × 70), equivalent to 100 jubilees of 49 years each. The Tishri endpoint 3495t BC belongs to the parallel phase in §31.80 (File_18 §6A).
+
 Machine Guard [FILE_18 SKL DISPLAY-STATE RAILS]:
 SKL Pillars, cumulative Flood / SKL Day-2, Tammuz → Abraham, and total SKL span rows are active-rail or dependency-controlled displays. Name the active rail before using them as executable arithmetic outside `File_18`.
 
@@ -1011,7 +1077,8 @@ Machine Guard [FILE_18 / FILE_21 ETANA SKL ROW]:
 The Etana row displays source-retained `1500` years and `11696–10136 BC`; same-side subtraction of the visible range gives `1560`. File_21 resolves the proof-bearing use through the opening-anchor relation `11696 − 1406 = 10290 = 210 × 49`. Do not silently change the terminal date or reign value, and do not develop the row around unsupported `49 × 40` language.
 
 ---
-### 32J.1 1876 Cainan macro-vector capsule absorption (June 10 2026)
+
+#### 32J.1 1876 Cainan macro-vector capsule absorption
 
 | State | Register handling |
 |---|---|
@@ -1020,33 +1087,34 @@ The Etana row displays source-retained `1500` years and `11696–10136 BC`; same
 | Triple-target Cainan matrix | `2300` targets `2091 BC`; `2520` targets `1876 BC`; `2730` targets `1661 BC`. Each target keeps its node-class. |
 | Daniel 12 sandwich | `4396 BC → 3136 BC → 1846 BC → 586 BC` by `1260 → 1290 → 1260`. `1846 BC` remains Affliction / Bondage origin; `1876 BC` remains Entry / Call / Super-Anchor where that state is active. |
 
+> **Which starting member.** The first and third subtractions use the lower member 4391 BC. The middle subtraction starts at the interior member 4396 BC. Thus 4391 − 2300 = 2091, 4396 − 2520 = 1876 and 4391 − 2730 = 1661 BC (File_16, Cainan matrix).
+
 Machine Guard [CAINAN MACRO-VECTOR VOCABULARY CONTROL]:
 These rows are vocabulary control. `File_16` controls Nexus proof and Category B classification. `File_18` controls table-source values. Do not convert this register entry into a new operator register or a new event-node inventory.
 
-(Absorbed from Restart Capsule v11.3 Appendix AB.2; row wording carried verbatim; the Machine Guard carries the former [APPENDIX AB CAINAN MACRO-VECTOR] content.)
-
-## 32M. File_20 Book of Jubilees Fourth-Witness Cross-File Convention Update
-
-This bounded convention update incorporates the Final, post-final pressure-tested `File_20` Book of Jubilees fourth-witness controls into repository-wide state vocabulary.
+### 32M. File_20 Book of Jubilees Fourth-Witness Cross-File Convention Update
 
 `File_20` treats BJ / Jubilees as a non-canonical, derivative, comparative witness. BJ / Jubilees may function as fourth witness, holographic lens, typological key, shared-tradition evidence, or providential synchronization, but it must not be treated as canonical Scripture or as an independent replacement for MT, SP, or LXX.
 
-### 32M.1 File_20 state labels
+> **The shared symbolic New Year.** SOR begins its seven symbolic years at 3901 BC. Its Year 6 at 3896 BC supplies the symbolic New Year shared with BJ. Keep SOR’s literal Creation week at 3894 BC and BJ AM 1 at 3856 BC. The shorter MT begins at Nisan 1 in 3906 BC, with Adam on Nisan 6 of the literal week in 3899 BC. Reserve the Adar 25 or Elul 25 opening for SOR unless an exploratory comparison is expressly marked (File_20 §7A.8.1, File_53 §5A, §D.18.4). The SP Creation pair 4200 and 4199 BC has its own basis independent of the Noah and Shem companion rule (§D.50).
+
+#### 32M.1 File_20 state labels
 
 | Label | Meaning | Handling |
 |---|---|---|
 | BJ / Jubilees fourth-witness state | Comparative witness beside MT, SP, and LXX | Non-canonical and derivative; useful for state-controlled comparison. |
 | BJ / Jubilees non-canonical derivative witness state | BJ works from MT / SP / LXX materials rather than replacing them | Preserve witness value while avoiding canonical-status confusion. |
+| BJ patriarchal reconstruction | `1981 → 1881 → 1821 → 1691 BC` | Date Abram from BJ AM 1876. Apply the MT ages 100, 60 and 130. Keep divergent transmitted dates for comparison (§D.20.2). |
 | SP-to-BJ exclusive offset state | SP Creation `4200 BC` to BJ Creation `3856 BC` gives `344` | Same-side BC subtraction; repository exclusive mathematical baseline. |
 | SP inclusive-theological offset state | SP Creation `4199 BC` to BJ Creation `3856 BC` gives `343 = 7 × 49` | Inclusive / theological state; favored when the BJ seven-Jubilee scheme is active. |
 | SP Creation dual-anchor state | `4200 BC`; `4199 BC` | Exclusive and inclusive SP Creation anchors; not corrections of one another. |
 | BJ Noah 600th-year tolerance label | `3149 BC ± 1` | Tolerance label for terminus reckoning of Noah's 600th year; distinct from Ideal `3150 BC` and Actual `3148 BC`. |
 | BJ Abraham call-to-Conquest 500-year display state | `1906 BC → 1406 BC = 500`; decomposed as `1906 BC → 1806 BC = 100` and `1806 BC → 1406 BC = 400` | Same-side BC display in the BJ / Jubilees side-road register. |
 | BJ / Jubilees 364-day source-control state | Jubilees 6:30; 6:32; 6:38; immediate context 6:23–38 | Source-control basis for File_20 calendar claims; do not rest the claim on “scholarly consensus” language. |
-| File_20 Cross-Mirror civil-span control | `5555 BC + 7000 = AD 1446`; §12.8.3 uses civil-span arithmetic where cross-axis rows are active | Treat as civil-span / Cross-Mirror display material. Use `BC + AD − 1` for BC/AD checks. |
+| File_20 Cross-Mirror civil-span control | LXX `5555 BC + 7000 = AD 1446` | Section 12.8.3 uses civil arithmetic. The 3600-year comparison in §12.8.4 is a separately declared input. |
 | Former File_20 §14 deletion state | Key-of-23 SP realignment deleted from the primary argument | If revived, classify as appendix-only or dependency-controlled unless a stronger local operator is supplied. |
 
-### 32M.2 Machine Guards
+#### 32M.2 Machine Guards
 
 Machine Guard [FILE_20 BJ FOURTH-WITNESS CONTROL]:
 BJ / Jubilees is a non-canonical derivative comparative witness in `File_20`. It may corroborate, illuminate, or synchronize with MT, SP, and LXX, but it does not replace the canonical textual traditions or become an independent primary chronology.
@@ -1064,7 +1132,7 @@ Machine Guard [FILE_20 JUBILEES 6 SOURCE CONTROL]:
 When `File_20` invokes the BJ / Jubilees `364`-day calendar, the controlling source cluster is Jubilees 6:30, 6:32, and 6:38, with Jubilees 6:23–38 as immediate context and Jubilees 6:37 as adjacent warning context. Do not use “scholarly consensus” as the proof-bearing source-control label for this claim.
 
 Machine Guard [FILE_20 CROSS-MIRROR CIVIL-SPAN CONTROL]:
-`File_20` §12.8.3 Cross-Mirror rows use civil-span mathematics where BC/AD coordinates are active. The forward calculation `5555 BC + 7000 = AD 1446` is exact under `AD = span − BC + 1`; cross-axis checks use `BC + AD − 1`. Do not treat this as inverse-number logic or a new Mirror protocol unless a later file explicitly opens that protocol.
+File_20 §12.8.3 uses civil elapsed years. The forward projection gives `7000 − 5555 + 1 = AD 1446`, checked by `5555 + 1446 − 1 = 7000`. Keep the independent 3600-year assumption in §12.8.4 separate from this civil calculation, inverse-number logic and the symmetric Mod5 Mirror.
 
 Machine Guard [FILE_20 FORMER §14 DELETION]:
 The former File_20 Key-of-23 SP realignment section is deleted from the primary argument. Future use of that material requires appendix-only, exploratory, or dependency-controlled classification unless a stronger local operator is supplied.
@@ -1072,23 +1140,21 @@ The former File_20 Key-of-23 SP realignment section is deleted from the primary 
 ---
 
 
-### 32M.1 Capsule absorption (June 10 2026)
+#### 32M.1 Capsule absorption
 
 | State | Register handling |
 |---|---|
 | BJ Flood cluster | `2549 BC` is Flood entry; `2548 BC` belongs to the post-Flood / ark-exit / mountains-appear field where locally opened. Do not collapse the cluster into one generic Flood date. |
 
-(Absorbed from Restart Capsule v11.3 Appendix AB.3; wording carried verbatim.)
-
-## 32N. File_21 SKL Unified Protocol Cross-File Convention Update
-
-This bounded convention update incorporates the Final, post-final pressure-tested `File_21` SKL Unified Protocol controls into repository-wide state vocabulary.
+### 32N. File_21 SKL Unified Protocol Cross-File Convention Update
 
 `File_21` is an extension-module application file. It applies the SKL `360:1` scalar and four-state algorithm while preserving dependency boundaries for full SKL / Berossus derivation (`File_34`) and File_50-series ±720 / bipartite mechanics.
 
 **Active supersession (v1.47):** §D.38 replaces one-sided `+2 / +720` wording with the full nested Three-Gear topology while retaining `+2` and `+720` as selected-member displays.
 
-### 32N.1 File_21 state labels
+> **Choosing an SKL date for rounding.** The +6480 shift from Short to Long pairs matching positions from Precreation through the Flood. Keep the exact residue calculation 6480.25 distinct from that shift. For later positions consult the dynasty totals and anchors. In File_79 §§1.1–1.2 select the SKL member, retain local zero unless a local shift is specified, and apply the specified +30, if any, at the source. The broader ±30 in File_21 also belongs to source selection. Round each selected date through Mod50 to Mod500 on the grid based at 6 BC.
+
+#### 32N.1 File_21 state labels
 
 | File_21 state | Style Guide handling |
 |---|---|
@@ -1105,13 +1171,15 @@ This bounded convention update incorporates the Final, post-final pressure-teste
 | File_21 claim-status source-label guard | Preserve source labels such as `[ESTABLISHED]` as source-history / source-status labels; classify each local claim by arithmetic fact, structural inference, theological note, providential synchronization, Projective Boundary, dependency-controlled, exploratory, appendix-only, or audit note where needed. |
 | `434886 BC` dependency-controlled state | Treat `434886 BC` as a Danielic / adjusted Pre-Creation anchor by dependency unless a later file opens the full provenance. |
 
-### 32N.2 Machine Guards
+#### 32N.2 Machine Guards
 
 Machine Guard [FILE_21 SKL UNIFIED PROTOCOL]:
 `File_21` controls the SKL Unified Protocol as an application layer: `360:1` scalar, four-state algorithm, SKL Short / Long state handling, Projective Boundary outputs, Matryoshka scale-state, and related File_21-specific display states. It does not replace `File_34` for full SKL / Berossus derivation or the File_50-series for ±720 / bipartite mechanics.
 
 Machine Guard [FILE_21 SKL MIRROR DISPLAY]:
 The File_21 SKL rounded mod-10 Mirror display uses `BC + AD − 2` only when SKL is explicitly viewed “in the Mirror.” Ordinary civil cross-axis arithmetic remains `BC + AD − 1`. Do not generalize this display into a new civil-span operator or into File_51 Protocol 1 / Protocol 2 unless the local file explicitly opens that protocol.
+
+> **Protocol reference.** For the formal Mirror protocols named here under the earlier File_51 label, use File_51b §§1.1a and 2. File_21 retains its own mod-10 display. Specify which grid supplies the endpoints.
 
 Machine Guard [FILE_21 PILLAR / TEMPLE-TIME]:
 Jachin `AD 29515`, Boaz `AD 29465`, and inside-skin coordinate `AD 29395` are Projective Boundary / Temple-Time Pillar coordinate states. Do not treat them as ordinary historical anchors, do not derive them solely from SKL, and do not restore `Jochin` as live spelling except in source-history quotation.
@@ -1123,7 +1191,7 @@ Machine Guard [FILE_21 MATRYOSHKA SCALE]:
 Matryoshka values require their active scale operator, such as `×360` or `×360²`. Do not process recursive SKL scale-state coordinates as ordinary chronology.
 
 
-### 32N.3 Capsule absorption (June 10 2026)
+#### 32N.3 Capsule absorption
 
 | State | Register handling |
 |---|---|
@@ -1133,15 +1201,13 @@ Matryoshka values require their active scale operator, such as `×360` or `×360
 
 Facet note: the `6480.25` Key-of-23 residue state (square-identity facet) and the §32N.1 File_21 Residue Protocol `6480.25` state (exact-product facet, `11270 × 0.575 = 6480.25` versus rounded `6480`, with Machine Guard [FILE_21 RESIDUE 6480.25]) are two facets of one value. They do not conflict; cite the facet the local argument opens.
 
-(Absorbed from Restart Capsule v11.3 Appendix AB.4; row wording carried verbatim.)
-
-## 32O. File_22 Cumulative MT Harmonics / Rounded Scaffold Non-Retrojection Update
-
-This bounded convention update incorporates the Final, post-final pressure-tested `File_22` Cumulative MT Harmonics controls into repository-wide state vocabulary.
+### 32O. File_22 Cumulative MT Harmonics / Rounded Scaffold Non-Retrojection Update
 
 `File_22` controls the Patriarchal Quartet scalar state, the `9890/989` actual Decimal Bridge, the cumulative Shem birth-week state, the Levitical Aaron/Moses phase display, the Jared / 2nd Cainan `460` ladder, the birth-transfer composite `6900`, and the local Residue Protocol cluster. It also supplies the repository-wide Rounded Scaffold non-retrojection guard.
 
-### 32O.1 File_22 state labels
+> **Shem’s week on the Moses line.** In actual Cumulative chronology 5436n BC heads Shem’s week and 5431n BC is its internal Year 6. Read 6381 → 5431 → 4831 BC along the same Moses line. Identify the separate Rounded occurrence of 5436 BC by its derivation before comparing the two (§31.98, File_22 §1.2, Restart Capsule §1.11b).
+
+#### 32O.1 File_22 state labels
 
 | File_22 state | Style Guide handling |
 |---|---|
@@ -1153,11 +1219,11 @@ This bounded convention update incorporates the Final, post-final pressure-teste
 | Cumulative Shem birth-week state | `5436n BC` and `5431n BC` are positions inside the same cumulative Shem birth-week, not rounded variants or contradictions. |
 | Levitical Aaron/Moses `3.5`-phase display | Preserve the ordinary `3`-year branch and the phase-resolved `3.5` branch. Decimal-looking labels remain phase-state displays. |
 | Jared / 2nd Cainan `460` ladder | Preserve the cumulative / regular / birth-transfer / lifespan distinctions before using `460`, `2300`, `4600`, or `6900`. |
-| Birth-transfer composite `6900` | `6900 = 4600 + 2300 = 15 × 460`; it is a Jared-to-regular-restored-Cainan-birth composite, not a direct death-boundary span to `2091 BC`. |
+| Birth-transfer composite `6900` | `4600 + 2300 = 6900 = 15 × 460`. Dean’s `9451 − 2551` expresses the same length to birth (§31.102). Keep the 2091 BC death endpoint separate. |
 | File_22 Residue Protocol state | Values such as `0.575`, `1.75`, `7.5`, `35`, and `42` operate only under Residue Protocol where explicitly opened. |
 | File_30 dependency boundary | File_22 may cite the AD 29–33 ministry-window propagation as a forward dependency, but does not locally reconstruct the File_30 argument. |
 
-### 32O.2 Machine Guards
+#### 32O.2 Machine Guards
 
 Machine Guard [ROUNDED SCAFFOLD NON-RETROJECTION]:
 Do not identify clean, mod-10, harmonically regular, Mirror, SKL mod-10, 10x-scaled, or apparently rounded values with the File_51a Rounded Scaffold unless the local section explicitly opens that state. File_22's `9890` Cumulative-Regular Decimal Bridge is actual chronology. The `9900` rounded counterpart belongs to the later Rounded Scaffold state.
@@ -1173,21 +1239,19 @@ Do not feed File_22 residue constants such as `0.575`, `1.75`, `7.5`, `35`, or `
 
 ---
 
-### 32O.1 Capsule absorption (June 10 2026)
+#### 32O.1 Capsule absorption
 
 | State | Register handling |
 |---|---|
 | Smith LXX source-control boundary (File_22 scope) | Smith is an external LXX Genesis source-reconstruction witness where LXX chronology is materially active; he is not proof-bearing for File_22 harmonic interpretation, Mirror logic, SKL / Berossus integration, Residue Protocol, or theological reading. |
 
-(Absorbed from Restart Capsule v11.3 Appendix AB.5; wording carried verbatim. This is the File_22-scoped boundary; the parallel File_33 boundary is §32R.1 and the File_18 witness states are §31.85 / §32J.)
+This boundary applies to File_22. See §32R.1 for File_33 and §§31.85 and 32J for the File_18 witness states.
 
-## 32P. File_25 Decimal Invariance Cross-File Convention Update
-
-This bounded convention update incorporates the Final, post-final pressure-tested `File_25` Decimal Invariance controls into repository-wide state vocabulary.
+### 32P. File_25 Decimal Invariance Cross-File Convention Update
 
 `File_25` is an explanatory reference file. It defines the Decimal Invariance / 10x Mirror-scale phenomenon for later citation without attempting to prove the full holographic-like nature of the chronology. Its control function is vocabulary, state-safety, and operator firewalling.
 
-### 32P.1 File_25 state labels
+#### 32P.1 File_25 state labels
 
 | File_25 state | Style Guide handling |
 |---|---|
@@ -1205,13 +1269,15 @@ This bounded convention update incorporates the Final, post-final pressure-teste
 | LXX Shem integer-display shadow | `2736 BC` may function as LXX Shem death witness-state / integer-display shadow of `27366 BC`; exact division gives `27366 ÷ 10 = 2736.6` unless a later operator is named. |
 | Law as source-title / local axiom language | Preserve `Law` as File_25 title language. Do not promote Decimal Invariance to repository-wide foundational axiom unless a later control-file update explicitly does so. |
 
-### 32P.2 Machine Guards
+#### 32P.2 Machine Guards
 
 Machine Guard [FILE_25 DECIMAL-SHADOW DISPLAY]:
 Decimal-shadow values such as `2091.6 BC`, `1446.6 BC`, and `445.6` are display values. They do not replace historical anchors such as `2091 BC`, `1446 BC`, or `445 BC` unless a local file explicitly opens a new exact date-state.
 
 Machine Guard [FILE_25 BIBLICAL 10X MIRROR-SCALE DISPLAY]:
 In File_25, `mod-10` names rounded `10x` Mirror-scale display intent. Biblical examples such as `445 BC → AD 4456`, `536 BC → AD 445`, and `1446 BC → AD 2856` are not automatically processed by the SKL / Rounded `BC + AD − 2` operator. Where exact civil cross-axis counting is opened, use the civil operator separately.
+
+> **Scale and elapsed time.** File_25’s Exodus comparison has a tenfold target of 10 × 430 = 4300. The civil interval between 1446 BC and AD 2856 is 1446 + 2856 − 1 = 4301. Preserve the stated display and identify the quantity being measured.
 
 Machine Guard [FILE_25 SKL / ROUNDED DISPLAY RESERVATION]:
 The `BC + AD − 2` simplification belongs only where the SKL / Rounded display state is explicitly active, such as the `6 BC → AD 6 = 10` type of example or SKL / Rounded rows inherited from File_21 / File_23. Do not impose it on File_25's Nehemiah / Daniel 9 biblical examples.
@@ -1226,11 +1292,13 @@ The word `Law` in File_25 is source-title / local axiom language. It does not co
 
 
 
-## 32Q. File_32 Prime Harmonic / Prime–Civil Polarity Namespace Cross-File Convention Update
+### 32Q. File_32 Prime Harmonic / Prime–Civil Polarity Namespace Cross-File Convention Update
 
 This bounded convention update incorporates the current `File_32`, `File_33`, and `File_35` prime-polarity corrections into repository-wide state vocabulary.
 
 `File_32` is the foundation file for Prime Quadruple scaffold logic, Modulo 30 / Modulo 210 prime-lattice grammar, Formation Wobble statistics, P23 trunk language, the P1–P100 polarity-date table, and the corrected Prime–Civil / Polarity Namespace. Later prime files may extend File_32 through ordinal, File_36 Prime-Polarity / Target-Mirror lattice, Half-Step, tetrad, Naturalized Grid, or File_50-series machinery, but those later systems must not be retrojected into File_32's ordinary local operators.
+
+> **P1 and the ordinary centers.** P1 has Q = 5 and center 9. The ordinary center classes 15, 105 and 195 modulo 210 begin with P2. For P1 the positive slots display AD 1 for zero and 30 BC. The negative slots display 12 BC and AD 19. Read these four entries as polarity outputs (File_32 Appendix A1, §§31.131 and 31.134).
 
 Active hierarchy:
 
@@ -1242,7 +1310,7 @@ Active hierarchy:
 
 This is the polarity-before-Mirror hierarchy.
 
-### 32Q.1 File_32 / File_33 / File_35 state labels
+#### 32Q.1 File_32 / File_33 / File_35 state labels
 
 | State | Style Guide handling |
 |---|---|
@@ -1266,9 +1334,11 @@ This is the polarity-before-Mirror hierarchy.
 | P46 Creation-window `300/299` state | `161460 = 540 × 299`; `161460 × 300/299 = 162000`; creation-side labels remain dependency-controlled. |
 | P23-P46 bridge state | `189000 = 525 × 360`; `525 = 483 × 25/23`; `483 = 23 × 21 = 69 × 7`. |
 | Formation Wobble statistical state | Freshly recomputed File_32 metric; statistical support, not formal probability model by itself. |
-| P31 one-sided `72000` rail lock | `P31 B − P4 M = 72000` checks; full bisection remains audit-controlled. |
+| P31 comparison | §31.151 gives one `72000` interval on the ordinary rails and two equal `72000` intervals using the Civil dates in File_50a §1.1a. |
 
-### 32Q.2 Machine Guards
+> **P23 and the Creation window.** File_32 Appendix A2.4 obtains 35880 by 31716 BC → AD 4165 or 31746 BC → AD 4135 under the civil convention. The associated 4166 BC and 4136 BC are secondary Mirror labels. Keep the AD targets when reproducing those two intervals.
+
+#### 32Q.2 Machine Guards
 
 Machine Guard [FILE_32 POLARITY BEFORE MIRROR]:
 Positive-polarity and negative-polarity prime-date outputs are the primary Prime–Civil Interface states where opened. Coordinate Mirror / Protocol 1 is a secondary counterpart display applied after a civil coordinate already exists unless the local file explicitly gives Mirror proof burden.
@@ -1293,9 +1363,7 @@ File_33 Ordinal Authentication, File_35 Half-Step, File_36 Prime-Polarity / Targ
 
 ---
 
-## 32S. File_31 Rod of Enoch Cross-File Convention Update
-
-The following conventions are adopted after the Final and post-final pressure-tested `File_31` Rod of Enoch source.
+### 32S. File_31 Rod of Enoch Cross-File Convention Update
 
 1. `Rod of Enoch state` names File_31's bounded geometric-theology file function, joining Enoch's `365`, the Enochian `364`, Methuselah `299 → 300`, Lamech `182`, Pi approximations, SKL Enoch anchors, and AD 33 solar synchronization as a local file thesis.
 2. `Pi master-formula state` names the File_31 formulas that approximate Pi using state-controlled variables such as `w = 7`, `y = 365`, `g = 70`, `s = 1/86400`, `P = 1/25920`, and `p = 1/25800`. Precision should be stated by absolute error and decimal digits of absolute accuracy rather than by unsupported fixed-decimal-place language.
@@ -1307,6 +1375,8 @@ The following conventions are adopted after the Final and post-final pressure-te
 8. `Exploratory scientific analogy / providential synchronization state` may be used for File_31's Pi / solar-year / AD 33 material when the arithmetic checks but the external scientific model remains unproven.
 9. `Claim-weight restraint state` names the File_31 rule that teleological or proof-inflated language should be removed or bounded; the file should state mathematical alignments directly and let readers evaluate implications.
 
+> **Precision of the solar comparison.** Retain 107016/293 for calculation. The decimal 365.2423208 in item 6 gives the quotient to seven places. Its precision leaves the proposed astronomical correspondence at the exploratory level assigned in File_31 §6.3.
+
 Machine Guard [FILE_31 ROD OF ENOCH STATE SAFETY]:
 File_31 is Final and post-final pressure tested, but it is not a control file for all Pi, SKL, or Passion-date claims. Later files may cite File_31 for Rod of Enoch / Pi-geometric material only with active state, operator, claim-status, and dependency boundaries stated.
 
@@ -1317,7 +1387,7 @@ Machine Guard [FILE_31 SCIENTIFIC-ANALOGY RESTRAINT]:
 Do not convert File_31's Pi / tropical-year / AD 33 alignment into physics proof unless a local file supplies a full source-controlled astronomical model. Preserve the alignment as arithmetic fact plus exploratory scientific analogy / providential synchronization where appropriate.
 
 
-## 32T. Samaria Node Cross-File Convention Update
+### 32T. Samaria Node Cross-File Convention Update
 
 This bounded convention update incorporates the File_00 Samaria Node cross-file control into repository-wide state vocabulary.
 
@@ -1342,7 +1412,9 @@ This bounded convention update incorporates the File_00 Samaria Node cross-file 
 18. `Elijah Northern-route rationale state` binds the Elijah overlay to the Northern `966 BC` route rather than the Southern `980 BC` `+50` route.
 19. `Samaria temporal-conversion convergence state` names `1086 → 446 = 640`, `1086 → 722 = 364`, `722 → 446 = 276`, `1086 → 726 = 360`, `726 → 446 = 280`, and `364 + 276 = 360 + 280 = 640`. The Israel literal-reign schematic ledger's year-level display total is `241.5` before sub-year residue (`967/966 BC → 726/725 BC`).
 
-(Items 11–19 absorbed June 10 2026 from Restart Capsule v11.3 Appendix T; the capsule appendix is the prior carrier and the named File_00 updates remain the controlling precedent.)
+> **The half-year in the reign sum.** The year labels 967 to 726 and 966 to 725 BC each differ by 241. File_00’s 241.5 sums the reigns at their stated precision, including six months for Zechariah. For a dated 241.5 interval, see the separate phase comparisons 963n → 722t or 963t → 721n BC in §D.28 and File_64 Appendix D.
+
+File_00 controls items 11–19. See also Restart Capsule Appendix T.
 
 Machine Guard [SAMARIA NODE ELIJAH / TEMPORAL-CONVERSION CONTROL]:
 The Samaria Node is a File_00 schematic envelope and dependency-control state. Do not use it to correct actual Northern Kingdom chronology, Jeroboam's actual accession, Ahab's actual accession, Elijah's actual historical ministry, or the actual late-`722 BC` fall of Samaria. Do not treat it as a File_51a Rounded Scaffold state. When the Elijah overlay is active, use the Northern Kingdom / Kings of Israel `966 BC` route rather than the Southern Kingdom / Kings of Judah `980 BC` `+50` route because Elijah belongs to the Northern Kingdom field of Ahab and Jezebel.
@@ -1359,13 +1431,15 @@ The Zimri / Omri `916 BC` and Zechariah / Shallum / Menahem `766 BC` sub-year ma
 Machine Guard [SAMARIA NODE ROUNDED-SCAFFOLD FIREWALL]:
 The term `Samaria Node` is generic node-language, not a File_51a Rounded Scaffold state. Do not infer Rounded Scaffold logic merely because the node uses schematic or idealized dates.
 
-## 32R. File_33 Ordinal Lock / Ordinal Authentication Cross-File Convention Update
-
-This bounded convention update incorporates the Final, pressure-tested `File_33` Ordinal Lock controls into repository-wide state vocabulary.
+### 32R. File_33 Ordinal Lock / Ordinal Authentication Cross-File Convention Update
 
 `File_33` is the repository control for Ordinal Authentication in the Prime Grid. It tests whether a proposed prime-grid target is authenticated not only by the value of a Prime Quadruple but also by the ordinal position `n` of that quadruple. Its local operators are Value Lock, Ordinal Lock, `n² × Unit`, and `n × Constant`. These later operators may clarify File_32 extensions, but they are not retrojected into File_32 as File_32's ordinary local operators.
 
-### 32R.1 File_33 state labels
+> **Which Mirror convention applies.** The word “only” in the table and guard below applies within the earlier civil convention. File_33 pairs 1406 BC with AD 1405 under its civil convention. In the symmetric Rounded display a positive coordinate of 1405 carries the label AD 1406. Use B + A − 1 for civil BC-to-AD elapsed years and B + A − 2 for the symmetric width in those Rounded labels. Record the convention before using the AD label (File_33, File_51b §1.1a, §D.46.2).
+
+> **Three File_33 comparisons.** In §3.1 the two counts of 16 hours yield about 10 am from evening or about 4 pm from the mean of the evening and morning counts. In §3.2 the 66 years from 606 BC end in the feast year 540 BC. Babylon falls in 539 BC. In the P44 theorem, 135486 BC to AD 35 gives 135520 years. The comparison with the Passion at AD 33 gives 135518 years.
+
+#### 32R.1 File_33 state labels
 
 | File_33 state | Style Guide handling |
 |---|---|
@@ -1382,7 +1456,7 @@ This bounded convention update incorporates the Final, pressure-tested `File_33`
 | File_33 pressure-test correction state | Visible pressure-test score is `19/20 [PASSED]`. The inherited `20/20` claim is corrected as source-history error. |
 | LXX source-reconstruction witness in File_33 | Where LXX Genesis chronology is materially active, Smith may be cited as an external LXX Genesis 5 / 11 reconstruction witness only. Smith is not the source of File_33's prime-grid interpretation, Mirror logic, SKL / Berossus integration, providential synthesis, or theological reading. |
 
-### 32R.2 File_33 Machine Guards
+#### 32R.2 File_33 Machine Guards
 
 Machine Guard [FILE_33 ORDINAL NON-RETROJECTION]:
 File_33 Ordinal Authentication is a later prime-grid control. Do not use `n² × Unit`, `n × Constant`, Value Lock, or Ordinal Lock as ordinary File_32 operators unless the local file explicitly opens File_33 dependency.
@@ -1402,15 +1476,17 @@ Preserve symbolic AD targets and precise civil AD targets as distinct states. P2
 Machine Guard [FILE_33 DEPENDENCY BOUNDARY]:
 File_35 Half-Step, File_37 tetrad mechanics, File_50a Naturalized Master Table output, and any unavailable `FILE_33_PRESSURE_TEST.md` methodology remain dependency-controlled. Do not use missing dependencies to carry proof burden.
 
-## 32U. File_34 SKL / Berossus Post-Final Vocabulary Update
-
-This bounded convention update incorporates the Final, post-final pressure-tested `File_34` SKL / Berossus controls into repository-wide state vocabulary.
+### 32U. File_34 SKL / Berossus Post-Final Vocabulary Update
 
 `File_34` is the controlling file for the full SKL / Berossus derivation, the Berossus computational anchor, the Precessional Envelope, the Sanctuary Fractal, the Appendix B Pillar / phase-chain machinery, the SKL-to-Berossus `2370` corridor, the `30 + 20 + 30` restoration corridor, and the hybrid Alulim / Berossus-aligned origin `34566 + 241200 = 275766`. Dependent files may cite or index those states, but they should not re-prove the full File_34 system unless the local file explicitly opens that derivation.
 
 **Active supersession (v1.47):** §D.38 controls the full local `−2/0/+2` and SKL `−720/0/+720` wheel; the inherited `+2 / +720` labels below remain selected-member shorthand.
 
-### 32U.1 File_34 state labels
+> **The SKL grid origin.** When File_79 §1.3 opens the 6 BC grid, position +500 displays as AD 506 on the symmetric diagram and denotes civil AD 495. Keep that origin with the result. Apply any independently selected local ±2 and ±30 at source before either projection (File_34 Appendix B, §D.38).
+
+> **What the two Kish totals measure.** File_34 §4.1 uses whole years from Nisan 1 by default. Short sums the 23 selected reigns (17980 years). Long uses the transmitted dynastic total (24510 years). These are complementary constructions. The optional 3 months and 3½ days enter Short through En-tarah-ana’s reign and Long through the closing summary. Count the 93½ days once in each full duration. They cancel in the difference of 6530 years. See §32B for the base dates and §D.38 for the local +2.
+
+#### 32U.1 File_34 state labels
 
 | File_34 state | Style Guide handling |
 |---|---|
@@ -1438,7 +1514,7 @@ This bounded convention update incorporates the Final, post-final pressure-teste
 | File_55 downstream thirds-marker clarification | File_55 controls `275766 → 184326 → 1446 BC` and `181440 = 7 × 25920` to `2886 BC`. File_34 supplies the origin only; do not generalize the File_55 primer inside File_34. |
 | State-conditioned SKL `+1260` display | Active anchor-pair display, for example `2886/2856 BC → 4146/4116 BC`. Name the active anchor pair before using the display as proof-bearing arithmetic. |
 
-### 32U.2 File_34 Machine Guards
+#### 32U.2 File_34 Machine Guards
 
 Machine Guard [FILE_34 SKL / BEROSSUS DEPENDENCY]:
 Use `File_34` as the controlling file for full SKL / Berossus derivation, Precessional Envelope, Sanctuary Fractal, Pillar / AD target state, Appendix B phase-chain machinery, and the `2370` / `30 + 20 + 30` corridor. Index files may cite File_34 but should not locally re-prove the full system unless the section explicitly opens that derivation.
@@ -1473,9 +1549,11 @@ File_34 controls the hybrid origin `34566 + 241200 = 275766`. File_55 controls `
 
 ---
 
-# Part C. File_36 / File_41 / File_45 Glossary Additions and Machine Guards (migrated from Style Guide v2.4 update-record subsections)
+## Part C. File_36 / File_41 / File_45 Glossary Additions and Machine Guards (migrated from Style Guide v2.4 update-record subsections)
 
 ### File_36 glossary additions
+
+> **Reading P1 in File_36.** First recover the four P1 slots from File_32 Appendix A1 (§32Q). File_36 §2.2A.1 then permits the local 1 BC and AD 1 covenant pairing when those slots are read as Christological targets. Keep the original polarity row available for the P1 and P2 comparison.
 
 | Term | Definition / control |
 |---|---|
@@ -1560,9 +1638,9 @@ Use File_43 for the genealogy-node lattice and File_44 for scaling-law controls.
 
 ---
 
-# Part D. Post-migration registrations
+## Part D. Post-migration registrations
 
-## D.1 File_46 Convention Entry (registered at Finalization, June 10 2026)
+### D.1 File_46 Convention Entry
 
 Source file: `File_46 Final — Harmonic Expansion Protocols`. Controlling precedents: `File_43` (lattice locks, display ledger, figurative God bookend), `File_44` / `File_45` (wave-set, Daniel-9 template), `File_22` (`14006 BC`).
 
@@ -1575,10 +1653,13 @@ Source file: `File_46 Final — Harmonic Expansion Protocols`. Controlling prece
 
 Machine Guards registered: [CIVIL SPAN EXECUTION] (enforce `BC + AD − 1` across the epoch boundary; no algebraic subtraction); [DISPLAY-LEDGER SPAN USE] (ledger boundaries used as endpoints restate node-class; `MattSpan` / `LukeSpan` / `LukeIntervals` locks not overwritten); [STATIC `+460/+30` MOTIF] (`460 + 30 = 490` is a static motif, never a generator).
 
-Removal note: the source draft's prime-lattice section (P8–P12, including the "Enochian Unit" label) was removed by author direction June 10 2026; the prime-quadruple grid remains controlled by `File_32` / `File_33` / `File_35`.
-## D.2 File_47 Convention Entry (registered at Finalization, June 10 2026)
+Use Files 32, 33 and 35 for the prime-quadruple grid, including P8–P12.
+
+### D.2 File_47 Convention Entry
 
 Source file: `File_47 Final — Patriarchal Pairing System: Six Birth-Pairs from Noah to Jacob`. Controlling precedents: `File_00` (Key of 23; structural variators), `File_02` (Shem ±2 regular-localized state), `File_16` (`1876 BC` convergence; `+215` position slash-pairs), `File_18` (chronological data tables; cumulative architecture), `File_51a` (cumulative controls), `File_07` (restored 2nd Cainan `+130` / `460`).
+
+> **Where the pairings hold.** Noah supplies the P0 bracket outside the twelve paired births. In MT and SP S0, the birth dates share a final digit within all six pairs. In MT S2 and SP S1, this holds for P2–P6 only. In SP S1, Column A uses 3207 − 3106 = 101 and Column B uses 3707 − 3206 = 501. The columns total 621 + 1081 = 1702 with one year of overlap, leaving 1701 elapsed. File_47 §§2.2–2.3, 5.2 and 6.2 measure the local +1 from S0. Keep those flags separate from the companion one year below the primary in §D.50.4.
 
 | State | Definition | Guard |
 |---|---|---|
@@ -1586,23 +1667,24 @@ Source file: `File_47 Final — Patriarchal Pairing System: Six Birth-Pairs from
 | Column A / Column B gap-states | Column A = within-pair birth gaps; Column B = between-pair birth gaps including the P0 bracket term (`500`; `501` SP S1; `502` S2 502-bracket reading); six gaps per column; same-side BC subtraction | The P0 bracket is Column B by definition even as the final step of an A-walk |
 | File_47 mode-flag notation | `S0`/`S2` (MT) = Shem ±2 lower / upper members; `S0`/`S1` (SP) = local inclusive +1 Noah/Shem toggle; `T0`/`T60` = `+60 Terah` OFF/ON; `J0`/`J215` = `+215 Sojourn` OFF/ON | File_47-local shorthand bound by File_47 §0.3; `S0` is overloaded across traditions — always read with tradition scope; do not export bare flags |
 | S2 dual-reading sub-states | Co-shift reading (bracket `500`; Column B `730`) and 502-bracket reading (bracket `502`; Column B `732`) | Neither sub-state corrects the other; state the active sub-state before citing a Column B total |
-| File_47 SP S1 local inclusive toggle | +1 at the Noah/Shem pivot expressing the SP's inclusive reckoning of Noah's "600th year" (author clarification, June 10 2026) | Shares its mechanism description with the SP Normal / Toggle ON family but remains a distinct label; formal identification requires a dedicated cross-file check before merging |
+| File_47 SP S1 local inclusive toggle | +1 at the Noah/Shem pivot expressing the SP's inclusive reckoning of Noah's "600th year" | Shares its mechanism description with the SP Normal / Toggle ON family but remains a distinct label; formal identification requires a dedicated cross-file check before merging |
 | Column-walk operator (A-walk / B-walk) | Summing one gap column from a fixed start year (typically Jacob `2006 BC`), closing with the P0 bracket term | Walk coordinates that do not coincide with literal nodes are ENC encoded coordinates; never replace literal rows |
 | Compression operator (pair-skip) | Discarding one gap column and treating the retained series as a condensed coordinate generator | Same ENC discipline as the Column-walk |
-| ENC encoded-coordinate node-class | `ENC_*` coordinates such as encoded Cainan `2366 BC`; the B-walk terminal `2736 BC` is identified by the author (June 10 2026) as the LXX Gear 1 Noah death (implied LXX Gear 1 Noah birth `3686 BC`) | ENC coordinates are not literal anchors; identifications with literal nodes restate state, node-class, tradition, and operator |
+| ENC encoded-coordinate node-class | `ENC_*` coordinates such as encoded Cainan `2366 BC` | Keep literal anchors separate. For a match specify the state and node-class together with the tradition and operator. |
+| MT B-walk terminal | The MT S0 walk from Jacob ends at `2006 + 730 = 2736 BC`. This matches Shem’s death in LXX Gear 1 at `+215` (`3336 − 600 = 2736 BC`). Noah’s death in the same LXX comparison is `3836 − 950 = 2886 BC`. | Count the LXX match only in the extended test. File_47 §§10.2–3 and 14.1 retain `3/6` for MT alone and `4/6` with Shem’s LXX death. |
 | File_47 `+215` position state | All File_47 MT tables run the `+215` position with ±2: Noah `3058/3056 BC`; Shem `2558/2556 BC`; Flood `2458/2456 BC` (`File_16` §4.3.3) | Distinct from the `File_02` Minimum-Regular position (Noah `2843/2841 BC`); the positions do not contradict |
-| Cumulative-route Levi coordinate | `1936 BC` terminus of the File_47 §12.2 cumulative lock = the cumulative-route Levi coordinate (route through Aaron, born `1529 BC`; Levi band `1936/1933 BC`; lifespan `137`), author identification June 10 2026 | Full cumulative derivation controlled by `File_18` / `File_51a` |
+| Cumulative-route Levi coordinate | `1936 BC` terminus of the File_47 §12.2 cumulative lock = the cumulative-route Levi coordinate (route through Aaron, born `1529 BC`; Levi band `1936/1933 BC`; lifespan `137`) | Full cumulative derivation controlled by `File_18` / `File_51a` |
 
-Machine Guards registered: [FILE_47 MODE-FLAG MAPPING] (flags are bound local shorthand; tradition scope mandatory); [FILE_47 POSITION STATE] (`+215` position; no conflict with `File_02`); [FILE_47 PAIRING INVARIANTS] (decadal clustering; Column A symmetry `160/160`; statistical closure property as restated June 10 2026 — B-walk `3/6` landings, baseline ≈ `0.115`, binomial P ≈ `0.023`, `4/6` with the LXX landing at P ≈ `0.0025`; central crossroads `2166/2167 BC`; calendar and Key-23 column locks; Cainan `460`-chain `2366 − 1446 = 920`).
+Machine Guards registered: [FILE_47 MODE-FLAG MAPPING] (flags are bound local shorthand; tradition scope mandatory); [FILE_47 POSITION STATE] (`+215` position; no conflict with `File_02`); [FILE_47 PAIRING INVARIANTS] (decadal clustering; Column A symmetry `160/160`; statistical closure property — B-walk `3/6` landings, baseline ≈ `0.115`, binomial P ≈ `0.023`, `4/6` with the LXX landing at P ≈ `0.0025`; central crossroads `2166/2167 BC`; calendar and Key-23 column locks; Cainan `460`-chain `2366 − 1446 = 920`).
 
 Anchor-carrier note: File_47's Joseph and Levi material adds derivation routes, not new anchors. Joseph `1915 BC` / `1805 BC` (dual-route via `1876 BC`) is controlled by `File_03 ENTITY_JOSEPH`; Levi death `1782 BC` and the `77 + 70 + 77 = 224` arc by `File_04`; Levi birth `1919 BC` is carried by `File_51a` and `File_20`.
 
-Removal note: by author direction June 10 2026, the source's §4.7 (Jared 460-signature line) and the former §10.2 / §10.5 / §10.6 / §10.7 walk tables were removed at Finalization; their ENC terminal coordinates (`2326`; `2826`; `2526`; `2626`; `3126`; `3086`) match no Gear 1 Noah/Shem date in MT, SP, or LXX, and the former `2526 BC` value is identified by the author as the SP `−215` 2nd Cainan birth, not a Flood coordinate.
+The ENC terminal coordinates `2326`, `2826`, `2526`, `2626`, `3126` and `3086` match no Gear 1 Noah/Shem date in MT, SP or LXX. The author identifies `2526 BC` as the SP `−215` second Cainan birth. Do not use it as a Flood coordinate.
 
 Candidate convention note (non-controlling until adopted): the author intends possible repository-wide adoption of the File_47 compact mode-flag notation; the File_47 §0.3 mapping table is its definition. Until a dedicated control-file action adopts it, the flags remain File_47-local.
 
 
-## D.3 Anchor-Tier Convention Note (registered June 10 2026)
+### D.3 Anchor-Tier Convention Note
 
 Style Guide v2.5 applies the date label `anchor` functionally — "only when the date functions as an anchoring node" — and distinguishes `anchor`, `endpoint`, `boundary`, `block-member`, and `mirror target` as separate roles. Two tiers follow:
 
@@ -1614,7 +1696,7 @@ Registered instance (File_47 context): `1919 BC` (Levi birth, deduced as three y
 Machine Guard [ANCHOR TIER]:
 Do not promote a derived pegged date to the Restart Capsule Primary anchors inventory merely because it functions as a local anchoring node, and do not strip the `anchor` label from a derived pegged date merely because it is not an endpoint. Name the tier when ambiguity matters.
 
-## D.4 File_38 Convention Entry (registered at Finalization, June 11 2026)
+### D.4 File_38 Convention Entry
 
 Source file: `File_38 Final — The Sextuplet Engine`. Controlling precedents: `File_36` (prime namespace: sextuplet start / active `Q` / polarity outputs / target-Mirror restraint), `File_37` (retired prime-gap boundary, §31.140–§31.140D), `File_34` (SKL / Berossus derivation), `File_16` / `File_18` (`+50` Jubilee Offset / Kings data), `File_08` (Kings dual ledger), `File_00` (`+60 Terah`, §3.4.1), `File_51a` (SOR / −215 variant field).
 
@@ -1623,8 +1705,7 @@ Source file: `File_38 Final — The Sextuplet Engine`. Controlling precedents: `
 | Sextuplet true-center / active-`Q` separation | True center = start + 8 (`15`; `105`; `16065`; `19425`; `43785`); active `Q` = start + 4 (`101`; `16061`; `19421`; `43781`). The File_38 §1 lattice runs on true centers; the §§3, 4, 6, 7 projections run on active `Q` and its offsets | Machine Guard [SEXTUPLET TRUE CENTER / ACTIVE Q SEPARATION] registered below; both usages valid in their own sections; do not collapse |
 | ±30 Zero-Center Shift operator | `Q ± 30` anchors replacing the `+5 / −25` polarity base to center on the field; generates the `+60 Terah` gap (`+30 − (−30) = 60`); File_38 §4 | Not an ordinary File_32 prime rail; creates no default `+60` rail (§31.135 analog) |
 | `90 + 30 + 90` Mod 210 lattice state | True-center lattice `90 + 30 + 90 = 210`; Sojourn vector `5 + 210 = 215`; Affliction vector `−25 + 210 = 185`; `215 − 185 = 30` | Signed placement is a polarity / A-space display; no integer year 0 (File_38 Machine Guard [ZERO POINT]) |
-| Historical Triad / `1661 BC` state | `1876 / 1661 / 1446 BC`; `1661 BC` carries two verified identities: sojourn midpoint of `1876/1446`, and Sojourn-215 variant Entry (`1446 + 215 = 1661`) | Identical year-label to the capsule's Baseline Entry / minimum state (215-year Egypt span); never substitute `1876` for baseline `1661`; inventoried in the capsule header as of v11.5 |
-| 2520 gerah state | Mene Mene Tekel Parsin weight sum `1000 + 1000 + 20 + 500 = 2520`; shekel = 20 gerahs (Exod 30:13); 50-shekel mina = 1000 gerahs; Parsin (half-mina) = 500 | Do not substitute the Babylonian 60-shekel mina (`1200` gerahs); the `2520` result depends on the 50-shekel system the source uses |
+| Historical Triad / `1661 BC` state | `1876 / 1661 / 1446 BC`; `1661 BC` carries two verified identities: sojourn midpoint of `1876/1446`, and Sojourn-215 variant Entry (`1446 + 215 = 1661`) | Identical year-label to the capsule's Baseline Entry / minimum state (215-year Egypt span); never substitute `1876` for baseline `1661`; inventoried in the capsule header |
 | Asymmetric polarity-crossover research-note state | Unopened bounded research note, File_38 §5.1: the `+50` variance can also be construed at the prime level through an asymmetrical crossover of polarities at the Mirror; deliberately omitted from use | Machine Guard [ASYMMETRIC POLARITY-CROSSOVER NOTE] registered below; never load-bearing |
 
 Machine Guards registered:
@@ -1637,22 +1718,22 @@ Do not treat the asymmetric polarity-crossover construction as an active operato
 
 Pointer note: File_38 Final §0.3 remains the controlling precedent and carries the full guard set, including [ZERO POINT], [+50 KINGDOM TERMINATION], [RETIRED WIDTH-50 FOUNDATION] (whose repository-wide boundary is already §31.140B), and [SKL / BEROSSUS DEPENDENCY].
 
-Correction note (registered): the File_38 Final §2.3 dependency note describes `1661 BC` as "a new anchor introduced by File_38." Registration audit found `1661 BC` already capsule-governed as the Baseline Entry / minimum state (215-year Egypt span); File_38 independently rederives that established state. The §2.3 wording is superseded by this entry; a one-line post-final citation-control touch to File_38 is recommended, subject to author approval.
+File_38 §2.3 independently derives `1661 BC`, the established Baseline Entry / minimum state (215-year Egypt span). Use the Capsule’s existing anchor.
 
-## D.5 File_39 Convention Entry (registered at Finalization, June 11 2026)
+### D.5 File_39 Convention Entry
 
 Source file: `File_39 Final — The Resonant Lattice and the Creation Core`. Controlling precedents: `File_38` (sextuplet lattice; true-center / active-`Q` separation; ±215 Sojourn vector boundary), `File_36` (active-`Q` namespace; OEIS A200504 citation control; P19 / P25 pillar indices), `File_32` (210-grid grammar; Key of 23; Modulo 210 corridor boundary discipline), `File_00` (Zipper namespace separation, §3.23), `File_51a` (−215 variant field boundary), `File_34` (Precessional Envelope: `25920`, `6480`, `720`), `File_05` (primary `1446 BC` Exodus anchor).
 
 | State | Definition | Guard |
 |---|---|---|
-| Sextuplet Zipper operator state | `Z = (S_a + S_b + 16)/210` over consecutive OEIS A200504 record-gap S-primes; `Z × 210` is the mirrored wingspan from the first prime of the opening sextuplet to the last prime of the closing sextuplet; Day 1 (`7 → 97`) yields no integer because `7 ≢ 97 (mod 210)`; author-confirmed June 11 2026 | Machine Guard [SEXTUPLET ZIPPER DEFINITION] registered below; never the File_00 §3.23 Zipper |
+| Sextuplet Zipper operator state | `Z = (S_a + S_b + 16)/210` over consecutive OEIS A200504 record-gap S-primes; `Z × 210` is the mirrored wingspan from the first prime of the opening sextuplet to the last prime of the closing sextuplet; Day 1 (`7 → 97`) yields no integer because `7 ≢ 97 (mod 210)` | Machine Guard [SEXTUPLET ZIPPER DEFINITION] registered below; never the File_00 §3.23 Zipper |
 | File_39 S-prime sense | An A200504 record-gap sextuplet start — a strict subsequence of sextuplet starts | Do not conflate with A022008 or the File_38 lattice nodes |
 | Creation Core / Wild Phase partition state | Core = stitches 1–6 (Days 2–7); terminal S-prime `82984537` (Limit of Manufacture); Wild Phase = stitches 7–22 | Boundary reading is structural inference; quantitative support is File_39 §5 |
 | Two-channel resonance metric state | `R_m = mean(dist_m)/((m − 1)/2)`; Zipper channel primary (agents `7`, `23`); grid-reduced gap channel `g = ΔS/210` control (`5`, `13`, `19`, `29`); uniform expectation `(m + 1)/(2m)` | Statistical support, not a formal probability model (§31.138 restraint analog) |
 | Active-`Q` convergence (File_39) | The v13.5 "Q-prime (quintuplet start)" = active `Q = S + 4`; Center `C = S + 8` is the true center | §D.4 Machine Guard [SEXTUPLET TRUE CENTER / ACTIVE Q SEPARATION] applies |
 | Wing-mode `215/5` state | `+215` outer wing = `210 + 5` (grid plus inner core); `215 − 5 = 210` | Machine Guard [WING OFFSET 215] registered below |
 | Sabbath anchor inclusive-boundary state | `A = S_cap − (210 + 1) = 82984326` | Machine Guard [SABBATH ANCHOR +1] registered below |
-| Precessional descent state | `A − B = 184326` (`B = 82800000`, 23-bearing block); `A − Σ = 40326` (`Σ = 3200 × 25920 = 82944000`); `40326 − 6 × 6480 = 1446 → 1446 BC` (File_05 convergence); the `(210 + 1)` adjustment aligns the cap to the precessional landing (without it `S_cap − Σ = 40537`); `40326` reads on the BC axis as the `40326 BC` base derived from the Day 7 terminal S-prime (authorial clarification June 11 2026) | All values in years; multi-unit `6480` state declared; File_34 Precessional Envelope by dependency; `40326 BC` is a Tier-2 derived base per §D.3 |
+| Precessional descent state | `A − B = 184326` (`B = 82800000`, 23-bearing block); `A − Σ = 40326` (`Σ = 3200 × 25920 = 82944000`); `40326 − 6 × 6480 = 1446 → 1446 BC` (File_05 convergence); the `(210 + 1)` adjustment aligns the cap to the precessional landing (without it `S_cap − Σ = 40537`); `40326` reads on the BC axis as the `40326 BC` base derived from the Day 7 terminal S-prime | All values in years; multi-unit `6480` state declared; File_34 Precessional Envelope by dependency; `40326 BC` is a Tier-2 derived base per §D.3 |
 | `4830` lattice convergence | `23 × 210 = 4830`; `4830 × 70/69 = 4900`; converges with the established civil-axis `4830` states (LXX `5556 BC → 726 BC`; `4836 BC → 6 BC` base span) | Convergence, not a new state; cite the facet the local argument opens |
 | A200504 dual citation | OEIS A200504 is citation-controlled in both File_36 and File_39 | Cite the file whose construction is opened |
 
@@ -1670,26 +1751,28 @@ The File_39 `+215` outer wing is `210 + 5` (grid plus inner core), local to File
 Machine Guard [SABBATH ANCHOR +1]:
 The `(210 + 1)` subtraction is the Sextuplet Modulus (`210`) plus the Boundary Inclusivity Toggle (`+1`). The `+1` is an authorized structural offset representing the inclusive / exclusive node boundary. Do not flag the `+1` as an arithmetic error; it is a locked state condition for the Sabbath anchor.
 
-Decision record (registered): the v13.5 Day 5 theme label `palindrome lock` was removed by author direction June 11 2026 as a likely AI-generation artifact; the v13.5 §7.2 title qualifier `3 + 7` and block label `cosmic` were removed as non-derivable; §§7.2–7.3 were provisionally removed during finalization and retained with authorial clarifiers upon author review; the FILE_40 and File_18 dependencies of the v13.5 header were removed (FILE_40 is absent from the repository and is superseded by the explicit operator plus the OEIS source; no File_18 rows are opened).
+Use File_39 §§7.2–7.3 with their authorial clarifications. Follow the explicit operator and OEIS source. This derivation opens no File_18 rows or File_40 dependency.
 
-Correction record (registered): six cells of the v13.5 §4 distance table and the v13.5 factorization `232001 = 23 × 10087` (incomplete; `10087 = 7 × 11 × 131`) were corrected with Audit notes; the v13.5 §5 statistics reproduce exactly as a two-channel computation whose design was unstated.
+> **Operator and attribution.** File_39 §§D0–D5 and 2.1 define the operator independently. Section D.7 identifies the same Q − 5 base rail in File_42 §0.3 and the active File_32 and File_36 route. The Day 2 Priestly derivation in File_40 remains open.
+
+Use the complete factorization `232001 = 23 × 10087`, where `10087 = 7 × 11 × 131`. The statistics in File_39 §5 reproduce exactly as a two-channel calculation. The original source leaves the design unstated.
 
 Pointer note: File_39 Final §0 (D0–D5 definitions and the Terminology record) remains the controlling precedent and carries the full guard set and audit notes.
 
-## D.6 File_40 Convention Entry (registered at Finalization, June 11 2026)
+### D.6 File_40 Convention Entry
 
 Source file: `File_40 Final — The Dimensional Creation (Days 1–3) and the Sextuplet Zipper Mirror Rendering`. Controlling precedents: `File_38` (Sojourn vector `Q ± 215`; P25 sojourn-vector lower output `43566 BC`), `File_36` (active-`Q` namespace; printed P3 / P19 / P25 civil rows; `63210 = 1290 × 49` bridge), `File_39` (Sextuplet Zipper `Z = (S_a + S_b + 16)/210`; Day-stitch grammar; `1470 = 7 × 210 = 3 × 490`), `File_41` (AD 535 Restoration Mirror Anchor; Machine Guard [FILE_41 AD 115 TARGET]), `File_34` (Berossus `34566 BC`; `3606 BC` field control), `File_21` (Alulim / Adam rail `268566 BC`; SKL Flood `20886 BC`), `File_32` (P3 Base Date `96 BC`; P28 `63000` state; P26 symbolic-`666` precedent).
 
 | State | Definition | Guard |
 |---|---|---|
-| Day-node mapping state | File_40 Days are closing nodes (Day 1 = S97/P3 Width; Day 2 = P19 Height; Day 3 = P25 Depth); File_39 Days are stitches; Height/Depth assignments agree; the grammars are never collapsed | Author-confirmed June 11 2026 |
+| Day-node mapping state | File_40 Days are closing nodes (Day 1 = S97/P3 Width; Day 2 = P19 Height; Day 3 = P25 Depth); File_39 Days are stitches; Height/Depth assignments agree; the grammars are never collapsed | Author-confirmed |
 | Day 3 S-Date state | `43566 BC = 43781 − 215` — the File_38 P25 sojourn-vector lower output carried under the File_40-local display label "S-Date" | Machine Guard [FILE_40 S-DATE SCOPE] registered below |
-| Day 1 rails-separation state | Both P3 cross-axis pairs close on one modulus: `96 + 115 − 1 = 210`; `126 + 85 − 1 = 210`; general closure `2Q + 8 = 210` holds only at `Q = 101` | §5.1 resolution, author-confirmed at Finalization; precedent File_38 §7.4 |
-| Day 2 jubilee-span state | `20886 − 19416 = 1470 = 3 × 490 = 7 × 210` on printed coordinates; the source's "Priestly expansion" mechanism remains underived — open audit flag accepted at Finalization | Do not present the `1470` span as the Priestly-expansion mechanism |
+| Day 1 rails-separation state | Both P3 cross-axis pairs close on one modulus: `96 + 115 − 1 = 210`; `126 + 85 − 1 = 210`; general closure `2Q + 8 = 210` holds only at `Q = 101` | §5.1 resolution, author-confirmed; precedent File_38 §7.4 |
+| Day 2 jubilee-span state | `20886 − 19416 = 1470 = 3 × 490 = 7 × 210` on printed coordinates; the source's "Priestly expansion" mechanism remains underived | Do not present the `1470` span as the Priestly-expansion mechanism |
 | 210² Restoration lock state | `43566 + 535 − 1 = 44100 = 210 × 210` | File_41 dependency |
 | Babel Mirror (+720) state | `43566 − 3606 = 39960 = 666 × 60`; `3606 BC` is File_18-displayed, File_34-controlled; `666` is a factor display, not an AD target | P26 symbolic/precise distinction not opened |
 | Prophetic Seed Expansion state | `43566 − 96 = 43470 = 69 × 630`; `43470 × 70/69 = 44100`; BC-only projection `96 + 44100 = 44196 BC` (local derived value) | `44196 BC` is a Tier-2 derived value per §D.3 |
-| Sextuplet Zipper Mirror-rendering state | The File_39 Day 3 stitch (`Z = 301`; wingspan `63210`) rendered with the closing wing-tip (`−43793`) on the negative rail: `\|19417\| + \|−43793\| = 63210`; Q-shift `63210 − 210 = 63000 = 300 × 210 = 175 × 360 = 50 × 1260` | Display label "Mirror Zipper" retired by author direction June 11 2026; Guards [SEXTUPLET ZIPPER DEFINITION] and [FILE_00 ZIPPER NAMESPACE] apply |
+| Sextuplet Zipper Mirror-rendering state | The File_39 Day 3 stitch (`Z = 301`; wingspan `63210`) rendered with the closing wing-tip (`−43793`) on the negative rail: `\|19417\| + \|−43793\| = 63210`; Q-shift `63210 − 210 = 63000 = 300 × 210 = 175 × 360 = 50 × 1260` | Use guards [SEXTUPLET ZIPPER DEFINITION] and [FILE_00 ZIPPER NAMESPACE] apply |
 | 299 → 300 secondary-variant state | `62790 × 300/299 = 63000`; `62790 = 299 × 210`; preserved source variant, not required for the primary lock | Variant, never primary |
 | +10 Mirror Artifact state | `19446 + 43565 − 1 = 63010 = 63000 + 10`; deep-time closures `34566 + 19445 − 1 = 54010` and `268566 + 19445 − 1 = 288010` carry the same signature on `× 360` bases (`150 × 360`; `800 × 360`) | Machine Guard [FILE_40 +10 ARTIFACT VALUES] registered below |
 
@@ -1701,15 +1784,19 @@ The `−215` rendering that generates the Day 3 S-Date is the File_38 Sojourn-ve
 Machine Guard [FILE_40 +10 ARTIFACT VALUES]:
 `43565` and `AD 19445` are localized boundary artifacts (each the canonical coordinate less one) used only to demonstrate the +10 mirror zippering. Do not overwrite the canonical `43566 BC` Day 3 S-Date or the File_36 P19 civil rails (`19416 BC` / `19446 BC`) with these artifact values in global routing tables. The File_36 printed AD rails (`AD 19435`; `AD 43795`) are distinct values; no collision exists.
 
-Arrival record (registered): the §D.5 decision record "FILE_40 is absent from the repository" was true when registered; File_40 entered the repository as File_40 Final on June 11 2026. The removed FILE_40 dependency of the File_39 header remains removed; File_39's Wild Phase rows regenerate from its own operator definition and OEIS source.
+File_39’s Wild Phase rows regenerate from its own operator definition and OEIS source, independently of File_40.
 
-Decision record (registered): the v3.8 label "sextuplet start" for `43781` corrected to active `Q` (start `43777`); the v3.8 "(S-Date Scope)" guard superseded by [FILE_40 S-DATE SCOPE] (the v3.8 attribution of the `Q − 5` base rail to FILE_42 is held for reconciliation when File_42 is mounted); the display label "Mirror Zipper" retired; the v3.8 "decimal resonance" note (`4419.6 BC`) deleted as non-supporting — all by author direction June 11 2026. Four §5.1 resolutions author-confirmed at Finalization: Day 1 rails-separation derivation; Day 2 `1470` jubilee span; `AD 115` routing through the printed File_36 P3 row; `62790 = 299 × 210`.
+At `43781` use the active `Q` with start `43777`. Follow [FILE_40 S-DATE SCOPE]. File_42 §0.3 and the active File_32 / File_36 namespace agree on the `Q − 5` base rail (§D.7). Keep the four author-confirmed §5.1 readings for the Day 1 rails-separation derivation, Day 2 `1470` jubilee span, `AD 115` through the printed File_36 P3 row and `62790 = 299 × 210`.
 
 Pointer note: File_40 Final §0 (working state register) and §§2–5 remain the controlling precedent and carry the full guard set, resolution records, and the open Day 2 mechanism audit note.
 
-## D.7 File_42 Convention Entry (registered at Finalization, June 12 2026)
+### D.7 File_42 Convention Entry
 
-Source file: `File_42 Final — Prime Lattice Foundations (Geometry-First Derivation of the Early Prime-Quad Anchors)`; marked Final June 12 2026; post-final Pressure Test passed June 12 2026 (batteries A–H; findings F1 / F2 applied). Repository role: geometry-first source-history support — the active Prime–Civil / Polarity Namespace routes through `File_32` / `File_33` / `File_35` / `File_36` (Machine Guard [FILE_42 SOURCE-HISTORY NON-REACTIVATION], `File_43`; `File_44` dependency table); nothing in File_42 replaces those active controls. Controlling precedents: `File_32` / `File_33` / `File_35` / `File_36` / `File_37` (active prime namespace; printed polarity rows; Key-of-23 Foundational Prime Set), `File_43` / `File_44` (source-history and label guards), `File_13` (Johannine Temple 46/50; ministry / Passion display-state controls, §31.55), `File_05` (`1446 BC → AD 27 = 1472`), `File_00` (Covenant Crossover Zero Point T₀; 8-day Birth → Naming gap), `File_09` (Julian Jan-1 Mirror-axis phase model; suffix-inversion rule; quarter-day law), `File_51a` (§16.10 1650 / 1656 Dual Backbone), `File_03` (Joshua / Conquest state), `File_38` (90 + 30 + 90 true-center lattice — boundary only), `File_20` (Cross-Mirror AD 1446 state — boundary only), Restart Capsule §1.18 (Prime Lattice Interface).
+> **Reflecting a year or an instant.** In File_42 §§5D and 5E.4 reflect the signed year as a whole. AD 2065 gives −2065, or 2066 BC. Noah’s Gear 1 death at 2106 BC therefore precedes Isaac’s birth by 40 years. AD 805 and AD 835 likewise give 806 and 836 BC. The opening instant at midnight uses the separate P1 boundary rule in §5A.5.
+
+> **Three uses of the December dates.** File_42 §5C.1 places 7t BC at 6 PM on December 25, 1 BC and 6n BC at 6 AM on December 26 in its quarter-day display. File_78 §§1.1–1.3 projects December 25 itself, mapped Day 265, to 6n BC or to 7t BC with an evening start. Rounding the events by Mod0.5 puts Jesus’ birth at 1t BC and his naming and circumcision (start of Day 271) at AD 1n. Keep the 6 BC Nativity anchor and any expressly selected conception reading distinct. See §32G for the signed Julian count.
+
+Source file: `File_42 Final — Prime Lattice Foundations (Geometry-First Derivation of the Early Prime-Quad Anchors)`. Repository role: geometry-first source-history support — the active Prime–Civil / Polarity Namespace routes through `File_32` / `File_33` / `File_35` / `File_36` (Machine Guard [FILE_42 SOURCE-HISTORY NON-REACTIVATION], `File_43`; `File_44` dependency table); nothing in File_42 replaces those active controls. Controlling precedents: `File_32` / `File_33` / `File_35` / `File_36` / `File_37` (active prime namespace; printed polarity rows; Key-of-23 Foundational Prime Set), `File_43` / `File_44` (source-history and label guards), `File_13` (Johannine Temple 46/50; ministry / Passion display-state controls, §31.55), `File_05` (`1446 BC → AD 27 = 1472`), `File_00` (Covenant Crossover Zero Point T₀; 8-day Birth → Naming gap), `File_09` (Julian Jan-1 Mirror-axis phase model; suffix-inversion rule; quarter-day law), `File_51a` (§16.10 1650 / 1656 Dual Backbone), `File_03` (Joshua / Conquest state), `File_38` (90 + 30 + 90 true-center lattice — boundary only), `File_20` (Cross-Mirror AD 1446 state — boundary only), Restart Capsule §1.18 (Prime Lattice Interface).
 
 | State | Definition | Guard |
 |---|---|---|
@@ -1717,9 +1804,9 @@ Source file: `File_42 Final — Prime Lattice Foundations (Geometry-First Deriva
 | Operator A / Operator B label scope | Operator A = P2 rails-window (`B, M`); Operator B = P2 Mod-30 A-space bridge; equals the registered P2 split (§31.133); the labels are File_42 / File_43-local P2-split labels only — never reused for ratio expansions such as `300/299` or `70/69` | File_44 guard; Machine Guard [FILE_42 P2 NON-STRADDLING] (same boundary as [FILE_43 P2 NON-STRADDLING]) |
 | Early-cluster base engine | `A := 1 − B = 6 − Q`; `Civil = (Q − 5) BC` — the base rail rendered BC-side, the File_32 positive-polarity reading `B⁺ = Q − 5` (§31.128); P2 → `6 BC`; P3 → `96 BC` | Machine Guard [FILE_42 EARLY-CLUSTER BASE ENGINE] registered below |
 | Positive-base bridge scope state | `A(base) + 30 = 36 − Q`, licensed only where a prime-space 30-closure exists: natively at P2 (`2Q + 8 = 30` only at `Q = 11`; output AD 25, coinciding with `N⁻₂ = Q + 14`) and by Key-of-23 restoration at P1 (`5 − (−25) = 30`; output AD 31) | Machine Guard [POSITIVE-BASE BRIDGE SCOPE] registered below |
-| AD 31 geometry-output state | AD 31 is a prime-geometry outcome converted to a civil date (`A(AD 1) = +1`; `+1 + 30 = +31`), met by the Johannine `+50` display from the `20 BC` field center; not a ministry / Passion node; hinge-member pairing: the BC hinge member gives AD 30 (`0 + 30`; the established about-age-30 display), the AD member gives AD 31 — at the midnight datum the forward window boundary is one instant carrying both year-labels (end of AD 30 / start of AD 31) | Machine Guard [AD 31 GEOMETRY OUTPUT] registered below; `AD 31` is a new control-file token (novelty-verification record below) |
-| AD 26t / AD 27n phase-resolved ministry-start members | Pair standing `3.5` / `3` years before an AD 30n crucifixion (`26t → 30n = 3.5`; `27n → 30n = 3`), in parallel to AD 29t / AD 30n standing `3.5` / `3` years before the optionally preferred AD 33n crucifixion (`29t → 33n = 3.5`; `30n → 33n = 3`); members of the File_13 / File_31 ministry / Passion display field (§31.55) | New tokens (novelty-verification record below); author-confirmed June 11 2026 |
-| P1 midnight-datum phase state | P1 attaches to T₀ = midnight, December 31, 1 BC → January 1, AD 1 (File_00 Covenant Crossover Zero Point); P2 onward attaches to Nisan; `6n BC` primary / `7t BC` secondary for the P2 birth anchor, pair mean at the December 31, 7 BC / January 1, 6 BC boundary (File_09 Julian Jan-1 Mirror-axis phase model); P1 phase shift Nisan → midnight datum = 3 months = 90 days | File_00; File_09; author direction June 12 2026 |
+| AD 31 geometry-output state | AD 31 is a prime-geometry outcome converted to a civil date (`A(AD 1) = +1`; `+1 + 30 = +31`), met by the Johannine `+50` display from the `20 BC` field center; not a ministry / Passion node; hinge-member pairing: the BC hinge member gives AD 30 (`0 + 30`; the established about-age-30 display), the AD member gives AD 31 — at the midnight datum the forward window boundary is one instant carrying both year-labels (end of AD 30 / start of AD 31) | Machine Guard [AD 31 GEOMETRY OUTPUT] registered below |
+| AD 26t / AD 27n phase-resolved ministry-start members | Pair standing `3.5` / `3` years before an AD 30n crucifixion (`26t → 30n = 3.5`; `27n → 30n = 3`), in parallel to AD 29t / AD 30n standing `3.5` / `3` years before the optionally preferred AD 33n crucifixion (`29t → 33n = 3.5`; `30n → 33n = 3`); members of the File_13 / File_31 ministry / Passion display field (§31.55) | Author-confirmed phase pair |
+| P1 midnight-datum phase state | P1 attaches to T₀ = midnight, December 31, 1 BC → January 1, AD 1 (File_00 Covenant Crossover Zero Point); P2 onward attaches to Nisan; `6n BC` primary / `7t BC` secondary for the P2 birth anchor, pair mean at the December 31, 7 BC / January 1, 6 BC boundary (File_09 Julian Jan-1 Mirror-axis phase model); P1 phase shift Nisan → midnight datum = 3 months = 90 days | File_00; File_09 |
 | Midnight-datum boundary rule | At midnight phase a year-label denotes its opening boundary; Mirror activation negates the offset from T₀; boundary labels invert numeral order across the Mirror; coordinate relation: opening-boundary offset = `A − 1`; boundary offsets are instants — A-space cell coordinates remain the computational engine | File_42 §5A.5 (pressure-test finding F1) |
 | 6 BC reading-duality state | Birth-reading registered and controlling (Capsule §1.18; File_36); conception-reading is a File_42 typological layer (`6n BC + 270` days lands at the close of 6 BC, 5 years before the tradition-anchored chain at `1n BC`) | Machine Guard [6 BC READING DUALITY] registered below |
 | Mirror conception–birth inversion state | Reflection through T₀ negates offsets and swaps t/n phases (File_09 suffix-inversion rule): `7t/6n BC ↔ AD 6t/7n`; every directed arc reverses, so the two readings of the 6 BC duality are exchanged across the Mirror; John 1:15, 30 carried as typological / theological note | File_42 §5C.5 |
@@ -1727,7 +1814,7 @@ Source file: `File_42 Final — Prime Lattice Foundations (Geometry-First Deriva
 | Sextuplet-onset ±2 window state | S1 onset `7 = 5 + 2`; boundaries `3/2 BC ↔ AD 2/3` about T₀, numeral-inverted; Matthew 2:16 Herod reading carried as typological note; the historical layer is state-separated — the registered `6 BC` birth anchor is controlling; adjacent capsule state: the §7.4 Herod-window micro-scale `720` prophetic-day display (distinct mechanism; not merged) | File_42 §5B |
 | Nativity day-scale rendering state | Quarter-day law `0.25 d = 6 h ↔ 0.25 y`: `7t BC` → December 25, 6 PM; `6n BC` → December 26, 6 AM (1 BC); member-spans `6.25` / `5.75`, mean `6`; December 25, 1 BC is reception-history, not a birth-date claim | File_42 §5C.1; File_09 quarter law |
 | Polarity-gap ladder state | `2Q + 8` (positive base to `N⁻₂` mirror, cross-axis): 30 (P2, `Q = 11`); 210 (P3, `Q = 101`); 390 (P4, `Q = 191`); 1650 (P5, `Q = 821`); increments `2 × ΔQ` (`+180`; `+180`; `+1260 = 2 × 630`); `390 = 13 × 30` embolismic year | File_42 §5D |
-| 1650-spine intersection state | P5 gap `1650` ∩ File_51a §16.10 Creation-Week module: `806 + 1650 = 2456`; `816 / 846 / 806 / 836 + 3300 = 4116 / 4146 / 4106 / 4136`; `806 / 836 + 13200 = 14006 / 14036`; `14006 − 4106 = 9900 = 6 × 1650`; `806 / 836` are midnight-inverted counterparts of the P5 AD values (AD 805 / AD 835; BC/AD counterpart display-label state) | File_51a §16.10 dependency; reciprocal registration File_51a §16.10.6 (cross-file update June 12 2026) |
+| 1650-spine intersection state | P5 gap `1650` ∩ File_51a §16.10 Creation-Week module: `806 + 1650 = 2456`; `816 / 846 / 806 / 836 + 3300 = 4116 / 4146 / 4106 / 4136`; `806 / 836 + 13200 = 14006 / 14036`; `14006 − 4106 = 9900 = 6 × 1650`; `806 / 836 BC` are the year counterparts of AD 805 / AD 835 at P5 | File_51a §16.10 dependency; reciprocal registration File_51a §16.10.6 |
 | 2070 seed-span state | `6n BC → T₀` = `5 × 360 + 270 = 5.75 × 360 = 2070` days; `× 70/69 = 2100` (+30, the intercalary month); `× 25/23 = 2250` (+180; start pushed to `7t BC`); `30 + 180 = 210` composes the ladder step | Convergence with Capsule §7.4 (Micro Scale: Christological Ground Zero), which carries `5.75 × 360 = 2070` — registered as convergence, not novelty |
 | P8 correspondence state | `ΔQ(P2 → P8) = 2081 − 11 = 2070`; printed P8 row `2076 BC / 2106 BC / AD 2065 / AD 2095` | Convergence with Capsule §7.4 (“P8 at micro level: 2070 prophetic days”) and the printed File_32 / File_33 / File_35 namespace |
 | 40-year Mirror-gap law state | `(Q + 25) − (Q − 15) = 40` for every quad with `N⁻₁` on the AD side (P3 onward); verified at P3 (`126 − 86`), P4 (`216 − 176`), P5 (`846 − 806`), P8 (`2106 − 2066`); at P8: Noah’s death `2106 BC` → Isaac’s birth `2066 BC` | P1 / P2 lie outside the law’s regime (`N⁻₁` BC-side) |
@@ -1753,106 +1840,100 @@ The registered and controlling label for `6 BC` is the P2 birth anchor (Capsule 
 
 Guard-scope note: the section references inside the verbatim guard texts above (§4.2; §2.2; §5) resolve within `File_42 Final`. The local guards [FILE_42 SPACE SEPARATION], [FILE_42 P2 NON-STRADDLING], [FILE_42 P1 NON-INHERITANCE], and [FILE_42 MATTSPAN PROVENANCE] remain defined in File_42 §§0.3–7; each restates a boundary already registered (§31.128 mapping; §31.133 split; File_32 / File_36 P1 displays; §31.57d span provenance).
 
-Reconciliation record (registered; closes the §D.6 hold): the §D.6 decision record held the v3.8 attribution of the `Q − 5` base rail to FILE_42 “for reconciliation when File_42 is mounted.” File_42 entered the repository as File_42 Final on June 12 2026, and the hold is closed as convergence: `B := Q − 5` in File_42 §0.3 is the geometry-first source-history statement of the same base rail that Restart Capsule §1.18 carries as `B_n := Q_n − 5` (Base / Physical) and that the File_32 / File_36 active namespace carries as `B⁺ = Q − 5` (§31.128). No competing origin exists. Active prime-to-civil routing is unchanged: standard routing remains the `Q − 5` base rail through File_36 / File_32, exactly as Machine Guard [FILE_40 S-DATE SCOPE] states; the §D.6 guard text requires no edit.
+File_42 §0.3 gives `B := Q − 5`. The same base rail appears in Capsule §1.18 as `B_n := Q_n − 5` (Base / Physical) and in Files 32 and 36 as `B⁺ = Q − 5` (§31.128). Use File_42 for the history of the geometry and route prime-to-civil calculations through Files 36 and 32 as directed by Machine Guard [FILE_40 S-DATE SCOPE].
 
-Novelty-verification record (Procedures §18; exhaustive token search of Restart Capsule v11.7 and Register v1.6, June 12 2026): `AD 31`, `26t`, `27n`, `AD 26`, and `midnight` return zero hits in both control files — registered here as new control-file tokens; `2070` is found capsule-governed at Capsule §7.4 (Micro Scale: Christological Ground Zero; `5.75 × 360 = 2070` days; “P8 at micro level”) — the 2070 seed-span and P8 correspondence states are therefore registered as convergence with §7.4, not novelty; `1650` appears in the Capsule only as the Appendix A.3 inverse constant (`1650 ↦ 5610`), unrelated to the polarity gap — the 1650 backbone control is File_51a §16.10; `4146` is established (Capsule AdamApp30 marker `[4146 → 4116] BC`; §31 File_34 SKL `+1260` display) — no creation-field novelty.
+Use the local tokens `AD 31`, `26t`, `27n`, `AD 26` and `midnight` in their stated phase. The `2070` seed-span and P8 correspondence agree with Capsule §7.4 (`5.75 × 360 = 2070` days). File_51a §16.10 controls the `1650` polarity backbone. Keep that use distinct from the inverse constant `1650 ↦ 5610` in Capsule Appendix A.3. The `4146` marker is already established in the Capsule AdamApp30 pair `[4146 → 4116] BC` and the File_34 SKL `+1260` display.
 
-Decision record (registered): AD 31 classified as prime-geometry output converted to a civil date, not a ministry / Passion node (June 11 2026); AD 26t / AD 27n included as phase-resolved ministry-start members (June 11 2026); the second ministry pair rendered `29t/30n → AD 33n`, author-confirmed (June 11 2026); §5 wording adjusted so the established `+60` Terah variant is not presented as foreign to repository claims (June 11 2026); June 12 2026 author directions: midnight-datum phase protocol adopted (P1 Julian New Year; P2 onward Nisan); AD 31 / AD 30 unified as dual labels of one boundary instant; §§5A–5F composed under author direction (tri-scale structure; ±2 onset window; nativity structure with the reading duality and the §5C.5 Johannine Mirror inversion; polarity-gap ladder and 1650 spine; 2070 seed-span, P8 correspondence, and the Noah → Isaac 40-year Mirror-gap law; Revelation 12 1260 span with the P6 Joshua split); author-message corrections `1866 → 2066` and day → year applied under §5.1 assumed affirmation and logged in File_42 §5F.
+Use the midnight datum for P1 at Julian New Year and Nisan from P2 onward. Here AD 31 and AD 30 label one boundary instant. AD 31 is a prime-geometry output in civil form. For the ministry-start pairs use AD 26t / AD 27n and `29t/30n → AD 33n`. Keep the established `+60` Terah variant. For the three scales, ±2 onset window, nativity readings, Johannine Mirror inversion, 1650 polarity spine, 2070 seed-span, Noah → Isaac 40-year Mirror-gap law and Revelation 12 span of 1260 with the P6 Joshua split, see File_42 §§5A–5F. Use `2066` and the year unit in §5F. The A-space continuity rule belongs to File_42 [FILE_42 SPACE SEPARATION].
 
-Correction record (registered): the sole logged source correction of the File_42 revision — the v10.1 source guard referenced “the A-space continuity rule defined in §1.4,” a dangling pointer (no §1.4 existed in the source); repaired under Procedures §5.1 to “the A-space continuity rule of this file,” carried in Machine Guard [FILE_42 SPACE SEPARATION].
+File_42 Final §0 (working state register and §0.3 phase protocol) and §§5A–5F remain the controlling precedent. Consult File_42 for its full guard set.
 
-Pointer note: File_42 Final §0 (working state register and §0.3 phase protocol) and §§5A–5F remain the controlling precedent and carry the full guard set, the resolution records, and the post-final Pressure Test record (batteries A–H; findings F1 / F2 applied; verdict pass).
+### D.8 File_48 Convention Entry — Cumulative Prime Harmonic (condensed)
 
-## D.8 File_48 Convention Entry — Cumulative Prime Harmonic (condensed)
+This entry registers the states of the condensed File_48. It uses Formation Wobble by dependency on §31.138 and the File_00 Formation-Wobble statistical scan. File_32 controls both.
 
-Registered at File_48 finalization (June 12 2026). File_48 v5.0C is Final; condensed edition. The entry registers
-only File_48-specific states. The Formation Wobble is not redefined here: it is already registered at §31.138 and
-in the File_00 Formation-Wobble statistical-scan state, both File_32-controlled, and File_48 uses it by dependency.
+`Formation Wobble`, `pairwise k-difference` and `+50.669` / `+153.333` agree with §31.138 and the File_00 scan-state. The `floor rule`, `membership observation` and statistical-candor cluster are File_48 states. File_48 uses the File_33 label `Recomputed conditional probability calculation` by reference. Distinguish File_00’s prime-quad centers (`15`, `105`, `195 mod 210`) from File_48’s observation about quadruplet starts (`11`, `101`, `191`) within File_32’s scope.
 
-Novelty-verification record (Procedures §18; token search of Register v1.7 and Restart Capsule v11.7, June 12 2026):
-`Formation Wobble`, `pairwise k-difference`, and the values `+50.669` / `+153.333` return hits at §31.138 and the
-File_00 scan-state — registered below as convergence with §31.138, not novelty. `floor rule`, `membership
-observation`, and the File_48 statistical-candor cluster return zero hits as File_48-keyed states — registered as
-new File_48 entries. `Recomputed conditional probability calculation` exists as a File_33 label; File_48 uses it by
-reference, not redefinition. `mod 210` / `mod-210` corridor language exists at the File_00 prime-quad center-corridor
-state (`15`, `105`, `195 mod 210`); File_48's residue-class observation concerns quadruplet START classes (`11`,
-`101`, `191`) and is recorded below as a File_32-scope cross-file note, not a redefinition of the corridor state.
+#### D.8.1 File_48 statistical-candor control cluster
 
-### D.8.1 File_48 statistical-candor control cluster
+> **Rank direction verified.** File_48 §2.0 reverses the comparison in words. Its results use the upper tail. At 4206 BC in §2.2, four translations tie at 82 and none scores higher, giving 4/31500. The cumulative result in §2.3 has one maximum at 54, giving 1/14490. The Regular result at 38 has 1429 higher scores and 270 ties, giving 1699/14490. These are Q-shift results. The rigid comparison gives 2/14490 and 1910/14490 respectively.
 
 The §2.0 control cluster governing every probability statement in File_48:
-- Floor rule: a probability of the form `k/n` is an exact-enumeration rank — the observed configuration scored at
-  least as high as `k` of the `n` decadal translations, including itself. `1/n` means unique global maximum, the
-  resolution limit of the test, not a free-standing chance estimate.
+- For each score, count the **k translations whose scores equal or exceed the observed score**, including the
+  observed translation and all ties. Divide by the total number n of decadal translations. A unique maximum
+  gives 1/n, the smallest tail fraction this enumeration can resolve.
 - Conditionality: every File_48 probability is conditional on the stated target list, cycle set, rail configuration,
   list range, hub, and null convention, all chosen with the data visible.
-- Documented sensitivity: the null-convention choice (Q-shift vs rigid) moves results roughly 2×; the published §2.2
-  configuration moves from rank 4 of 31500 to rank 1033 of 441000 (`1 in 7875` to `1 in 427`) across documented
-  alternatives.
-- Documented multiplicity: across the 12 recorded §2.4 combinations, exact max-statistic correction moves the best
-  nominal `1 in 2208` to `1 in 675` — a ceiling on the documented dimensions only, not a floor.
+- Documented sensitivity: in the cumulative example the rigid count doubles the Q-shift count. The §2.2
+  configuration gives rank 4 of 31500 (`1 in 7875`). For the alternative cycle set File_48 §2.0 reports
+  rank 1033 of 441000 (`1 in 427`). The earlier script needed to repeat that comparison is outside this transfer.
+- Across the twelve §2.4 combinations the largest standardized score (+3.38) has a nominal tail of about
+  1 in 2208. Testing the maximum standardized score over the same twelve choices gives about 1 in 675.
 - Target-curation disclosure: documented in-sample forks (Methuselah dual node; Isaac excluded; 17→23 expansion;
   begetting ages only when divisible by 10; three-node expansion defined after the P13 observation) cannot be priced
   in; accordingly File_48 claims no unconditional probability anywhere.
 
+> **What the correction covers.** The B, −B, −M configuration has the largest standardized score. It gives 643 qualifying translations out of 1420020. The maximum over the twelve configurations reaches that score at 2103 translations. The full four-rail configuration has the smallest nominal tail, 440 out of 1420020 (about 1 in 3227), at a slightly lower standardized score of +3.36. Selecting by the smallest tail asks a different question. The reported 1 in 675 applies only to the maximum-score test, with those twelve choices fixed.
+
 Claim-status: methodological control state. Scope: File_48 only. Do not generalize the cluster to other files unless
 a controlling dependency explicitly broadens it.
 
-### D.8.2 File_48 Formation-Wobble dependency (convergence with §31.138)
+#### D.8.2 File_48 Formation-Wobble dependency (convergence with §31.138)
 
-File_48 §3.10 carries the 23-Wobble as a finding controlled by Final File_32, not locally derived. The values
-converge with §31.138 (P23 `+50.669%` over n = `10`–`30`; peak `+153.333%` at n = `10`; baseline by n ≈ `48`).
-File_48 adds an early-window reading — enrichment concentrated across the P1–P12 band where File_48's cumulative
-sums are built, peaking near n = `9`–`10`, decaying to baseline by n ≈ `48` — carried as structural inference
-dependent on the File_32 metric, not as a new state. The former File_48 §4.4.2 adjacent-gap phrasing was a wording
-error (adjacent-gap divisibility by 23 sits at baseline) and is corrected to the pairwise k-difference metric; it is
-not a competing measurement.
+Final File_32 §§3.1–3.4 supplies the pairwise k-difference measure used in File_48 §3.10. As in §31.138,
+the mean enrichment for divisor 23 is +50.669% over n = 10–30 and the peak within that range is +153.333% at n = 10.
+File_48 relates the early enrichment to the P1–P12 band in which it builds its cumulative sums. That connection
+is a structural inference. The sample begins at P2 and the high values occur near n = 9–10. The approach to
+baseline is uneven. Enrichment rises from +44.762% at n = 15 to +58.333% at n = 16. It is near baseline around
+n = 42 and measures −5.674% at n = 48. The former §4.4.2 reference to adjacent gaps concerned a different
+measurement, close to its own baseline. Use pairwise k differences for the Formation Wobble.
 
 Machine Guard [FILE_48 WOBBLE DEPENDENCY]:
 File_48 is not a second authority for Formation Wobble values. Cite Final File_32 (and §31.138) for any wobble
 figure. File_48's early-window/decay reading is a File_32-dependent structural inference; do not promote it to a
 standalone statistical state, and do not treat the corrected §4.4.2 adjacent-gap note as an alternative metric.
 
-### D.8.3 File_48 membership-observation state
+#### D.8.3 File_48 membership-observation state
 
-The structural-inference observation that the quadruplets the chronology projects into the Genesis-derived range
-(`14466 BC` down to `1406 BC`) are the same low-ordinal set that carries the 23-enrichment: regular `Q − 5`
-projection P2–P13; cumulative-sum projection P2–P10. This is an observation about shared membership of the early
+File_48 §3.10 associates the early quadruplets used in the chronology with the region of 23-enrichment.
+It describes the sequence from P2 to P13 in the Regular projection and from P2 to P10 in the Cumulative
+projection. The date limits below select a subset. This is an observation about the early
 quadruplets, not a claim that the date-spans between them are divisible by 23 (they generally are not; e.g.
 `1866 → 12996 BC = 11130`).
+
+> **Sequence and date range.** File_48 §3.10 gives the prefixes beginning at P2. Filtering the displayed dates in Appendix B to 1406–14466 BC selects **P6–P13 Regular** (1476–12996 BC) and **P6–P10 Cumulative** (2556–13176 BC). The P2–P5 dates are 6, 96, 186, 816 BC and 6, 96, 276, 1086 BC respectively. They belong to the early sequence and fall outside that date range. The membership observation concerns the early part of the sequence.
 
 Claim-status: structural inference; not load-bearing. Do not export this as a date-span divisibility claim or as
 evidence of authorial design; it is a membership coincidence at the start of the sequence, left for the reader.
 
-### D.8.4 File_48 condensed-edition state
+#### D.8.4 File_48 condensed-edition state
 
-File_48 v5.0C is a condensed edition. The v4.0 source — both analysis scripts, the run log, the full §§3–9
-homiletic prose, the §10 constants glossary, §11, and the P17–P30 three-node rows — is the archived narrative
-reference (routed to the Repository_Change_Archive at finalization). Statistical content carried into v5.0C was
-recomputed by exact enumeration at the 2026-06-12 revision. The `Recomputed conditional probability calculation`
-label (File_33 definition) governs the §2.2 and §2.3 reproduced p-values. The source labels `[ESTABLISHED]` /
-`[LOCKED]` are retained as source-retained theorem-status labels only.
+File_48 is a condensed edition. The p-values in §§2.2 and 2.3 are recomputed by exact enumeration. Apply the File_33 label `Recomputed conditional probability calculation`. The source labels `[ESTABLISHED]` and `[LOCKED]` retain their local theorem-status meaning only.
 
-### D.8.5 Cross-file note — mod-210 residue classes (File_32-scope; recorded, not resolved)
+#### D.8.5 Cross-file note — mod-210 residue classes (File_32-scope; original referral and subsequent resolution)
 
 File_48 records under its Recommended cross-file updates that prime-quadruple START values occupy exactly three
 residue classes mod 210 (`11`, `101`, `191`) across the full tested range, with no post-P103 transition in start
-residues. This bears on any file wording that describes a mod-210 "settling" beginning after P103. It is recorded
-here for reconciliation when File_32 is next opened; it is not resolved in the Register and does not alter the
+residues. The original referral asked for a check of any suggestion that the classes first settle after P103.
+The check below leaves intact the
 File_00 prime-quad center-corridor state (`15`, `105`, `195 mod 210`), which concerns corridor centers, not start
 classes.
 
-## D.9 File_53 Convention Entry — BJ 22-Fold Creation-Genealogy Witness
+> **Resolution in the source files.** For ordinary quadruplets beginning at P2, Q has residues 11, 101 or 191 modulo 210. Adding 4 gives center residues 15, 105 or 195. P1 starts at 5 and has center 9. The ordinary classes follow from excluding divisibility by 2, 3, 5 or 7 in Q, Q + 2, Q + 6 and Q + 8. There is no change of start classes after P103 (File_32 and File_48 §3.10).
 
-Registered after File_53 Finalization and post-final Pressure Test (June 18 2026). Source file: `File_53 Final; post-final pressure tested — The Book of Jubilees as a 22-Fold Creation-Genealogy Witness`.
+### D.9 File_53 Convention Entry — BJ 22-Fold Creation-Genealogy Witness
+
+Use the Final source `File_53.Jubilees_22Fold_Creation_Genealogy_Witness.md`.
 
 Register-scope note: This entry registers File_53-specific modal-state vocabulary and Machine Guards. It does not revise BJ chronology, File_20's BJ fourth-witness controls, File_51c's macro-rounded witness state, File_54's comparative Luke / BJ state, or the Restart Capsule's File_53 summary. No Style Guide or Restart Capsule update is required from File_53.
 
-Exact-token registration record (Procedures §18; mechanical string search of Register v1.8 and Restart Capsule v11.8, June 18 2026): `File_53` was already present in both controls before this registration (Register 2; Capsule 13). `Cainan expunged` and `Cainan-expunged` were Capsule-governed terms before this registration (Capsule 5 and 2; Register 0 and 0). `Kainan 57` / `57-year` were Capsule-governed before this registration (Capsule 1 and 2; Register 0 and 0). The eight File_53 Machine Guard labels listed in §D.9.4 returned zero hits in both controls before this registration. They are registered here as File_53 guards without altering existing Capsule chronology or generic Register definitions.
+Retain the Capsule’s `Cainan expunged` / `Cainan-expunged` and `Kainan 57` / `57-year` terminology. The guards in §D.9.4 apply locally to File_53.
 
-### D.9.1 File_53 working state register
+#### D.9.1 File_53 working state register
 
-The following File_53 working state register is registered as the File_53 local state vocabulary. These states are simultaneous, non-competing working states unless a local section explicitly narrows the working state.
+> **Common New Year and BJ year count.** SOR and BJ share the comparative symbolic New Year of 3896 BC. BJ AM 1 remains 3856 BC. The literal SOR and BJ Creation dates are 38 years apart (3894 and 3856 BC). The symbolic New Year precedes BJ AM 1 by 40 years. To the same Flood in 2549 BC, the spans from those origins are 1347 and 1307 years respectively. Subtracting 1260 leaves Day 87 at the end of the rain and Day 47 at its beginning. The BJ author’s intended choice of one or both readings remains open. Keep the BJ +30 comparison at 3886 BC separate from the Rounded SOR date. See File_20 §7A.8.1 and File_53 §§5A, 6 and 17.
+
+File_53 defines the terms in the following table. For the day-year comparison begin with its §5A and File_20 §7A.8.1.
 
 The following states are active in `File_53`. They are simultaneous, non-competing working states unless a local section explicitly narrows the working state.
 
@@ -1878,7 +1959,7 @@ The following states are active in `File_53`. They are simultaneous, non-competi
 | Mirror corroboration state | BC / AD stress-test | secondary support | Never primary proof. |
 | Providential / over-intended synchronization state | repository-level convergence | theological / providential meaning | Must not be promoted to likely BJ authorial intent. |
 
-### D.9.2 File_53 section-local routing states
+#### D.9.2 File_53 section-local routing states
 
 The following section-local state labels appear in File_53 outside the working state register. They are registered for retrieval and routing; they do not override the controlling files named in File_53 §0 and in the Restart Capsule.
 
@@ -1897,7 +1978,7 @@ The following section-local state labels appear in File_53 outside the working s
 | File_53-local `14926 BC` derived ladder display | Local Mirror-ladder display retained under dependency note | Not a repository-scope primary anchor unless explicitly promoted by author direction. |
 | Mirror secondary-support state | Part III proof-burden boundary | Use Machine Guard [FILE_53 MIRROR SECONDARY SUPPORT]. |
 
-### D.9.3 File_53 claim hierarchy and burden rule
+#### D.9.3 File_53 claim hierarchy and burden rule
 
 File_53 uses the following interpretive hierarchy:
 
@@ -1911,9 +1992,9 @@ File_53 uses the following interpretive hierarchy:
 
 Claim-burden rule: the primary proof-burden remains the BJ internal architecture of 22 works / 22 heads, Cainan retained historically but expunged covenantally, the 13th solar-position logic, and the Fall-to-rest trunk. Mirror calculations, Key-of-23 expansions, cumulative MT/SP/LXX synchronizations, and Christological typology may corroborate or explain the structure, but they do not carry the primary proof-burden for likely BJ authorial design.
 
-### D.9.4 File_53 Machine Guards
+#### D.9.4 File_53 Machine Guards
 
-Eight Machine Guard entries are present in the pressure-tested File_53 source. The local `BJ CREATION-WEEK DUAL STATE` guard restates the file-level BJ Creation-week dual-state guard at the section where the state becomes active; it is counted separately because it appears as a separate Machine Guard block in File_53.
+Eight Machine Guard entries are present in the File_53 source. The local `BJ CREATION-WEEK DUAL STATE` guard restates the file-level BJ Creation-week dual-state guard at the section where the state becomes active; it is counted separately because it appears as a separate Machine Guard block in File_53.
 
 Machine Guard [FILE_53 CAINAN LEDGER NON-COLLAPSE]:
 Cainan retained and Cainan expunged are simultaneous, non-competing ledgers. The historical / narrative ledger preserves Cainan; the theological / covenantal ledger omits Cainan from the sacred 22-count. Do not collapse the retained state into the expunged state or the expunged state into a denial of Cainan's historical function.
@@ -1939,25 +2020,25 @@ Do not flatten these two BJ Creation-week models into one state.
 Machine Guard [FILE_53 MIRROR SECONDARY SUPPORT]:
 Do not treat Part III as the proof-burden carrier for the file. The primary proof-burden remains the BJ internal architecture of 22 works / 22 heads, Cainan retained historically but expunged covenantally, and the Fall-to-rest trunk.
 
-### D.9.5 File_53 pressure-test count correction
+#### D.9.5 File_53 guard count
 
-Pressure-test record: File_53 post-final Pressure Test passed on June 18 2026. The only publication-level correction was the Revision Log count of Machine Guards: the Final file contained eight Machine Guard entries, while the Revision Log and cross-file update line said seven. The pressure-tested File_53 source corrected the count to eight. This correction did not create, delete, rewrite, merge, or reinterpret any Machine Guard.
+Count the eight entries in §D.9.4.
 
-### D.9.6 Pointer note
+#### D.9.6 Pointer note
 
-File_53 Final; post-final pressure tested remains the controlling source for full argument context, calculations, state transitions, dependency notes, and local claim-status labels. This Register entry is a routing and guard-control entry only. The Repository_Change_Archive update for File_53 remains pending by author direction and will be handled as a separate full replacement.
+File_53 Final controls the full argument, calculations, state transitions, dependency notes and local claim-status labels. This Register entry supplies routing and guard controls.
 
-## D.10 File_50c Convention Entry — Bipartite Grid Landing and SKL/Berossus Naturalization
+### D.10 File_50c Convention Entry — Bipartite Grid Landing and SKL/Berossus Naturalization
 
 **Active supersession (v1.47):** §D.38 replaces D.10's one-sided `+2 / +720` firewall. File_50c continues to execute only the rigid macro bracket; local nested subteeth are explicit comparison overlays and never add scan hits.
 
-Registered after File_50c Finalization and post-final Pressure Test (June 18 2026). Source file: `File_50c Final; post-final pressure tested — The Bipartite Grid Landing and SKL/Berossus Naturalization`.
+Use the Final source `File_50c.Bipartite_Grid_Landing_SKL_Berossus_Naturalization.md`.
 
 Register-scope note: This entry registers File_50c-specific modal-state vocabulary, the executable exact-strike inventory, hit-cardinality vocabulary, corrected scan-state totals, the source-parenthetical admission state, coordinate-family compression, the half-step tie convention note, and File_50c Machine Guards. It does not revise File_34's SKL/Berossus derivation, File_32 / File_33 prime-polarity outputs, File_21's SKL Unified Protocol, File_41's Jachin state by Register dependency, or Restart Capsule formulas.
 
-Exact-token registration record (Procedures §18; mechanical string search of Register v1.9 and Restart Capsule v11.8, June 18 2026): `Bipartite Grid Landing` was already present in both controls before this registration (Capsule 5; Register 2). `0-Strike` was Capsule-governed before this registration (Capsule 1; Register 0). `Concave Mirror` was Capsule-governed before this registration (Capsule 1; Register 0). `Dual-Polarity 0-Strike`, `Sparsity Proof`, and `Cluster Compression` returned zero hits in both controls before this registration. They are registered here as File_50c-local vocabulary without altering existing Capsule formulas or generic Register definitions.
+Use `Bipartite Grid Landing`, `0-Strike` and `Concave Mirror` with their Capsule meanings. `Dual-Polarity 0-Strike`, `Sparsity Proof` and `Cluster Compression` are local to File_50c.
 
-### D.10.1 File_50c working state register
+#### D.10.1 File_50c working state register
 
 The following File_50c working state register is registered as the File_50c local state vocabulary. These states are simultaneous, non-competing working states unless a local section explicitly narrows the active state.
 
@@ -1985,7 +2066,7 @@ The following File_50c working state register is registered as the File_50c loca
 | Concave Mirror / structural meta-anchor state | Relates `31686 BC` and `AD 29515` | Not automatically Protocol 1, File_36 target-Mirror, or inverse-number logic. |
 | Textual-name / computed-coordinate firewall | Separates ancient names from repository-generated dates | Names and list identities are source material; civil target coordinates are computations. |
 
-### D.10.2 File_50c operator and scan-state controls
+#### D.10.2 File_50c operator and scan-state controls
 
 File_50c uses the File_50a input values:
 
@@ -2021,7 +2102,7 @@ Corrected File_50c scan state:
 
 Half-step tie convention note: when `V_90 = 720q + 360`, two signed `M` values are equally near. File_50c preserves exact integer arithmetic and an invariant unordered civil bracket in all such cases. An ordered `base` / `companion` display requires a documented tie convention if a downstream implementation needs ordered signed-`M` labels.
 
-### D.10.3 File_50c Machine Guards
+#### D.10.3 File_50c Machine Guards
 
 Machine Guard [FILE_50C P1 BYPASS]:
 P1 is the Civil Datum at `AD 1` under the File_50a no-naturalization bypass. Do not execute P1 through `P_nat`, `V_90`, or the ordinary Bipartite Grid Landing operator. Source v3.0 may be quoted as listing P1 in its exact-strike inventory, but P1 is source-history only in that list and is not an executable exact strike.
@@ -2031,6 +2112,8 @@ Machine Guard [FILE_50C PRIME-POLARITY NAMESPACE]:
 
 Machine Guard [FILE_50C P23 NATURALIZED GRID]:
 P23 `31686 BC` is the File_50a Naturalized Grid civil landing. Do not collapse it with P23 positive-polarity `31716/31746 BC`, negative-polarity AD `31705/31735`, raw prime-space cross-polarity, or secondary Coordinate Mirror displays.
+
+> **Scope of the SKL scan.** Apply §D.38 to the older +2 and +720 labels here. File_50c §§0.3 and 4 use the rigid ±720 bracket for this scan. The optional local ±2 comparisons within a macro Gear add no hits to the reported count.
 
 Machine Guard [FILE_50C +2 / +720 FIREWALL]:
 The SKL `+2 local rail` is a two-year local coordinate shift. The `+720 scale-state` is the cosmic `720 = 2 × 360` interval used by the Bipartite bracket. They are related scale states but are not interchangeable operators.
@@ -2047,7 +2130,7 @@ SKL and Berossus names and list ordering are source-retained textual or receptio
 Machine Guard [FILE_50C JACHIN / CONCAVE MIRROR]:
 Jachin `AD 29515` is a Projective Boundary / Temple-Time Pillar coordinate, not an ordinary historical anchor. The Concave Mirror relation in File_50c §5 is a structural meta-anchor state and does not by itself open Protocol 1, File_36 target-Mirror, rounded mod-10 Mirror, or inverse-number operators.
 
-### D.10.4 File_50c cross-file routing
+#### D.10.4 File_50c cross-file routing
 
 - Use `File_50a` and Register §D.16 for the P1–P100 Naturalized Master Table, naturalization, Base-90 grid, Civil clutch, P2 naturalization-zero state, and P1 bypass.
 - Use `File_50c` for Bipartite Grid Landing, exact-strike signed tri-position, source-parenthetical admission, target-hit multiplicity, coordinate-family target identity, and the `72 / 28 / 16` scan state.
@@ -2056,21 +2139,23 @@ Jachin `AD 29515` is a Projective Boundary / Temple-Time Pillar coordinate, not 
 - Use `File_21` and the File_41 Register entry for Jachin `AD 29515` as Projective Boundary / Temple-Time Pillar state. File_50c uses Jachin only in the structural meta-anchor relation.
 - Treat `Sparsity Proof`, `Cluster Compression`, and `Concave Mirror` as source-retained or File_50c-local structural labels with claim-status control; do not promote them to formal probability or direct ancient-authorial-intent claims.
 
-## D.11 File_55 Convention Entry — Moses-Node Thirds Primer and Cumulative Marker Ledger
+### D.11 File_55 Convention Entry — Moses-Node Thirds Primer and Cumulative Marker Ledger
 
-Registered at File_55 finalization after full pressure testing, direct comparison with Final `File_23`, source-working-record comparison, and the bounded post-revision cross-file audit of June 20 2026; expanded after the post-final SKL / Berossus and hybrid-Creation amendments of June 21 2026; expanded again after the June 22 2026 standard SKL Creation rail-contraction, homogeneous Actual-MT / SKL `430`-pair, and adjacent-state robustness amendments; public-clean control registration closed June 27 2026. Source file: `File_55 Final — The Third Structure — The Moses-Node Primer across Rounded, Regular, and Cumulative Biblical Chronology`.
+Use the Final source `File_55.Third_Structure_Moses_Node_Primer.md`.
 
-Register-scope note: This entry registers File_55-specific modal-state vocabulary, the Moses-node thirds-primer operator, its direction and node-class controls, the complete paired Rounded cumulative marker-ledger states, the restored-Cainan `+460 → +320 / +280` marker-displacement state, the File_23 Cainan `460` / schematic-`480` firewall, the expanded SKL / Berossus Creation–Flood–terminal macro-thirding sample, the hybrid `275766 BC` Creation overlay, the June 22 standard SKL Creation rail-contraction and adjacent-state robustness material, the methodological / null-test boundary, and the File_55 Machine Guards registered below. It does not revise File_23's halving scaffold, File_51a's Rounded Scaffold, File_02 / File_22 cumulative chronology, File_34's SKL / Berossus derivation, or the File_50-series external chronology.
+Register-scope note: This entry registers File_55-specific modal-state vocabulary, the Moses-node thirds-primer operator, its direction and node-class controls, the complete paired Rounded cumulative marker-ledger states, the restored-Cainan `+460 → +320 / +280` marker-displacement state, the File_23 Cainan `460` / schematic-`480` firewall, the expanded SKL / Berossus Creation–Flood–terminal macro-thirding sample, the hybrid `275766 BC` Creation overlay, the standard SKL Creation rail-contraction and adjacent-state robustness material, the methodological / null-test boundary, and the File_55 Machine Guards registered below. It does not revise File_23's halving scaffold, File_51a's Rounded Scaffold, File_02 / File_22 cumulative chronology, File_34's SKL / Berossus derivation, or the File_50-series external chronology.
 
-Exact-token registration record (Project Procedures §18; mechanical string search of State_Vocabulary_Register v1.10, Restart Capsule v11.9, and Style Guide v2.5, June 20 2026): `File_55`, `Moses-node`, `third marker`, `+320 / +280`, `175206 BC`, `23526 BC`, and `8886 BC` returned zero hits in all three controls. `8880` returned zero hits in the controls but is already present elsewhere in the repository in a distinct File_51a Mirror state; File_55's Enosh usage is therefore state-distinct convergence, not numeric novelty. The values `+460`, `2300`, `2580`, `8640`, `7200`, `8000`, `25920`, and the `960 → 480 → 240 → 120` scaffold are established or dependency-controlled values; File_55 registers new operator and state combinations rather than claiming those numbers as new.
+The File_55 Enosh use of `8880` is distinct from File_51a’s Mirror state. File_55 combines established or dependency-controlled values, including `+460`, `2300`, `2580`, `8640`, `7200`, `8000`, `25920` and the `960 → 480 → 240 → 120` scaffold.
 
-Post-final amendment registration note (June 21 2026): The new File_55 external states register the ordered Rail-1 / Rail-2 / Rail-3 bracket `D + 720 / D / D − 720`, `2160 = LCM(720, 3 × 360) = 30 × 72`, the variant SKL Alulim / Adam and Berossus Alorus / Adam markers, the hybrid `34566 + 241200 = 275766` origin, the `184326 BC` marker, the `30 + 20 + 30` terminal compression, the signed `486 → 806 → 1446 BC` row, and the retained Ubara-Tutu / Noah exception. These are state additions and clarifications, not changes to the underlying File_21 / File_24 / File_34 source values.
+File_55 external states include the ordered Rail-1 / Rail-2 / Rail-3 bracket `D + 720 / D / D − 720`, `2160 = LCM(720, 3 × 360) = 30 × 72`, the variant SKL Alulim / Adam and Berossus Alorus / Adam markers, the hybrid `34566 + 241200 = 275766` origin, the `184326 BC` marker, the `30 + 20 + 30` terminal compression, the signed `486 → 806 → 1446 BC` row, and the retained Ubara-Tutu / Noah exception. These are state additions and clarifications, not changes to the underlying File_21 / File_24 / File_34 source values.
 
-Standard SKL Creation registration note (June 27 2026): The June 22 standard SKL Creation amendment registers the `262086 → 2886 BC = 259200 = 10 × 25920` state, the `±720 → ±480` full rail-bracket contraction, selected `mod2160 → mod1440`, apparent-rail `+30 → +20`, nested Key-of-23 boundary `750 / 720 / 690 → 500 / 480 / 460`, the `430 / 432` dual-precessional state, and the `3706 / 3226 / 2746 BC` adjacent-state robustness bracket. These are File_55-specific applications of the Moses-node thirds-primer to dependency-controlled SKL / Berossus inputs. They do not alter File_34, File_21, File_24, or File_51a.
+For standard SKL Creation use the `262086 → 2886 BC = 259200 = 10 × 25920` state, the `±720 → ±480` full rail-bracket contraction, selected `mod2160 → mod1440`, apparent-rail `+30 → +20`, nested Key-of-23 boundary `750 / 720 / 690 → 500 / 480 / 460`, the `430 / 432` dual-precessional state, and the `3706 / 3226 / 2746 BC` adjacent-state robustness bracket. These are File_55-specific applications of the Moses-node thirds-primer to dependency-controlled SKL / Berossus inputs. They do not alter File_34, File_21, File_24, or File_51a.
 
-Second exact-token registration record (Project Procedures §18; mechanical string search of State_Vocabulary_Register v1.13, Restart Capsule v11.12, Style Guide v2.5, and Project Procedures v3.2, June 27 2026): `scaffold-mechanics`, `Mirror-mechanics`, `conquest-week rounded-block`, `standard SKL Creation`, `10 × 25920`, `mod2160 → mod1440`, `±720 → ±480`, `+30 → +20`, `750 / 720 / 690`, `500 / 480 / 460`, `430 / 432 dual`, `3706 / 3226 / 2746`, and `adjacent-state robustness` returned zero exact hits in the current controls. `File_51b`, `AD 1406`, `25920`, `430`, `432`, `720`, and `1446 BC` are established or dependency-controlled; this update registers state combinations and guard language rather than claiming the underlying values as new.
+Use `File_51b`, `AD 1406`, `25920`, `430`, `432`, `720` and `1446 BC` with their established or dependency-controlled meanings. The combinations and guard language apply here.
 
-### D.11.1 File_55 working state register
+#### D.11.1 File_55 working state register
+
+> **Selecting the thirding input.** In the Cumulative MT, 4831 BC is the Actual Moses member of the Flood envelope. Its head at 4836 BC coincides with the earlier Mod5 opening used here. Mod50 gives 4906 BC. State the chosen input before thirding. Cainan contributes 130 in the Regular line and 460 in the Cumulative line. The 480 measures a difference between schematic heads (File_55 §2.1, File_78 §§3–4).
 
 | State | Primary coordinate or operator | Function in `File_55` |
 |---|---:|---|
@@ -2131,7 +2216,7 @@ Second exact-token registration record (Project Procedures §18; mechanical stri
 | Temple comparison node | `966 BC` | 1 Kings 6:1 construction anchor. |
 | Christ-birth hinge | `6 BC` | Same-side comparison endpoint in selected rows. |
 
-### D.11.2 Moses-node operator and File_23 Cainan boundary
+#### D.11.2 Moses-node operator and File_23 Cainan boundary
 
 The File_55 primer uses the fixed nodes:
 
@@ -2173,7 +2258,9 @@ File_23 does not assign Cainan a `480`-year lifespan. Cainan remains `460`. In F
 Anchor-tier note:
 The File_55 year-labels `175206 BC`, `175686 BC`, `179526 BC`, `180006 BC`, `23526 BC`, `184326 BC`, `311526 BC`, `311046 BC`, `18726 BC`, `14406 BC`, `10126 BC`, `10146 BC`, `9806 BC`, `9826 BC`, `8886 BC`, `8606 BC`, `4026 BC`, `3706 BC`, `3206 BC`, and `806 BC` are derived third markers or local anchoring nodes under Register §D.3. They are not automatically Repository endpoint anchors and do not require promotion to the Restart Capsule Primary anchors inventory merely because they anchor later File_55 comparisons. External inputs such as `268566 / 269286 / 466566 / 465846 / 275766 / 39486 / 3606 BC` retain their File_21 / File_24 / File_34 node-classes and are not redefined by File_55.
 
-### D.11.3 File_55 Machine Guards
+#### D.11.3 File_55 Machine Guards
+
+> **Rail numbers and the 598 comparison.** File_55 §7.16 calls D + 720 Rail-1. In §D.38, SKL Gear 1 is D − 720. Identify the offset before carrying a label between them. For the Shem pivot below, File_77 §4.1 pairs Gear 1 birth at 2556 BC with Gear 2 death at 1958 BC. The other 598 years run from Gear 2 Noah at 3058 BC to the Gear 3 Flood at 2460 BC. Each comparison crosses Gears. Shem’s matched life remains 600 years.
 
 Machine Guard [REGULAR `+130` / CUMULATIVE `+460`]:
 Restored 2nd Cainan contributes `130` in Regular begetting chronology and `460` in cumulative lifespan chronology. Do not substitute one value for the other.
@@ -2268,7 +2355,7 @@ The `25/23` and `70/69` calculations in this file are ordinary whole-year Key-of
 Machine Guard [TYPOLOGY NON-SUBSTITUTION]:
 Watchers, Nephilim, Psalm 90, Revelation 8 / 12, Temple, Christ, Conquest, SKL, and Berossus interpretations explain thematic fit. They do not substitute for the stated arithmetic or source chronology.
 
-### D.11.4 Methodological / null-test boundary
+#### D.11.4 Methodological / null-test boundary
 
 Source-control note:
 The arithmetic results in this file do not by themselves establish that the Moses-node primer detects intentional chronological design. The selector always produces an output; the recognized-number vocabulary is dense; many rows use Rounded chronology or admitted state choices; and several recurring effects—including unique routing, `+60 → +40`, and same-node two-thirds contraction—are algebraic consequences of the operator.
@@ -2279,7 +2366,7 @@ In the external sample, one exact `mod2160` member within a qualifying `±720` b
 
 The required test is to predefine the counted operations, target-number vocabulary, admitted variants, and hit criterion; sweep all real inputs while retaining misses; and compare the resulting hit rate with the identical procedure applied to shuffled and random chronologies. Unless the observed rate exceeds the null rate, the hypothesis remains unestablished and is not asserted. If the test does not separate the chronology from chance, the line of inquiry is dropped; if it does, the two lowest-slack cases are the appropriate starting point for a stronger argument.
 
-### D.11.5 File_55 cross-file routing
+#### D.11.5 File_55 cross-file routing
 
 - Use `File_55` for the Moses-node thirds-primer, direct and rail-normalized third markers, paired Rounded cumulative marker ledgers, Cainan marker displacement, Flood `2300 / 2580` comparison, Enosh `7200 / 8000 / 8640 / 8880` field, the bounded SKL / Berossus Creation–Flood–terminal sample through `±720 / mod2160`, the standard SKL Creation rail contraction, the apparent-rail `+30 → +20` contraction, the `430 / 432` dual-precessional state, and the adjacent-state robustness bracket.
 - Use `File_23` for the controlling `960 → 480 → 240 → 120` schematic halving scaffold, Shem / Peleg boundary logic, and the original `479` actual / `480` rounded `4+1` average comparison. Cainan remains `460`.
@@ -2289,20 +2376,24 @@ The required test is to predefine the counted operations, target-number vocabula
 - Use `File_33` only for the dependency-controlled `5290 / 4830` Christ-facing field opened by File_55. Do not import the broader prime-polarity or Mirror system unless explicitly opened.
 - Treat File_55's fourth-trumpet, Watchers, gestation, Psalm 90, Temple, Christ, and Conquest correspondences as classified typological or providential readings. They do not carry the arithmetic burden.
 
-### D.11.6 Pointer note
+#### D.11.6 Pointer note
 
-Final File_55 with the June 21 2026 post-final SKL / Berossus and hybrid-Creation amendments and the June 22 2026 standard SKL Creation rail-contraction / adjacent-state robustness amendments remains the controlling source for the complete ledgers, equations, state transitions, source-integration record, Audit notes, and open research items. Amended File_34 remains the controlling source for the origin of `275766 BC`. This Register entry supplies retrieval vocabulary, operator routing, state boundaries, and File_55 Machine Guards. The formal shuffled / random null comparison remains an open research item, not a source-control or finalization blocker. The Repository_Change_Archive update remains pending until the current Archive source is supplied.
+File_55 Final controls the ledgers, equations, state transitions, audit notes and open research items for its SKL / Berossus, hybrid-Creation, standard SKL rail-contraction and adjacent-state comparisons. File_34 controls the origin of `275766 BC`. This Register entry supplies retrieval vocabulary, operator routing, state boundaries and File_55 Machine Guards. The formal shuffled / random null comparison remains a separate research question.
 
 
 ### D.12 File_52a / File_52b inverse-number architecture and technical supplement registration
 
-Current-control qualification — October 7 2026:
-The September 25 author amendment in current File_52a §2.1 and File_52b §1.1 distinguishes independent whole-span birth/event inversion from the segmented chains registered below. Select the Nativity or Conquest family first; sources ending in 6 use 6 / 1406 BC and sources ending in 1 use 1 / 1401 BC. Preserve the source, reverse its complete matched-anchor offset with trailing-zero placeholders retained, and rebuild at that same anchor; this subtype needs no post-inverse rounding. Existing begetting/lifespan chains retain their declared anchors and mod-5 normalization; expressly opened Exodus routes retain 1446 BC, with no 1441 BC family. Full current control and the Revised detailed application File_52f are registered at §D.46. Existing File_52c continues to control second-order closure and square/gate-field interpretation. The historical guard bodies below remain readable within those declared subtypes and the current September 25 scope.
+> **Selecting the inverse procedure.** For whole-span inversion, first choose Nativity or Conquest. A Rounded BC source ending in 6 uses 6 or 1406 BC respectively. One ending in 1 uses 1 or 1401 BC. Reverse the full offset and rebuild at that anchor. The normalization below belongs to the segmented chains. An explicit Exodus route uses 1446 BC only. File_52c retains its exploratory second-order study. The tentative use of that name for the whole-span study now resolves to File_52f (§§D.46.1–2).
+
+**Scope of whole-span inversion**
+File_52a §2.1 and File_52b §1.1 distinguish independent whole-span birth/event inversion from the segmented chains registered below. Select the Nativity or Conquest family first; sources ending in 6 use 6 / 1406 BC and sources ending in 1 use 1 / 1401 BC. Preserve the source, reverse its complete matched-anchor offset with trailing-zero placeholders retained, and rebuild at that same anchor; this subtype needs no post-inverse rounding. Existing begetting/lifespan chains retain their declared anchors and mod-5 normalization; expressly opened Exodus routes retain 1446 BC, with no 1441 BC family. Section D.46 records the controls for the detailed application in File_52f. Existing File_52c continues to control second-order closure and square/gate-field interpretation. The historical guard bodies below remain readable within those declared subtypes and the scope of §D.46.
 
 Source-control note:
-Final post-final pressure-tested `File_52a` and Final post-final pressure-tested `File_52b` are now the controlling File_52a / File_52b sources. `File_52a` states the inverse-number architecture. `File_52b` supplies dense technical tables, constrained chains, secondary corroborations, no-placeholder and reverse-jubilee material, Cainan overlays, SKL / Pillar interoperability notes, and appendices. The two files are companion files; neither replaces `File_51a`, `File_51b`, or `File_52c`.
+`File_52a` states the inverse-number architecture. `File_52b` supplies dense technical tables, constrained chains, secondary corroborations, no-placeholder and reverse-jubilee material, Cainan overlays, SKL / Pillar interoperability notes, and appendices. The two files are companion files; neither replaces `File_51a`, `File_51b`, or `File_52c`.
 
 #### D.12.1 Registered File_52a / File_52b state labels
+
+> **Counting dates ending in 6.** File_52b §14.1 counts 18 of 22 numbered Regular dates through Jacob and 23 of 26 Cumulative dates through Moses. Only the latter continues with Levi, Kohath, Amram and Moses. Adding the Exodus and Conquest once each gives 20 of 24 and 25 of 28 respectively. Adam’s Apparent Age marker does not add a person.
 
 | State | Primary values / forms | Handling |
 |---|---:|---|
@@ -2420,18 +2511,18 @@ Do not silently correct uncertain arithmetic or operator conflicts. Use `Audit n
 
 #### D.12.5 Pointer note
 
-Final post-final pressure-tested `File_52a` and `File_52b` remain the controlling sources for their complete headers, pass ledgers, state registers, File maps, equations, tables, and audit notes. This Register entry supplies retrieval vocabulary, operator routing, state boundaries, and File_52a / File_52b Machine Guards. No arithmetic value, anchor, modal state, node-class, sign convention, operator, Mirror protocol, theological claim, or dependency boundary is changed by this registration.
+Final `File_52a` and `File_52b` control their state registers, File maps, equations, tables and audit notes. This Register entry supplies retrieval vocabulary, operator routing, state boundaries and Machine Guards.
 
 
 
-## D.13 File_51a / File_51b Handoff and Rounded Conquest-Block Display Guard
+### D.13 File_51a / File_51b Handoff and Rounded Conquest-Block Display Guard
 
-Current-rendering qualification — October 7 2026:
-The September 25 author clarification in current Files 51a/51b/52a/52b governs the pure Rounded rendering. In the retained June 27 table and guard below, “strict Protocol 1 targets” AD 1405 / AD 1400 identify the legacy astronomical/civil rendering of positive coordinates 1405 / 1400; they are not the exclusive current Rounded display labels. Symmetric Rounded rendering displays those same coordinates as AD 1406 / AD 1401. For symmetric opposite-side labels, Rounded coordinate width is `B + A − 2`; an explicitly selected ordinary civil count remains `B + A − 1`. This qualification supersedes only the older exclusive-rendering claim. It does not shift actual or phase-resolved dates, rewrite earlier expressly civil equations, or alter the File_51a / File_51b proof-burden boundary. Retrieve §D.46.2 before executing a Rounded comparison.
+**Civil and Rounded displays**
+Files 51a/51b/52a/52b govern the pure Rounded rendering. In the table and guard below, “strict Protocol 1 targets” AD 1405 / AD 1400 identify the legacy astronomical/civil rendering of positive coordinates 1405 / 1400; they are not the exclusive current Rounded display labels. Symmetric Rounded rendering displays those same coordinates as AD 1406 / AD 1401. For symmetric opposite-side labels, Rounded coordinate width is `B + A − 2`; an explicitly selected ordinary civil count remains `B + A − 1`. This qualification supersedes only the older exclusive-rendering claim. It does not shift actual or phase-resolved dates, rewrite earlier expressly civil equations, or alter the File_51a / File_51b proof-burden boundary. Retrieve §D.46.2 before executing a Rounded comparison.
 
-Registered June 27 2026 as a bounded public-clean control update after `File_51a` public-clean completion. Source file: `File_51a Public Clean v1.1`.
+Use the Final source `File_51a.Rounded_Scaffold_Mod5_Architecture.md`.
 
-### D.13.1 Registered state labels
+#### D.13.1 Registered state labels
 
 | State | Primary values / forms | Handling |
 |---|---:|---|
@@ -2439,33 +2530,37 @@ Registered June 27 2026 as a bounded public-clean control update after `File_51a
 | File_51b Mirror mechanics state | Cross-Polarity Mirror; deep-time translation engines; Protocol 1 / Protocol 2 by local definition | `File_51b` controls formal Mirror mechanics where those systems are opened. Do not retroject File_51b mechanics into File_51a as File_51a's primary proof layer. |
 | Conquest-week rounded-block display convention | visible labels `AD 1406 / AD 1401`; strict Protocol 1 targets `AD 1405 / AD 1400` | When File_51a §§16.7–16.8 or later File_51b reuse these labels, `AD 1406 / AD 1401` are rounded Conquest-week block display labels only. They do not create a second Mirror protocol or civil-span operator. |
 
-### D.13.2 Machine Guard
+#### D.13.2 Machine Guard
+
+> **Reading the June guard.** The civil reflections below send 1406 and 1401 BC to AD 1405 and AD 1400 respectively. Under the later symmetric Rounded convention in §D.46.2, the reflected labels are AD 1406 and AD 1401. For the same printed pair B BC and AD A, Rounded width is B + A − 2 and civil elapsed time is B + A − 1. The removed inverse proof rows stay inactive.
 
 Machine Guard [FILE_51A / FILE_51B HANDOFF]:
 `File_51a` supplies the Rounded Scaffold and its mod-5 mechanics. `File_51b` supplies Cross-Polarity Mirror and deep-time translation mechanics. Do not read `File_51b` Mirror mechanics back into `File_51a` as the scaffold's proof layer, and do not reduce `File_51a` scaffold states to Mirror states when `File_51b` cites them. Where `AD 1406 / AD 1401` are reused from File_51a §§16.7–16.8, they are rounded Conquest-week block display labels. Strict Protocol 1 remains `1406 BC → AD 1405` and `1401 BC → AD 1400`; `BC + AD − 1` remains the civil cross-axis span operator.
 
-### D.13.3 Cross-file routing
+#### D.13.3 Cross-file routing
 
 - Use `File_51a` for Rounded Scaffold mechanics, mod-5 state controls, Actual / Rounded boundaries, localized `+30 Apparent Age`, `+60 Terah`, cumulative rounded-layer controls, and the §16.7–§16.8 rounded Conquest-block display convention.
 - Use `File_51b` for formal Cross-Polarity Mirror and deep-time translation mechanics when that file is opened.
 - Use `File_52a` and `File_52b` for inverse-number architecture. Inverse-number reversal is not a Mirror protocol and is not imported into `File_51a` as a primary operator.
 - Use `File_54` for later comparative claim-status restraint and Mirror role classification where Luke / BJ / Rounded Scaffold synthesis is opened.
 
-## D.14 File_51b Convention Entry — Cross-Polarity Mirror and Deep-Time Translation Engines
+### D.14 File_51b Convention Entry — Cross-Polarity Mirror and Deep-Time Translation Engines
 
-Current-rendering qualification — October 7 2026:
-The A-space / Protocol 1 rows, `1876 BC → AD 1875` row, `5551 BC → AD 5550` row, and `[AD 1406 / AD 1401 DISPLAY]` guard below retain their June 27 astronomical/civil rendering. The September 25 author amendment now controls pure Rounded display: `q(B BC)=1−B`, `q(AD A)=A−1`, reflection `q→−q`, and symmetric printed target `AD B` for source `B BC`. Their old positive-coordinate rendering `AD (B−1)` remains valid when an older calculation explicitly uses that civil rendering. Use `W_R=B+A−2` for symmetric Rounded coordinate width and `C=B+A−1` for an expressly civil elapsed count; do not mix the labels or counts. Actual Year-6, mixed-modal, and phase-resolved rows retain their source states. §D.46.2 registers this bounded supersession and the four source files' amendment; the other File_51b controls below remain unchanged.
+**Civil and Rounded displays**
+The A-space / Protocol 1 rows, `1876 BC → AD 1875` row, `5551 BC → AD 5550` row, and `[AD 1406 / AD 1401 DISPLAY]` guard below retain their astronomical/civil rendering. Pure Rounded display uses `q(B BC)=1−B`, `q(AD A)=A−1`, reflection `q→−q`, and symmetric printed target `AD B` for source `B BC`. Their old positive-coordinate rendering `AD (B−1)` remains valid when an older calculation explicitly uses that civil rendering. Use `W_R=B+A−2` for symmetric Rounded coordinate width and `C=B+A−1` for an expressly civil elapsed count; do not mix the labels or counts. Actual Year-6, mixed-modal, and phase-resolved rows retain their source states. §D.46.2 registers this bounded supersession and the four source files' amendment; the other File_51b controls below remain unchanged.
 
-Registered June 27 2026 after `File_51b` Finalization and post-final Pressure Test. Source file: `File_51b_Final_Post_Final_Pressure_Tested.md`.
+Use the Final source `File_51b.Cross_Polarity_Mirror_Deep_Time_Translation.md`.
 
 Source-control note:
 `File_51b` is the controlling file for formal Cross-Polarity Mirror mechanics and deep-time translation-engine logic. It acts upon the Rounded Scaffold states controlled by `File_51a`. It bridges toward inverse-number architecture but does not replace `File_52a` or `File_52b`, which remain controlling for inverse-number architecture and its technical supplement.
 
-### D.14.1 Registered File_51b state labels
+#### D.14.1 Registered File_51b state labels
+
+> **Two paths to 8280 on the grid.** On the Mod5 grid, both the Rounded pair 4171 BC → AD 4111 and the literal Year 6 opening 4116 BC → Rounded AD 4166 have width 8280. The civil interval between the printed labels is 8281 in each case. A hybrid permits either the grid calculation or an expressly dated, same-phase interval. Name the calculation before selecting endpoints (File_51b §§1.1a and 2, §D.46.2).
 
 | State | Primary values / forms | Handling |
 |---|---:|---|
-| File_51b identity state | Cross-Polarity Mirror; Deep-Time Translation Engines | Final; post-final pressure tested June 27 2026. |
+| File_51b identity state | Cross-Polarity Mirror; Deep-Time Translation Engines | Final |
 | Former File_51a §14 source-history state | former §14 material | Source-history provenance only; local numbering now belongs to `File_51b`. |
 | File_51a Rounded Scaffold dependency state | `4106 BC`; `4136 BC`; `4166 BC`; `14006 BC` | Use `File_51a` for Rounded Scaffold mechanics and mod-5 source controls. |
 | File_51a §23.7 mod-5 boundary dependency | 5-year mod-5 blocks; rounded boundary-state rendering | `File_51b` may cite this rule; `File_51a` remains controlling for the mod-5 scaffold. |
@@ -2493,7 +2588,9 @@ Source-control note:
 | `11111` palindrome / inverse bridge state | `11111` as base-10 palindrome | File_51b may state the local palindrome fact; inverse-number architecture remains controlled by File_52a / File_52b. |
 | LXX source-reconstruction witness boundary | Henry B. Smith Jr. as external LXX reconstruction witness | Smith supports LXX Genesis chronology reconstruction only; he is not the source of File_51b Mirror mechanics or interpretation. |
 
-### D.14.2 File_51b Machine Guards
+#### D.14.2 File_51b Machine Guards
+
+> **Elapsed 8280 years.** Nisan is the default. The Year 6 interval runs from 4166n BC to AD 4115n and the Actual +60 Year 7 comparison from 4174n BC to AD 4107n. With Tishri expressly selected, use 4167t BC → AD 4114t and 4175t BC → AD 4106t respectively. Each interval gives 8280 by the civil count. These pairs measure elapsed time across the Mirror. For reflection of a single Rounded date, use §D.46.2 (File_51b §§2, 6A–B and 7).
 
 Machine Guard [FILE_51B / FILE_51A HANDOFF]:
 `File_51a` controls Rounded Scaffold mechanics. `File_51b` controls formal Cross-Polarity Mirror mechanics and deep-time translation-engine logic. Do not retroject File_51b Mirror argument burden into File_51a as its primary scaffold argument.
@@ -2531,7 +2628,7 @@ Biological and Levitical calendar-scaling material remains dependency-controlled
 Machine Guard [NO SILENT ARITHMETIC CORRECTION]:
 Do not silently correct visible arithmetic, state logic, year labels, route logic, or source-control wording. If an equation or route appears inconsistent, retain it with an Audit note until verification or author decision resolves it.
 
-### D.14.3 Cross-file routing
+#### D.14.3 Cross-file routing
 
 - Use `File_51a` for Rounded Scaffold mechanics, mod-5 source controls, actual / rounded boundaries, localized `+30 Apparent Age`, `+60 Terah`, cumulative rounded-layer controls, and `File_51a` §23.7 5-year mod-5 block logic.
 - Use `File_51b` for formal Cross-Polarity Mirror mechanics, Protocol 1 / Protocol 2 target-generation, civil span target discipline, `8280` cross-modal centricity, and the `11111 / 11110 / 11100 / 11109` translation-engine family.
@@ -2541,19 +2638,21 @@ Do not silently correct visible arithmetic, state logic, year labels, route logi
 - Use `File_21` and `File_34` for SKL / Berossus / precessional dependency controls where deep-time material touches those systems.
 - Use `File_54` for later comparative synthesis style, Mirror role classification, inverse appendix restraint, and claim-status calibration.
 
-### D.14.4 Pointer note
+#### D.14.4 Pointer note
 
-Final post-final pressure-tested `File_51b` remains the controlling source for complete equations, body sections, state transitions, audit notes, pressure-test record, and Revision Log. This Register entry supplies retrieval vocabulary, operator routing, state boundaries, and File_51b Machine Guards. No arithmetic value, anchor, active modal-state logic, node-class, sign convention, operator, Mirror protocol, theological claim, or dependency boundary is changed by this registration. The Repository_Change_Archive update remains pending until the current Archive source is supplied or explicitly authorized.
+Final `File_51b` controls the equations, body sections, state transitions and audit notes. This Register entry supplies retrieval vocabulary, operator routing, state boundaries and Machine Guards.
 
 
-## D.15 File_44 Compact Convention Entry — Chronological Scaling Laws `10x / 100x`
+### D.15 File_44 Compact Convention Entry — Chronological Scaling Laws `10x / 100x`
 
-Registered June 27 2026 as a bounded public-clean cross-file update after Files_41–45 public-clean cleanup. Source files: `File_44_Public_Clean_v1_0.md` and `File_44_Final_Post_Final_Pressure_Tested.md`.
+Use the Final source `File_44.Chronological_Scaling_Laws_10x_100x.md`.
 
 Source-control note:
 `File_44` controls scaling-law vocabulary and state boundaries for macro-harmonic displays that depend especially on `File_42`, `File_43`, and `File_32` / `File_33`. It does not introduce new civil anchors, does not replace the genealogy locks in `File_43`, and does not import File_45 exact-sweep statistics back into File_44.
 
-### D.15.1 Registered File_44 state labels
+#### D.15.1 Registered File_44 state labels
+
+> **Flood and Arphaxad at 2456 BC.** In File_44 §5.2 the literal MT comparison at 2456 BC brings the Gear 1 Flood together with the fixed birth of Arphaxad. The Gear 2 Flood is 2458 BC. Keep the schematic 1050 ladder and local scaling displays in their own setting. For current calculations File_78 §§2.2–2.3 rounds original ages for Mod50 and uses the resulting event dates for Mod500.
 
 | State | Primary values / forms | Handling |
 |---|---:|---|
@@ -2573,7 +2672,7 @@ Source-control note:
 | LXX source-reconstruction witness boundary | Henry B. Smith Jr. as external LXX Genesis 5 / 11 reconstruction witness | Smith supports LXX reconstruction only; he is not the source of File_44 scaling-law interpretation, MirrorVolume, Seal700, SKL / Berossus integration, or providential synthesis. |
 | File_43 / File_44 / File_45 proof-burden boundary | File_43 genealogy locks; File_44 scaling controls; File_45 exact-sweep statistics | Use File_43 for genealogy-node locks and File_44 for scaling-law controls. Do not import File_45 statistics back into File_44 or use File_44's Creation-head triad as File_45 target proof unless a later file explicitly opens that dependency. |
 
-### D.15.2 File_44 Machine Guards
+#### D.15.2 File_44 Machine Guards
 
 Machine Guard [FILE_32 / FILE_33 TERMINOLOGY]:
 When prime-grid, P2, polarity, rails-space, A-space, or Mirror language is active, use the File_32 / File_33 Prime–Civil / Polarity Namespace. Positive-polarity date-output / rails-space `B/M`, negative-polarity / signed A-space date-output, prime-space cross-polarity, Coordinate Mirror / Protocol 1, and civil cross-axis arithmetic remain distinct.
@@ -2611,7 +2710,7 @@ In `File_44`, `5256 BC` is a shared date-label. Locally it functions as the Shad
 Machine Guard [CREATION-HEAD TRIAD CONDITION]:
 The `400/700/1000` Creation-head triad is arithmetically verified and dependency-controlled. `File_44` may preserve and classify the triad, but it does not introduce or independently authorize `5556 BC`, `5256 BC`, `5956 BC`, or `4556 BC` as new anchors.
 
-### D.15.3 Cross-file routing
+#### D.15.3 Cross-file routing
 
 - Use `File_32` / `File_33` for Prime–Civil / Polarity Namespace, P2 rails-space, P2 signed A-space, Coordinate Mirror / Protocol 1, and civil cross-axis arithmetic.
 - Use `File_42` as geometry-first source-history support for the P2 dual-operator split, Key-of-23 expansion background, MirrorVolume, and Seal700.
@@ -2623,18 +2722,20 @@ The `400/700/1000` Creation-head triad is arithmetically verified and dependency
 - Use `File_51a` for Rounded Scaffold non-retrojection and rounded visibility motifs such as `18200 = 50 × 364`.
 - Use `File_45` only as the downstream exact-sweep file. File_45 may cite File_44 for scaling-law controls, but File_44 does not import File_45 statistics.
 
-### D.15.4 Pointer note
+#### D.15.4 Pointer note
 
-Final post-final pressure-tested `File_44` and `File_44_Public_Clean_v1_0.md` remain the controlling sources for complete equations, body sections, state transitions, audit notes, pressure-test status, and publication-clean source text. This Register entry supplies retrieval vocabulary, operator routing, state boundaries, and File_44 Machine Guards. No arithmetic value, anchor, active modal-state logic, node-class, sign convention, operator, Mirror protocol, theological claim, or dependency boundary is changed by this registration. The Repository_Change_Archive update remains pending until the current Archive source is supplied or explicitly authorized.
+Final `File_44` controls the equations, body sections, state transitions and audit notes. This Register entry supplies retrieval vocabulary, operator routing, state boundaries and Machine Guards.
 
 
-## D.16 File_50a Compact Convention Entry — Prime Quadruplet Naturalized Master Table
+### D.16 File_50a Compact Convention Entry — Prime Quadruplet Naturalized Master Table
 
-Registered June 27 2026 as a bounded File_50 public-clean control-registration follow-up. Source file: `File_50a_50b_Public_Clean_v1_1_Control_Registered.md`, Part A, preserving `File_50a` Final summary / source-pointer content and the full P1–P100 Naturalized Master Table.
+> **Location of File_50a.** The source is Part A of the combined File_50a_50b. Begin with §§1.1–1.1a for its coordinate system. Keep the Naturalized Master Table distinct from a civil chronology.
+
+Use the Final source `File_50a_50b.Prime_Quadruplet_Naturalization_Unified_Harmonic.md`. Part A preserves the File_50a summary, source pointers and full P1–P100 Naturalized Master Table.
 
 Register-scope note: This entry registers File_50a-specific modal-state vocabulary, operator routing, and Machine Guards for direct AI retrieval. It does not re-run the File_50a table, revise File_50c's Bipartite Grid Landing operator, change File_32 / File_33 prime-polarity outputs, or promote File_50a civil outputs into independent chronological anchors.
 
-### D.16.1 Registered File_50a state labels
+#### D.16.1 Registered File_50a state labels
 
 | State | Primary values / forms | Handling |
 |---|---:|---|
@@ -2643,7 +2744,7 @@ Register-scope note: This entry registers File_50a-specific modal-state vocabula
 | Prime-quadruplet start input state | source label OEIS A007530; `P` / `Q` prime-quadruplet start | Input sequence for File_50a naturalization. Do not treat `P` / `Q` as a civil date until the File_50a operator state is named. |
 | Naturalization state | `P_nat = P − 11` | Anchors the ordinary system at P2. This is File_50a's naturalized-grid operator, distinct from File_32 / File_33 polarity-date projection. |
 | Base-90 grid state | `V = round(P_nat / 90) × 90`; `V_90` | Nearest multiple-of-90 grid value. File_50c may consume this as `V_90`, but File_50a controls the table input. |
-| Civil clutch state | `Civil = V + 6`; `Civil = V_90 + 6` | Converts the grid value to the File_50a civil display. Civil outputs are chronology outputs or comparison coordinates controlled by their local chronology files when used as anchors. |
+| Civil clutch state | `Civil = V + 6`; `Civil = V_90 + 6` | Converts the grid value to the File_50a civil display. Civil outputs are chronology outputs or comparison coordinates controlled by their local chronology files when used as anchors. See §31.151 for P31 at `72186 BC` between P4 and P45. |
 | Three-state Diff / gear-selector state | `D = P_nat − V ∈ {0, +30, −30}` | The Diff value is a state selector. It is not a general tolerance band and not a free `+30` Apparent Age or SKL rail operator. |
 | P2 naturalization-zero / Grid Origin state | P2 `P = 11`; `P_nat = 0`; Civil `6 BC` | Mathematical origin of the ordinary File_50a grid. Do not collapse with File_32 / File_33 P2 rails-window or P2 A-space bridge unless that dependency is explicitly opened. |
 | P1 no-naturalization bypass / Civil Datum state | P1 returns `AD 1` | Exceptional state. P1 is not executed through the ordinary `P_nat`, Base-90, or File_50c Bipartite Grid Landing path. |
@@ -2654,7 +2755,7 @@ Register-scope note: This entry registers File_50a-specific modal-state vocabula
 | File_50b interpretive-synthesis dependency state | File_50b reads File_50a outputs | File_50b remains an interpretive synthesis layer and has no separate Part D entry in this pass. |
 | File_50c executable handoff state | File_50c consumes `P_nat` and `V_90` | File_50c controls Bipartite Grid Landing, exact strikes, target hits, scan totals, and File_50c Machine Guards at §D.10. |
 
-### D.16.2 File_50a operator controls
+#### D.16.2 File_50a operator controls
 
 The reusable File_50a operator set is:
 
@@ -2674,7 +2775,7 @@ D ∈ {0, +30, −30}
 
 P1 remains outside the ordinary operator path. P2 is the naturalization-zero / Grid Origin state.
 
-### D.16.3 File_50a Machine Guards
+#### D.16.3 File_50a Machine Guards
 
 Machine Guard [FILE_50A DATA-LAYER BOUNDARY]:
 File_50a is the geometric data and input-table layer for the File_50 branch. Do not treat File_50a civil displays as independent repository anchors unless a controlling chronology file or downstream File_50 operator explicitly opens that coordinate as a target state.
@@ -2700,7 +2801,7 @@ Civil, Sumerian-360, and Cosmic-25920 scale readings in File_50a are structural 
 Machine Guard [FILE_50A RAW-SOURCE POINTER]:
 The public-clean combined File_50a_50b source carries the full Naturalized Master Table and repository-side controls. Remaining raw apparatus and raw rewrite issues stay source-pointer / audit-controlled and must not be silently resolved in the Register.
 
-### D.16.4 Cross-file routing
+#### D.16.4 Cross-file routing
 
 - Use `File_50a` / Register §D.16 for the P1–P100 Naturalized Master Table, `P_nat`, Base-90 grid `V` / `V_90`, Civil clutch, Diff states, P2 Grid Origin, P1 bypass, and File_50a scale-reading vocabulary.
 - Use `File_50b` for interpretive synthesis of File_50a outputs. File_50b still has no separate Part D entry unless a later pass requires direct retrieval of its synthesis vocabulary.
@@ -2708,19 +2809,19 @@ The public-clean combined File_50a_50b source carries the full Naturalized Maste
 - Use `File_32` / `File_33` for Prime–Civil / polarity namespace controls. File_50a naturalization does not replace positive- or negative-polarity prime-date outputs.
 - Use `File_21` and `File_34` for SKL / Berossus derivation, SKL Short / Long states, `+2` / `+720` firewalls, and deep-time source-control where those states are opened.
 
-### D.16.5 Pointer note
+#### D.16.5 Pointer note
 
-`File_50a_50b_Public_Clean_v1_1_Control_Registered.md`, Part A, remains the controlling public-clean source for File_50a table content, source-pointer boundaries, audit notes, and local claim-status controls. This Register entry supplies compact retrieval vocabulary and Machine Guards only. No arithmetic value, table value, anchor, active modal-state logic, node-class, sign convention, operator, Mirror protocol, theological claim, or dependency boundary is changed by this registration. The Repository_Change_Archive update remains pending until the current Archive source is supplied or explicitly authorized.
+`File_50a_50b.Prime_Quadruplet_Naturalization_Unified_Harmonic.md`, Part A, controls File_50a table content, source-pointer boundaries, audit notes and local claim-status controls. This Register entry supplies compact retrieval vocabulary and Machine Guards.
 
 
 
-## D.17 File_56 Convention Entry — Creation Decade Protocol / SP Enochian Day-4 Phase-Anchor
+### D.17 File_56 Convention Entry — Creation Decade Protocol / SP Enochian Day-4 Phase-Anchor
 
-Registered July 2 2026 at File_56 author-invoked Finalization, by author direction, from the Creation-decade discussion record. Source file: `File_56_Creation_Decade_Protocol_SP_Enochian_Day4_Phase_Anchor.md` (Final; Finalization July 2 2026; full pressure test scheduled by author).
+Use the Final source `File_56.Creation_Decade_Protocol_SP_Enochian_Day4_Phase_Anchor.md`. See §D.17.4 for reciprocal routes. Each recipient’s own record determines the extent of its verification.
 
 Register-scope note: This entry registers File_56-specific modal-state vocabulary, operator routing, and Machine Guards for direct AI retrieval, and records the author-directed cross-file amendments routed to File_07 §1, File_18 §6C.1, and the File_12 bibliography vector. It does not re-run the File_18 cumulative tables, does not alter the File_11 §9 Watcher Bridge, and does not promote File_56 decade-boundary labels into repository endpoint anchors.
 
-### D.17.1 Registered File_56 state labels
+#### D.17.1 Registered File_56 state labels
 
 | State | Primary values / forms | Handling |
 |---|---|---|
@@ -2744,7 +2845,11 @@ Register-scope note: This entry registers File_56-specific modal-state vocabular
 | Mirror-test landing state | `13406n BC` / `13407t BC` → `AD 1406t` / `AD 1407n`; span `14812 = 23 × 23 × 28`; `14812 × 25/23 = 16100 = 7 × 2300` | Protocol Mirror civil cross-axis display under `BC + AD − 1` with same-suffix pairing. Distinct from the same-side 12000 transposition; `AD 1406` / `AD 1407` are Mirror display labels, not repository endpoint anchors. |
 | Mirror-test principle | one sufficient landing per pattern field | All File_56 patterns must land meaningfully in the Mirror; the File_56 §6A landing is the sufficient demonstration for the decade field. A meaningfulness criterion for pattern admission, not an anchor generator. |
 
-### D.17.2 File_56 operator controls
+> **Pair the seasons explicitly.** The two lists give their dates in opposite order. Match the suffixes. File_56 §6A pairs 13406n BC → AD 1407n and 13407t BC → AD 1406t. Each gives 14812 civil years before expansion by 25/23 to 16100. The same-side 12000 years form a separate comparison.
+
+#### D.17.2 File_56 operator controls
+
+> **Which comparison gives 12600.** For MT, measure from the close at 14004 BC. The 12558 years to 1446 BC expand by 300/299 to 12600. For SP with Cainan restored, 13866 − 1446 = 12420 expands by 70/69 to 12600. Only this SP route in the pair requires restoration. LXX retains its own 13455 × 300/299 = 13500 (File_56).
 
 The decade boundary ladder for a tradition with Day-1 start boundary `S`:
 
@@ -2755,7 +2860,7 @@ Day n end = S − n
 
 The Day-1 ↔ Day-4 phase shift is `+3` whole years at the boundary register. It is a distinct node-class from the File_12 `3.5`-day liturgical straddle.
 
-### D.17.3 File_56 Machine Guards
+#### D.17.3 File_56 Machine Guards
 
 Machine Guard [SP DAY-4 PHASE-ANCHOR SCOPE]:
 Cumulative-only. SP regular chronology remains Day-1 anchored (`4206–4199 BC`; Year-7 completion `4199 BC`); the Toggle ON inclusive-reckoning operator remains distinct and orthogonal.
@@ -2799,28 +2904,30 @@ Tier-1 presuppositional and Tier-2 historical claims motivate but do not carry t
 Machine Guard [FILE_11 BRIDGE PRESERVATION]:
 The File_11 §9 Watcher Bridge is unchanged; the Moses member `13398 BC` remains its input.
 
-### D.17.4 Cross-file routing and routed amendments
+#### D.17.4 Cross-file routing and routed amendments
 
 - Use `File_56` / Register §D.17 for the Creation decade ladder, tradition decade tables, Aaron-member Adam selection, 299 Solar Ladder, 12000 transposition, restored-Cainan decade states, segment-marking pattern, and tier firewall.
-- `File_07` §1 carries the author-directed SP Day-4 exception amendment to the Day-7 endpoint axiom (July 2 2026; pressure test pending).
-- `File_18` §6C.1 carries the author-directed SP Day-4 phase-anchor display amendment (July 2 2026; pressure test pending); the §6C default table is unchanged.
-- `File_12` bibliography vector carries the Jaubert addition and divided-witness note (July 2 2026; pressure test pending); File_12 vectors, straddle, and source-control map are unchanged.
+- `File_07` §1 carries the author-directed SP Day-4 exception amendment to the Day-7 endpoint axiom.
+- `File_18` §6C.1 carries the author-directed SP Day-4 phase-anchor display amendment; the §6C default table is unchanged.
+- `File_12` bibliography vector carries the Jaubert addition and divided-witness note; File_12 vectors, straddle, and source-control map are unchanged.
 - Use `File_11` §9, `File_20` §§6H / 11, `File_53` §§17–24, `File_06` §7, `File_33`, `File_25`, and `File_08` as unchanged dependencies per the File_56 cross-reference index.
 
-### D.17.5 Pointer note
+#### D.17.5 Pointer note
 
-`File_56` (Final) is the controlling source for its own states; this Register entry supplies compact retrieval vocabulary, Machine Guards, and the routed-amendment record. No pre-existing arithmetic value, table value, anchor, modal-state logic, node-class, sign convention, operator, Mirror protocol, theological claim, or dependency boundary is changed by this registration. The Repository_Change_Archive update remains pending until the current Archive source is supplied or explicitly authorized.
+`File_56` controls its own states. This Register entry supplies compact retrieval vocabulary, Machine Guards and the reciprocal routes.
 
 
-## D.18 Regular / Cumulative Page-Publication Convention Entry — July 2026 Bounded Pass
+### D.18 Regular / Cumulative Page-Publication Convention Entry
 
-Scope: registers the state vocabulary, conventions, and guards created by the July 2026 Regular / Cumulative chronology-page rewrites and the sixteen-file bounded corpus pass (Files 01, 03, 07, 13, 14, 16, 17, 18, 20, 22, 44, 46, 51a, 51b, 53, 56). Vocabulary registration only; the controlling files hold the derivations.
+For the Regular and Cumulative chronology pages, use the vocabulary, conventions and guards here. Files 01, 03, 07, 13, 14, 16, 17, 18, 20, 22, 44, 46, 51a, 51b, 53 and 56 retain their derivations.
 
-### D.18.1 Terminology deprecation
+> **Lamech.** For the Regular and Cumulative LXX rows apply the common reconstruction in §D.43. Its separate judgments about 182, 753, 571, 188 and 777 govern subsequent use.
+
+#### D.18.1 Terminology deprecation
 
 "Long" / "Short" are vestigial synonyms for Cumulative / Regular. Retained only as legacy URL tokens and as one-time page alias clauses; not for corpus or heading use. Collision guard: external text-critical literature uses "long / short chronology" for the LXX-versus-MT begetting-figure distinction — a different axis; do not import that sense.
 
-### D.18.2 Registered states, by controlling file
+#### D.18.2 Registered states, by controlling file
 
 | State cluster | Controlling file / section |
 |---|---|
@@ -2830,7 +2937,7 @@ Scope: registers the state vocabulary, conventions, and guards created by the Ju
 | Main cumulative/Adam-field expansion; general double-expansion licensing; appendix-only twenty-of-years and staged-Flood overlay examples | `File_46` §6A.4–§6A.5 and Appendix A; §6A.1–§6A.3 remain stable routes |
 | `12558` dual-placement; page-derived ×10 display; backbone field-harmonic; exact-ratio increment corollary `23n → +2n` | `File_44` §3.1 / §6A |
 | Adam-field Mirror lock (`23 / 24 × 920`); Shem `±2` lock-key; providential claim-split | `File_51b` §7A |
-| Cumulative apparent-span (`14041–14034`; `14036`); five-arm `10080` lattice; Revelation-11 ×10 template; inferred secondary-node class (`1441 BC`); Joshua register-conversion; center-jewel | `File_22` §9A |
+| Cumulative apparent-span (`14041–14034`; `14036`); five-arm `10080` lattice; Revelation-11 ×10 template; inferred secondary-node-class (`1441 BC`); Joshua register-conversion; center-jewel | `File_22` §9A |
 | Composite-head Joshua lock (`13896 → 1296 = 12600`) | `File_56` §7A |
 | Conception-anchor rail; preincarnate / Son-of-Man node labels; SOR rod-termini classification; temple AD-image display | `File_13` §7.4 / §8 |
 | Consecutive-birth interval application (`File_51b` §14 controlling) | `File_14` §2A |
@@ -2841,58 +2948,64 @@ Scope: registers the state vocabulary, conventions, and guards created by the Ju
 | SOR `−5` mod-5 absorption | `File_51a` |
 | SOR full-stack `4116 BC` shared-label note | `File_07` |
 
-### D.18.3 Guards registered
+#### D.18.3 Guards registered
 
 - Non-propagation: the Lamech `777` overlay is row-local, confined by the LXX Exodus lock `14901 − 1446 = 13455 = 299 × 45` (`File_56` dependency).
 - Non-collapse set: `File_46` §5 lattice-local Cainan non-lock versus deep-time `+460`; `6624` two-forms (`File_51b` §7 partition remainder versus `File_46` Appendix A overlay span (routed through §6A)); `8600` two-forms (span `2 × 4300` versus precessional season `120 × 71⅔`); `14036 / 14041 / 14046`; `2700 / 2730` day-scale versus year-scale; BJ `AD 30` frame versus SOR rod termini; P2 / `AD 25` non-chaining (`File_44`); shared year-labels `1876` (four events), `1846`, `1906`, `1656` (three kinds), `3856`, `4026`, `3896`, `4116`, `1871`.
 - The `File_13` §0.4 straddling prohibitions are expressly unaffected.
 
-### D.18.4 Supersessions (author-ruled; non-silent-repair)
+#### D.18.4 Supersessions (author-ruled; non-silent-repair)
 
-1. Historical July ruling: regular LXX `777` was admitted while cumulative `753` remained fixed. This Lamech-specific hierarchy is now superseded by September 8 §D.43: main `182/753` in both methods; LXX `777` appendix-only.
-2. File_18 item 11, §4.1, §4A, and related guards now follow §D.43. The historical ruling is preserved in the frozen prior edition, not applied concurrently.
+1. In both Regular and Cumulative LXX use the main `182/753` reconstruction. The LXX `777` comparison belongs only in the appendix (§D.43).
+2. Apply this rule to File_18 item 11, §4.1, §4A and the related guards.
 3. `File_20` informal SOR "−215-sub-variant" framing — superseded by the MT-sub-variant reclassification (`−220 = −(215 + 5)`).
 
-### D.18.5 Principle candidate (pending)
+> **SOR and the five-year difference.** In the −215 variant, MT Year 1 opens at 3906 BC on Nisan 1. SOR uses −220 from full MT and 210 years in Egypt (File_20 §7A.0). In SOR, Year 1 opens at 3901 BC, the symbolic New Year falls at 3896 BC and the literal Creation week belongs to 3894 BC. Adar 25 or Elul 25 belongs to SOR unless an alternative is expressly exploratory. At Mod5 the MT opening moves to 3896 BC, overlapping Actual SOR Year 6, while SOR has a Rounded Creation date of 3886 BC. The five-day and five-year correlation remains part of the comparison. Its full explanation remains open (File_20 §7A.8.1 and File_51a §§13.4 and 16.3).
+
+#### D.18.5 Principle candidate (pending)
 
 Explicit-versus-inferred node principle — inferred figures (the `+30` apparent age; `1441 BC`) admitted where the text's own devices warrant the selection and independently dated texts exhibit the same signature; deliberate scribal economy leaves secondary nodes unstated. Routed to `File_15` / Style Guide commentary (`File_22` Recommended 0A); registered here as pending, not active.
 
-### D.18.6 Routing
+#### D.18.6 Routing
 
-Use the controlling files and sections of §D.18.2 for all derivations. Repository_Change_Archive insert-block issued with this pass; Restart Capsule v11.18 pending as the pass's final step.
+Use the controlling files and sections of §D.18.2 for all derivations. See Capsule Appendix AA. The principle in §D.18.5 remains a recommendation (File_22, item 0A).
 
 ---
 
-## D.19 Ezekiel Endpoint / Intercalation-Cycle Convention Entry — July 2026
+### D.19 Ezekiel Endpoint / Intercalation-Cycle Convention Entry
 
-Scope: registers the vocabulary of the deferred-item-6 resolution and the 360-day intercalation cycle. Controlling files hold the derivations.
+Use this vocabulary for the Ezekiel endpoint and the 360-day intercalation cycle. Consult the named sources for the derivations.
 
-### D.19.1 Registered states, by controlling file
+#### D.19.1 Registered states, by controlling file
 
 | State cluster | Controlling file / section |
 |---|---|
 | 360-day intercalation cycle state (`14610 = 40 × 365.25`; identities `2190 = 6 × 365`, `1470 = 3 × 490`); counted-or-not option principle; `1260 / 1290` same-half-week corollary; year-scale instantiation display (AD 25n exact closures `2190` / `1470`) | `File_12` §7A |
 | Siege-frame derivation state (`1075 = 2.5 × 430`; inclusive close `1655 / 1656`); leap-month scheme-instance state; the `2580 = 430 + 2150 = 430 × 6` sibling with the Lamech cross-scale twin display; §13A.8 endpoint closure (fall of the temple, intercalated form; four Danielic forms complete in both orders); SP year-mirror display state (three chains at `1876 / 1846` heads) | `File_17` §13A (v5.3) |
 
-### D.19.2 Guards
+#### D.19.2 Guards
 
 Julian-mean equivalence versus the `File_09` Julian Jan-1 phase-coordinate proof — distinct objects sharing a word; do not collapse. The `2730` dual reading (leap-month form `2700 + 30`; Enochian-register form `7.5 × 364`) — no collapse. Any leap-month instance declares its placement (a longer window may cross one or two cycle-ends). `File_13` §0.4 straddling prohibitions unaffected.
 
-### D.19.3 Claim-splits
+> **Where the leap month falls.** The quartet 5, 7, 10, 12 records successive gaps of 2, 3, 2. In File_17 §13A.3a the siege-to-refugee interval is 1080 − 5 = 1075 days. Of the 2730 days from call to refugee, 1655 therefore precede the siege (1656 inclusively). This calculation places the counted 30-day insertion before the siege. Assigning it to the later interval instead would give 1105 there and 1625 before it. The displayed result depends on the selected calendar reconstruction.
+
+#### D.19.3 Claim-splits
 
 The intercalation scheme: author-declared system / structural inference (reconstructed, not text-stated; witnessed by its forced structure and Julian-mean landing). The intended-option reading of Ezekiel: historical-critical inference. The SP year-mirror: structural inference / providential synchronization. The day-for-year license: textual datum (Ezek. 4:6). The siege-duration `2.5` years: author ruling / historical-critical inference.
 
-### D.19.4 Open-item ledger
+#### D.19.4 Endpoint derivation
 
-`File_17` §13A.8 — closed (endpoint derived, July 2026). No new open items.
+For the derivation see `File_17` §13A.8.
 
 ---
 
-## D.20 File_20 Isaac Conception / Birth and Key-of-23 Bookend Convention Entry — July 2026
+### D.20 File_20 Isaac Conception / Birth and Key-of-23 Bookend Convention Entry
 
-Scope: registers the vocabulary of the File_20 §7A.10 / §8A bounded updates from the July 2026 `1876 BC` Nexus discussion record. The controlling file holds the derivations.
+For the `1876 BC` Nexus, use the vocabulary below with the derivations in File_20 §§7A.10 and 8A.
 
-### D.20.1 Registered states, by controlling file
+#### D.20.1 Registered states, by controlling file
+
+> **BJ conversion and evidence.** Use BJ AM 1 at 3856 BC for the conversions. The parallel spans in SOR (3896 → 1446 BC) and BJ (3856 → 1406 BC) each measure 2450 years, or 50 jubilees of 49 years. Within the BJ span, the two 460-year bookends run from Creation to Jared (3856 → 3396 BC) and from Abram’s call to the Exodus (1906 → 1446 BC). Their corresponding endpoints are 1950 years apart. The shared symbolic New Year of 3896 BC supplies the comparison in §D.9. The accepted Isaac conception and birth pair remains AM 1975/1976. AM 1986/1987 serves the architectural comparison only. Keep the textual festival interval distinct from inferred dates and intent (File_20 §§7A.8.1, 7A.10 and 8A).
 
 | State cluster | Controlling file / section |
 |---|---|
@@ -2901,29 +3014,35 @@ Scope: registers the vocabulary of the File_20 §7A.10 / §8A bounded updates fr
 | Gestation-triad `270/273/280` display state (`273 = 3 × 91 = 39 × 7`; `273 + 7 = 280` inclusive-circumcision closure; Jubilees 16:22–23 Sukkot `273 + 7 = 280` animal companion) | `File_20` §8A.5 (`File_14` axiom pair normative) |
 | BJ Key-of-23 bookend tiling state (`3856 → 3396 = 460 = 23 × 20 = 130 + 330`; Jared AM 461; `1906 → 1446 = 460`; translations `1950 = 5 × 390 = 15 × 130` head-to-head and tail-to-tail; `2450 = 460 + 1950 + 40`; `460 × 25/23 = 500` weld) | `File_20` §7A.10 |
 
-### D.20.2 Guards
+#### D.20.2 Guards
 
-- Machine Guard [ATTESTED-DATE NON-REHABILITATION] (`File_20`): attested post-Abraham jubilee timestamps remain rejected as chronology (§7A2.7); §8A uses AM 1986/1987 only as holographic / architectural data (§7A2.6); the blueprint pair AM 1975/1976 = `1882/1881 BC` remains the accepted-frame member.
+Source: `File_20`.
+
+Machine Guard [ATTESTED-DATE NON-REHABILITATION]:
+From BJ Abram at AM 1876 = 1981 BC, use the MT ages 100, 60 and 130 to date Isaac at AM 1976 = 1881 BC, Jacob at AM 2036 = 1821 BC and entry into Egypt at AM 2166 = 1691 BC. Entry precedes the Exodus by 245 years, half of 490. BJ Creation to the Conquest gives 2450 years, half of 4900 (File_20 §§7.1 and 7A2.5). Retain AM 1986/1987 for the festival and symmetry study in §8A. The working conception and birth of Isaac remain AM 1975/1976 = 1882/1881 BC.
+
 - Shared-label guards: `1871 BC` — attested-conception conversion; MT-frame famine end; File_51b rounded-nexus member — distinct states. `1526 BC` — regular Moses birth (`1446 + 80`); File_51b rounded pair member `1531/1526 BC` — distinct states. AM 1981 versus `1981 BC` — ordinal-cardinal firewall.
 - Non-collapse: the §8A corruption-symmetry member is holographic corroboration, not a fifth Category A road; the `File_16` Bullseye Protocol inventory is unchanged. The `File_14` gestation axiom pair `270/280` remains normative; `273` is the 364-frame member, not a correction.
 
-### D.20.3 Claim-splits
+#### D.20.3 Claim-splits
 
-Festival micro-calendar and Jubilees citations: textual datum. Centering identities, splits, conversions, tiling, and gestation / Sukkot sums: arithmetic fact. Nexus-centering, axis-swap, confession reading, and bookend architecture: structural inference / providential synchronization. Same-day-number mid-month reading (day 15 → day 15): structural inference; the `273` day-count is arithmetic fact once that reading is fixed. Authorial aim of the `+11` displacement (Key-of-23 landings; any `430`-accommodation): historical-critical inference, speculative — §7A2.4 seventy-cycle forcing remains the controlling causal account. Idolatry-pole framing: typological reading.
+The festival references and jubilee designations belong to the transmitted text. Centering, splits, conversions, tiling and gestation totals are arithmetic checks. Reading both mid-month dates as day 15 is an inference. Given those days the calculation yields 273. The Nexus, exchanged AM and BC numerals, confession reading and bookend architecture are interpretations. The idolatry comparison is typological.
 
-### D.20.4 Routing
+The transmitted birth labels give `2046 − 1987 = 59`. The adopted chronology gives `2036 − 1976 = 60`. A mixed comparison gives `2046 − 1976 = 70`. Dean sees a tension between inherited ages and heptadic design. The contribution of later amendments and the purpose of the eleven-year displacement, including suggested Key-of-23 or 430-year connections, remain uncertain (File_20 §7A2.4).
 
-`File_20` (§7A.10 / §8A bounded updates, July 2026) controls the Jubilees derivations. The `File_16` §2A one-line pointer is recorded as `File_20` Recommended Cross-File Update 19; the `File_14` non-collision confirmation as item 21. Recommended Cross-File Update 22 is completed by Final File_58, which controls the Numbers 28–29 Tabernacles-ledger corpus; the presentation-layer URL recorded in `File_20` §8A.5 remains non-controlling.
+#### D.20.4 Routing
+
+`File_20` §§7A.10 and 8A control the Jubilees derivations. See `File_16` §2A for the Nexus and `File_14` for the distinct application. `File_58` controls the Numbers 28–29 Tabernacles ledger. The presentation-layer URL in `File_20` §8A.5 carries no authority over the derivation.
 
 ---
 
-## D.21 File_57 Convention Entry — Biblical List–Chronology Template
+### D.21 File_57 Convention Entry — Biblical List–Chronology Template
 
-Registered July 11 2026 at author-invoked File_57 Finalization and confirmed through the immediate post-final pressure test. Source file: `File_57.Biblical_List_Chronology_Template.md` (Final; post-final pressure tested July 11 2026).
+Use the Final source `File_57.Biblical_List_Chronology_Template.md`.
 
 Register-scope note: This entry registers File_57-specific list-ledger vocabulary, count-to-chronology routing, claim-status boundaries, and Machine Guards. It does not declare every biblical list a cipher, does not convert printed-number totals into ordinary headcounts, does not collapse biblical chronology with SKL / Berossus, and does not promote File_57's derived comparison coordinates to repository endpoint anchors.
 
-### D.21.1 Registered File_57 state labels
+#### D.21.1 Registered File_57 state labels
 
 | State label | Value / form | Registered handling |
 |---|---:|---|
@@ -2965,7 +3084,7 @@ Register-scope note: This entry registers File_57-specific list-ledger vocabular
 | SKL / Berossus comparative-polemic state | ancient king-list grammar later represented by SKL / Berossus | Comparative / theological state; direct dependence not proven. |
 | Providential synchronization state | coherent remote cross-corpus fit | Secondary theological corroboration; cannot carry primary proof. |
 
-### D.21.2 File_57 operator controls
+#### D.21.2 File_57 operator controls
 
 | Operator | Registered rule |
 |---|---|
@@ -2986,7 +3105,9 @@ Register-scope note: This entry registers File_57-specific list-ledger vocabular
 | Quarter contraction | `240000 ÷ 4 = 60000`; comparison-only. |
 | Bidirectional comparison | Backward and forward arms retain their own anchors; bilateral display is not automatically Mirror. |
 
-### D.21.3 File_57 Machine Guards
+#### D.21.3 File_57 Machine Guards
+
+> **Choosing a list total.** These 22 compact entries summarize the controls in File_57. Before summing, specify whether the ledger counts people or printed numerals. The personnel question about Jehoiada’s `3700` within Levi’s `4600` remains open. Identify `18200` by its list sum or File_44 display, and `240486 BC` by its File_57 projection or File_21 Alalngar derivation (§D.21.1).
 
 Machine Guard [SELECTED LISTS ONLY]:
 Do not infer that every biblical list is a chronology cipher. File_57 applies only to bounded lists satisfying its selection criteria.
@@ -3054,7 +3175,7 @@ The `60000` backward arm is a declared `÷4` comparison state, not the unmodifie
 Machine Guard [BIDIRECTIONAL DISPLAY NON-MIRROR]:
 The `666 × 360` display is a bidirectional count-to-chronology comparison, not automatically Protocol 1, Protocol 2, inverse architecture, or formal Mirror.
 
-### D.21.4 Claim-status and cross-file routing
+#### D.21.4 Claim-status and cross-file routing
 
 - Use File_57 §§1–9 for the local selected-list proof: ledger separation, Levi / Zadok, Issachar `200`, `360/364`, Temple `460/480`, national thirds, First Chronicles 7, and later Chronicles rosters.
 - Use File_57 §§10–11 for declared count-to-chronology and SKL / Berossus comparison states; these sections are secondary to the local proof.
@@ -3062,19 +3183,21 @@ The `666 × 360` display is a bidirectional count-to-chronology comparison, not 
 - File_20 Recommended Cross-File Update 22 is fulfilled by Final File_58. File_57 §3 remains the compact methodological precedent; detailed derivations and chronology applications route to File_58.
 - Recommended pointers in Files 08, 12, 13, 19, 21, 29, 34, 53, and 55 remain bounded follow-up items, not File_57 publication blockers.
 
-### D.21.5 Pointer note
+#### D.21.5 Pointer note
 
-`File_57` (Final; post-final pressure tested, with bounded File_58 and File_59 routing updates focused pressure tested) controls its selected-list states, Davidic-census arithmetic ledgers, claim hierarchy, and general method. File_58 controls the full Numbers 28–29 / Genesis application corpus. File_59 controls the full Numbers 1 / Numbers 26 military-census, Revelation, and SKL / Berossus matrix application. No File_57-derived or File_59 local derived coordinate is added to the Repository Primary anchors inventory.
+`File_57` controls its selected-list states, Davidic-census arithmetic ledgers, claim hierarchy, and general method. File_58 controls the full Numbers 28–29 / Genesis application corpus. File_59 controls the full Numbers 1 / Numbers 26 military-census, Revelation, and SKL / Berossus matrix application. No File_57-derived or File_59 local derived coordinate is added to the Repository Primary anchors inventory.
 
 ---
 
-## D.22 File_58 Convention Entry — Numbers 28–29 Tishri Sacrificial Ledger
+### D.22 File_58 Convention Entry — Numbers 28–29 Tishri Sacrificial Ledger
 
-Registered July 12 2026 at author-invoked File_58 Finalization after Pass 2 verification. Source file: `File_58.Numbers_28_29_Tishri_Sacrificial_Ledger.md` (Final; post-final pressure tested July 12 2026).
+Use the Final source `File_58.Numbers_28_29_Tishri_Sacrificial_Ledger.md`.
 
 Register-scope note: This entry registers File_58-specific sacrificial-ledger vocabulary, source-order / category-order methodology, Genesis narrative-list applications, calendar-state controls, manuscript-lane locality, appendix-only future-study states, Johannine dependency restraint, and fifty Machine Guards. It does not convert every animal or person count into years, does not collapse Priestly `336`, Prophetic `360`, and Enochian `364`, does not promote appendix-only coordinates to Primary anchors, and does not treat the current Johannine proposal as a firm repository date-state.
 
-### D.22.1 Registered File_58 state labels
+#### D.22.1 Registered File_58 state labels
+
+> **Joseph at Entry.** In the Actual biography Joseph lives from `1915 to 1805 BC` and is `39` at Entry. The Mod5 comparison gives `1916 to 1806 BC` and age `40`. File_58 Appendix D also reaches `1806 BC` by projecting the household count from `1876 BC`. Keep that projection and Benjamin’s `1906 BC` comparison within the appendix (File_58 §13 and Appendix D, File_51a).
 
 | State | Primary value or form | Node-class / function | Handling in `File_58` |
 |---|---:|---|---|
@@ -3133,7 +3256,7 @@ Register-scope note: This entry registers File_58-specific sacrificial-ledger vo
 Modal-state rule:
 A shared number, date-label, animal, species, sex, category, or sequence does not create identity unless list boundary, ledger state, category partition, sequence operator, node-class, unit, and chronology operator agree.
 
-### D.22.2 File_58 operator controls
+#### D.22.2 File_58 operator controls
 
 | Operator | Definition | Scope in `File_58` |
 |---|---|---|
@@ -3164,7 +3287,9 @@ A shared number, date-label, animal, species, sex, category, or sequence does no
 | Local sequence reversal | Reverse a declared sequence for restoration comparison | Festival-order testing only |
 | Tradition-local shift | Apply `−33`, `−182`, or `−215` only inside the declared Jacob–Exodus field | LXX / SP comparison lanes |
 
-### D.22.3 File_58 Machine Guards
+#### D.22.3 File_58 Machine Guards
+
+> **Seasonal proposals.** File_58 §§11.1–3 distinguish the civil span from `1929 BC` to `AD 32` from the proposed Johannine identifications at `AD 31t/32n` and the following `AD 32t`. The Nisan default leaves those explicit seasons subject to the File_13 comparison. For the later reciprocal calendar guard see §D.32.4.
 
 Machine Guard [FILE MAP RESTRAINT]:
 The File map exists for AI retrieval. Do not expand it into a prose-heavy duplicate of the heading hierarchy.
@@ -3316,7 +3441,7 @@ The term `midrash-like` may describe associative numerical interpretation, inter
 Machine Guard [GENESIS 46 APPENDIX SEQUENCE PREDECLARATION]:
 A sequence must arise from the printed list, a textual cross-scene order, or a declared structural pairing before dates are tested. Do not permute the four subtotals merely to reach a desired chronology target.
 
-### D.22.4 Claim-status and cross-file routing
+#### D.22.4 Claim-status and cross-file routing
 
 - Textual data and arithmetic facts carry the primary burden. Animal-year application beyond Genesis 41, category-order chronology, household-date projections, and deliberate scribal design remain structural or historical-critical inference as locally labeled.
 - File_57 controls the general selected-list method and compact Numbers 28–29 precedent. File_58 controls the full ledger, Genesis applications, MT / LXX / SP lanes, reception-history evidence, and Johannine proposal.
@@ -3325,25 +3450,27 @@ A sequence must arise from the printed list, a textual cross-scene order, or a d
 - Use File_12 / File_17 for `336/360/364` and `1260/1274`; File_04 / File_16 for Jacob / Entry / Affliction / Exile state control; File_03 / File_51a for Joseph actual / rounded non-collapse; File_09 for phase arithmetic; File_13 for later Johannine dependency review.
 - Appendix D Genesis 46 chronology tests, `1806 BC`, `1873 BC`, and Benjamin `1906 BC` are future-study comparison coordinates only; they are not Primary anchors.
 
-### D.22.5 Pointer note
+#### D.22.5 Pointer note
 
-`File_58` (Final; post-final pressure tested July 12 2026; Pass 2 verified) is the controlling source for the complete Numbers 28–29 Tishri ledger and its declared applications. This Register entry is a retrieval and guard-control layer only. Restart Capsule v11.24 routes File_58 and the downstream File_59 bridge without changing the Primary anchors inventory. The author-invoked full post-final Pressure Test is complete; the bounded File_59 bridge pointer is focused pressure tested; no publication blocker remains.
+`File_58` controls the complete Numbers 28–29 Tishri ledger and its declared applications. This Register entry supplies retrieval and guard controls. See Capsule Appendix AA for File_58 and the downstream File_59 bridge. The Primary anchors inventory remains unchanged.
 
 
 
 ---
 
-## D.23 File_59 Convention Entry — Numbers Census–Revelation Matrix
+### D.23 File_59 Convention Entry — Numbers Census–Revelation Matrix
 
-Registered July 16 2026 after author-invoked File_59 Finalization, independent Pass 2 verification, full post-final pressure testing, the original reciprocal routing maintenance, and the bounded Quadrant-Head Revelation Ladder / Judah Restorative Pivot and Jordan-Crossing Civil Cross-Mirror amendment. Expanded July 18 2026 after the bounded Levitical Firstborn-Reconciliation Matrix, tribal mod-100 dual-warrant refinement, and focused amendment pressure test. Source file: `File_59.Numbers_Census_Revelation_Matrix.md` (Final; prior post-final pressure tests retained; bounded Levitical / mod-100 amendment focused pressure tested July 18 2026, `382/382` PASS).
+Use the Final source `File_59.Numbers_Census_Revelation_Matrix.md`. Keep the Quadrant-Head Revelation Ladder / Judah Restorative Pivot, Jordan-Crossing Civil Cross-Mirror, Levitical Firstborn-Reconciliation Matrix and tribal mod-100 dual-warrant distinctions.
 
 Register-scope note: This entry registers File_59-specific census-mean, half-difference, military mod-100, Levitical dual-total, firstborn-excess, `270/273/300`, Reuben–Levi half-week, dual-`460`, Isaac-event, variant-reconciliation, Babylon-fulcrum, Revelation-Levi-boundary, anchor-family, Revelation-placement, Babel–Sinai–Zion, SKL / Berossus comparison, Pillar, Christological synthesis, quadrant-head, Judah restorative-pivot, civil Cross-Mirror, bilateral Revelation, Key-of-23 providential-extension, and exploratory-ledger vocabulary together with its fifty-five Machine Guards. It preserves the stated MT Levitical total `22000`, exact firstborn total `22273`, nearest-hundred census display `22300`, and independent MT clan-row subtotal `22300` without text-critical repair or state collapse. It does not convert the derived military mean into a third textual census, does not collapse the Levitical and military metrics, does not promote `604086 BC`, `AD 61915`, `AD 261365/261395`, or any other File_59 output to the repository Primary anchors inventory, and does not make remote SKL / Berossus, Mirror, Key-of-23, or post-`536 BC` continuation the primary proof of the file.
 
-### D.23.1 Registered File_59 state labels
+#### D.23.1 Registered File_59 state labels
+
+> **Firstborn total and excess.** The “exact firstborn value” in the excess row is the `273` above the official `22000`. The full firstborn count is `22273`. File_59 §7B.1 reaches `22300` both by a local census rounding convention and by adding the three MT clan rows. Record which route supplies the number. The census convention applies only here, independently of File_78’s date scales.
 
 | State | Primary value or form | Node-class / function | Handling in `File_59` |
 |---|---:|---|---|
-| File identity state | `File_59`; Numbers Census–Revelation Matrix | applied list–chronology / census-matrix file | Final source; independent Pass 2 verification and prior post-final pressure tests retained; bounded Levitical / mod-100 amendment focused pressure tested July 18 2026. |
+| File identity state | `File_59`; Numbers Census–Revelation Matrix | applied list–chronology / census-matrix file | Final |
 | Numbers 1 first-census textual state | `603550` | military personnel ledger | Textual total for fighting-age males twenty years old and upward, Levi excluded. |
 | Numbers 26 second-census textual state | `601730` | military personnel ledger | Textual total for the land-entry generation, Levi excluded. |
 | Two-census mean state | `602640` | derived reconciliation ledger | Derived arithmetic state; not a third textual census. |
@@ -3413,7 +3540,9 @@ Register-scope note: This entry registers File_59-specific census-mean, half-dif
 | SKL Creation counterpart-rail state | `AD 261365/261395`; `864000/720000` | dependency-controlled counterpart display | Protocol-1-style labels are used only for the SKL `−720` rail; they do not replace the BC source nodes or create historical AD events. |
 | Individual-tribe exploratory state | Naphtali, Simeon, Benjamin, Levi, others | appendix-only candidate field | No individual tribal landing carries the primary proof burden. |
 
-### D.23.2 File_59 operator controls
+#### D.23.2 File_59 operator controls
+
+> **Civil and counterpart labels.** File_59 Appendix K crosses `1436 BC → AD 1445` and `1406 BC → AD 1475`. Both spans use `BC + AD − 1` and give `2880` years. In this table the older `n BC → AD (n − 1)` rendering applies only to the designated SKL Creation `−720` counterparts. For symmetric Rounded labels see §D.46.2 and Restart Capsule §1.20.3.
 
 | Operator | Form | Scope in `File_59` | Execution in `File_59` |
 | --- | --- | --- | --- |
@@ -3459,7 +3588,7 @@ Register-scope note: This entry registers File_59-specific census-mean, half-dif
 | SKL counterpart-label generation | `n BC → AD (n − 1)` where explicitly opened | SKL Creation `−720` rail only | Protocol-1-style display state controlled by `File_51b` / `File_55`; not used as the Jordan-corridor projection formula. |
 | Asymmetric maximum envelope | `1820 + 30 = 1850` | `666000` branch | Executed in §10.1; opposite `1790` retained. |
 
-### D.23.3 File_59 Machine Guards
+#### D.23.3 File_59 Machine Guards
 
 Machine Guard [CENSUS MEAN DERIVED-STATE]:
 `602640` is a derived reconciliation ledger generated from the two textual military census totals. It is not a third biblical census and must not be cited as though Numbers states it directly.
@@ -3629,7 +3758,7 @@ Hebrews 4 supports the incomplete-rest / greater-rest typology. It does not stat
 Machine Guard [FINAL-STATE CONTROL]:
 This source is Final and post-final pressure tested by explicit author direction. Completed control-file registration is a routing and retrieval layer; it does not alter the arithmetic, anchors, modal states, claim-status categories, or dependency boundaries of the controlling File_59 source.
 
-### D.23.4 Claim-status and cross-file routing
+#### D.23.4 Claim-status and cross-file routing
 
 - The textual Numbers 1 and Numbers 26 military totals and their exact arithmetic carry the primary burden. The `602640` mean, `1820` difference, and `±910` half-difference are derived arithmetic states, not additional textual censuses.
 - The military-census formatting result `22/24 = 11/12` mod `100` is an arithmetic fact. It admits `22273 → 22300` as a nearest-hundred census display. The MT simultaneously preserves the stated Levitical total `22000` and the clan-row subtotal `22300 = 7500 + 8600 + 6200`. The rounded display and clan subtotal are independent provenances; neither replaces exact `22273` or official `22000`.
@@ -3645,21 +3774,23 @@ This source is Final and post-final pressure tested by explicit author direction
 - The Jordan-crossing civil Cross-Mirror is appendix-only providential coordinate-completion. It does not redefine Protocol 1, does not turn the second census into scribal Mirror evidence, and does not replace the first-census arithmetic spine.
 - The Key-of-23 extension, Enoch interior calculations, birth-order ledger, ordinary individual-tribe candidates, remote Pillar closures, and full intentionality claims remain providential, structural, exploratory, or appendix-only as locally classified.
 
-### D.23.5 Pointer note
+#### D.23.5 Pointer note
 
-`File_59` (Final; prior post-final pressure tests retained; independent Pass 2 verified; bounded Christological clarification, Quadrant-Head / Judah / Jordan-Mirror amendment, and July 18 Levitical Firstborn-Reconciliation / mod-100 amendment focused verified; latest focused amendment pressure test `382/382` PASS; fifty-five Machine Guards active) is the controlling source for the Numbers 1 / Numbers 26 Census–Revelation Matrix. This v1.27 entry completes Register routing for the July 18 material. Restart Capsule v11.25 remains the prior current Capsule and requires the separately requested successor update before Capsule-level routing is claimed. No File_59 local derived coordinate is added to the Primary anchors inventory.
+`File_59` controls the Numbers 1 / Numbers 26 Census–Revelation Matrix. The 55 guards in §D.23.3 include the seven Levitical guards. See Capsule Appendix AA. No File_59 local derived coordinate is added to the Primary anchors inventory.
 
-## D.24 File_60 Convention Entry — Levitical Covenant Spine / `161/299` Reconciliation
+### D.24 File_60 Convention Entry — Levitical Covenant Spine / `161/299` Reconciliation
 
-Registered July 19 2026 after author approval, independent Pass 2 Verification, author-invoked Finalization, bounded reciprocal routing, and full post-final pressure testing of `File_60.Levitical_Covenant_Spine_161_299_Key_of_23_Reconciliation.md`. The post-final suite reports `342/342` checks PASS; Pass 2 `168/168` arithmetic checks, `12/12` table validity, ten unique Machine Guards, and balanced code fences remain retained. No proof-bearing arithmetic correction was required.
+Use the Final source `File_60.Levitical_Covenant_Spine_161_299_Key_of_23_Reconciliation.md`.
 
 Register-scope note: This entry registers File_60-specific regular, localized, transformed-coordinate, Mirror, cumulative, palindromic-display, census-dependency, and claim-status vocabulary. File_59 remains controlling for `22000`, `22273`, `22300`, `23000`, `22080`, `579600`, `602640`, and `37730`; File_22 remains controlling for cumulative harmonic coordinates; File_29 remains controlling for the theological meaning of the `7/13` weave. File_60 supplies chronological synthesis and independent confirmation only.
 
-### D.24.1 Registered File_60 state labels
+> **Guard scope.** Section D.24.3 gives ten original File_60 guards. Check the current source and §D.57 for expanded wording and additional guards. Read Appendix F with §D.44.1.
+
+#### D.24.1 Registered File_60 state labels
 
 | State | Primary value or form | Node-class / function | Handling in `File_60` |
 |---|---:|---|---|
-| File identity state | `File_60`; Levitical Covenant Spine | chronological synthesis / File_59 supporting evidence | Final source; Pass 2 verified; author-invoked Finalization complete; post-final pressure tested. |
+| File identity state | `File_60`; Levitical Covenant Spine | chronological synthesis / File_59 supporting evidence | Final |
 | Human-facing `161 × 3600` state | `579600 = 1260 × 460 = 161 × 3600` | simple factorization / intentionality candidate | Primary entry; classified as plausible simple scribal design, not demonstrated authorship. |
 | Palindromic `6–161–6` display state | `579600 = 100 × (6 × 161 × 6)` | author-defined symbolic enclosure | Secondary display of the same factorization; not a new operator or proof. |
 | MT `+215` Levi comparison state | Levi `1919–1782 BC` | regular full-430-Egypt biography | Used for the parallel `336` comparison; distinct from other Levi states. |
@@ -3680,7 +3811,11 @@ Register-scope note: This entry registers File_60-specific regular, localized, t
 | Cumulative Levitical `270/273` state | Levi `1936/1933 → Amram 1663`; Kohath `1799/1796 → Moses 1526` | doubled cumulative witness | Independent confirmation of File_59’s firstborn-reconciliation kernel. |
 | Scribal / providential claim-split state | immediate factorization versus wider network | claim-status firewall | Immediate `161 × 3600` relation may be plausibly scribal; wider Mirror and cumulative network remains structural / providential absent source-critical proof. |
 
-### D.24.2 File_60 operator and dependency controls
+> **The 147, 161 and 175 in the birth ladder.** In the MT Minimum comparison Levi’s birth is 1704 BC. Isaac at 1851 and Ishmael at 1865 give 147 and 161 years to Levi. Holding Levi fixed, 161 × 25/23 = 175 gives the generated 1879 BC. The 175 also equals Abraham’s lifespan. The direct 147s include Jacob’s life (1791–1644) and his call to Levi’s death (1714–1567). Joseph at 1700 to the Conquest at 1406 gives 294. Keep Jacob’s authorized 70-year unit in File_15.
+
+#### D.24.2 File_60 operator and dependency controls
+
+> **Reflecting the phase pair.** Read the points separately. `1447t BC` reflects to `AD 1447n` and `1446n BC` to `AD 1446t`. Chronological order on the AD side therefore gives `AD 1446t/1447n`. Match Tishri to Tishri and Nisan to Nisan when measuring the corresponding elapsed spans (File_60 §7.1 and Appendix C).
 
 | Operator / control | Form | Scope | Guarded execution |
 |---|---|---|---|
@@ -3696,7 +3831,11 @@ Register-scope note: This entry registers File_60-specific regular, localized, t
 | Palindromic display | `100 × (6 × 161 × 6)` | Symbolic presentation | Not an operator and not independent evidence. |
 | Census dependency boundary | File_59 imported values | File_60 interpretation only | No census total is rederived or altered locally. |
 
-### D.24.3 File_60 Machine Guards
+> **Two arms and two scales.** Ishmael’s death, Levi’s death and the Conquest give 1728 → 1567 → 1406 BC. Each interval is 161 years and expands to 175. File_62 uses the exact half-scale 80.5 × 25/23 = 87.5. For the approach to Moses, the whole-year Aaron label gives 2166 − 1529 = 637. The phase position 1529.5 is a different measurement. The qualified +60 and −33 combination for Terah gives 2263 → 2058 BC. Apply the later scope in §D.44.1.
+
+#### D.24.3 File_60 Machine Guards
+
+> **Scope of the ten guards.** Read these with §D.57.2. In the expanded census guard File_59 also controls 588000 and 458640. The interpretation guard adds the return-scale and heptadic–decimal connections to the wider providential reading. File_60 separately guards the 147 and 175 comparisons, half-scale, Terah, Aaron, census operations, 1260 bridge and factorizations. For Terah through Levi use §D.44.1. The combined +60 and −33 case remains separately qualified.
 
 Machine Guard [FILE_60 CENSUS DEPENDENCY BOUNDARY]:
 `File_59` controls the derivation and textual provenance of `602640`, `22000`, `22273`, `22300`, `23000`, `22080`, `579600`, and `37730`. File_60 may interpret these values but must not alter or silently rederive their census ledgers.
@@ -3728,7 +3867,9 @@ The immediate `579600 = 161 × 3600` integration may be classified as plausible 
 Machine Guard [FILE_60 PALINDROMIC TERMINOLOGY]:
 The `6–161–6` enclosure, “Palindromic Curse,” and “Palindromic Blessing” are author-defined symbolic displays or labels. They are not standard mathematical categories or new operators, and the word “perfect” in this context is biblical-symbolic rather than the technical number-theory definition of a perfect number.
 
-### D.24.4 Claim-status and cross-file routing
+#### D.24.4 Claim-status and cross-file routing
+
+> **How the census comparisons are related.** Expansion gives 579600 × 70/69 = 588000 = 1470 × 400. Direct subtraction gives 579600 − 23000 = 556600. The adjusted second-census coordinate instead gives 603206 − 23000 − 579600 = 606. The mean gives 602640 − 144000 = 458640 = 1274 × 360 = 1260 × 364 = 637 × 720. For the 1260 bridge, translate the Regular Covenant at 1866 and the Cumulative Levi–Kohath boundary at 1796 separately to 606 and 536 BC. The 70-year separation survives. The equations share inputs. Their significance for Jacob’s 1470 years from 2006 to 536 and for the Abrahamic and Mosaic readings remains interpretive.
 
 - Arithmetic facts carry the base layer: `161 = 7 × 23`; `299 = 13 × 23`; `299 + 161 = 460`; `579600 = 161 × 3600`; exact Mirror spans; exact cumulative spans.
 - The immediate factorization is classified as plausible simple scribal design because it is transparent and uses values already native to the census / chronology field. This classification is not proof of conscious authorship.
@@ -3740,17 +3881,25 @@ The `6–161–6` enclosure, “Palindromic Curse,” and “Palindromic Blessin
 - File_04 controls the localized `−33` state. File_60 does not globalize it.
 - No File_60 transformed, Mirror, or cumulative coordinate is promoted to the repository Primary anchors inventory by this registration.
 
-### D.24.5 Pointer note
+#### D.24.5 Pointer note
 
-`File_60` (Final; post-final pressure tested July 19 2026; `342/342` checks PASS; prior Pass 2 `168/168` arithmetic checks retained; ten Machine Guards active) is the controlling source for the Levitical Covenant Spine synthesis. This Register entry supplies retrieval vocabulary and state / guard routing only. No post-final pressure-test or publication blocker remains.
+`File_60` controls the Levitical Covenant Spine synthesis. This Register entry supplies retrieval vocabulary and state / guard routing.
 
-## D.25 File_61 Convention Entry — Jacob–Moses Cumulative–Regular Root System
+### D.25 File_61 Convention Entry — Jacob–Moses Cumulative–Regular Root System
 
-Registered July 21 2026 after explicit author-invoked Finalization and full post-final pressure testing of `File_61.Jacob_Moses_Cumulative_Regular_Root_System.md`. The post-final suite reports `464/464` checks PASS; `288/288` arithmetic-ledger rows, `18/18` Markdown tables, thirty-three unique Machine Guards, balanced code fences, and publication-clean status were verified. No publication blocker remains.
+Use the Final source `File_61.Jacob_Moses_Cumulative_Regular_Root_System.md`.
 
 Register-scope note: This entry registers File_61-specific direct-overlay, cumulative / regular, phase, fourteen-year clutch, translated-coordinate, gestational, Joseph double-portion, crossed-hands, Adam-square, Joshua-continuation, Joseph-bones, Babylonian-scale, Isaac register-exchange, and claim-status vocabulary. File_60 remains the immediate parent synthesis; File_22 controls cumulative chronology; File_03 and File_04 control regular Joseph/Joshua and Jacob/Levi biographies; File_18 supplies chronological tables and the base / restored Cainan count states. File_61 supplies the cross-modal root-system synthesis and its local operator only.
 
-### D.25.1 Registered File_61 state labels
+#### D.25.1 Registered File_61 state labels
+
+> **Two limits at Entry.** File_61 §§6.2A–6.7 considers whether Kohath could have been named before his birth. In that case Levi’s remaining 94 years can precede the two lives, and `94 + 133 + 137 + 80 = 444`. The margin over 430 is `14 = 7 + 7`. If Kohath entered with Jacob, §6.8 instead allows at most `133 + 137 = 270` years after 1876 BC. This reaches 1606 BC at the latest, leaving at least 80 years to Moses’ birth. An omitted generation is the author’s hypothesis. Neither calculation supplies the missing ages at fatherhood (File_18 §1.3.2).
+>
+> **What 1606 BC means.** At the limit it ends Amram’s 137 years. It also opens Amram’s century in the separate scheme of File_77 §8.1. The Regular span from Jacob to Aaron counts the shared 323 years once, giving `77 + 323 + 77 = 477` and three more years to Moses. Keep the Cumulative 554 separate. File_61 §§6.8C–D show how this boundary also completes the overlapping spans of 500 and 950 years in Gear 1.
+
+> **Which 1663 BC.** For the Regular Plenty/Famine boundary in the MT Minimum, translate 1878 by −215 to 1663 BC. The Cumulative Amram boundary independently follows from 1796 − 133 = 1663 BC. Keep each derivation with its own count (File_61 §§2 and 10).
+
+> **Precision.** Use `3` and `7` for the whole-year branch difference and full envelope. The explicitly phased Aaron branch gives `3.5` and `7.5` respectively. A whole-year label retains its stated precision even when the Nisan default applies (File_61 §§2 and 7.6, Restart Capsule §1.11).
 
 | State | Principal form | Node-class / function | Handling in `File_61` |
 |---|---:|---|---|
@@ -3802,7 +3951,7 @@ Register-scope note: This entry registers File_61-specific direct-overlay, cumul
 | Isaac transition state | cumulative Isaac `2263.5/2260`; translated `2249.5/2246` | clutch head / change of resolution | Sustained local overlay fades; macro harmonics become primary. |
 | Adamic macro-trunk state | Flood / Shem / Adam to Conquest / Return | long-span cumulative architecture | Representative examples only; File_09 and File_22 retain full proof burden. |
 
-### D.25.2 File_61 operator and dependency controls
+#### D.25.2 File_61 operator and dependency controls
 
 | Operator / control | Form | Scope | Guarded execution |
 |---|---|---|---|
@@ -3834,7 +3983,7 @@ Register-scope note: This entry registers File_61-specific direct-overlay, cumul
 | Direct shared-label comparison | same year-label in regular and cumulative states | Root-zone synthesis | Shared label does not create node identity. |
 | Joseph-bones transport | `1446 → 1406 = 40` | Exodus-to-inheritance textual sequence | Entry into the land and later Shechem burial remain distinct. |
 
-### D.25.3 File_61 Machine Guards
+#### D.25.3 File_61 Machine Guards
 
 Machine Guard [FILE_61 PARENT / DEPENDENCY BOUNDARY]:
 `File_60` is the immediate parent synthesis, but `File_22` controls cumulative chronology, `File_03` and `File_04` control regular Joseph/Joshua and Jacob/Levi biographies, and `File_18` supplies the tables. File_61 does not replace those proof burdens.
@@ -3941,7 +4090,7 @@ Root, branch, fork, graft, clutch, and trunk are explanatory metaphors. They do 
 Machine Guard [FILE_61 SCRIBAL / PROVIDENTIAL RESTRAINT]:
 Exact arithmetic may support structural inference and an authorial-design hypothesis. The complete root-system architecture remains providential synchronization unless direct source-critical evidence establishes conscious design.
 
-### D.25.4 Claim-status and cross-file routing
+#### D.25.4 Claim-status and cross-file routing
 
 | Claim-status | Function in `File_61` |
 |---|---|
@@ -3970,19 +4119,22 @@ Exact arithmetic may support structural inference and an authorial-design hypoth
 - File_18 controls the source tables, the base no-Cainan `26`-head count, and the restored/native Cainan alternative.
 - File_14 controls gestational and purification vocabulary; File_12 controls Priestly `336`, Prophetic `360`, EnvNorm `7`, EnvSpread `7.5`, and phase-state non-collapse.
 - No File_61 original, half-clutched, or fully clutched coordinate; collateral Joseph coordinate; phase display; extremal envelope coordinate; Joshua comparison coordinate; or cumulative register is promoted to the repository Primary anchors inventory by this registration.
-- Restart Capsule v11.31 routes File_61, File_62, and File_63. Repository Change Archive, Publication Manifest, indexes, and publication layers remain separate later tasks.
 
-### D.25.5 Pointer note
+#### D.25.5 Pointer note
 
-`File_61` (Final; original post-final pressure test retained; bounded File_62 corrective amendment focused pressure tested July 23 2026; `2028/2028` focused checks PASS; `312/312` arithmetic-ledger rows, `20/20` Markdown tables, and thirty-five Machine Guards verified) remains the controlling concise source for the Jacob–Moses Cumulative–Regular Root System, the local `T14/H7` clutch theorem, Joseph’s collateral cumulative double portion and inherited translation, and the fixed-Joshua closure. Final File_62 is the controlling detailed companion, and File_63 is the downstream carrier-application file. This Register entry supplies retrieval vocabulary and state / guard routing only. Restart Capsule v11.31 now routes all three files through Register §§D.25–D.27.
+`File_61` remains the controlling concise source for the Jacob–Moses Cumulative–Regular Root System, the local `T14/H7` clutch theorem, Joseph’s collateral cumulative double portion and inherited translation, and the fixed-Joshua closure. Final File_62 is the controlling detailed companion, and File_63 is the downstream carrier-application file. This Register entry supplies retrieval vocabulary and state / guard routing only. Restart Capsule Appendix AA routes all three files through Register §§D.25–D.27.
 
-## D.26 File_62 Convention Entry — Half-Clutch Birth-Law Interface
+### D.26 File_62 Convention Entry — Half-Clutch Birth-Law Interface
 
-Registered July 23 2026 after author-invoked Finalization and the full post-final pressure test of `File_62.Half_Clutch_Birth_Law_Interface.md`. The independent suite reports `1071/1071` checks PASS; `115/115` arithmetic-ledger rows, `14/14` Markdown tables, thirty-seven unique Machine Guards, balanced code fences, dependency integrity, and publication-clean status were verified. No proof-bearing arithmetic correction or publication blocker remains.
+Use the Final source `File_62.Half_Clutch_Birth_Law_Interface.md`.
 
 Register-scope note: This entry registers File_62-specific full-clutch / half-clutch, bilateral `±7`, male/female birth-law, Joseph inherited-translation, Mosaic phase, Jacob–Danielic, dual-`490`, Priestly / Prophetic day-equivalence, Joshua-`216`, BJ comparative-method, and secondary Noah-lattice vocabulary. Corrected File_61 remains the concise controlling root theorem; File_62 carries the detailed proof and comparative anatomy. File_60 controls the parent `161/175` Key structure; File_22 controls cumulative coordinates and Joshua `1296 BC`; File_03 / File_04 control regular Joseph/Joshua and Jacob/Levi biographies; File_14 controls the birth-law vocabulary; File_12 / File_23 control calendar and phase states; File_20 / File_53 control BJ comparison.
 
-### D.26.1 Registered File_62 state labels
+#### D.26.1 Registered File_62 state labels
+
+> **Whole and half years for Joseph.** From Joseph’s Actual birth at 1915 BC, measure forward to each later pair of labels in this table. The Moses branch 1892 → 1782 BC gives gaps of 23 and 133. Whole-year Aaron labels 1895 → 1785 give 20 and 130. With the half year shown, 1895.5 → 1785.5 gives 19.5 and 129.5. Each branch preserves the 110 years. The 27-year separation partitions as 4 + 23, 7 + 20 or 7.5 + 19.5. The 3 + 1 + 3 birth comparison uses 1922 BC as its earlier boundary (File_62 §§5–6.2).
+
+> **Joseph’s inherited translation.** The older “present exclusion” in the fixed-offset row is superseded. File_61 §11.3A measures Joseph’s two collateral Cumulative portions from Levi and Kohath. Each retains its `110`-year offset when the relevant boundary moves under `H7` or `T14`. Joseph’s Regular biography stays fixed. See File_62 §§5 and 13 and §D.26.3.
 
 | State | Principal form | Node-class / function | Handling in `File_62` / Register |
 |---|---:|---|---|
@@ -4023,7 +4175,7 @@ Register-scope note: This entry registers File_62-specific full-clutch / half-cl
 | File_61 corrective handoff state | clutch scope; `1519`; Joseph translation; Joshua `216` | fulfilled cross-file corrective handoff | Bounded correction is now applied and focused pressure tested in File_61; retain as a non-regression routing state. |
 | Noah–Jacob–Exodus `161` lattice | `3056→1929→1446 = 7×161 + 3×161 = 10×161` | secondary macro-lattice corroboration | Appendix-only; author-designated Noah Gear-1 comparison. It does not alter the half-clutch theorem or promote `3056 BC` to a File_62 primary anchor. |
 
-### D.26.2 File_62 operator and dependency controls
+#### D.26.2 File_62 operator and dependency controls
 
 | Operator / control | Form | Scope | Guarded execution |
 |---|---:|---|---|
@@ -4051,7 +4203,7 @@ Register-scope note: This entry registers File_62-specific full-clutch / half-cl
 | BJ spine-first method | lock `100+60+130`, then diagnose surface divergence | Comparative reconstruction | Reconstructed and surface BJ states remain distinct. |
 | Noah lattice restraint | `1127+483=1610` | Appendix-only macro corroboration | No extension of `H7/T14` to Noah. |
 
-### D.26.3 File_62 Machine Guards
+#### D.26.3 File_62 Machine Guards
 
 Machine Guard [FILE_62 FILE_61 CORRECTION REQUIRED]:
 This historical guard is fulfilled by the bounded File_61 corrective amendment of July 23 2026. File_62 does not supersede File_61; corrected File_61 must retain the clutch-scope guard, Joseph fixed-offset inheritance, `1519 BC` midpoint classification, and Joshua `216` handoff without regression.
@@ -4166,7 +4318,9 @@ Joseph’s terminal calendar ladder, the `1276 BC` Key-expanded Joshua option, R
 
 Guard-name retention note: the historical guard identifier is retained for cross-reference; its current function is non-regression after fulfillment.
 
-### D.26.4 Claim-status and cross-file routing
+#### D.26.4 Claim-status and cross-file routing
+
+> **Individual seasons and proposed pairs.** For Aaron and Moses individually the preferred birth references remain 1530t BC and 1526n BC (§D.44.4). Their 3.5-year phase separation can be used while the three paired comparisons in File_62 remain proposals.
 
 | Claim-status | Function in `File_62` |
 |---|---|
@@ -4193,20 +4347,21 @@ Guard-name retention note: the historical guard identifier is retained for cross
 - The Noah Gear-1 `3056 BC` comparison and `1127+483=1610` remain appendix-only; they do not extend the clutch or alter File_00 / File_51a source controls.
 - File_63 consumes File_62’s controlled `40/40.25`, `480/483`, and dual-`490` results as downstream carrier inputs. It does not globalize `H7/T14`, alter File_62 coordinates, or make the Half-Clutch Root Theorem depend upon macro translations.
 - No File_62 derived half/full-clutch coordinate, phase proposal, collateral Joseph coordinate, BJ reconstructed coordinate, Joshua comparison coordinate, or Noah comparison coordinate is promoted to the repository Primary anchors inventory by this registration.
-- Restart Capsule v11.31 and the File_62 reciprocal File_63 pointer are now applied. Repository Change Archive, Publication Manifest, indexes, and publication layers remain separate later tasks.
 
-### D.26.5 Pointer note
+#### D.26.5 Pointer note
 
-`File_62` (Final; full post-final pressure test complete July 23 2026; `1071/1071` checks PASS; `115/115` arithmetic-ledger rows, `14/14` Markdown tables, and thirty-seven Machine Guards verified) is the controlling detailed source for the `H7(C)=C−7` Half-Clutch Birth-Law Interface, Joseph’s inherited collateral translations, the Mosaic phase / dual-`490` carrier, the fixed-Joshua `216`, the BJ comparative method, and the secondary Noah lattice. Corrected File_61 remains the controlling concise root-system source. File_63 is the downstream carrier-application file and does not reverse this dependency. Restart Capsule v11.31 routes all three files.
+`File_62` is the controlling detailed source for the `H7(C)=C−7` Half-Clutch Birth-Law Interface, Joseph’s inherited collateral translations, the Mosaic phase / dual-`490` carrier, the fixed-Joshua `216`, the BJ comparative method, and the secondary Noah lattice. Corrected File_61 remains the controlling concise root-system source. File_63 is the downstream carrier-application file and does not reverse this dependency. Restart Capsule Appendix AA routes all three files.
 
 
-## D.27 File_63 Convention Entry — Scale-Neutral `480/483/490` Carrier
+### D.27 File_63 Convention Entry — Scale-Neutral `480/483/490` Carrier
 
-Originally registered July 24 2026 after author-invoked Finalization of `File_63.Scale_Neutral_480_483_490_Carrier.md`; expanded July 25 2026 after the bounded Jacob/Israel `12000/12005/12075` amendment, cumulative Jacob–Levi terminal-cycle refinement, Numbers 18 Levitical-tithe source-control addendum, Covenant-stars / Enochian-400 amendment, and common-seed dual-Key / double-`115` amendment; updated July 26 2026 after the bounded File_64 reciprocal pointer and full post-final pressure test. The pre-Finalization Pass 2 suite reports `600/600` checks PASS; the focused Finalization package reports `176/176` checks PASS; the successive post-final amendment packages report `272/272`, `270/270`, `311/311`, and `396/396` focused checks PASS; the full post-final pressure test reports `2325/2325` checks PASS. The current Final source contains forty-seven unique Machine Guards in total: forty-six File_63-specific guards plus the repository-standard `[FILE MAP RESTRAINT]`; it also contains forty-three structurally valid Markdown tables. The full Final arithmetic ledger `A1–A123`, including `A73a–A73c`, was independently recomputed; no proof-bearing arithmetic correction was required and no publication blocker remains.
+Use the Final source `File_63.Scale_Neutral_480_483_490_Carrier.md`. For the Numbers 18 Levitical-tithe addendum and the bounded File_64 interface consult the source directly.
 
 Register-scope note: File_63 is a downstream carrier-application and macro-synthesis file. File_62 remains controlling for the local `40/40.25`, `480/483`, dual-`490`, phase, Joseph, and Joshua derivations. File_15 controls the authorized Mosaic `40`; File_14 controls `7+33=40` / `14+66=80`; Files 08 and 18 control the precise royal phase rail; File_51a controls the distinct Rounded rail; File_22 controls cumulative source coordinates; File_25 controls Decimal Invariance; File_27 controls the precessional-day display; File_59 controls Revelation’s textual `144000` and the census-derived `579600`; File_57 supplies the independent Issachar `145600` witness; File_13 controls `1 BC`, `AD 30`, `AD 35`, and Passion-date status. Genesis 15 supplies the Covenant, stars / offspring promise, and `400`-year prophecy; Genesis 22 does not state Isaac’s age.
 
-### D.27.1 Registered File_63 state labels
+#### D.27.1 Registered File_63 state labels
+
+> **Selected Cumulative boundaries.** Carry one Cumulative position through Adam to Moses (Restart Capsule §1.11). Corresponding boundaries of the Flood `4836–4829 BC` and Abraham `2440–2433 BC` give `2396` years. File_63 §9.4 gives local priority to `2438–2435 BC` within Abraham’s field. Its square uses selected endpoints, `4836→2435` and `4834→2433`, each `2401` years. Read the confidence statement in §D.27.4 as a judgment about that local selection.
 
 | State | Primary values / forms | Node-class / function | Handling in `File_63` |
 |---|---:|---|---|
@@ -4257,10 +4412,9 @@ Register-scope note: File_63 is a downstream carrier-application and macro-synth
 | Formal Mirror-reversal state | BC/AD carrier completion | polarity reversal / order restoration | Providential synchronization unless direct historical evidence is supplied. |
 | Precessional macro-display state | `2880/72=40`; `2898/72=40.25` | years-to-precessional-day display | Arithmetic display under File_27 controls; not ordinary day-year identity. |
 | Dependent-translation-consequence state | translated interior nodes | mechanically generated members | Corroborative only unless the landing has independent source-node meaning. |
-
 | File_64 Judges–Sanctuary Nexus interface state | `1476−1016=460=20×23`; schematic `1016 BC` | downstream Joshua-birth / lesser-Nexus comparison | File_64 controls the Judges ledgers, Nexus, literary closure, and interpretation. File_63 contributes Joshua’s regular `1476 BC` anchor and the exact same-side relation only. |
 
-### D.27.2 File_63 terminology and node-class controls
+#### D.27.2 File_63 terminology and node-class controls
 
 | Term | Meaning in `File_63` | Non-collapse rule |
 |---|---|---|
@@ -4302,10 +4456,9 @@ Register-scope note: File_63 is a downstream carrier-application and macro-synth
 | Enochian four-hundred-year rail | `145600=400×364` from the derived heads to `1 BC` / `AD 30`. | A day-year / calendar-volume comparison under declared operators, not literal calendar identity. |
 | Micro-to-macro exchange | A declared day-to-year or year-to-precessional-day comparison under a named calendar scale. | It is not literal unit identity and must retain the active scalar. |
 | Decimal-label resonance | Visual or scalar resemblance such as `14066/1406`. | It is not an exact identity unless the arithmetic checks. |
-
 | Lesser Judges–Sanctuary Nexus interface | File_64’s schematic `1016 BC` coordinate joined to Joshua’s regular `1476 BC` birth anchor by `460`. | The interface does not promote `1016 BC` to a File_63 Primary anchor, identify it with historical `967/966 BC`, or import the Judges duration ledgers into File_63 proof. |
 
-### D.27.3 File_63 operator and dependency controls
+#### D.27.3 File_63 operator and dependency controls
 
 | Operator / convention | Form | Scope | Handling |
 |---|---|---|---|
@@ -4329,10 +4482,9 @@ Register-scope note: File_63 is a downstream carrier-application and macro-synth
 | Precessional-day display | elapsed years `÷72` | Great-Year comparison | Requires declared precessional scale. |
 | Formal Mirror | dependency-controlled protocol | BC/AD coordinate state | Not active in same-side sections. |
 | Bilateral inward-two contraction | descriptive only | Flood core | No new symbol or global operator is introduced. |
-
 | File_64 Nexus interface | `1476−1016=460=20×23` | bounded downstream comparison | Arithmetic fact; Nexus and Joshua–David interpretation remain File_64-controlled. |
 
-### D.27.4 File_63-specific Machine Guards
+#### D.27.4 File_63-specific Machine Guards
 
 The forty-six File_63-specific guards are reproduced below verbatim. The repository-standard Machine Guard `[FILE MAP RESTRAINT]` is already active elsewhere in this Register and is not duplicated here.
 
@@ -4475,7 +4627,7 @@ Exact same-side arithmetic may support a plausible authorial-design hypothesis. 
 Machine Guard [FILE_63 FILE_64 NEXUS / CARRIER NON-COLLAPSE]:
 Final File_64 controls the schematic `1016 BC` Judges–Sanctuary Nexus and its `430/450/490` duration ledgers. File_63 may use Joshua’s `1476 BC` source anchor to state `1476−1016=460=20×23`, but it must not import File_64’s Judges ledgers as File_63 carrier proof, promote `1016 BC` to a File_63 Primary anchor, identify `1016 BC` with the historical `967/966 BC` Temple foundation, or claim that the `460` comparison alone proves the File_64 literary-theological thesis.
 
-### D.27.5 Claim-status and cross-file routing
+#### D.27.5 Claim-status and cross-file routing
 
 | Claim type | File_63 usage |
 |---|---|
@@ -4502,20 +4654,21 @@ Final File_64 controls the schematic `1016 BC` Judges–Sanctuary Nexus and its 
 - File_62 is the immediate parent and remains independent of File_63. The bounded File_62 reciprocal pointer is routing only; `H7/T14` remain local to Files 61–62.
 - Final File_64 controls the schematic `1016 BC` lesser Judges–Sanctuary Nexus, the `430/450/490` duration ledgers, Judges 17–21 literary closure, and the Joshua–David interpretation. File_63 supplies only `1476 BC` and `1476−1016=460=20×23`; no dependency reversal or Temple-state collapse is permitted.
 - No File_63 proposed phase coordinate, author-designated comparison coordinate, derived translation node, macro-head, Temple-corridor coordinate, AD rail member, Covenant macro-head, or precessional display is promoted to the repository Primary anchors inventory by this registration.
-- Restart Capsule v11.32 routes the July 25 File_63 amendment state. The July 26 full pressure-test trust label and File_64 interface are registered here and remain pending the separate Restart Capsule update. Repository Change Archive v1.42 predates those two actions and requires a later one-file update. Style Guide companion-pointer refresh, Manifest, indexes, and publication layers remain separate later tasks.
 
-### D.27.6 Pointer note
+#### D.27.6 Pointer note
 
-`File_63` (Final; full post-final pressure test complete July 26 2026; `2325/2325` checks PASS; all `A1–A123` ledger rows independently recomputed; `43/43` Markdown tables, `47/47` Machine Guards, and `564/564` code-fence markers verified) is the controlling source for the scale-neutral `480/483/490` carrier application, twelve-male / tribal ledger, Abraham–Temple decuple and gestational field, precise / Rounded monarchy split, cumulative Creation–Flood translation lattice, `12000/12005/12075` Jacob/Israel field, cumulative Jacob–Levi `147→161` bridge, Covenant-stars `11960→12000`, common-seed `143520` dual-Key completion, double-`115` hinge, `147/161/175` macro construction, Mirror / precessional completion, and the bounded File_64 interface `1476−1016=460=20×23`. File_62 remains the controlling parent for the local carrier derivation. File_64 remains the controller of the lesser Judges–Sanctuary Nexus, the Judges duration ledgers, and the Joshua–David interpretation. This Register entry supplies retrieval vocabulary, state firewalls, and Machine Guard routing only.
+`File_63` is the controlling source for the scale-neutral `480/483/490` carrier application, twelve-male / tribal ledger, Abraham–Temple decuple and gestational field, precise / Rounded monarchy split, cumulative Creation–Flood translation lattice, `12000/12005/12075` Jacob/Israel field, cumulative Jacob–Levi `147→161` bridge, Covenant-stars `11960→12000`, common-seed `143520` dual-Key completion, double-`115` hinge, `147/161/175` macro construction, Mirror / precessional completion, and the bounded File_64 interface `1476−1016=460=20×23`. File_62 remains the controlling parent for the local carrier derivation. File_64 remains the controller of the lesser Judges–Sanctuary Nexus, the Judges duration ledgers, and the Joshua–David interpretation. This Register entry supplies retrieval vocabulary, state firewalls, and Machine Guard routing only.
 
 
-## D.28 File_64 Convention Entry — Jephthah–Judges Sanctuary Nexus
+### D.28 File_64 Convention Entry — Jephthah–Judges Sanctuary Nexus
 
-Updated July 27 2026 after author-invoked Finalization of the substantive `1876/1016 BC` amendment, refreshed independent Verification, bounded Jacob–Temple paired-`930` reverification, and full post-final pressure testing of `File_64.Jephthah_Judges_Sanctuary_Nexus.md`. The current Final source passed a core substantive pressure-test run of `3076/3076` and a final trust-status closure run of `3078/3078`. It contains fifty unique Machine Guards in total: forty-nine File_64-specific guards plus the repository-standard `[FILE MAP RESTRAINT]`; fifty-four Markdown tables and all `714` table rows are structurally valid; all `116` Appendix C rows, `190` atomic Appendix C operations, `318` parseable body arithmetic displays, eighteen Judges duration rows, and sixty-seven protected baseline sections were independently checked. No proof-bearing arithmetic correction was required and no publication blocker remains. The July 26 `1025/1025` pressure test remains the historical baseline for the protected original state.
+Use the Final source `File_64.Jephthah_Judges_Sanctuary_Nexus.md`. Retain the `1876/1016 BC` comparison, Jacob–Temple paired `930` and eighteen-row Judges proof. Count the forty-nine File_64-specific guards and the separate `[FILE MAP RESTRAINT]`.
 
 Register-scope note: File_64 is an applied list–chronology, Judges duration-ledger, Nexus-synthesis, and sanctuary-reconciliation file. It does not replace File_06's compact Judges bridge, File_16's great `1876 BC` Nexus and Bullseye inventory, File_08's Kings / Temple controller, File_04's Jacob biography states, File_15's authorized Jacobean `70`, File_22's cumulative chronology, File_57's selected-list method, File_58's applied ledger precedent, or the named Flood / SKL dependencies. `1016 BC`, `999 BC`, `963t/n BC`, `1922/1889 BC`, and the other amendment-derived coordinates remain local schematic, comparison, or appendix states. None is promoted to the repository Primary anchors inventory by this registration. Historical `967/966 BC`, actual `930 BC`, the historical `722t/721n BC` Samaria terminal, and `587/586 BC` Jerusalem terminal remain controlled by their source files.
 
-### D.28.1 Registered File_64 state labels
+#### D.28.1 Registered File_64 state labels
+
+> **Jephthah’s two boundaries.** Use `1107 BC` for the speech and `1106 BC` for the completed west-Jordan boundary. The retrospective `300` lies outside the `111 + 299` duration ledger. The three routes to `1016 BC` locate a schematic sanctuary comparison. Historical Temple foundation remains `967/966 BC` (File_64 §§1–5, Files 06 and 08).
 
 | State | Primary value / form | Node-class / function | Handling in `File_64` |
 |---|---:|---|---|
@@ -4567,7 +4720,7 @@ Register-scope note: File_64 is an applied list–chronology, Judges duration-le
 | Appendix parallel-projection state | `111/299/300` from `1407t/1406n BC` | category projection | Appendix B only; not part of the main proof. |
 | Providential outer-envelope state | `1150 + 1150 = 2300` | later-history synchronization | Active in §9; cannot carry scribal-design proof. |
 
-### D.28.2 File_64 corpus, terminology, and node-class controls
+#### D.28.2 File_64 corpus, terminology, and node-class controls
 
 | Term / boundary | Meaning in current `File_64` | Non-collapse rule |
 |---|---|---|
@@ -4594,7 +4747,7 @@ Register-scope note: File_64 is an applied list–chronology, Judges duration-le
 | Temple dual ledger | schematic `1016 BC`; historical `967/966 BC` | The historical Temple supplies sanctuary meaning but is not replaced by the schematic coordinate. |
 | Providential outer envelope | `1150 + 1150 = 2300` ending at AD 135 | It is not Daniel 8's prophetic `2300` and cannot carry same-book scribal-design proof. |
 
-### D.28.3 File_64 operator and dependency controls
+#### D.28.3 File_64 operator and dependency controls
 
 | Operator / convention | Definition | Scope in `File_64` |
 |---|---|---|
@@ -4633,7 +4786,7 @@ Register-scope note: File_64 is an applied list–chronology, Judges duration-le
 | Declared category-major sequence | place category totals sequentially only after the parallel projections are stated | Appendix B secondary corollary |
 | No-year-zero civil span | `BC + AD − 1` | `1016 BC → AD 135 = 1150` |
 
-### D.28.4 File_64-specific Machine Guards
+#### D.28.4 File_64-specific Machine Guards
 
 The forty-nine File_64-specific guards are reproduced below verbatim from the current pressure-tested Final source. The repository-standard Machine Guard `[FILE MAP RESTRAINT]` remains active elsewhere in this Register and is not duplicated here.
 
@@ -4784,7 +4937,7 @@ Machine Guard [FILE_64 AD 135 PROVIDENTIAL TERMINAL]:
 Machine Guard [FILE_64 DANIELIC 2300 NON-COLLAPSE]:
 The outer Abraham-to-AD-135 civil envelope has the numerical value `2300`. It does not thereby replace, exhaust, or historically identify itself with Daniel 8's prophetic `2300` state.
 
-### D.28.5 Claim-status and proof-burden control
+#### D.28.5 Claim-status and proof-burden control
 
 | Claim-status label | Function in `File_64` |
 |---|---|
@@ -4804,7 +4957,9 @@ The outer Abraham-to-AD-135 civil envelope has the numerical value `2300`. It do
 Primary-burden rule:
 The main proof rests on Judges 11:26, the complete bounded Judges duration corpus, source-order arithmetic, category totals, and the independently controlled Exodus / Conquest anchors. The Jacob final-`70` lattice, Jacob–Daniel closure, Cainan–Terah / Judges rails, royal excess ledgers, paired `930` construction rails, Bethel–Adam typology, double-`400` companions, triple-`460`, census palindromes, and Flood corroboration are downstream explanations of the already derived `1016 BC` Nexus. None may be used to generate the Judges coordinate. The later AD 135 envelope, appendix category projections, and additional Key-of-23 scans do not carry the base proof.
 
-### D.28.6 Cross-file routing
+#### D.28.6 Cross-file routing
+
+> **The 959 BC comparison.** In File_63 §5.8 the 966n BC foundation gives completion at 959t BC. With the 967n BC foundation, completion is 960t BC and the following dedication is 959t BC. File_64 also uses 959 BC as a whole-year comparison. Identify the originating construction before assigning the event.
 
 - File_04 controls the standard `1929/1909/1859 BC` and localized-LXX `1896/1876/1826 BC` Jacob rails. File_64 derives `1922/1889 BC` and the paired construction rails locally; those values do not retroject into File_04's Primary anchors or biography tables.
 - File_05 controls the primary `1446 BC` Exodus state. File_64 may state the cautious epistemic alternative that `1446 BC` is the repository's primary textually derived Exodus anchor without calling `1876 BC` the Exodus.
@@ -4824,11 +4979,11 @@ The main proof rests on Judges 11:26, the complete bounded Judges duration corpu
 - File_63 controls Joshua's `1476 BC` birth, `1399 BC` land rest, Joshua's `1366 BC` death, and `959 BC` completion comparison. File_64 controls the triple-`460`, paired `930`, and double-`400` interpretations.
 - No File_64 local schematic coordinate, derived construction coordinate, appendix phase coordinate, comparison endpoint, or providential terminal is promoted to the repository Primary anchors inventory by this registration.
 
-### D.28.7 Reciprocal companion-control maintenance
+#### D.28.7 Reciprocal companion-control maintenance
 
 The following guards are registered verbatim from the bounded File_08, File_16, and File_04 reciprocal updates. They add retrieval and non-retrojection control only; they do not transfer File_64's proof burden into those files.
 
-#### File_08.Kings_Resolution reciprocal controls
+##### File_08.Kings_Resolution reciprocal controls
 
 Machine Guard [FILE_08 NORTHERN +33 / SAMARIA +36 NON-COLLAPSE]:
 The actual-fall-anchored lesser Northern state is approximately `963t/n BC`, `33` years above actual `930 BC`. The borrowed-Temple Samaria route is `966→726=240`, `36` years above `930 BC`. Preserve both; neither corrects the other or the historical monarchy.
@@ -4842,29 +4997,35 @@ The six coordinate-wise `930` spans between the Jacob and construction rails are
 Machine Guard [FILE_08 JOSHUA DEATH / GENERATION RESTRAINT]:
 `1366 BC` is Joshua's death coordinate. The comparison `1366→966=400` does not assert that every member of Joshua's generation died in `1366 BC`.
 
-#### File_16.1876_BC_Nexus reciprocal controls
+##### File_16.1876_BC_Nexus reciprocal controls
 
 Machine Guard [FILE_16 FILE_64 GREAT / LESSER NEXUS NON-COLLAPSE]:
 Final File_64 may identify `1016 BC` as the lesser Judges–Sanctuary Nexus and may corroborate it through the Judges `430/450/490` ledgers. It may also apply File_16-controlled `1876 BC`, localized `−33`, `1290`, and Cainan/Terah states in its Jacob final-`70` lattice, Jacob–Daniel closure, and translated `60 + 60` rails. File_16 remains controlling for the great `1876 BC` Nexus, the `1876 → 1446 → 1016 = 430 + 430` frame, the Triple-`430` literal / schematic firewall, the localized `−33` source state, Cainan macro-vectors, and the Bullseye inventory. Do not import File_64's Judges rows, Jacob/Daniel synthesis, Cainan–Terah translations, Northern `+33`, paired `930`, or Flood corroboration into the File_16 Category A/B count; do not claim that File_64 derives the Kings `+50`; do not make `1016 BC` the historical Temple foundation; do not convert the schematic `430` blocks into uninterrupted literal history; and do not claim direct literary dependence between Genesis 49 and Daniel 12.
 
-#### File_04.Jacob_Jubilee_Standard_LXX_33_397_Sojourn reciprocal controls
+##### File_04.Jacob_Jubilee_Standard_LXX_33_397_Sojourn reciprocal controls
 
 Machine Guard [JACOB FILE_64 DERIVED-MARRIAGE NON-RETROJECTION]:
 Final `File_64` may derive `1922 BC` and `1889 BC` as seven-year marriage-field comparisons between the File_04-controlled flight and return endpoints. Those labels, together with File_64's `999/992/979 BC` construction rail and paired `930` comparisons, remain File_64-local downstream states. Do not insert `1922/1889 BC` into File_04's Primary anchors or biography tables, and do not treat File_64's Jacob–Temple, Adamic, Danielic, royal, or sanctuary interpretation as a new local File_04 proof.
 
-### D.28.8 Pointer and deferred-control note
+#### D.28.8 Pointer and deferred-control note
 
-`File_64` (Final; independent Verification refreshed July 27 2026; core post-final pressure test `3076/3076` PASS; final trust-status closure `3078/3078` PASS; `116/116` Appendix C rows, `190/190` atomic Appendix C operations, `318/318` parseable body arithmetic displays, `18/18` Judges duration rows, `50/50` total Machine Guards, `54/54` Markdown tables, `714/714` table rows, `337/337` fenced blocks, and `67/67` protected baseline sections verified) is the controlling source for the Jephthah `300/299` key, the bounded Judges duration ledger, direct `430`, explicit `450`, Joshua-extended `490`, lesser schematic `1016 BC` Judges–Sanctuary Nexus, anchored-ledger principle, Jacob final-`70` triple-`430` lattice, Jacob–Daniel closure, Cainan–Terah / Judges rails, Judah `+50` / Israel `+33`, paired Jacob–construction `930`, Bethel–Adam typology, double-`400`, Joshua-centered triple-`460`, census palindromes, subordinate Flood corroboration, Joshua–David `460`, and the providential `1150+1150=2300` outer envelope. This Register entry supplies state vocabulary, operator boundaries, Machine Guards, anchor restraint, and dependency routing only.
+`File_64` is the controlling source for the Jephthah `300/299` key, the bounded Judges duration ledger, direct `430`, explicit `450`, Joshua-extended `490`, lesser schematic `1016 BC` Judges–Sanctuary Nexus, anchored-ledger principle, Jacob final-`70` triple-`430` lattice, Jacob–Daniel closure, Cainan–Terah / Judges rails, Judah `+50` / Israel `+33`, paired Jacob–construction `930`, Bethel–Adam typology, double-`400`, Joshua-centered triple-`460`, census palindromes, subordinate Flood corroboration, Joshua–David `460`, and the providential `1150+1150=2300` outer envelope. This Register entry supplies state vocabulary, operator boundaries, Machine Guards, anchor restraint, and dependency routing only.
 
-Restart Capsule v11.33, Style Guide v2.5's active-companion line, Project Procedures v3.5's current-control pointer, and Repository_Change_Archive v1.43 predate this v1.35 registration and remain separate one-file follow-up tasks. No such companion file is altered by this Register replacement.
+### D.29 File_65 Convention Entry — Comparative Open-Items Ledger
 
-## D.29 File_65 Convention Entry — Comparative Open-Items Ledger
-
-Registered August 3 2026 after completion of the High-risk split workflow, independent Pass 2 Verification `257/257` PASS, and author-invoked Finalization of `File_65.Comparative_Open_Items_Ledger.md`. The Final source contains forty Markdown tables, nineteen unique File_65 Machine Guards, `257` stable arithmetic-manifest rows, and `206` balanced code-fence markers. No proof-bearing arithmetic correction was required in Pass 2. A full post-final pressure test was not performed and is not implied by this registration.
+Use the Final source `File_65.Comparative_Open_Items_Ledger.md`. The independent Pass 2 arithmetic checks do not certify a full pressure test.
 
 Register-scope note: File_65 is a comparative companion and evidence-accounting register. It controls only its local evidence inventory, state hierarchy, derived comparison coordinates, selection-cost accounting, and claim-status assignments. The local schematic `886n BC`, hidden `885n BC`, preferred `561 BC` comparison, `5249n BC`, `589t/588n BC`, appendix `AD 31 / 725 BC`, and other local / phase / appendix coordinates are not promoted to the repository Primary anchors inventory. Parent files remain controlling for Jacob, Exodus, Kings, the great `1876 BC` Nexus, prophetic spans, the `7/13` grammar, Luke rails, the thirds operator, and the lesser `1016 BC` Judges–Sanctuary Nexus.
 
-### D.29.1 Registered File_65 state labels
+> **Counting the File_65 guards.** Count 19 in this section and one reciprocal guard for each of Files 66, 67 and 68, giving 22. The Luke guard in §D.29.2 follows the verse references in File_65 Appendix B.2.
+
+#### D.29.1 Registered File_65 state labels
+
+> **Daniel and Luke.** In Daniel 9:26 Theodotion reads *ἐν κατακλυσμῷ*. The Old Greek reads *μετ᾽ ὀργῆς*. The shared Flood noun in Greek Genesis 7:6–7 and Luke 17:27 supports a comparison specifically with Theodotion’s wording. Direct dependence remains unproved (File_65 §6.6 and Appendix B.2a).
+>
+> **The two AD 34 dates.** In File_65 Appendix C.7, `5406n BC → 6n BC → AD 31n → AD 34t` and `5407t BC → 7t BC → AD 30t → AD 34n` each give `5400 + 36 + 3½` years. Divide at the 5436-year stage to obtain `5436 ÷ 7.2 = 755`. The last step adds 3½ calendar years. Half of 7.2 would add 3.6 years. A prophetic half-week is a possible reading. Both paths remain outside the 257 calculations in Appendix A.
+
+> **Two local qualifications.** File_65 adopts `5249n BC` as its own Creation-week endpoint (§D.29.5). The appendix restriction on `72` in §D.29.2 concerns File_65’s Luke and Samaria argument. Its `AD 34n/34t` shadow stays outside the arithmetic ledger (File_65 Appendix C). File_68 independently uses a `72`-year carrier in the Enochic comparison reaching `AD 65` (§D.32.4).
 
 
 
@@ -4893,13 +5054,13 @@ Register-scope note: File_65 is a comparative companion and evidence-accounting 
 | Exilic symmetry state | `606/586/561/536/516` | comparative restoration ledger | `561 BC` is preferred; `562/561 BC` accession adjacency remains visible. |
 | Famine–tribulation translated window | `1878/1876/1871 → 588/586/581 → 543/541/536` | uniform `1290/1335` translations | Widths remain entailed by translation; `45` is one shared differential. |
 | Luke `70`-year carrier state | `LukeIntervals`; `6 BC → AD 65` | generational comparison | Parent-controlled by Files 43 and 54. |
-| File_65 local Creation-week endpoint | `5256n → 5249n = 7` | local implied endpoint promoted to explicit state | Local only until Finalization and control-document routing. |
+| File_65 local Creation-week endpoint | `5256n → 5249n = 7` | local implied endpoint promoted to explicit state | Registered as local in §D.29.1 of the State Vocabulary Register. Keep this endpoint within File_65. |
 | Appendix-only `72`-year carrier | `72`; `2520`; `25920` | exploratory precessional comparison | Recorded, not adopted; does not support the Luke `70`-year rail. |
 | Ezekiel siege-opening phase pair | `589t/588n BC` | January-centered Tishri/Nisan pair | One event; File_17's `588 BC` is the Nisan/default shorthand. |
 | Ezekiel 33:21 MT state | twelfth year | main-text date state | BHS prints the twelfth year; a real eleventh-year variant is recorded and remains visible. |
-| Luke Jubilee lexical state | LXX Lev 25 `λύτρωσις / ἄφεσις`; Luke 2:38 / 4:18 | lexical / literary comparison | Lexical continuity is textual; the two-scene Jubilee mechanism is literary inference. |
+| Luke Jubilee lexical state | LXX Lev 25 `λύτρωσις / ἄφεσις`; Luke 2:38 / 4:18–19 | lexical / literary comparison | Lexical continuity is textual; the two-scene Jubilee mechanism is literary inference. |
 
-### D.29.2 File_65-specific Machine Guards
+#### D.29.2 File_65-specific Machine Guards
 
 Machine Guard [FILE_65 LOCAL CONTROL / PARENT CONTROL]:
 
@@ -4963,7 +5124,9 @@ BHS prints the MT twelfth-year reading. Its apparatus records an eleventh-year a
 
 Machine Guard [FILE_65 LUKE JUBILEE LEXICAL / LITERARY]:
 
-LXX Leviticus 25 uses `ἄφεσις` for Jubilee release and `λύτρωσις` / cognates for redemption. Luke 2:38 uses `λύτρωσις`; Luke 4:18 uses `ἄφεσις` and proclaims the acceptable year. The lexical correspondences are textual data. Reading the two Lucan scenes as coordinated halves of one Jubilee mechanism is literary inference, and broader Luke–Jubilee interpretation remains debated.
+LXX Leviticus 25 uses `ἄφεσις` for Jubilee release and `λύτρωσις` / cognates for redemption. Luke 2:38 uses `λύτρωσις`. Luke 4:18 uses `ἄφεσις` twice. Luke 4:19 proclaims the acceptable year. The lexical correspondences are textual data. Reading the two Lucan scenes as coordinated halves of one Jubilee mechanism is literary inference, and broader Luke–Jubilee interpretation remains debated.
+
+> **Text and interpretation.** For the precise references in this guard, File_65 Appendix B.2 identifies λύτρωσιν in Luke 2:38, two occurrences of ἄφεσις in Luke 4:18 and the acceptable year in Luke 4:19. Read the proclamation across verses 18–19. The proposed pairing of the two scenes belongs to the literary interpretation.
 
 Machine Guard [FILE_65 NISAN DEFAULT / PHASE ECONOMY]:
 
@@ -4977,9 +5140,9 @@ Machine Guard [FILE_65 PASS-2 ARITHMETIC STATUS]:
 
 The Final arithmetic manifest and the independent Pass 2 re-execution each evaluated `257` rows and returned `257/257 PASS`. This total replaces source-v7's superseded `146/146` claim. Pass 2 is a Verification Pass, not a full post-final pressure test; no pressure-tested status may be inferred.
 
-### D.29.3 Exact reciprocal companion-control maintenance
+#### D.29.3 Exact reciprocal companion-control maintenance
 
-The following guards are registered verbatim from the bounded August 3 2026 reciprocal replacements. They add routing and non-retrojection control only; they do not transfer File_65's proof burden or redefine the parent files.
+The following reciprocal guards reproduce the source wording. They add routing and non-retrojection control only; they do not transfer File_65's proof burden or redefine the parent files.
 
 Machine Guard [FILE_08 FILE_65 REVERSE-JUDAH NON-RETROJECTION]:
 Final File_65 may identify Athaliah's seventh-year boundary as the primary schematic Judah-ledger state, preserve the six-completed-year state as an audit companion, derive the fixed post-Athaliah `292`, generate `292 + 7 = 292 + 6 + 1 = 299`, complete the ledger by `300/299`, and name `886n BC` as a File_65-local schematic head. File_08 remains controlling for the Kings duration data, the historical `967/966 BC` Temple foundation, the principal Judah `+50`, and the existing historical / schematic monarchy states. Do not insert `886n BC` into File_08's Primary anchors, treat it as an accession date, rewrite Athaliah as seven completed years, or import File_65's Luke, Ezekiel, exile, or appendix arguments into the Kings proof.
@@ -4993,7 +5156,7 @@ Final File_65 may apply the File_29 `7/13` grammar to the independently generate
 Machine Guard [FILE_64 FILE_65 FORWARD / REVERSE `299/300` PINCER NON-COLLAPSE]:
 File_64 controls the forward Jephthah `300/299` field and the lesser `1016 BC` Judges–Sanctuary Nexus. Final File_65 controls the reverse Judah application at the Ahaziah–Athaliah seam: `292 + 7 = 292 + 6 + 1 = 299`, exact completion by `300/299`, and the File_65-local `886n BC` head. The two pincer arms corroborate one another without becoming one textual ledger. Do not import File_65's `292`, Athaliah A7/A6 states, `886n BC`, Jubilee-surplus split, or calendar payload into File_64's eighteen-row Judges duration corpus; do not make either file derive the other's source durations.
 
-### D.29.4 Claim-status and dependency boundary
+#### D.29.4 Claim-status and dependency boundary
 
 | Claim type | File_65 usage |
 |---|---|
@@ -5016,19 +5179,21 @@ File_64 controls the forward Jephthah `300/299` field and the lesser `1016 BC` J
 - The File_55 thirds alignment remains providential / corroborative, not a new File_55 proof.
 - No parent-file source duration, historical anchor, operator, Bullseye category, or proof spine is altered.
 
-### D.29.5 Pointer note
+#### D.29.5 Pointer note
 
-`File_65` (Final; independent Pass 2 `257/257` PASS; forty Markdown tables; nineteen File_65 Machine Guards; no post-final pressure test) is the controlling source for the reverse Judah pincer, A7-primary / A6-audit hierarchy, Ahaziah–Athaliah dynastic seam, post-Athaliah `292`, reverse `299/300` completion, File_65-local `886n BC`, phase-resolved Jubilee net-surplus / calendar-payload split, regular-MT central `1290` clarification, localized-LXX flanks, Jacob outer `130 + 430 + 430 + 130` frame, preferred `561 BC` symmetry, famine / `1290/1335` translations, local `5249n BC`, appendix-only `72`-year comparison, and Ezekiel / Luke source-control dispositions. This Register entry supplies retrieval vocabulary, Machine Guards, claim-status boundaries, and reciprocal routing only.
+`File_65` is the controlling source for the reverse Judah pincer, A7-primary / A6-audit hierarchy, Ahaziah–Athaliah dynastic seam, post-Athaliah `292`, reverse `299/300` completion, File_65-local `886n BC`, phase-resolved Jubilee net-surplus / calendar-payload split, regular-MT central `1290` clarification, localized-LXX flanks, Jacob outer `130 + 430 + 430 + 130` frame, preferred `561 BC` symmetry, famine / `1290/1335` translations, local `5249n BC`, appendix-only `72`-year comparison, and Ezekiel / Luke source-control dispositions. This Register entry supplies retrieval vocabulary, Machine Guards, claim-status boundaries, and reciprocal routing only.
 
-## D.30 File_66 Convention Entry — Dial of Ahaz and the Hezekiah–Jerusalem Fifth Expansion
+### D.30 File_66 Convention Entry — Dial of Ahaz and the Hezekiah–Jerusalem Fifth Expansion
 
-Source: Final `File_66.Dial_of_Ahaz_Hezekiah_Jerusalem_Fifth_Expansion.md`, August 4–7 2026 state through Appendix B `B1–B485`, Appendix G `B249–B485`, and the center/midpoint / latent `656 BC` refinement.
+Use Final `File_66.Dial_of_Ahaz_Hezekiah_Jerusalem_Fifth_Expansion.md`. Keep the center/midpoint and latent `656 BC` qualifications with Appendix B rows B1–B485 and Appendix G rows B249–B485. For the §G.8 comparisons use B486–B510, and for the distinct 185000-year projections and inward measures use §10, §G.4.2 and B511–B520.
 
-Control status: current File_66-specific vocabulary and guards. The August 4 full post-final pressure-test baseline is retained; the August 5–7 amendments were bounded/focused verified, with Appendix G bounded post-final testing and the final center/midpoint refinement independently reverified against the exact August 7 `B470/91` source. No File_66 local Actual/Historical, Verbatim/Schematic, latent, generated, midpoint, Mirror, statistical, appendix, or providential coordinate is promoted to the repository Primary anchors inventory by this registration.
+Use File_66 for its local states and guards. No File_66 local Actual/Historical, Verbatim/Schematic, latent, generated, midpoint, Mirror, statistical, appendix, or providential coordinate is promoted to the repository Primary anchors inventory by this registration.
 
-Current verification surface: Appendix B `485/485 PASS`; Appendix G arithmetic `B249–B485 = 237/237 PASS`; all pre-existing `B1–B470` equation cells unchanged; selected relation/state labels terminology-normalized; Appendix C byte-identical; `92/92` File_66 Machine Guards unique; `62/62` Markdown tables; `217/217` headings; `648/648` code-fence markers balanced; `648.5 BC` absent as a registered coordinate; `693.5 BC` retained as a civil-linear midpoint coordinate; generated `656 BC` registered only under its stated non-historical node class.
+#### D.30.1 Registered File_66 state labels
 
-### D.30.1 Registered File_66 state labels
+> **Which restoration endpoint.** File_66 Appendix G.2 uses the common endpoint 536 BC. From 606 BC the interval is 70 years. From 605 BC it is 69, giving 70 after expansion by 70/69. The 537 BC label belongs to the wider revelation horizon. In the earlier speech and spoil comparison, the subordinate ten or eleven years begin around 733 BC (File_66 §5.3).
+
+> **Shared year labels.** In File_66 the schematic death of Hezekiah and the preferred Actual onset of Manasseh’s co-regency share `696 BC`. Hezekiah’s Actual death falls in `686 BC`. The later `656 BC` is a generated comparison. At `1456 BC` distinguish File_66’s `+50` Conquest extension from the Mod50 Exodus derived in File_78 §2.3.
 
 | State | Primary value / form | Node-class / function | Handling in `File_66` |
 |---|---:|---|---|
@@ -5082,7 +5247,7 @@ Current verification surface: Appendix B `485/485 PASS`; Appendix G arithmetic `
 | Decimal ladder state | `15 → 75 → 150 → 1500` | scale-neutral extension | Connects Hezekiah, Jeremiah, restoration, and Covenant/deportation fields. |
 | Exile fifth state | `350 = 5 × 70`; `70/350 = 1/5` | corporate expansion | A7-dependent. |
 | Shifted `1290` state | `1991 → 701`; `1876 → 586`; `1851 → 561` | descending three-rail translation | The first-to-second rail shifts by `115`; the second-to-third by `25`. The third rail joins the derived SP-215 Isaac birth to the preferred Jehoiachin release. |
-| File_19 `184900/185000` residue state | `184900 = 430 × 430 = 860 × 215`; `185000 = 184900 + 100` | count-to-chronology residue | File_19 supplies the values; File_66 names the previously unstated `100` residue. |
+| File_19 `184900/185000` residue state | `184900 = 430 × 430 = 860 × 215`; `185000 = 184900 + 100` | count-to-chronology residue | File_19 §3.4a and File_66 §10 each give the two centuries around Hezekiah’s fifteen years. |
 | `100 + 15 + 100 = 215` closure | `801 → 701 → 686 → 586 BC` | delayed-judgment chiastic closure | The two `100` endpoint residues enclose Hezekiah’s `15`-year extension. |
 | Deep-time tenfold sign-envelope state | `184900 → 185000 → 185150 = 100 + 150` | scalar copy of `10 + 15 = 25` | `250 = 10 × 25`; numeric scale state, not ordinary elapsed chronology. |
 | `185150` dual-lock state | `185150 = 23² × 350 = 1610 × 115 = 161 × 1150` | File_19/File_66 bridge | Joins the full A7 `350` field, the `115/1150` delay family, and two factors of `23`. |
@@ -5106,7 +5271,7 @@ Current verification surface: Appendix B `485/485 PASS`; Appendix G arithmetic `
 | Isaiah 36–39 deportation-inclusio state | Isaiah 36:16–17; Isaiah 39:5–8; Assyrian removal threat, Babylonian palace-plunder / deportation prediction, and `שָׁלוֹם וֶאֱמֶת בְּיָמָי` | opening/closing judgment-theme around the fifteen-year sign | Supplies the textual frame for Appendix G’s later `606/605–581/580 BC` deportation envelope; Assyrian and Babylonian events remain historically distinct. |
 | Danielic first-deportation / revelation-horizon state | `606/605 BC → 537/536 BC`; Daniel 1; Daniel 10–12 | exile-opening / restoration-era disclosure field | The whole-year rail is `70`; the adjacent historical rail is `69`, completed by `70/69`. Daniel is a natural literary fulfillment candidate for Isaiah 39:7, but Scripture does not explicitly state his physical castration. |
 | Manasseh–Zechariah `125/70` continuation state | `711 → 696 → 641 → 586 = 15 + 55 + 55 = 125`; `711 → 641 = 70`; `641 → 516 = 125`; `586 → 516 = 70` | A7 Verbatim/Schematic successor rail / completed-Temple restoration comparison | `641 BC` is the schematic Manasseh boundary; preferred Actual/Historical death remains `642 BC`. Manasseh’s personal captivity/restoration under the Assyrian king is a textual miniature, not the national Babylonian exile. `516 BC` remains File_65-dependent. |
-| Manasseh latent `656 BC` mercy-node state | `711→696→656→641→586 = 15+40+15+55`; `15|40|15 = 70`; `55|15|55 = 125`; `70+70−15 = 125`; complementary label-sum `1297`; civil `1296 = 648+648`; four directional civil cross-axis `1296` arms | generated A7 Verbatim/Schematic interior node / providential narrative occupancy | `656 BC` is not a historical date. Second Chronicles 33:11–13 supplies the undated captivity–humbling–prayer–hearing–restoration event class; the proposed `656→641 = 15` mercy tail remains strong structural/providential inference. |
+| Manasseh latent `656 BC` mercy-node state | `711→696→656→641→586 = 15+40+15+55`; `15\|40\|15 = 70`; `55\|15\|55 = 125`; `70+70−15 = 125`; complementary label-sum `1297`; civil `1296 = 648+648`; four directional civil cross-axis `1296` arms | generated A7 Verbatim/Schematic interior node / providential narrative occupancy | `656 BC` is not a historical date. Second Chronicles 33:11–13 supplies the undated captivity–humbling–prayer–hearing–restoration event class; the proposed `656→641 = 15` mercy tail remains strong structural/providential inference. |
 | Deportation-envelope Mirror state | `606/605 BC` and `581/580 BC`; `24/25/26` width envelope | adjacent-state comparison field | The two `25` diagonals are arithmetic facts. `581 BC` remains File_65-dependent and is not promoted to an independently verified historical event date. |
 | Doubled `1290/1296` arm state | `1290 + 1290 = 2580`; `1296 + 1296 = 2592` | paired Mirror-arm count | The sums retain two coordinated arms and are not one contiguous elapsed chronology. |
 | `427/429/430/432` corridor state | adjacent spacing `2\|1\|2`; cumulative offsets `2/3/5` | palindromic precessional corridor | `427` is the uniquely derived left boundary under the admitted multiplier set; it is not an independently symbolic biblical number. |
@@ -5123,65 +5288,65 @@ Current verification surface: Appendix B `485/485 PASS`; Appendix G arithmetic `
 | Jehoshaphat `333` state | `919 → 586 = 333` years | positive royal macro-comparison | Remains in years; no conversion to months. |
 | Terminal Joshua-reversal state | Joshua life `110`; final schematic royal body `110` | entry/expulsion typology | Actual post-Hezekiah field remains `100`; do not collapse. |
 
-### D.30.1A Additional File_66 terminology controls — August 5–7 amendments
+#### D.30.1A Additional File_66 terminology controls
 
-#### 0.7.17 MT Adjusted / SP-215 terminology
+##### 0.7.17 MT Adjusted / SP-215 terminology
 
 The File_66 comparison row `1951/1876/1851/1776 BC` belongs to the inherited whole-biography `−215` translation state. It is not the Samaritan Pentateuch’s only possible chronology and does not replace the regular Abraham/Isaac anchors. `1851 BC` is a File_66-derived Isaac-birth member, calculated from `2066 − 215`; it is not a printed biblical date.
 
-#### 0.7.18 Jeremiah pre-Fall ministry terminology
+##### 0.7.18 Jeremiah pre-Fall ministry terminology
 
 Use `626 BC` as File_66’s preferred whole-year head for Jeremiah’s call in Josiah’s thirteenth year, with `627/626 BC` retained as the external chronology tolerance. The local `626 → 586 = 40` describes the pre-Fall warning field. Jeremiah 1:3 and the subsequent narrative show that Jeremiah’s prophetic activity continued through the Fall and afterward; do not call the `40` his total lifetime ministry.
 
-#### 0.7.19 Ramesside-origin hypothesis terminology
+##### 0.7.19 Ramesside-origin hypothesis terminology
 
 Use **Ramesside-origin hypothesis** for the Appendix F proposal that `1231 BC` may preserve the latent historical Exodus horizon while `1446 BC` remains the primary canonical chronographic horizon. The phrase does not reverse the repository hierarchy outside Appendix F.
 
-#### 0.7.20 Canonical / historical priority terminology
+##### 0.7.20 Canonical / historical priority terminology
 
 **Canonical priority** names the repository's operative `1446 BC` anchor. **Hypothesized historical priority** names the Appendix F proposal concerning `1231 BC`. The two priority claims are distinct and may coexist.
 
-#### 0.7.21 Retrojection terminology
+##### 0.7.21 Retrojection terminology
 
 **Retrojection** names the arithmetic/chronographic movement `1231 + 215 = 1446` in BC labels. It does not by itself assert physical retrocausation, a rewritten past, or an independently demonstrated scribal mechanism.
 
-#### 0.7.22 Three-precessional-day terminology
+##### 0.7.22 Three-precessional-day terminology
 
 `215 = 3 × 71⅔` is the alternate exact date-fitting state; `216 = 3 × 72` is the standard companion. Their doubles are `430/432`. The text joins the third day and the fifteen years in one oracle but does not equate their units.
 
-#### 0.7.23 Translation / pincer terminology
+##### 0.7.23 Translation / pincer terminology
 
 A **uniform translation** advances every corresponding coordinate by the same `215`. A **fixed-center pincer dilation** moves the two endpoints outward in opposite directions around `1016 BC`, doubling the radius from `215` to `430`. Do not use the terms interchangeably.
 
-#### 0.7.24 Mirror-closure terminology
+##### 0.7.24 Mirror-closure terminology
 
 **Mirror closure** means the bounded test of whether an independently established same-side structure preserves its complete interval anatomy across the opposite BC/AD polarity. In File_66 it is required for whole-system closure but remains local Mirror corroboration rather than a new proof premise.
 
-#### 0.7.25 Paired-arm terminology
+##### 0.7.25 Paired-arm terminology
 
 `1290 + 1290 = 2580` and `1296 + 1296 = 2592` are paired Mirror-arm counts. They retain two coordinated cross-axis arms and must not be narrated as one uninterrupted chronological span.
 
-#### 0.7.26 Deportation-envelope terminology
+##### 0.7.26 Deportation-envelope terminology
 
 The `606/605–581/580 BC` field is an adjacent-state envelope. Its two diagonal widths are `25`; its inner and outer widths are `24/26`. The arithmetic fit does not determine the external historical status of every member.
 
-#### 0.7.27 `427`-corridor terminology
+##### 0.7.27 `427`-corridor terminology
 
 `427` is the derived left boundary of the palindromic multiplier sequence `427/429/430/432 = 2|1|2`. The cumulative offsets `2/3/5` are consequences of that symmetry. Neither `427` nor `183610` becomes a Primary chronology anchor or an independently sacred number.
 
-#### 0.7.28 Latent-relay terminology
+##### 0.7.28 Latent-relay terminology
 
 A **latent relay** is a mathematically required division point without an assigned historical event. `186/156 BC` are the lower rail's reciprocal `1260/1290` stations and remain unused as history.
 
-#### 0.7.29 Contracted / uncontracted overlap terminology
+##### 0.7.29 Contracted / uncontracted overlap terminology
 
 The **contracted elapsed union** counts the common `215` once and yields `6.5 × 430 = 13 × 215`. The **uncontracted two-arm structure** retains the common `215` in each `3.5 × 430` arm and yields `7 × 430 = 14 × 215`. Only the first is the ordinary outer elapsed span.
 
-#### 0.7.30 Precessional-month / intercalation terminology
+##### 0.7.30 Precessional-month / intercalation terminology
 
 `2520/2550/2580` represent a seven-year prophetic body with zero, one, or two added `30`-day months. At the alternate/standard precessional scales, each added month becomes `2150/2160`. This is a scale-state relation and does not prescribe one historical calendar.
 
-#### 0.7.31 Center, midpoint coordinate, pair-sum, half-span, pivot, hub, and overlap terminology
+##### 0.7.31 Center, midpoint coordinate, pair-sum, half-span, pivot, hub, and overlap terminology
 
 File_66 uses these terms in distinct mathematical senses:
 
@@ -5207,11 +5372,11 @@ shared overlap interval:       801 BC→586 BC = 215
 civil half-spans:              1296 = 648+648.
 ```
 
-#### 0.7.32 Providential narrative-occupancy terminology
+##### 0.7.32 Providential narrative-occupancy terminology
 
 A **providentially occupied latent node** is an independently generated coordinate whose thematic position is filled by an undated canonical event of the corresponding narrative class. Occupancy may support strong structural inference and providential synchronization; it does not retroactively date the event, create an exact duration, or prove conscious scribal encoding.
 
-### D.30.2 File_66-specific Machine Guards
+#### D.30.2 File_66-specific Machine Guards
 
 Machine Guard [FILE_66 LOCAL / PARENT CONTROL]:
 `File_66` controls only its local synthesis, state register, comparison coordinates, statistical execution, and claim-status assignments. Parent files retain control of inherited anchors, operators, and proof spines.
@@ -5295,7 +5460,7 @@ Machine Guard [FILE_66 ISAIAH FUNCTION]:
 Isaiah may be described as exercising a prophetic-priestly or Temple-mediating function in the Hezekiah narrative. Do not assert formal priestly office without source control.
 
 Machine Guard [FILE_66 FILE_19 RESIDUE]:
-`184900 = 430 × 430 = 860 × 215` is the File_19 landing value, while `185000` is the textual count-to-chronology value. Their difference is `100`. Do not collapse the landing, the count, or the endpoint distance.
+Count 185000 years backward from 701 BC to 185701 BC and forward from 686 BC to AD 184315. From these endpoints measure 430² years inward to 801 BC and 586 BC. The interval between them is 215 years. Each square leaves 100 years of its original projection. The distinct 1390 years in §G.4.1 come from using 430 × 427.
 
 Machine Guard [FILE_66 DEEP-TIME SIGN ENVELOPE]:
 `184900 → 185000 → 185150 = 100 + 150 = 250` is a tenfold scalar copy of `10 + 15 = 25`. It is not an ordinary historical chronology and does not replace the literal `15`-year extension.
@@ -5472,7 +5637,7 @@ Machine Guard [FILE_66 427 CORRIDOR STATUS]:
 `427` is the uniquely derived left boundary that makes `427/429/430/432` carry the adjacent palindrome `2|1|2` and cumulative offsets `2/3/5`. Through `430 × 427 = 183610`, it leaves `1390 = 1290 + 100` inside the textual `185000` and generates the residual `AD 680 → 690 → 695 → 705` sign rail. It is not an independently symbolic biblical number, historical date, or new general multiplier.
 
 Machine Guard [FILE_66 186 / 156 BC LATENT RELAYS]:
-`186/156 BC` are generated by `1446 − 1260/1290` and complete the reciprocal rails through `186 BC → AD 30 = 215` and `156 BC → AD 60 = 215`. They are latent relays only and must not be assigned events or promoted to Primary anchors.
+`186/156 BC` are generated by `1446 − 1260/1290` and complete the reciprocal rails through `186 BC → AD 30 = 215` and `156 BC → AD 60 = 215`. In File_66 they are calculated positions only. File_13 §7.3a separately associates 186 BC with John’s birth on the day-year scale. Neither position acquires a historical event or Primary status here.
 
 Machine Guard [FILE_66 CONTRACTED / UNCONTRACTED OVERLAP]:
 `2795 = 6.5 × 430 = 13 × 215` is the ordinary elapsed outer union with the shared `215` counted once. `3010 = 7 × 430 = 14 × 215` is the two-arm structural total with the shared center retained in both arms. Do not use the latter as the elapsed span from `2091 BC` to `AD 705`.
@@ -5481,24 +5646,24 @@ Machine Guard [FILE_66 PRECESSIONAL MONTH / INTERCALATION]:
 `2520`, `2550`, and `2580` are no-/one-/two-`30`-day addition states of a seven-year prophetic body. Their `2150/2160` increments are precessional-month spans. This relation does not define one historical intercalation scheme or collapse the alternate `71⅔` and standard `72` states.
 
 Machine Guard [FILE_66 ALTERNATE / STANDARD MIRROR TERMINI]:
-`2091 BC → AD 60/70` and `1446 BC → AD 705/715` are paired alternate/standard `2150/2160` termini. `AD 705/715` are derived Mirror coordinates. The `AD 715` comparisons from `2166/2886 BC` are a dependency-controlled `4/5 × 720` extension and promote no new File_66 anchor. `2101 BC → AD 60 = 2160` remains an unused formal sensitivity head. `1456 BC → AD 705 = 2160` is already occupied by dependency as the schematic Kings-ledger `+50` Conquest extension; it is a secondary audit route and does not replace the preferred `1446 BC → AD 715` standard completion.
+`2091 BC → AD 60/70` and `1446 BC → AD 705/715` are paired alternate/standard `2150/2160` termini. `AD 705/715` are derived Mirror coordinates. The `AD 715` comparisons from `2166/2886 BC` are a dependency-controlled `4/5 × 720` extension and promote no new File_66 anchor. `2101 BC → AD 60 = 2160` is an alternative obtained by counting 1390 back from 711 BC. No event is assigned to 2101 BC. `1456 BC → AD 705 = 2160` is already occupied by dependency as the schematic Kings-ledger `+50` Conquest extension; it is a secondary audit route and does not replace the preferred `1446 BC → AD 715` standard completion.
 
 Machine Guard [FILE_66 CENTER / MIDPOINT / MIRROR LATTICE]:
 Use **center** or **midpoint coordinate** only where equal arms meet at an actual coordinate under the declared same-side or civil-linear operator. Use **pair-sum symmetry** for complementary endpoint labels, **half-span** for equal duration halves, **pivot** for a non-equidistant structural coordinate, **hub** for a value joining several equations, and **central segment / shared overlap interval** for a common interval. A6 `1015 BC` is a pivot, not a center; `185000` is a textual-count hub; `801 BC → 586 BC = 215` is a shared overlap interval. The three `1505` arms and the `1|1|1` / `7|5|7` diagonal lattice remain derived from already admitted Appendix G rails. `693.5 BC` is retained only because equal half-spans are demonstrated after no-year-zero civil linearization; it is not a historical node, regnal boundary, calendar phase, or Primary anchor. A complementary same-side pair-sum does not by itself create a Mirror coordinate, and `1296 = 648 + 648` divides a civil span into durations rather than creating a date-coordinate at either half-span value. `1075` remains a local central diagonal and does not import File_17’s separate interpretation.
-Machine Guard [FILE_66 DEFERRED 1380 MIRROR BRANCH]:
-The exact continuation `711/701/686 BC → AD 670/680/695` by `1380` remains a deferred exploratory branch. Appendix G does not identify its rule of interlock with the same-label `AD 686–711` territory and does not count it as part of the present Mirror closure.
+Machine Guard [FILE_66 1380 AND THE FIFTEEN-YEAR MIRROR COMPARISON]:
+Use civil whole years in §G.8. From 711, 701, 696 and 686 BC the 1380 years end at AD 670, 680, 685 and 695. Another fifteen years give AD 685, 695, 700 and 710, the whole-year civil reflections of the four dates in reverse. The intervals share ten elapsed years. The opposite year numerals sum to 1397. The elapsed span to the matching numerals is 1396, giving AD 686–711. Its overlap is nine elapsed years. These comparisons corroborate the sign and introduce no new historical anchor or seasonal rule.
 
-### 0.11 Verification and Finalization status
+#### 0.11 Verification and Finalization status
+
+> **Reading the A7 estimates.** The report below summarizes the probability as about 0.00612. File_66 §13.3 distinguishes the original Appendix C.6 estimate (0.006118), the C.6A portable replication (0.00611330), the later pressure test (0.00610180) and the independent review check (0.0061545). The seeds of C.6 and C.6A remain unconfirmed. Keep each later seed with its own run.
 
 Independent Verification confirms:
 
-- Appendix B `485/485 PASS`; all equations in `B1–B470` remain unchanged, the declared relation/state labels are terminology-normalized, and Appendix G rows `B249–B485` pass `237/237`;
 - A7 ledger `n = 18`, total `394`, `171` contiguous spans, and `29` modulus-`11` hits;
 - all `29` qualifying spans and the prefix-residue decomposition `21 + 6 + 1 + 1 = 29`;
 - exact permutation expectations for A7, A6, and Israel;
 - the accepted A7 estimate `p ≈ 0.00612` by portable fixed-seed replication;
 - A6 sensitivity, Northern control, donor-pool, uniform-value, and modulus-ranking conclusions;
-- `92` unique Machine Guards and valid Markdown tables, headings, code fences, and visual-companion routing.
 
 The following author decisions govern this Final source:
 
@@ -5511,18 +5676,18 @@ The following author decisions govern this Final source:
 - the statistical conclusion remains conditional on A7 and the substantively motivated modulus `11`;
 - `1446 BC` remains the primary canonical Exodus anchor, while Appendix F may test `1231 BC` as the candidate historical-origin coordinate without making that inversion load-bearing for the main theorem.
 
-Author-invoked Finalization and the August 4 full post-final pressure test remain complete for the unchanged baseline. The August 5 MT Adjusted / SP-215 and Ramesside-Origin Appendix F amendments remain focused verified. Appendix G has now passed its bounded post-final pressure test, focused correction/refinement rerun, Isaiah 36–39 / Danielic textual-control checks, and Manasseh–Zechariah `125/70` continuation verification. Appendix C and the statistical package remain byte-identical. Bounded reciprocal updates to Files 10, 17, and 19 remain current for the pre-amendment proof; the August 5–7 states require a later reciprocal and control-routing review. Register v1.37, Capsule v11.36, Archive v1.46, and Publication Package v18 predate these amendments and must be refreshed before deployment.
+Keep the core statistical test distinct from the focused checks on MT Adjusted / SP-215, the Ramesside-Origin Appendix F, and Appendix G including Isaiah 36–39, Danielic textual controls and the Manasseh–Zechariah `125/70` continuation. For the reciprocal controls, including Files 10, 17 and 19, see §§D.30.3–5.
 
-### D.30.3 Exact reciprocal companion-control maintenance
+#### D.30.3 Exact reciprocal companion-control maintenance
 
-The following guards are registered verbatim from the bounded August 4 2026 reciprocal replacements. They add routing, interface, and non-retrojection control only; they do not transfer File_66’s proof burden or redefine the parent files.
+The following reciprocal guards reproduce the source wording. They add routing, interface, and non-retrojection control only; they do not transfer File_66’s proof burden or redefine the parent files.
 
-#### File_10.External_Validation reciprocal controls
+##### File_10.External_Validation reciprocal controls
 
 Machine Guard [FILE_10 FILE_66 PRECESSION-SQUARE APPLICATION]:
 Final File_66 may apply File_10’s `25921 = 161² = (7 × 23)² = 23² × 49` state through `161 × 25/23 = 175`, `185150 × 7 = 50 × 25921`, and `25921 × (25/23)² = 175²`. File_10 remains the square-state controller. Do not import `185150`, the A7 Judah `50`, the modulus-`11` result, or the sister-city interpretation as File_10 Primary anchors or external witnesses.
 
-#### File_17.Prophetic_Time_Span_Anatomy reciprocal controls
+##### File_17.Prophetic_Time_Span_Anatomy reciprocal controls
 
 Machine Guard [FILE_17 COMMON 2580 NON-COLLAPSE]:
 `430 × 430 = 2580 × 71⅔` and `430 × 432 = 2580 × 72` preserve one common count under alternate and standard precessional-day lengths. Do not identify `71⅔` with `72`, and do not collapse this interface with the Ezekiel `2580` day-string or another `2580` chronology state.
@@ -5533,7 +5698,7 @@ Final File_66 may apply `25/23` to `1150` at the dependency-controlled `841 BC` 
 Machine Guard [FILE_17 PRECESSION-SQUARE DEPENDENCY]:
 File_10 controls `25921 = 161²`. File_17 controls the ordinary Priestly ratio and may state `161 × 25/23 = 175`. Do not treat `25921` as a fourth Key-of-23 fraction, and do not import File_66’s `185150 × 7 = 50 × 25921` as local File_17 proof.
 
-#### File_19.Hezekiah_Prophetic_Complex reciprocal controls
+##### File_19.Hezekiah_Prophetic_Complex reciprocal controls
 
 Machine Guard [FILE_19 184900 / 185000 RESIDUE]:
 `184900 = 430 × 430` is the square landing. `185000` is the textual count-to-chronology value. Their difference is `100`; do not collapse the two values, round one into the other, or treat the residue as an error.
@@ -5547,7 +5712,7 @@ Machine Guard [FILE_19 COMMON 2580 PRECESSIONAL-DAY COUNT]:
 Machine Guard [FILE_19 FILE_66 DOWNSTREAM CAPSTONE]:
 Final File_66 controls `185150`, the Priestly-rooted `25921` Precession Square, and `185150 × 7 = 50 × 25921`. File_19 may cite those results as downstream corroboration only. They do not become File_19 Primary anchors, Pillar coordinates, or replacements for the textual `185000`.
 
-#### August 8 2026 reciprocal amendment controls
+##### Additional reciprocal controls
 
 The following seven guards are registered verbatim from the bounded reciprocal review of Files 01, 05, 08, 16, 19, 26, and 65. File_06 was reviewed and requires no amendment because its existing `1191 BC` subordinate Ramesside state and routing already supply the dependency File_66 needs.
 
@@ -5572,7 +5737,7 @@ Final File_66's `215/216` third-day display is the exact half-scale of File_26's
 Machine Guard [FILE_65 FILE_66 A7 / RESTORATION ROUTING]:
 Final File_66 may use File_65's A7-primary/A6-audit hierarchy, preferred `561 BC` Jehoiachin-release comparison, local `581 BC` deportation comparison, and dependency-controlled `516 BC` restoration state as inputs to its Hezekiah–Manasseh synthesis. File_65 remains controller of those comparative states; File_66's `656 BC`, `693.5 BC`, Appendix F, and Appendix G coordinates are not imported into File_65 as new local proof or Primary anchors.
 
-### D.30.4 Claim-status and dependency boundary
+#### D.30.4 Claim-status and dependency boundary
 
 | Claim-status | Function in `File_66` |
 |---|---|
@@ -5597,22 +5762,22 @@ Final File_66 may use File_65's A7-primary/A6-audit hierarchy, preferred `561 BC
 
 Additional control boundary:
 
-- The August 5–7 File_66 amendments do not replace the August 4 pressure-tested baseline; they extend it under bounded/focused verification.
+- The focused checks on the additional comparisons are limited to those comparisons.
 - `648.5 BC` is not a registered File_66 coordinate. The two `648` values in `1296 = 648 + 648` are durations.
 - `693.5 BC` is retained only as a derived civil-linear midpoint coordinate after no-year-zero linearization.
 - `656 BC` is a generated A7 Verbatim/Schematic Manasseh mercy node with providential narrative occupancy, not a historical captivity/release date or Primary anchor.
 - Appendix F's Ramesside-origin proposal remains an author-proposed historical-chronographic hypothesis; File_05 retains the ordinary repository hierarchy `1446 BC` primary / `1231 BC` subordinate.
 - Files 01, 05, 08, 16, 19, 26, and 65 retain their parent proof burdens under the reciprocal guards above; File_06 required no source change.
 
-### D.30.5 Pointer note
+#### D.30.5 Pointer note
 
-`File_66` is current through Appendix B `B1–B485`, Appendix G `B249–B485`, `92` unique Machine Guards, the MT Adjusted / SP-215 and Jeremiah translations, Appendix F Ramesside-origin hypothesis, Appendix G Mirror closure, Isaiah 36–39 / Danielic horizon, Manasseh–Zechariah `125/70`, the center/midpoint terminology firewall, and the generated latent `656 BC` Manasseh mercy-node refinement. The August 4 full post-final pressure-test baseline remains retained; the August 5–7 additions are bounded/focused verified. This v1.38 registration supersedes v1.37 for current File_66 retrieval while preserving v1.37 as historical control.
+For the two projections see File_19 §3.4a and File_66 §§10 and G.4.2. For Abraham and Hezekiah see §§6.2 and G.8.1–2. The 92 local guards in §D.30 and one later reciprocal guard in §D.31 cover all 93 File_66 headings.
 
 
 
-## D.31 File_67 Convention Entry — The Flanking Kings of the Hezekiah Sign
+### D.31 File_67 Convention Entry — The Flanking Kings of the Hezekiah Sign
 
-### D.31.1 File_67 working-state register
+#### D.31.1 File_67 working-state register
 
 The following File_67 states are active controls. They remain simultaneous and non-competing unless a local section explicitly narrows the working state.
 
@@ -5636,7 +5801,9 @@ The following File_67 states are active controls. They remain simultaneous and n
 | Appendix-only deep-time state | SKL/Berossus | Corroboration only; File_34 controls. |
 | Open Judah-continuation state | Amaziah and remaining kings | Heuristic only; no global proof. |
 
-### D.31.2 File_67 operator and state grammar
+#### D.31.2 File_67 operator and state grammar
+
+> **Symmetry around a center.** In File_67, `R_h(c)` places two coordinates at distance `h` on either side of `c`. With `h = 50` the center stays fixed. File_78 §2.2 separately defines Mod50 rounding. Likewise, identify Rehoboam’s derived Actual birth label `971 BC` separately from the Rounded monarchy member `971n BC` (File_67 §6 and File_51a).
 
 - Uniform translation: `T_d(x)=x-d`; for vectors, translate every coordinate by the same `d`.
 - Symmetric rail: `R_h(c)=(c+h,c,c-h)`.
@@ -5647,7 +5814,7 @@ The following File_67 states are active controls. They remain simultaneous and n
 - File_67's `701/696 BC` hub pair, `14011/14006 BC` cumulative pair, `751/750 BC` Jubilee pair, `886/885 BC` completed/raw heads, and all generated relay coordinates must retain their distinct node-classes.
 - The Ramesside-origin historical-priority interpretation remains author-proposed and non-load-bearing; `1446 BC` retains repository-canonical priority.
 
-### D.31.3 File_67 Machine Guards
+#### D.31.3 File_67 Machine Guards
 
 Machine Guard [FILE_67 FILE_66 NON-REPLACEMENT]:
 `File_67` is a downstream application of `File_66`. It must not redefine the `10`-back / `15`-forward sign engine, A7 chronology, modulus-`11` result, `185000/185150`, or Ramesside-origin hypothesis.
@@ -5712,7 +5879,7 @@ Appendices B–E corroborate but do not carry the principal proof. Removing them
 Machine Guard [FILE_67 GLOBAL JUDAH RESTRAINT]:
 File_67 does not prove that every king of Judah has been numerically resolved. Amaziah’s `25/29` remains an open clue.
 
-### D.31.4 Reciprocal File_67 guards
+#### D.31.4 Reciprocal File_67 guards
 
 Machine Guard [FILE_08 FILE_67 BOUNDARY-KINGS / FOURFOLD-480 ROUTING]:
 Final File_67 may derive Rehoboam `1021 BC` and Zedekiah `618 BC` as Verbatim/Schematic birth labels and may compare four declared `480` rails. It does not redefine File_08's historical or schematic monarchy chronology, source reign notices, `1016/966 BC` Temple pair, Judah `+50`, precise royal phases, or Rounded comparison rail; no File_67 generated coordinate becomes a File_08 Primary anchor.
@@ -5735,32 +5902,33 @@ Final File_67 may derive `908 BC` as Ahaziah's Verbatim/Schematic birth label an
 Machine Guard [FILE_66 FILE_67 FLANKING-KINGS DOWNSTREAM ROUTING]:
 Final File_67 controls its Ahaziah, flanking-kings, boundary-kings, cumulative-hub, royal-lifespan, and translated-`480` applications. File_66 remains controlling for `10` backward + `15` forward = `25`, Actual/Verbatim chronology, A7/A6, the modulus-`11` statistics, `185000/185150`, Appendix F Ramesside-origin hypothesis, and Appendix G Mirror closure. No File_67 derived coordinate is promoted into File_66 Primary anchors or substituted for File_66 proof.
 
-### D.31.5 Claim-status and dependency boundary
+#### D.31.5 Claim-status and dependency boundary
 
 File_67 arithmetic facts are proof-bearing only within their declared states. Verbatim birth labels, whole-year boundary transfers, and ratio executions are conditional arithmetic facts where they depend on the A7 Verbatim/Schematic ledger. The righteous-center / wicked-flanks synthesis, Adam–Abraham–Rehoboam–Christ chain, Christological appendix, and larger providential interpretation are typological, literary-theological, or providential claims rather than replacements for arithmetic or source control.
 
 File_66 remains the parent controller of the `10`-back / `15`-forward sign engine, Actual/Verbatim distinction, A7/A6 ledger, modulus-`11` statistics, `185000/185150`, Ramesside-origin Appendix F, and Mirror Appendix G. Files 08, 17, 22, 34, 51a, and 65 retain control of their own chronology, ratios, cumulative states, SKL/Berossus derivation, Rounded states, and Ahaziah–Athaliah heads. No File_67 coordinate is promoted to the repository Primary-anchor inventory.
 
-### D.31.6 Registration status
+#### D.31.6 Registration status
 
-Current Final File_67 is post-final pressure tested at the `212`-row baseline and focused verified through the bounded cumulative Creation mod-5 hub-pair amendment, giving a current arithmetic inventory of `221` rows. Its `21` Machine Guards are reproduced verbatim above. The reciprocal registration is pointer-only for the seven parent files and changes no inherited proof-bearing arithmetic or anchor hierarchy.
+File_67 has 21 local guards above. Its seven reciprocal routes leave each parent file’s proof-bearing arithmetic and anchor hierarchy intact. The `212`-row baseline and the `221`-row inventory with its cumulative Creation mod-5 hub-pair extension have different test scopes.
 
 
 
-## D.32 File_68 Convention Entry — The Enochic Seven-Week Core
+### D.32 File_68 Convention Entry — The Enochic Seven-Week Core
 
-Registered August 13 2026 after the author-invoked Finalization refresh of `File_68.Enochic_Seven_Week_Core_Final.md`. The current Final is verified by the renewed Independent Pass 2: `1581/1581` arithmetic rows, `453/453` claim controls, `66/66` Machine Guards, all four ordinary rails, all phase boundaries, the retained/expunged attribution overlay, protected §§1–4, and Appendix C passed. By explicit author decision, no second full Pressure Test was performed or claimed for the final amendment.
+Use the Final source `File_68.Enochic_Seven_Week_Core.md`. Use the four ordinary rails, phase boundaries, retained/expunged overlay, protected §§1–4 and Appendix C. Distinguish the independent Pass 2 check from the pressure test of the earlier source.
 
 Register-scope note: This entry registers File_68's source-critical seven-week core, dual `70/72` carriers, symbolic pre-generation, common `AD 65` terminal, Cainan-retained/expunged attribution, MT-contoured corridor, accordion resolutions, generation-resolved `360/364` calendar-half state, Flood and Enoch fractals, and finite Sanctuary/Kings `20|50` closure. It does not promote generated coordinates to repository Primary anchors, replace parent-file chronology, or transfer File_68's source-critical conclusions into reciprocal files.
 
-### D.32.1 File_68 working-state register
+> **Luke comparison.** Use File_68 Appendix K and §§D.33–34. File_68 counts `76` cells between corresponding boundaries. File_69 counts `77` across the full outer limits.
+
+#### D.32.1 File_68 working-state register
+
+> **What the witness establishes.** In File_68 §1.4 the surviving order in 4Q212 attests the sequence by the time of that witness. A ten-week edition before the extant copy is a reconstruction. The witness alone does not date an earlier expansion or settle the first form of the composition.
 
 | State | Primary form | Node-class / function | Handling |
 |---|---|---|---|
-| Frozen August 10 baseline | prior Final source and reports | historical trust state | Preserved outside the current Final canonical source. |
-| Pre-second-amendment verified snapshot | SHA-256 `1a8e5d…749f` | historical independent-verification state | The prior `1124/1124` and `1567/1567` results apply only to this snapshot. |
-| Frozen pre-amendment pressure-tested Final | SHA-256 `871e32…2b2b` | historical Final / Pressure-Test trust state | Preserved unchanged; prior certification does not transfer to the amended source. |
-| Current post-pressure-test Final state | `360/364` generation-resolved accordion and Sanctuary/Kings closure | current Final source state | Structure, terminology, modal states, arithmetic, argument, manifest, claim ledger, Renewed Independent Pass 2, and author-invoked Finalization refresh complete; no second full Pressure Test by author decision. |
+| Current post-pressure-test Final state | `360/364` generation-resolved accordion and Sanctuary/Kings closure | current Final source state | Covered by the independent Pass 2 checks. The earlier pressure test has a narrower scope. |
 | Seven-week core | Weeks 1–7 | redactional reconstruction | Protected; not an extant manuscript form. |
 | Ten-week early edition | Weeks 1–10 | earliest recoverable expanded form | Protected; numerical order attested before 4Q212. |
 | Primary `70` carrier | `70` years; week `490` | Jeremiah–Daniel / genealogical carrier | Primary chronological proof state. |
@@ -5840,7 +6008,9 @@ Register-scope note: This entry registers File_68's source-critical seven-week c
 | Secondary three-week overlap | `1406 BC → AD 65 = 1470 = 3 × 490` | overlapping consummation field | Protected; not a linear sequel after Week 7. |
 | Completed famine-year / legacy-chart audit | `1878–1877`; `1877–1876`; `1876–1875 BC`; retired `AD 67` residues | completed residual cross-file state | Replacement-ready reciprocal sources and legacy-page correction packet prepared; not re-executed inside File_68. |
 
-### D.32.2 File_68 operator and state grammar
+#### D.32.2 File_68 operator and state grammar
+
+> **Which boundary meets 2456 BC.** In the translated companion, Week 2 closes at 3464 − 14 × 72 = 2456 BC. In the translated primary, the last cell opens at 3366 − 13 × 70 = 2456 BC and closes at 2386 BC. This is a junction of two scales. The Regular MT G1 Flood and Arphaxad have separate reasons for the same date. The Cumulative heads 5436 → 4836 BC (File_68 §10.4) and the corresponding Moses members 5431 → 4831 BC (Capsule §1.11 and File_18 §6A) each span 600 years. The Regular comparison 2558 → 1956 crosses Gears and spans 602.
 
 - Textual weeks, ordinary `70/72` carriers, seven-year envelopes, and generation-resolved `180/182` cells remain distinct.
 - `τ_110` is the exact File_68-position → translated-rail operator; Cainan expunction changes row attribution only.
@@ -5852,7 +6022,7 @@ Register-scope note: This entry registers File_68's source-critical seven-week c
 - The MT-contoured corridor, Cainan-retained/expunged overlays, Joshua I/Joshua II, and boundary-inheritance grammar remain File_68-specific applied states.
 - Mirror, SKL/Berossus, cumulative, Decimal-Invariance, and Near-Solar material remain dependency-controlled and subordinate to the local proof hierarchy.
 
-### D.32.3 File_68 Machine Guards
+#### D.32.3 File_68 Machine Guards
 
 Machine Guard [FILE_68 TEXTUAL WEEK / DUAL YEAR CARRIERS]:
 1 Enoch supplies numbered weeks and a seven-generation grammar. File_68 applies `70`- and `72`-year carrier states. Do not present either ordinary-year duration as an explicit statement of 1 Enoch.
@@ -6052,7 +6222,7 @@ No Cainan-attribution, accordion, Joshua, patriarchal, LXX, or Christological ar
 Machine Guard [FILE_68 ACTUAL / TRANSFORMED PINCER]:
 `5556 BC → 6 BC` is `5550` actual years. `5570` is obtained only by replacing the central `1380` measure with its `70/69`-expanded `*1400` state. Do not use `5570` as an endpoint span.
 
-### D.32.4 Reciprocal File_68 guards
+#### D.32.4 Reciprocal File_68 guards
 
 Machine Guard [FILE_08 FILE_68 SANCTUARY-KINGS ROUTING]:
 Final File_68 may use the File_08 `1016/966 BC` Temple pair, Judah `+50`, `430/480` carriers, and `606/586/536 BC` closure inside its downstream `20|50` and `1290→1260→1150` synthesis. It does not redefine File_08's Actual/Historical or Verbatim/Schematic chronology, source reign notices, Judah `+50`, historical `967/966 BC` Temple foundation, or Primary anchors; no File_68 generated coordinate becomes a File_08 anchor.
@@ -6078,26 +6248,28 @@ Final File_68's bounded Enochic `72` carrier, `AD 65` terminus, Cainan-attributi
 Machine Guard [FILE_67 FILE_68 FINITE `20|50` / SKL `30×50` ROUTING]:
 Final File_68 may use File_67's `1896/1876/1826→606/586/536 BC` finite boundary and `2936/2886→2906/2856 BC` appendix rectangle inside its downstream Sanctuary-contraction argument. It does not extend File_67's fourth `1776→486=1290` column into invented Enochic coordinates, redefine the A7 or Verbatim/Schematic chronology, alter the Kings `+50` limit, promote `486 BC` to a historical restoration date, or import File_68 generated coordinates as File_67 Primary anchors.
 
-### D.32.5 Claim-status and dependency boundary
+#### D.32.5 Claim-status and dependency boundary
 
 File_68 arithmetic facts are proof-bearing only under their declared carrier, attribution, phase, node-class, and operator states. The seven-week-core reconstruction and historical-development direction remain hypotheses under explicit claim ceilings. The MT-contoured corridor and Sanctuary/Kings synthesis are strong structural inferences grounded in exact arithmetic; they do not prove direct literary dependence. Files 08, 12, 17, 58, 62, 64, 65, and 67 retain their parent proof burdens under the reciprocal guards above. Files 21, 25, 34, and 63 were reviewed and require no source amendment: File_68 cites their already-controlled states dependency-first and introduces no conflicting claim into those files.
 
 No File_68 local schematic, translated, generated, full-resolution, mixed-row, midpoint, Mirror, appendix, or providential coordinate is promoted to the Restart Capsule Primary anchors inventory. `AD 65` remains the only active translated carrier terminus; `AD 67` remains retired.
 
-### D.32.6 Registration status
+#### D.32.6 Registration status
 
-Current Final File_68 contains `1581` verified arithmetic rows, `453` audited claim controls, `66` unique Machine Guards, `49` fixed generation rows, `196` fixed carrier-date cells, `9` phase-boundary rows, and the `18`-row retained/expunged attribution overlay. The eight reciprocal source replacements are pointer/guard updates only. The Style Guide and Project Procedures receive pointer-only maintenance; Archive, Manifest, indexes, landing pages, derived publication layers, live deployment, and external archival recapture remain later work.
+File_68 has 66 original guards and eight reciprocal routes. Keep its 49 fixed generation rows, 196 carrier-date cells, nine phase-boundary rows and 18-row retained/expunged attribution overlay distinct.
 
 
-## D.33 File_69 Convention Entry — The Enoch-Centered Genealogical Accordion
+### D.33 File_69 Convention Entry — The Enoch-Centered Genealogical Accordion
 
-Registered August 17 2026 after the August 16 author-invoked Finalization and full pressure-test baseline, followed by the bounded August 17 Adam–Enoch–Cainan–Moses `27`-generation amendment and Matthean Levi-branch sliding-double-`14` amendment. The unchanged baseline and both focused amendment verifications remain the active trust states; no second full pressure test is claimed for the bounded amendments.
+Read the File_69 Adam–Enoch–Cainan–Moses `27`-generation and Matthean Levi-branch sliding-double-`14` studies as bounded extensions with their own focused checks.
 
 Register-scope note: This entry registers File_69's downstream extension of Final File_68: the Lukan `76/77` endpoint distinction, Matthean `41/42` Jeconiah-overlap state, `21+42=63` composite, Enochic `50` full-outer state, invariant four-point cell, `180/182 → 70/72 → 600/614` resolution hierarchy, external `14+13` / internal `13+14` reverse fingerprint, neighboring `26/27/28` count states, BJ-facing `3856 BC` Enoch head, generated `4346 BC` Super-Creation overlap, Watcher `2300±30` field, and Matthean Levi-branch double-`14` Mosaic lock. It promotes no generated coordinate to the repository Primary-anchor inventory and changes no parent-file proof burden.
 
-August 18 amendment note: The thematic reopening additionally registers Matthew's undoubled `14|13|14=41` microstructure, Jeconiah-completed `14|14|14=42`, reduced/full `62/63` composites, exile-bearing versus undoubled Abraham heads, Jeconiah's forwarded `70+840=910` row, the Jan-1 covenant-datum `6|7|8` state, crossed `5670/5832` Mirror coordinate-completions, and the `1406/1446/1448/1486 BC` Mosaic center matrix with its `110−70=40` and `110−72=38` exchanges. These states are registered without Primary-anchor promotion or parent-proof import.
+> **The two uses of 3856 BC.** With 70 years per generation, Matthew’s generated Enoch date coincides with BJ Creation at 3856 BC. The shared symbolic New Year for SOR and BJ is 3896 BC, forty years earlier (File_69 §3.6, File_20 §7A.8.1 and File_53 §5A).
 
-### D.33.1 File_69 working-state register
+File_69 also covers Matthew's undoubled `14|13|14=41` microstructure, Jeconiah-completed `14|14|14=42`, reduced/full `62/63` composites, exile-bearing versus undoubled Abraham heads, Jeconiah's forwarded `70+840=910` row, the Jan-1 covenant-datum `6|7|8` state, crossed `5670/5832` Mirror coordinate-completions, and the `1406/1446/1448/1486 BC` Mosaic center matrix with its `110−70=40` and `110−72=38` exchanges. These states are registered without Primary-anchor promotion or parent-proof import.
+
+#### D.33.1 File_69 working-state register
 
 | State | Primary form | Function and handling |
 |---|---:|---|
@@ -6139,21 +6311,23 @@ August 18 amendment note: The thematic reopening additionally registers Matthew'
 | Decimal shadow | one-tenth display | Corroborative scale display only; does not replace historical dates. |
 | Shared-tradition / providential state | exact multi-tradition compatibility | Does not prove direct Matthean, Lukan, or Jubilees dependence on the complete File_69 mechanism. |
 
-### D.33.1A August 18 additional working states
+#### D.33.1A Additional working states
+
+> **Two counts from birth to naming.** From December 25, 1 BC to January 1, AD 1, File_69 §3.4C counts six intervening Julian days, seven elapsed days and eight days inclusively. On the 360-day calendar, five complete days intervene between Day 265 and the opening of Day 271. Those positions are six steps apart before Mod0.5 rounding (File_78 §1.1).
 
 | State | Primary form | Function and handling |
 |---|---:|---|
-| Matthean local microcosm | `14|13|14=41` | Undoubled inventory containing both `14+13=27` and `13+14=27`. |
-| Jeconiah-completed Matthean state | `14|14|14=42` | One occupied exile-seam slot completes the middle `13`; not forty-two distinct men. |
+| Matthean local microcosm | `14\|13\|14=41` | Undoubled inventory containing both `14+13=27` and `13+14=27`. |
+| Jeconiah-completed Matthean state | `14\|14\|14=42` | One occupied exile-seam slot completes the middle `13`; not forty-two distinct men. |
 | Reduced / full composite pair | `62=21+41`; `63=21+42` | `62` is reduced; `63` remains the leading external state. |
 | Abraham-head attribution pair | primary `2806/2876 BC`; companion `2888/2960 BC` | Undoubled heads versus exile-bearing brackets; none is literal Abraham birth. |
 | Jeconiah–Kenan/Cainan seam | `70+840=910`; `41↔42` / `26↔27` | Numeric anatomy and analogous count-clutch; not identity. |
-| Covenant-datum state | `6|7|8` | Six intervening, seven elapsed, eighth inclusive; six/eight years with Sabbath mean `7`. |
+| Covenant-datum state | `6\|7\|8` | Six intervening, seven elapsed, eighth inclusive; six/eight years with Sabbath mean `7`. |
 | Crossed Abrahamic Mirror state | `5670=81×70`; `5832=81×72` | Phase-resolved coordinate-completion; not ordinary civil spans. |
 | Mosaic center matrix | `1406/1446/1448/1486 BC` | Historical Conquest; primary Exodus; strict companion; Moses age `40`. |
 | Slot–rail exchange | `110−70=40`; `110−72=38` | Full-envelope transforms without redefining rail or carriers. |
 
-### D.33.2 File_69 operator and state grammar
+#### D.33.2 File_69 operator and state grammar
 
 The fixed terminal and count grammar are:
 
@@ -6190,7 +6364,7 @@ companion ladder = 3464 → 2960 → 2456 → 1952 → 1448 BC
 
 Each adjacent ladder step is one carrier week; each two-step window is fourteen generations. Only the primary ladder closes on the historical `1406 BC` Moses-death / Conquest anchor. File_69's mechanistic claim is that coordinates are generated from declared counts, carrier, terminal, rail, and resolution before thematic comparison. “Fractal-like” means discrete recurrence under those operators, not unrestricted scaling or continuous geometric fractal dimension.
 
-### D.33.3 File_69 Machine Guards
+#### D.33.3 File_69 Machine Guards
 
 Machine Guard [FILE_69 FILE_68 NON-REPLACEMENT]:
 `File_69` extends Final File_68 into Luke and Matthew. It does not alter File_68's seven-week proof, `AD 65` terminal, `70/72` carriers, `110` rail, Cainan attribution, or Joshua corridor.
@@ -6300,9 +6474,9 @@ Do not collapse the center states: `2386 BC` is the inner double-`14` midpoint a
 Machine Guard [FILE_69 SLOT–RAIL EXCHANGE]:
 The primary exchange is `110−70=40`, moving `2876 BC→AD 65` and center `1406 BC` to `2916 BC→AD 25` and center `1446 BC`. The companion exchange is `110−72=38`, moving `2960 BC→AD 65` and center `1448 BC` to `2998 BC→AD 27` and center `1486 BC`. These are paired full-envelope transformations only; they do not redefine the `110` rail, the `70/72` carriers, or the historical anchor hierarchy.
 
-### D.33.4 Reciprocal File_69 guards — centrally registered; source insertion pending
+#### D.33.4 Reciprocal File_69 guards
 
-The following eight guards are registered centrally so that the later bounded reciprocal-source amendments can reproduce them verbatim. This control-only pass does not alter the named regular files.
+The eight guard texts below occur across thirteen sources. The five in §D.33.4A occur across a different set of thirteen. Check the individual source before proposing another insertion.
 
 Machine Guard [FILE_68 FILE_69 DOWNSTREAM ACCORDION ROUTING]:
 Final File_69 is the downstream explanation of File_68's reserved Lukan `76/77` distinction and extends File_68's fixed `70/72`, `110`, `180/182`, and `600/614` mechanism through Luke and Matthew. It does not revise File_68's source-critical §§1–4 proof, seven-week core, `AD 65` terminal, Cainan attribution, Joshua corridor, or fixed boundary functions. File_69's local use of `3366/2876/2386/1406 BC` and `3464/2960/2456/1448 BC` adds schematic occupant functions only; no File_69 generated coordinate becomes a File_68 Primary anchor.
@@ -6328,9 +6502,9 @@ Final File_69 may use File_18's restored/native-second-Cainan `27`-generation Ad
 Machine Guard [FILE_05 FILE_06 FILE_69 MOSAIC-CONQUEST ROUTING]:
 Final File_69 may use the schematic primary branch `2876→2386 BC=490` and the comparison `2386→1406 BC=980=14×70`, with companion `2960→2456→1448 BC`, to expose a Matthean Levi-branch Mosaic weave. File_05 retains `1446 BC` as the primary Exodus anchor and File_06 retains `1406 BC` as the historical Moses-death / Conquest transition. `2386/2456 BC` remain generated schematic Mosaic closes and are not historical Moses or Conquest anchors.
 
-### D.33.4A August 18 affected-only reciprocal guards — source insertion complete
+#### D.33.4A Additional reciprocal guards
 
-The following five guards are registered centrally and reproduced verbatim in exactly the thirteen affected sources. Files 12, 17, 20, and 22 retain their August 17 reciprocal controls unchanged and receive no August 18 replacement.
+The following five guards occur in thirteen affected sources. Files 12, 17, 20 and 22 retain their reciprocal controls from §D.33.4.
 
 Machine Guard [FILE_43 FILE_54 FILE_69 MATTHEAN-MICROCOSM ROUTING]:
 Final File_69 may register Matthew's undoubled `14|13|14=41`, Jeconiah-completed `14|14|14=42`, the reduced `62=21+41` composite, the leading `63=21+42` full-outer composite, and the `2806/2876 BC` primary and `2888/2960 BC` companion Abraham-head distinctions. File_43 retains control of LukeSpan, LukeIntervals, MattSpan_BirthHinge, MattSpan_Carrier, the `6 BC` hinge, the `36 BC` rail, and the original `2806/2876 BC` node-class distinction. File_54 retains control of the Rounded Scaffold / BJ comparison. No File_69 generated coordinate becomes a parent-file Primary anchor.
@@ -6347,28 +6521,23 @@ Final File_69 may register the center matrix `1406/1446/1448/1486 BC` and the pa
 Machine Guard [FILE_68 FILE_69 MATTHEAN-COVENANT-CENTER ROUTING]:
 Final File_69 extends File_68 downstream by identifying Matthew's `14|13|14` local microcosm, the covenant-Mirror fields `81=3×27` under both carriers, and the `1406/1446/1448/1486 BC` Mosaic center theorem. File_68 retains control of the source-critical seven-week proof, fixed `70/72` carriers, exact `110` rail, common `AD 65` terminal, Cainan attribution, translated boundary functions, and Joshua corridor. No August 18 File_69 generated coordinate becomes a File_68 Primary anchor or reassigns a File_68 occupant.
 
-### D.33.5 Claim-status and dependency boundary
+#### D.33.5 Claim-status and dependency boundary
 
 File_69 arithmetic facts are proof-bearing only under their declared count, carrier, terminal, rail, resolution, attribution, and node-class states. The mechanistic recurrence, Enoch-centered hinge, reverse `27`-row fingerprint, and sliding double-`14` Mosaic weave are strong structural inferences. Creation/Fall, Watcher, Exodus/Conquest, reconciliation, and Christological readings remain typological or theological. Exact multi-tradition compatibility supports shared chronographic grammar and providential synchronization but does not establish direct literary dependence.
 
-Final File_68 retains the source-critical seven-week proof, fixed coordinate grid, Cainan attribution mechanics, and common `AD 65` terminal. Files 43 and 54 retain the earlier Luke/Matthew and Rounded/BJ proof burdens. Files 12, 17, 18, 20, 22, 25, 29, 53, 05, and 06 retain their calendar, prophetic, table, BJ, cumulative, Decimal Invariance, Reconciliation, Exodus, and Conquest controls. The eight reciprocal guards above are active central routing controls, but their insertion into the regular source files remains a later bounded task.
+Final File_68 retains the source-critical seven-week proof, fixed coordinate grid, Cainan attribution mechanics, and common `AD 65` terminal. Files 43 and 54 retain the earlier Luke/Matthew and Rounded/BJ proof burdens. Files 12, 17, 18, 20, 22, 25, 29, 53, 05, and 06 retain their calendar, prophetic, table, BJ, cumulative, Decimal Invariance, Reconciliation, Exodus, and Conquest controls.
 
 No File_69 local generated, schematic, companion, transported, decimal-shadow, Mirror, appendix, or providential coordinate is promoted to the Restart Capsule Primary anchors inventory.
 
-### D.33.6 Registration status
+#### D.33.6 Registration scope
 
-Current Final File_69 retains the August 16 full pressure-test baseline: `147/147` Appendix A arithmetic rows, `119/119` additional scalar chains, `120/120` multiline derivations, `60/60` master-table coordinates, `90/90` local-cell invariants, and `30/30` dependency assertions PASS. The first August 17 amendment passes `298/298` focused checks including `34/34` arithmetic controls; the second passes `322/322` focused checks including `32/32` arithmetic controls. All `28` File_69 Machine Guards are reproduced verbatim above, and all `37` working-state rows are registered. The eight reciprocal guards are centrally registered but no regular source file, archive, manifest, index, landing page, derived publication layer, live deployment, or external archival capture is altered in this control-only pass.
+Section D.33 registers 36 File_69 guards. See §D.35.6 for the full count across sections. The reciprocal texts in §§D.33.4 and D.33.4A leave generated coordinates local.
 
+### D.34 Coordinated File_09/File_69 Cumulative-Substrate and Reciprocal Closure
 
-### D.33.7 August 18 registration status
+Use this section for File_09, the File_69 cumulative-substrate extension and the three reciprocal-source guards. See the dependency notes for Files 14, 20, 53, 61, 62 and 68.
 
-Current Final File_69 passes `416/416` full-source arithmetic, `323/323` Appendix A rows, and `365/365` structural assertions. All `36` File_69 Machine Guards and five new reciprocal guards are registered. Exactly thirteen affected reciprocal files are updated; Files 12, 17, 20, and 22 are excluded as unaffected. No generated coordinate is promoted.
-
-## D.34 Coordinated File_09/File_69 Cumulative-Substrate and Reciprocal Closure
-
-Registered August 20 2026 after Final File_09 and the renewed Final File_69 completed their verified cumulative-substrate sequence. This entry is affected-only: it registers File_09, extends File_69, records the three required reciprocal-source guards, and confirms the no-change review of Files 14, 20, 53, 61, 62, and 68.
-
-### D.34.1 Proof-burden routing
+#### D.34.1 Proof-burden routing
 
 | File / control | Controlling function after closure |
 |---|---|
@@ -6378,7 +6547,9 @@ Registered August 20 2026 after Final File_09 and the renewed Final File_69 comp
 | `File_22` | Scalar theorem `12558×300/299=12600` and `12558×70/69=12740`, including existing coordinate realizations. |
 | `File_63` | Scale-neutral carrier applications, including its distinct `3+2+2` Creation cell and Temple-directed `27×483` state. |
 
-### D.34.2 File_09 registered states
+#### D.34.2 File_09 registered states
+
+> **One Cumulative selection.** Carry one selected Shem position through the linked Cumulative lives in both directions between Adam and Moses. File_09 §3A.1 uses 2 + 3 + 2 whole years. Use 3.5 for the central interval only when the seasons are explicit. File_63 retains its own 3 + 2 + 2 arrangement (Capsule §§1.11 and 10.21).
 
 | State family | Registered values / handling |
 |---|---|
@@ -6392,9 +6563,11 @@ Registered August 20 2026 after Final File_09 and the renewed Final File_69 comp
 | Enoch phase clutch | Actual `8132–8125 BC` / `5879`; completed `8131–8124 BC` / `5880=12×490`; figurative companions remain generated. |
 | Mirror boundary | Same-side reciprocal/palindromic geometry remains distinct from Protocol 1/2, civil Cross-Mirror, and inverse processing. |
 
-### D.34.3 File_09 Machine Guards — new/updated verbatim registration
+#### D.34.3 File_09 Machine Guards — new/updated verbatim registration
 
 The active covenant-routing guard `[FILE_09 FILE_13 FILE_69 COVENANT-MIRROR ROUTING]` remains registered in inherited §D.33. The remaining `26` active File_09 guards are reproduced verbatim below; together §§D.33–D.34 register the complete `27/27` inventory.
+
+> **Reflection and elapsed time.** The earlier Protocol 1 civil rendering uses AD 1405. The symmetric Rounded label is AD 1406. For 1406 BC and AD 1406 the grid width is 2810 and the civil span is 2811. Under Protocol 2 the individual reflections are 1407t BC ↔ AD 1407n and 1406n BC ↔ AD 1406t. Put the AD interval in time order, then match the seasons. From 1407t BC to AD 1406t and from 1406n BC to AD 1407n each span is 2812. The guard’s 2813 and 2811 compare the same numeral and season across eras. Keep those lengths separate from the reflection of a point and the two Creation-to-Conquest comparisons of 5520 (File_51b §1.1a and Capsule §1.20.3).
 
 Machine Guard [FILE_09 CUMULATIVE / REGULAR]:
 
@@ -6429,6 +6602,8 @@ It is not the Rounded / Protocol 1 target `AD 1405`, where:
 Machine Guard [FILE_09 CONQUEST PHASE PAIR]:
 
 `1407t/1406n BC` is the Conquest-side phase pair. `1407t BC` marks the East side of Jordan Conquest start and occupation by the 2.5 tribes. `1406n BC` marks the later West side crossing and occupation by the other 10 tribes. Aaron died shortly before `1407t BC`; Moses died shortly before `1406n BC`; each was mourned 30 days. Preserve the approximately six-month gap.
+
+> **Author clarification of the tribal count.** At 1407t BC the eastern allotments represent two and a half tribal shares. At 1406n BC the western allotments represent **ten tribal names and nine and a half territorial shares**. Manasseh has a portion on each bank. Count the western half under one name and as half a share. The territorial total is 2.5 + 9.5 = 12. The phases remain half a year apart. Compare File_57 §4.3 for the two Manasseh positions in its own list.
 
 Machine Guard [FILE_09 MIRROR SUFFIX INVERSION]:
 
@@ -6647,20 +6822,20 @@ Machine Guard [FILE_09 THEOLOGY / ARITHMETIC BURDEN]:
 
 The Sabbath-rest reading in §3 explains the theological meaning of the `6000`-year Priestly conversion. It must not replace the arithmetic operator, endpoint state, phase-pair state, or civil-span guard.
 
-### D.34.4 File_69 cumulative-substrate extension states
+#### D.34.4 File_69 cumulative-substrate extension states
 
 | State family | Registered values / handling |
 |---|---|
 | File_09 proof-burden handoff | File_09 owns cumulative source mechanics; File_69 owns cross-schematic interpretation. |
 | Actual / completed Enoch rails | `8132–8125` versus `8131–8124 BC`; actual source and generated completion are non-competing. |
-| Same-side complement axes | `C_E(x)=8132−x`; `C_A(x)=8622−x`; scalar match does not erase node class. |
+| Same-side complement axes | `C_E(x)=8132−x`; `C_A(x)=8622−x`; scalar match does not erase node-class. |
 | Complement identities | `8132−5256=2876`; `8622−5256=3366`; crossed Luke/Matthew Enoch sums remain same-side complement geometry. |
 | Resolution hierarchy | Cumulative corroboration of `70/72 → 180/182 → 490/504 → 600/614`; inherited File_68/File_69 definitions remain controlling. |
 | Shared scalars | `5880`, `12600`, and `12740` require endpoints/operator/node-class every time. |
 | Measurement firewall | Overlapping `490`s, full `497`, and completed `504` are distinct measurements. |
 | Primary-anchor ceiling | All new cumulative-interface and complement coordinates remain non-Primary. |
 
-### D.34.5 File_69 additional Machine Guards — verbatim registration
+#### D.34.5 File_69 additional Machine Guards — verbatim registration
 
 Machine Guard [FILE_69 FILE_09 CUMULATIVE-SUBSTRATE PROOF-BURDEN]:
 Final File_09 controls the four-state cumulative matrix, bilateral Key completions, birth-law propagation, Shelah seam, `12558/12600/12740`, and actual/completed Enoch rails. File_69 may interpret those states only after its inherited counts, terminal, rail, carriers, and coordinate tables are generated. No File_09 generated companion becomes a File_18 row or an input that retrodefines the File_69 generator.
@@ -6692,7 +6867,7 @@ Machine Guard [FILE_69 483 / 490 / 497 / 504 MEASUREMENT]:
 Machine Guard [FILE_69 FILE_63 27×483 ENDPOINT NON-COLLAPSE]:
 Final File_09's Exodus-directed `14487→1446 BC=27×483` and File_63's Temple-directed cumulative `27×483` execution share a scalar only. Their endpoints, node classes, and file functions remain distinct, and neither becomes a new repository Primary anchor.
 
-### D.34.6 Reciprocal-source Machine Guards — verbatim registration
+#### D.34.6 Reciprocal-source Machine Guards — verbatim registration
 
 Machine Guard [FILE_18 FILE_09 FILE_69 RESTORED-CAINAN / APPARENT-ADAM ROUTING]:
 `14501–14494 BC`, Moses-side center `14496 BC`, Aaron whole-year node `14499 BC`, and Aaron phase-resolved node `14499.5 BC` are derived companion values generated from File_18 source rows under `+460` and localized `+30`. They are not inherited raw data, do not revise the base Apparent-Adam or restored-Cainan Creation rows, and are not repository Primary anchors. Final File_09 controls their cumulative derivation; Final File_69 controls only the downstream genealogical interpretation.
@@ -6703,7 +6878,7 @@ Final File_09 may expose bilateral endpoint anatomy and the decompositions `42=2
 Machine Guard [FILE_09 FILE_63 CREATION-CELL / `27×483` NON-COLLAPSE]:
 Final File_09's whole-year `2+3+2` Creation envelope does not replace File_63's Day-1/Day-4/Day-6/week-close `3+2+2` cell. Final File_09's Exodus-directed generated head `14487 BC → 1446 BC = 27×483` and File_63's Temple-directed cumulative `27×483` execution share a scalar only. Their endpoints, node classes, operators, and file functions remain distinct; neither promotes the other's generated coordinates to Primary anchors.
 
-### D.34.7 Affected-only review and anchor-tier result
+#### D.34.7 Affected-only review and anchor-tier result
 
 | Reviewed file | Disposition |
 |---|---|
@@ -6712,13 +6887,13 @@ Final File_09's whole-year `2+3+2` Creation envelope does not replace File_63's 
 | `File_61`; `File_62` | No amendment. They already route File_09 as cumulative architecture and retain their local Mosaic clutch / birth-law proof burdens. |
 | `File_68` | No amendment. Its source-critical and seven-week proof spine remains unchanged; File_69 is downstream. |
 
-No File_09/File_69 derived or generated coordinate is promoted to the Restart Capsule Primary anchors inventory. Repository Change Archive, Publication Manifest, indexes, landing pages, deployment, and external archival recapture remain the next coordinated release stage.
+No File_09/File_69 derived or generated coordinate is promoted to the Restart Capsule Primary anchors inventory.
 
-## D.35 File_69 Genesis *Toledot–Shemot* / Regular-MT Atonement Closure
+### D.35 File_69 Genesis *Toledot–Shemot* / Regular-MT Atonement Closure
 
-Registered August 21 2026 after renewed Final File_69 completed the Genesis-literary and regular-MT reopening. This entry registers only the new File_69 states and fifteen guards, records the affected-only reciprocal review, and preserves all parent-file proof burdens and the Primary-anchor inventory.
+Use this section for the File_69 Genesis literary and Regular MT comparisons and their fifteen guards. Parent sources retain their proof burdens and the Primary anchors inventory is unchanged.
 
-### D.35.1 Proof-burden routing
+#### D.35.1 Proof-burden routing
 
 - Final File_69 remains the sole controller of the new Terah-to-*shemot* decennial accordion and its literary-chronological synthesis.
 - File_01 / File_04 / File_07 retain Abraham–Sarah, Jacob, Creation-week, and Day-13/Day-14 parent controls.
@@ -6729,7 +6904,9 @@ Registered August 21 2026 after renewed Final File_69 completed the Genesis-lite
 - Files 43 / 54 / 68 retain the Luke–Matthew and Enochic parent proof spines.
 - No parent file imports File_69's generated ladder, local `10`-year resolution, or co-registered labels as new source data or Primary anchors.
 
-### D.35.2 Registered working states
+#### D.35.2 Registered working states
+
+> **Conditional extension to Enoch.** The restored-Cainan comparison in File_69 §5B.9 extends the Regular Gears back to Creation and Enoch for this example. Its G3 dates shift both G2 endpoints by two years, preserving 980 between corresponding boundaries and 987 across the outer limits. Ordinary Regular Gear selection remains confined to Noah and Shem (Capsule §§1.5 and 10.22).
 
 | State family | Registered values / handling |
 |---|---|
@@ -6753,7 +6930,7 @@ Registered August 21 2026 after renewed Final File_69 completed the Genesis-lite
 | Atonement-Weave interpretation | `6+1+6+1`, `13→14`, `28`, and `42` are interpreted theologically only after textual placement, chronology, and arithmetic are established. |
 
 
-### D.35.3 File_69 additional Machine Guards — verbatim registration
+#### D.35.3 File_69 additional Machine Guards — verbatim registration
 
 Machine Guard [FILE_69 FIRST-TOLEDOT LITERARY-HINGE / DAY-ASSIGNMENT]:
 Genesis 2:4 stands after Genesis 2:1–3 and opens a recapitulated Day-6 human-formation narrative. The literary hinge may be compared with `6+1|6+1`, but the heading itself must not be assigned Day 6, Day 7, Day 13, Day 14, or a BC date. The Day-13/Day-14 recovery reading remains typological and dependency-controlled.
@@ -6800,7 +6977,7 @@ The common `1260`, half-week `3.5`, death, resurrection, and ascent grammar may 
 Machine Guard [FILE_69 ATONEMENT-WEAVE CLAIM HIERARCHY]:
 Textual placement and source-controlled chronology carry the first layer; exact arithmetic carries the second; structural recurrence carries the third; the Atonement Weave carries the theological interpretation. Day-13/Day-14, garments-of-skins, Cross, recovery, resurrection, and ascent language must not replace or generate the textual and arithmetic proof.
 
-### D.35.4 Affected-only reciprocal review
+#### D.35.4 Affected-only reciprocal review
 
 | Reviewed file(s) | Disposition |
 |---|---|
@@ -6814,22 +6991,20 @@ Textual placement and source-controlled chronology carry the first layer; exact 
 
 No reciprocal content source is replaced in this closure.
 
-### D.35.5 Anchor-tier and publication boundary
+#### D.35.5 Anchor-tier and publication boundary
 
-All August 21 File_69 regular-MT ladder nodes, co-registered labels, local-resolution values, Gear companions, and literary-heading correlations remain dependency-controlled or generated states. None is added to the Restart Capsule Primary anchors inventory.
+All File_69 regular-MT ladder nodes, co-registered labels, local-resolution values, Gear companions, and literary-heading correlations remain dependency-controlled or generated states. None is added to the Restart Capsule Primary anchors inventory.
 
-Repository Change Archive, Publication Manifest, indexes, landing pages, deployment, and external archival recapture remain later release work.
+#### D.35.6 File_69 guard count
 
-### D.35.6 Registration status
-
-Final File_69 retains the August 21 verification basis: `208/208` canonical arithmetic rows in two engines; `876/876` full-source equalities; `57/57` integrated controls; `25/25` critical chains; `27/27` adversarial substitutions; `5/5` genealogy seams; `16/16` literary controls; `9/9` protected regions; and `61/61` source Machine Guards. All fifteen new guards are reproduced verbatim above. No proof equation, coordinate, count, carrier, rail, operator, node-class, dependency boundary, or Primary-anchor tier is changed by registration.
+File_69 has 62 guards. Count 36 in §D.33, ten in §D.34, fifteen in §D.35 and one reciprocal guard in §D.36.4. See Capsule §§10.21–10.23.
 
 
-## D.36 File_70 Genesis *Toledot* Atonement-Weave Capstone
+### D.36 File_70 Genesis *Toledot* Atonement-Weave Capstone
 
-Registered August 22 2026 after author-invoked Finalization, Independent Pass 2 Verification, and the combined full pressure test. This entry registers the Final File_70 state vocabulary and all `30` File_70 Machine Guards, records two affected reciprocal routes, and preserves all parent proof burdens and the Primary-anchor inventory.
+This section covers the File_70 capstone vocabulary, 30 File_70 guards and two reciprocal routes. All parent proof burdens and the Primary-anchor inventory remain in force.
 
-### D.36.1 Proof-burden routing
+#### D.36.1 Proof-burden routing
 
 - File_68 retains the Enochic seven-week source-critical proof, fixed `70/72` carriers, `180/182` resolution, `360/364` distinction, and `AD 65` terminus. Its existing downstream route through File_69 is sufficient; no File_68 source amendment is required.
 - File_69 retains the Enoch-centered genealogical accordion, first-*toledot* literary hinge, ten/eleven count distinction, Terah corridor, regular Creation rails, and Gear-2/Gear-3 Enoch co-registration.
@@ -6838,16 +7013,18 @@ Registered August 22 2026 after author-invoked Finalization, Independent Pass 2 
 - File_70 controls only the new `7+7 | 70+70 | 7+7` scale palindrome, the `2340/2352/2366` Creation–Joseph executions, the bounded narrative synthesis, and the capstone arrangement.
 - No File_70-local generated coordinate or narrative correspondence is imported into a parent file as source data or promoted to the Primary anchors inventory.
 
-### D.36.2 Registered working states
+#### D.36.2 Registered working states
+
+> **Scope of the Gear 1 appendix.** The 4119/4112/4105 BC sequence in File_70 §§A.10 and C.4 assumes a conditional extension of Gear 1 to Creation. Selecting Gear 1 for Noah alone leaves the ordinary Creation dates unchanged (File_78 §2.3). For the restored-Cainan comparison, the Gear 3 parallel remains subject to the qualification and the inherited comparison in §§D.35.2–3.
 
 | State family | Registered values / handling |
 |---|---|
 | Files 68–70 capstone state | File_68 controls the Enochic mainframe; File_69 controls the genealogical accordion and Genesis *toledot–shemot* interface; File_70 supplies the downstream Genesis narrative capstone. |
-| Ten-major / eleven-occurrence *toledot* state | Ten major sections and eleven formula occurrences remain simultaneous, non-identical registers; Terah is the exact `5|1|5` center only in the eleven-occurrence register. |
-| First–middle–last scale palindrome | `7+7 | 70+70 | 7+7 = 14|140|14`; distinct rails, not one continuous elapsed span. |
+| Ten-major / eleven-occurrence *toledot* state | Ten major sections and eleven formula occurrences remain simultaneous, non-identical registers; Terah is the exact `5\|1\|5` center only in the eleven-occurrence register. |
+| First–middle–last scale palindrome | `7+7 \| 70+70 \| 7+7 = 14\|140\|14`; distinct rails, not one continuous elapsed span. |
 | First-*toledot* hinge / doubled-heptad state | Genesis 2:4 follows the completed first Creation week and opens the recapitulated human narrative; the heading is not dated. Standard `4121/4114/4107 BC`; restored-Cainan `4251/4244/4237 BC`. |
-| Terah double-seventy center | `2296→2226→2156 BC=70+70`, internally `(60+10)|(60+10)` under the declared Terah/Noah/Sarah node classes. |
-| Jacob bridal mixed-resolution palindrome | `1929→1922→1915 BC=7+7` with the bounded `7 years | 7 days || 7 days | 7 years` scale palindrome; Rachel's corresponding week remains strong inference. |
+| Terah double-seventy center | `2296→2226→2156 BC=70+70`, internally `(60+10)\|(60+10)` under the declared Terah/Noah/Sarah node classes. |
+| Jacob bridal mixed-resolution palindrome | `1929→1922→1915 BC=7+7` with the bounded `7 years \| 7 days \|\| 7 days \| 7 years` scale palindrome; Rachel's corresponding week remains strong inference. |
 | Joseph final-*toledot* state | `1915−17=1898 BC`; `1898→1885→1878→1871 BC=13+7+7=13+14`. `1898 BC` remains File_70-local. |
 | Prophetic exposure state | `4238−1898=2340=13×180=6.5×360`; stripping and false death-token correspondence. |
 | Priestly covering state | `4237−1885=2352=14×168=7×336=48×49`; covering/investiture correspondence. |
@@ -6861,7 +7038,9 @@ Registered August 22 2026 after author-invoked Finalization, Independent Pass 2 
 | Claim hierarchy | Text/literary placement → source chronology → arithmetic → structure/lexicon → typology/Atonement → providential synchronization. |
 
 
-### D.36.3 File_70 Machine Guards — verbatim registration
+#### D.36.3 File_70 Machine Guards — verbatim registration
+
+> **File_70 scope.** Pass 1A in the guard below refers to File_70’s own review. The 130-row manifest and the expanded inventory in §D.39 have different scopes.
 
 Machine Guard [FILE_70 FILE_68/FILE_69/FILE_29 PARENT NON-REPLACEMENT]:
 File_68 retains the Enochic seven-week and carrier proof; File_69 retains the genealogical accordion, first-*toledot* hinge, Terah corridor, and Genesis *toledot–shemot* proof; File_29 retains the `7/13` Reconciliation and Atonement grammar. File_70 supplies a downstream Genesis narrative synthesis and new coordinate executions only.
@@ -6954,7 +7133,7 @@ Machine Guard [FILE_70 ENOCH–JOSEPH JUBILEE PARTITION EVIDENCE-FAMILY RESTRAIN
 `980=20×49`, `1372=28×49`, `2352=48×49=7×336`, and `20+28=48` are one partition family centered on `3257 BC`. Equivalent factorizations and the nested forms `490+490=7×(70+70)=70×(7+7)` must not be counted as separate independent witnesses.
 
 
-### D.36.4 Reciprocal-source guards
+#### D.36.4 Reciprocal-source guards
 
 Machine Guard [FILE_69 FILE_70 TOLEDOT-ATONEMENT CAPSTONE ROUTING]:
 Final File_70 is the downstream Genesis narrative capstone to Final Files 68–69. It may use File_69's first-*toledot* hinge, ten/eleven count distinction, Terah `70+70` center, regular Creation rails, and Gear-2 Enoch `3264/3257 BC` co-registration to execute `7+7 | 70+70 | 7+7`, `2340/2352/2366`, and the bounded Enoch–Joseph Jubilee partition. File_69 retains control of the genealogical accordion, regular-MT *toledot–shemot* proof, generated coordinates, and Gear-2/Gear-3 distinction. No File_70-local coordinate or narrative synthesis becomes a File_69 Primary anchor or replaces its proof spine.
@@ -6963,7 +7142,7 @@ Machine Guard [FILE_29 FILE_70 ATONEMENT-WEAVE EMBODIMENT ROUTING]:
 Final File_70 may present the first–middle–last *toledot* palindrome, Joseph's `13+7+7`, the `2340/2352/2366` calendar-half bridge, the garment death-token/investiture reversal, and Nisan `14/15` as a downstream Genesis embodiment of File_29's Reconciliation Fractal. File_29 retains control of the theological meaning of `7`, `13`, `14`, `91`, `910`, covering, curse, and reconciliation. File_70's chronology and narrative correspondences do not create a new File_29 arithmetic driver, prove sacrifice in Genesis 37, or establish direct literary dependence.
 
 
-### D.36.5 Affected-only reciprocal disposition
+#### D.36.5 Affected-only reciprocal disposition
 
 | File | Disposition |
 |---|---|
@@ -6972,15 +7151,15 @@ Final File_70 may present the first–middle–last *toledot* palindrome, Joseph
 | `File_68` | No amendment. Its existing File_68→File_69 downstream guard already preserves the exact parent-proof boundary through which File_70 receives the Enochic mainframe. |
 | Files `00`, `04`, `05`, `07`, `11`, `12`, `16`, `17`, `18`, `34`, `51a`, `54`, `61` | No amendment. Existing source, operator, node-class, claim-status, and non-retrojection controls are sufficient. |
 
-### D.36.6 Verification and release state
+#### D.36.6 Guard scope
 
-Final File_70 retains its verified source basis: `543/543` consolidated checks; `151/151` arithmetic rows; `71/71` additional source equalities; `39/39` claims; `30/30` File_70 Machine Guards; `22/22` parent-source assertions; and `35/35` adversarial substitutions. The Register reproduces the thirty source guards verbatim and adds two reciprocal guards. The Capsule Primary anchors line remains byte-identical. No post-registration proof revision is made.
+Keep the thirty capstone guards separate from the two reciprocal guards. For the complete File_70 inventory see §D.39.1.
 
-## D.37 File_70 Jacob Burial-Day / Day–Year Calibration Amendment
+### D.37 File_70 Jacob Burial-Day / Day–Year Calibration Amendment
 
-Registered August 23 2026 after renewed author-invoked Finalization, Independent Pass 2 Verification, and the combined pressure test. This entry is **additive** to §D.36: the August 22 capstone registration, its `30` source guards, and its two reciprocal guards remain unchanged. Section D.37 registers only the eight amendment guards and the bounded review disposition.
+This entry adds eight File_70 guards to §D.36 and records the bounded reciprocal review. The 30 capstone guards and two reciprocal guards in §D.36 retain their scope.
 
-### D.37.1 Amendment hierarchy and proof-burden routing
+#### D.37.1 Amendment hierarchy and proof-burden routing
 
 1. **Primary theorem — death-centered bilateral `70+7`:**
 
@@ -7005,12 +7184,14 @@ Registered August 23 2026 after renewed author-invoked Finalization, Independent
 
 5. **Operator ceiling:** the registered Jacob/Ezekiel/Daniel evidence does not authorize indiscriminate conversion of biblical days, months, weeks, mourning periods, or ritual durations into years.
 
-### D.37.2 Registered working states
+#### D.37.2 Registered working states
+
+> **Which days are explicit.** File_70 compares the numbered 70 and 7 days in the burial account with years on either side of Jacob’s death. The journey has no stated duration. The day-year comparison leaves that interval open. Use File_78 §1.1 for the separate mapping at Christ.
 
 | State family | Registered values / handling |
 |---|---|
 | Jacob burial numbered-station state | Genesis 50 explicitly numbers `70` days of Egyptian mourning and `7` days at Atad; the travel interval is unnumbered. |
-| Jacob death-centered bilateral `70+7` state | Backward from `1859 BC`: `1859→1929→1936=70+7`; forward: `1859→1789→1782=70+7`; full rail `7+70 | 70+7`. |
+| Jacob death-centered bilateral `70+7` state | Backward from `1859 BC`: `1859→1929→1936=70+7`; forward: `1859→1789→1782=70+7`; full rail `7+70 \| 70+7`. |
 | Jacob birth-to-Haran recurrence | `2006→1936→1929 BC=70+7`; Jacob's full biography remains `70+7+70=147`. |
 | `1936 BC` cross-modal co-registration | Regular Jacob age `70`; cumulative Jacob-death / Levi-birth boundary; `490` head relative to `1446 BC`; shared label without event collapse. |
 | Haran-month / embalming `30+40` state | `1929→1859=70=30+40`; one month is explicit at Haran; `40` embalming days are explicit at death; the death-side `30` is derived as `70−40`. |
@@ -7023,7 +7204,7 @@ Registered August 23 2026 after renewed author-invoked Finalization, Independent
 | Daniel 12 half-week control | Disclosure/restoration context `538–536 BC`; controlled year-scale rails `1876→586=1290` and `1846→586=1260`; distinct heads and shared endpoint. |
 | Evidence-accounting state | Bilateral arms, equivalent factorizations, `140`, `170`, `210`, and `1470` remain coordinated consequences, not a multiplied witness count. |
 
-### D.37.3 Eight amendment Machine Guards — verbatim registration
+#### D.37.3 Eight amendment Machine Guards — verbatim registration
 
 Machine Guard [FILE_70 JACOB BURIAL `70+7` NUMBERED-STATIONS / ELAPSED-TIME FIREWALL]:
 Genesis 50 explicitly numbers `70` days of Egyptian mourning and `7` days of mourning at Atad before burial. The intervening journey is unnumbered. File_70 may treat the two notices as a `70+7` ritual sequence, but it must not claim exactly `77` uninterrupted elapsed days from Jacob's death to Machpelah or relocate the seven-day mourning to the cave itself.
@@ -7049,7 +7230,7 @@ Machine Guard [FILE_70 `1260/1290` HALF-WEEK NON-COLLAPSE]:
 Machine Guard [FILE_70 DAY–YEAR EVIDENCE-FAMILY / ONE-MONTH NON-OVERCOUNT]:
 The bilateral `70+7`, `30+40`, `140`, `170`, `210`, `1470`, and related factorizations are coordinated consequences of one Jacob–Sarah–Machpelah field and must not be counted as wholly independent witnesses. Genesis 29:14's one-month datum may serve Appendix C and §5.4 only as one disclosed datum.
 
-### D.37.4 Affected-only reciprocal-source review
+#### D.37.4 Affected-only reciprocal-source review
 
 | File | Scope reviewed | Existing control / reason | Disposition |
 |---|---|---|---|
@@ -7073,21 +7254,17 @@ The bilateral `70+7`, `30+40`, `140`, `170`, `210`, `1470`, and related factoriz
 
 No reciprocal content source is amended. In particular, the existing File_69 and File_29 reciprocal guards remain sufficient and are retained verbatim at §D.36.4.
 
-### D.37.5 Verification and control state
+#### D.37.5 Guard scope
 
-- Inherited File_70 source guards at §D.36: `30/30`, byte-identical.
-- New amendment guards at §D.37: `8/8`, verbatim and unique.
-- Total File_70 source guard inventory: `38/38`.
-- Existing reciprocal guards at §D.36.4: `2/2`, byte-identical.
-- Retained Final-source verification basis: `781/781` executable checks; `200/200` canonical arithmetic rows; `54/54` independently rebuilt amendment rows; `563/563` additional equalities; `24/24` claims; `19/19` parent assertions; `40/40` adversarial attacks.
-- No arithmetic equation, coordinate, parent operator, node class, dependency boundary, or Primary-anchor tier changes during registration.
-- No reciprocal content-source replacement is produced.
+These eight guards apply to the amendment. For the complete File_70 inventory see §D.39.1.
 
-## D.38 Nested `±2 / ±720` Three-Gear Control Correction
+### D.38 Nested `±2 / ±720` Three-Gear Control Correction
 
-Registered August 25 2026 after the author identified that the inherited `+2 local rail / +720 scale-state` firewall preserved unit separation but exposed only one side of each wheel. This correction is **modal-state and Machine-Guard work, not an arithmetic revision**. It supersedes the one-sided operative wording in §31.156, §32N, §32U, §D.10, and the corresponding prior source guards while retaining those migrated passages as source history.
+Read the `+2 local rail / +720 scale-state` rule on both sides of each wheel, keeping the units distinct. This modal-state and Machine Guard correction supersedes the one-sided operative wording in §31.156, §32N, §32U, §D.10 and the corresponding earlier source guards. It leaves the arithmetic unchanged.
 
-### D.38.1 Controlling topology
+#### D.38.1 Controlling topology
+
+> **People and units.** Regular Gear selection applies to Noah and Shem. Measured from Shem’s center, two MT years on either side give 720 literal days on either side. The day–year comparison reads these as 720 literal SKL years. Use a further local ±2 years for a ruler only where specified. The Aaron–Moses interval belongs to the biblical Cumulative calculation (File_79 §1.2 and Capsule §§1.5 and 8.2a).
 
 File_11 remains the absolute Three-Gear controller:
 
@@ -7133,7 +7310,9 @@ Therefore:
 
 The first equation defines the macro tooth. The second defines a further traversal; it does not collapse `2`, `720`, and `259200` into one unit.
 
-### D.38.2 Nested local teeth within macro gears
+#### D.38.2 Nested local teeth within macro gears
+
+> **Which positions to display.** Every SKL and Berossus date has a local +2 companion. Use the base unless a companion is selected. In File_26 §8.4 the default Long pair is `2886/2856 BC` (Apparent Age / base), with the 720-year shift at zero. Taking +2 at both dates gives `2888/2858 BC`. The four positions in order give `2 + 28 + 2 = 32`. The middle three years in the biblical Cumulative `2 + 3 + 2` come from Aaron and Moses. In §8.2 the same 46000 years from 45966n and 45968n BC lead to AD 35n and AD 33n respectively.
 
 For a declared macro member `M`, the optional local subrail is:
 
@@ -7151,7 +7330,9 @@ For a center coordinate `D`, the complete nested matrix is:
 
 BC display order may reverse which coordinate is visually earlier or later; the algebraic state labels remain centered on the declared `D`. For example, with `D=262086 BC`, the BC-facing center wheel may be displayed `262088/262086/262084 BC`; at the `D+720=262806 BC` macro member, the nested wheel may be displayed `262808/262806/262804 BC`. A local subrail is admitted only where the source file explicitly opens it for phase, Mirror, or rail-closure work. It creates no new ancient source datum, raw table row, proof witness, target hit, or Primary anchor.
 
-### D.38.3 Orthogonal `+30` rail and the `690/720/750` field
+#### D.38.3 Orthogonal `+30` rail and the `690/720/750` field
+
+> **Which endpoint moves.** The ±30 in §D.38.1 describes how a span changes when one named endpoint receives +30. For an SKL calculation, select the macro and local positions first, apply any declared +30 at the source, then project the resulting date to Mod50 and its Mod50 value to Mod500 (File_79 §1.2).
 
 The `+30 Apparent Mode` remains orthogonal and is applied after selection of the macro and local Gear states. For a declared adjacent-macro comparison in which one endpoint occupies the `+30` rail:
 
@@ -7169,7 +7350,7 @@ and:
 
 This is a bounded state comparison, not an uncertainty interval, tolerance, or general permission to choose arbitrary `±30` endpoint combinations.
 
-### D.38.4 Mirror orientation and source-state identity
+#### D.38.4 Mirror orientation and source-state identity
 
 Mirror inversion may reverse the **Gear-facing order** because left/right, earlier/later, or Gear-1/Gear-3 direction is viewed from the opposite side. It does not:
 
@@ -7181,14 +7362,14 @@ Mirror inversion may reverse the **Gear-facing order** because left/right, earli
 
 Where phase suffixes are active, they must still be paired under the controlling File_09 / File_12 suffix-inversion rules. The nested-wheel correction supplies coordinate teeth; it does not introduce a new Mirror arithmetic.
 
-### D.38.5 Superseding repository guard
+#### D.38.5 Superseding repository guard
 
 Machine Guard [NESTED `±2 / ±720` THREE-GEAR CONTROL]:
 The ordinary Three-Gear field is `+0/+2/+4` in absolute notation and `−2/0/+2` when centered on Gear 2 / Shem. Under the SKL `360:1` dilation, the centered field is `−720/0/+720`. The local and macro wheels are homologous scale states but non-interchangeable units. Each admitted macro member may carry a nested local `−2/0/+2` subrail only when explicitly opened. Existing `+2` and `+720` rows are selected-member displays, not the complete wheel. The `+30 Apparent Mode` is orthogonal and applied last; `7200=6480+720` remains a distinct maximum/container state. Mirror inversion may reverse Gear-facing order, but it does not rename source-coordinate states, alter suffix rules, or collapse local, macro, and maximum units.
 
 This guard supersedes the operative scope of prior one-sided guards. The old rows remain valid examples and source-history statements.
 
-### D.38.6 Amended source guards — verbatim registration
+#### D.38.6 Amended source guards — verbatim registration
 
 Machine Guard [SKL NESTED `±2 / ±720 / 7200` THREE-GEAR CONTROL]:
 File_11's ordinary Three-Gear field is `+0/+2/+4` in absolute notation and `−2/0/+2` when centered on Gear 2 / Shem. Under the SKL `360:1` dilation, the centered field is `−720/0/+720`. The local and macro wheels are homologous scale states but not interchangeable units; each admitted macro member may carry its own nested local `−2/0/+2` subrail only when explicitly opened. Existing `+2` and `+720` rows are selected-member displays, not the whole wheel. The `+30 Apparent Mode` is orthogonal and applied last; `7200 = 6480+720` remains a distinct maximum/container state. Mirror inversion may reverse Gear-facing order, but it does not rename the coordinate states or collapse local, macro, and maximum units.
@@ -7202,7 +7383,7 @@ File_11's ordinary Three-Gear field is `+0/+2/+4` in absolute notation and `−2
 Machine Guard [FILE_50C NESTED `±2 / ±720` THREE-GEAR CONTROL]:
 The ordinary Three-Gear field is `+0/+2/+4` in absolute notation and `−2/0/+2` when centered on Gear 2 / Shem. Under the SKL `360:1` scalar, the centered macro field is `−720/0/+720`. The units are distinct but homologous: a declared macro member may carry a nested local `M−2/M/M+2` subrail. File_50c itself executes only the rigid macro bracket generated from `M`; a nested local subrail, `+30 Apparent Mode`, or the `690/720/750` comparison may not create another target, hit, coordinate-family identity, or scan witness. Existing `+2` and `+720` labels remain valid selected-member displays.
 
-### D.38.7 Affected-only disposition
+#### D.38.7 Affected-only disposition
 
 | File / control | Disposition |
 |---|---|
@@ -7211,23 +7392,19 @@ The ordinary Three-Gear field is `+0/+2/+4` in absolute notation and `−2/0/+2`
 | `File_34` | Bounded state-register, Cosmic-Pixel, and Machine-Guard replacement. Full derivation, corridors, anchors, and phase machinery unchanged. |
 | `File_18` | Bounded table-vocabulary and Machine-Guard replacement. No raw data row, date, table arithmetic, or Primary anchor added or changed. |
 | `File_50c` | Bounded state/guard replacement. The rigid macro bracket remains the only executable local operator; scan totals `72/28/16` and all target matrices remain unchanged. |
-| `Restart Capsule v11.46` | Superseding central routing and Mirror-orientation statement added; Primary anchors line preserved. |
-| `File_70` | Final seven-stage Mirror capstone cites this control. All current File_70 guards are registered across §§D.36–D.39; Finalization changes no guard body or source state. |
+| Restart Capsule | See §10.25 for central routing and Mirror orientation. |
+| `File_70` | The seven-stage Mirror capstone uses this control. For the complete guard inventory see §D.39.1. |
 | Other content sources | No amendment required in this package. Existing selected `+2` / `+720` examples remain valid under §D.38. |
 
-### D.38.8 Verification and control state
+#### D.38.8 Unit checks
 
-- Source guard fidelity: Files 21, 34, 18, and 50c guards reproduced here verbatim.
-- Unit identities checked: `2×360=720`; `720×360=259200`; `720±30=690/750`; `690×25/23=750`.
-- No source chronology, Primary anchor, raw table row, target matrix, hit count, or Mirror formula changes.
-- Prior File_70 registrations at §§D.36–D.37 remain unchanged.
-- Repository Change Archive, Publication Manifest, publication indexes, deployment, and external archival capture remain separate.
+`2×360=720`, `720×360=259200`, `720±30=690/750` and `690×25/23=750`. Use the four source guards for Files 21, 34, 18 and 50c. Existing chronology, Primary anchors, raw tables, target matrices, hit counts, Mirror formulas and File_70 registrations retain their scope.
 
-## D.39 File_70 Cumulative/SKL/Seven-Stage Macro-Capstone Registration
+### D.39 File_70 Cumulative/SKL/Seven-Stage Macro-Capstone Registration
 
-### D.39.1 Registration scope and inventory
+#### D.39.1 Registration scope and inventory
 
-The current File_70 source contains `57` active, unique Machine Guards:
+The 57 File_70 guards tallied below and the single reciprocal guard in §D.41.5 give 58 (§D.41.7). Use §D.41.5 in place of the wording in §D.40.5.
 
 ```text
 30  inherited File_70 capstone guards — §D.36
@@ -7240,7 +7417,9 @@ Section §D.38 remains the repository-wide shared nested `±2 / ±720` Three-Gea
 
 The registration audit supersedes the earlier shorthand that only five File_70 guards remained local. The complete comparison of the current source against §§D.36–D.37 found `19` unregistered source guards; all are registered below verbatim.
 
-### D.39.2 Registered modal and claim-control states
+#### D.39.2 Registered modal and claim-control states
+
+> **Two nearby deep-time spans.** From the same Short origin at 262086 BC, 2886 BC gives 259200 = 720 × 360. The 2876 BC endpoint gives 259210 = 10 × 161². The ten-year difference belongs to the two endpoints (File_70 Appendix E.5C, Files 10 and 21).
 
 | State | Principal values / form | Control disposition |
 |---|---:|---|
@@ -7251,13 +7430,13 @@ The registration audit supersedes the earlier shorthand that only five File_70 g
 | Terah appendix center | `2642 BC`; `2646t/2645n BC` | appendix-only same-side / Mirror distinction |
 | SKL extra-macro extension | `44590`; `65520`; `432000`; `458640`; `259210` | dependency-controlled; nonliteral deep-time ceiling |
 | `2876 BC` interface | Enoch close / Matthean Abraham head / SKL Jubilee Pivot | shared coordinate; node classes remain distinct |
-| Seven-stage scale involution | `+1…+7 | −7…−1` | ordinal index, not signed duration |
+| Seven-stage scale involution | `+1…+7 \| −7…−1` | ordinal index, not signed duration |
 | Time–times–half product | `65520+131040+262080=458640` | one bounded `360×364` family |
 | Index-6 one-seventh state | `65520=458640/7`; `64800=453600/7` | only the declared paired tracks |
 | Station-6/7 four-time completion | `524160`; `518400` | wilderness `40` is a seam, not an addend |
 | Creation-day correspondence | Days `1–7` mapped structurally to stations `1–7` | theological index; no uniform multiplier or dependence proof |
 
-### D.39.3 File_70 Machine Guards — verbatim registration
+#### D.39.3 File_70 Machine Guards — verbatim registration
 
 Machine Guard [FILE_70 HEPTADIC SCALE / UNIT NON-COLLAPSE]:
 The values `7`, `49`, `70`, `490`, `3430`, `4900`, and `7000` may express one heptadic grammar at different scales only when the active unit is stated. Days, ordinary years, `70`-year units, Jubilees, Abrahamic `175`-year units, and calendar-half units may not be summed or identified merely because each contains a factor of seven.
@@ -7316,36 +7495,25 @@ Index `+6` may be identified as one-seventh of Index `+7` only in the declared p
 Machine Guard [FILE_70 CREATION-DAY INDEX / UNIFORM-MULTIPLIER / DEPENDENCE CEILING]:
 The seven stations may be compared structurally with Creation Days 1–7: light/lights, waters, humanity/Fall, and Sabbath/Mirror. The station number is an ordinal theological index, not a claim that one uniform multiplier generates all seven scales, that Genesis encodes the SKL coordinates explicitly, or that direct literary dependence among Genesis, Enoch, Daniel, Matthew, Luke, and the surviving SKL has been proved.
 
-### D.39.4 Affected-only reciprocal disposition
+#### D.39.4 Affected-only reciprocal disposition
 
 | File / control | Disposition |
 |---|---|
 | Files 09, 22, 61, and 63 | No amendment. They retain cumulative Creation, Shem, Jacob/Levi, carrier, and commuting-square proof burdens. |
-| Files 68 and 69 | No amendment. File_68 retains the Enochian/Mosaic packet; File_69 retains the Matthean `2876 BC` node class and Genesis literary controls. |
+| Files 68 and 69 | No amendment. File_68 retains the Enochian/Mosaic packet; File_69 retains the Matthean `2876 BC` node-class and Genesis literary controls. |
 | Files 10, 21, and 34 | No amendment. They retain the Precession Square, SKL whole-year states, scalar, Short/Long, `+30`, and deep-time derivations. |
-| Files 11, 18, and 50c | No further amendment. The v1.47 §D.38 nested-wheel package already supplies the required source corrections and scan/raw-table firewalls. |
+| Files 11, 18, and 50c | See §D.38 for the nested wheels and the limits on scan and raw-table use. |
 | Files 12, 13, 15, 17, and 29 | No amendment. Existing calendar, Shem seam, generational, prophetic, and `7/13` controls remain sufficient. |
-| Restart Capsule v11.48 | Compact §10.26 and Appendix-AA route retained; Final trust-state wording aligned; inherited Primary anchors line preserved. |
-| File_70 | Final trust-status wording aligned after the full pressure test and renewed Finalization; no proof equation, coordinate table, guard body, or conclusion changed. |
-| Publication layers | No Archive, Manifest, index, landing page, deployment, or external archival action in this package. |
 
-### D.39.5 Pressure-test and trust state
+#### D.39.5 Proof inventory
 
-- Canonical arithmetic: `380/380 PASS` in two independent exact engines.
-- One-token mutation pressure: `380/380` rejected.
-- Additional source equalities: `336/336 PASS`.
-- Targeted required/wrong/semantic attacks: `65/65`, `21/21`, and `12/12 PASS`.
-- Dependency assertions: `15/15 PASS`.
-- Parent preservation: `365/365` manifest rows and `56/56` guard bodies exact.
-- Source Machine Guards: `57/57` unique; all registered across §§D.36, D.37, and D.39.
-- Primary-anchor inventory: unchanged.
-- File status: Final, full-pressure-tested, and centrally registered; renewed author-invoked Finalization complete August 25 2026.
+The 380 main File_70 proof rows are separate from the Supplement A ledger. No Primary anchor is added.
 
-## D.40 Final File_70 Supplement A / Renewed File_70 Reciprocal Registration
+### D.40 Final File_70 Supplement A / Renewed File_70 Reciprocal Registration
 
-### D.40.1 Registration scope and inventory
+#### D.40.1 Registration scope and inventory
 
-This August 27 2026 package centrally registers the renewed Final `File_70 Supplement A` and the current File_70 reciprocal-routing state.
+This section covers the 36 core Supplement A guards. Use §D.41.5 for the operative File_70 reciprocal guard.
 
 ```text
 36  Final File_70 Supplement A Machine Guards — registered below
@@ -7353,18 +7521,9 @@ This August 27 2026 package centrally registers the renewed Final `File_70 Suppl
 37  new guard bodies registered at §D.40.
 ```
 
-The resulting current inventories are:
+Count the File_70 reciprocal guard once, in §D.41.5. For the full Supplement A count see §D.42.1. No Supplement coordinate, center, phase bracket, pure-`720` landing, Pillar comparison or generated `24500` companion enters the repository Primary-anchor inventory.
 
-```text
-File_70 Supplement A: 36/36 source guards centrally registered.
-File_70:              57 inherited guards across §§D.36–D.39
-                      +1 renewed reciprocal guard at §D.40
-                      =58/58 current source guards centrally registered.
-```
-
-The renewed reciprocal guard supersedes the unregistered August 26 local version; the two versions are not cumulative. No Supplement coordinate, center, phase bracket, pure-`720` landing, Pillar comparison, or generated `24500` companion enters the repository Primary-anchor inventory.
-
-### D.40.2 Proof-burden routing
+#### D.40.2 Proof-burden routing
 
 | Source / control | Proof burden retained |
 |---|---|
@@ -7377,21 +7536,21 @@ The renewed reciprocal guard supersedes the unregistered August 26 local version
 
 The Supplement may coordinate and recompute admitted states, but it does not replace any parent chronology, source duration, calendar definition, Gear operator, Projective Pillar, source-critical conclusion, or historical event node.
 
-### D.40.3 Registered modal and claim-control states
+#### D.40.3 Registered modal and claim-control states
 
 | State | Principal values / form | Control disposition |
 |---|---:|---|
 | Subordinate File_70 technical-supplement state | separate canonical companion | File_70 imports routing and claim ceiling only |
-| Fine-resolution rail state | `30|690`; `690→700/750` | core, flank, and bracket object classes remain distinct |
+| Fine-resolution rail state | `30\|690`; `690→700/750` | core, flank, and bracket object classes remain distinct |
 | Center-qualified state | `2872t/2871n`; `2922t/2921n`; `2952t/2951n`; `2912t/2911n BC` | no unqualified “the center” |
 | Scalar-half / coordinate-arm state | `735+735=1470`; `737.5+737.5=1475` | related but non-identical geometries |
 | PhaseNorm40 state | `34.5→37.5→40` | two-stage local construction; not a fourth ratio |
-| Enoch `70/120` common-center state | `35+35=70`; `60+60=120`; `25|35|35|25` | Key-completed members; `120` not one-ratio output |
+| Enoch `70/120` common-center state | `35+35=70`; `60+60=120`; `25\|35\|35\|25` | Key-completed members; `120` not one-ratio output |
 | Short/Long source-state field | `17980/24510`; `2936/2906`; `2886/2856`; Flood pairs | simultaneous non-competing source states |
 | `+50→6480` compensation state | `6530−50=6480` | load-bearing inside the fixed model; not universal operator |
 | Pure-`720` reconciliation state | `2946/2916/2886 BC` with co-registration | generated status does not create source anchors |
 | Bilateral complementary-Key state | convergence at `2876/2916 BC` | Key assignment is variant- and direction-specific |
-| Uniform biblical translation state | `2946|2916|2906|2876 → 1476|1446|1436|1406` by `−1470` | spacing preserved; event classes remain distinct |
+| Uniform biblical translation state | `2946\|2916\|2906\|2876 → 1476\|1446\|1436\|1406` by `−1470` | spacing preserved; event classes remain distinct |
 | `90` carrier / Pillar scalar state | `90×72=6480`; `90×360=32400` | scalar units and Projective Boundaries remain distinct |
 | Calendar-double spectrum | `720/722/728/730 = 2×360/361/364/365` | `722` only through declared `672+50` anatomy |
 | `361` calendrical-body comparison | `361=19²`; `1406 BC→AD 1844` by dependency | reception history/providential corroboration only |
@@ -7400,7 +7559,9 @@ The Supplement may coordinate and recompute admitted states, but it does not rep
 | Fulcrum hierarchy | Enoch BC-side fulcrum; Christ full BC–AD fulcrum | architectural/theological claim under direct-dependence ceiling |
 | Evidence-family restraint | equivalent factorizations and scale echoes | no witness multiplication |
 
-### D.40.4 File_70 Supplement A Machine Guards — verbatim registration
+#### D.40.4 File_70 Supplement A Machine Guards — verbatim registration
+
+> **Supplement A proof rows.** The 132 inherited and 192 further rows form the 324-row ledger. For the 446-row expansion read the prospective wording on generated dates in §D.41.4 with §D.41.7 and Supplement A, Appendix G.
 
 Machine Guard [FILE_70 SUPPLEMENT A RENEWED FROZEN-PARENT / NON-REPLACEMENT]:
 The current Final Supplement A and current reciprocal Final File_70 are separate reopening parents. During Renewed Passes 1A–2, File_70 and every other Final/control source remain frozen. The Supplement may cite and recompute admitted data but may not alter a parent equation, source state, anchor, node class, operator, guard, claim ceiling, or dependency boundary.
@@ -7510,35 +7671,30 @@ The `50` separating Short/Long anchors may compensate the `6530` source-total di
 Machine Guard [FILE_70 SUPPLEMENT A `361` CALENDRICAL-BODY / BAHÁʼÍ RECEPTION-HISTORY RESTRAINT]:
 `361=19²` is a calendrical body, not a complete solar year; intercalary days remain outside that body. The `1406 BC→AD 1844` display is dependency-controlled through File_36/P19 and classified as reception history/providential corroboration. It does not prove that the SKL text used the modern Baháʼí calendar or that the Baháʼí calendar supplied the ancient chronology.
 
-### D.40.5 File_70 reciprocal Machine Guard — verbatim registration
+#### D.40.5 File_70 reciprocal Machine Guard — verbatim registration
+
+> **Superseded reciprocal guard.** Use the replacement in §D.41.5 once. Supplement A has its own inventory of 36 guards here, seventeen in §D.41.4 and six in §D.42, giving 59 (§D.42.1).
 
 Machine Guard [FILE_70 FILE_70 SUPPLEMENT A RECIPROCAL ROUTING]:
 Renewed Final File_70 Supplement A is a separate subordinate canonical document. It may develop the latent Key-of-23 fine resolution of File_70's already controlled `720/+30`, `690/720/750`, local `±2`, phase `0.5`, cumulative `12558/12600/12740`, Creation–Conquest–Christ, Short/Long `+50/6480`, bilateral `2916/2876`, paired `32400` Pillar, PhaseNorm40, and Enoch/Christ fulcrum states. File_70 imports only the reciprocal pointer and claim ceiling. The supplement's canonical arithmetic manifest, supplement-local Machine Guards, generated centers and companion coordinates, pure-`720` reconciliation nodes, Pillar comparisons, and generated `24500` companion do not become File_70 proof rows, Machine Guards, Primary anchors, source chronology, or corrections of the source-retained `17980/24510` states. The supplement's Enoch-as-BC-fulcrum / Christ-as-full-axis synthesis remains subordinate and does not replace File_70's governing *toledot* / Atonement-Weave theorem.
 
-### D.40.6 Affected-only reciprocal disposition
+#### D.40.6 Affected-only reciprocal disposition
 
 | File / control | Disposition |
 |---|---|
-| `File_70` | The August 27 second bounded reciprocal full replacement already carries the current pointer and guard. This control package registers that guard; it adds no File_70 arithmetic row and changes no inherited guard. |
+| `File_70` | For the operative pointer and reciprocal guard see §D.41.5. |
 | Files 00, 01, 05, 06, 08, 09, 10, 11, 12, 13, 16, 17, 18, 21, 22, 29, 34, 36/P19, 50c, 51a, 67, 68, and 69 | No content amendment required. Existing source, chronology, operator, node-class, and claim-ceiling controls remain sufficient. |
-| `Restart Capsule v11.49` | Adds compact §10.27, Appendix-AA §D.40 routing, current guard totals, and Supplement A to repository scope; inherited Primary anchors line remains byte-exact. |
-| `490d Repository Style Guide v2.5`; `Project Procedures v3.5` | Pointer-only refresh to Register v1.50 / Capsule v11.49. No generic rule or workflow change. |
-| Publication layers | Repository Change Archive v1.52 and Publication Manifest v24 remain non-controlling prior release records; indexes, landing pages, deployment, and external archival capture remain separate. |
 
-### D.40.7 Verification and trust state
+#### D.40.7 Proof inventory
 
-- Renewed Final Supplement A: `324/324` canonical arithmetic rows PASS; `40/40` phase/argument controls PASS; `678/678` adversarial attacks rejected; `36/36` source guards unique.
-- Current File_70: inherited `380/380` arithmetic and `57/57` registered guard bodies unchanged; one renewed reciprocal guard yields `58/58` current source guards.
-- Guard fidelity: all `36` Supplement A guard bodies and the one File_70 reciprocal guard reproduced above verbatim.
-- Node-class and anchor audit: no generated coordinate promoted to Primary-anchor status.
-- Control scope: Register/Capsule substantive routing plus Style Guide/Procedures pointer maintenance only; no content-source replacement in this package.
+Distinguish the 324-row Supplement A ledger here from the 446-row expansion (§D.41). No generated coordinate enters the Primary anchors inventory.
 
 
-## D.41 Expanded Final File_70 Supplement A / File_70 Reciprocal Registration
+### D.41 Expanded Final File_70 Supplement A / File_70 Reciprocal Registration
 
-### D.41.1 Registration scope and inventory
+#### D.41.1 Registration scope and inventory
 
-This August 28 2026 package registers the expanded Final Supplement A synthesis and replaces the prior File_70 reciprocal guard with the current expanded form.
+Use the expanded Supplement A synthesis here. The reciprocal guard in §D.41.5 replaces the one in §D.40.5.
 
 ```text
 17  Final-local Supplement A reopening guards — registered below
@@ -7546,7 +7702,7 @@ This August 28 2026 package registers the expanded Final Supplement A synthesis 
 18  current guard bodies registered at §D.41.
 ```
 
-The resulting inventories are:
+The counts through §D.41 are shown below. Include the six Sothic guards in §D.42 for Supplement A’s full total of 59.
 
 ```text
 File_70 Supplement A: 36 inherited guards at §D.40
@@ -7560,7 +7716,7 @@ File_70:              57 inherited guards across §§D.36–D.39
 
 The §D.41 reciprocal guard supersedes the §D.40 reciprocal guard; the two are not cumulative. No common-parent coordinate, generated center, Flood seam, outer head, Pillar completion, LXX companion, or Danielic assembly enters the repository Primary-anchor inventory.
 
-### D.41.2 Proof-burden routing
+#### D.41.2 Proof-burden routing
 
 | Source / control | Proof burden retained |
 |---|---|
@@ -7574,24 +7730,28 @@ The §D.41 reciprocal guard supersedes the §D.40 reciprocal guard; the two are 
 
 The Supplement may synthesize admitted states but does not replace a parent chronology, source datum, calendar definition, Projective Pillar, Danielic template, Christological date state, inverse proof spine, or historical event node.
 
-### D.41.3 Registered modal and claim-control states
+> **Independent use of 5816 BC.** The exploratory File_52e §7 reaches 5816 BC by placeholder reversal. That comparison supports the date as a secondary preparatory point. The +30 assignment in the Supplement’s proposed LXX sequence remains conjectural (Supplement A §§9.8–9 and Capsule §10.28).
+
+#### D.41.3 Registered modal and claim-control states
 
 | State | Principal form | Control disposition |
 |---|---:|---|
-| Primary four-node Enochian–SKL field | `2946|2916|2906|2876 BC` | direct convergence restricted to `2916/2876`; complete field one evidence family |
-| Three-resolution Enoch generation | `30|10|30`; `10|50|10`; `10|20|10|20|10`; `35|35` | coordinated resolutions; no witness multiplication |
+| Primary four-node Enochian–SKL field | `2946\|2916\|2906\|2876 BC` | direct convergence restricted to `2916/2876`; complete field one evidence family |
+| Three-resolution Enoch generation | `30\|10\|30`; `10\|50\|10`; `10\|20\|10\|20\|10`; `35\|35` | coordinated resolutions; no witness multiplication |
 | MT common operator-parent | `4114/4304 ⇄ 4346 BC` | exact inverse maps; composition order unproved |
 | Reconciliation ladder | `4346→2876→1406 BC→AD 65` | parent node classes retained |
 | Five-year companion | `4341→2871→1401 BC→AD 70` | `AD 65` remains carrier close; `2871` alone center-qualified |
 | Native Key-ready coefficient | `69×140`; `69×490` | not Residue Protocol or lesser remainder |
 | Cumulative–Pillar co-registration | `69u→70u/75u` | Pillar fixed; BC endpoint moves |
-| Danielic seam | `490|4340|35|35=4900` | pattern-template; no literal `434`-year lock |
+| Danielic seam | `490\|4340\|35\|35=4900` | pattern-template; no literal `434`-year lock |
 | Flood-seam pair | raw `2648 BC`; transformed `2666 BC` | distinct local/generated node classes |
-| LXX Terah-parallel corroboration | matched `1380=690+690`; `30|1410|30`; `±720` | Principal corroboration, row-level Secondary |
+| LXX Terah-parallel corroboration | matched `1380=690+690`; `30\|1410\|30`; `±720` | Principal corroboration, row-level Secondary |
 | LXX leveling hypothesis | `5846→5816→4346→2876 BC` | exact arithmetic under conjectural `+30` assignment; Appendix-only |
 | Generated-head restraint | `7286/14146/14846/15346 BC` | generated, non-Primary, non-historical |
 
-### D.41.4 Seventeen Supplement A reopening Machine Guards — verbatim registration
+#### D.41.4 Seventeen Supplement A reopening Machine Guards — verbatim registration
+
+> **Verification of the generated outer heads.** The reference to future checks in the original non-promotion guard dates from the reopening of Supplement A. The arithmetic and classification checks are complete. The four values remain generated comparisons in Appendix C. See File_70 Supplement A §§0.2–0.3 and Register §D.41.3.
 
 Machine Guard [FILE_70 SUPPLEMENT A FOUR-NODE DIRECT-CONVERGENCE / FULL-FIELD RECONCILIATION]:
 `2916/2876 BC` are the direct reverse/forward complementary-Key convergence nodes. `2946/2906 BC` complete the Primary four-node field through the already controlled orthogonal `+30` rail. Full-field reconciliation does not make all four labels direct ratio outputs or one node class.
@@ -7644,36 +7804,31 @@ File_22 retains the dual `4346 BC` MT expansion paths and cumulative scalar cont
 Machine Guard [FILE_70 SUPPLEMENT A LXX TERAH-PAIR / CONJECTURAL-LEVELING NON-COLLAPSE]:
 For `1380` comparisons, pair like node classes: LXX endpoint `5554/5494 BC` with MT endpoint `4174/4114 BC`, and LXX Year-6 `5556/5496 BC` with MT Year-6 `4176/4116 BC`, under `+60 Terah` / no-`+60` in parallel. Do not mix endpoint labels with Year-6 labels. Each matched body is `1380=690+690=60×23=20×69`; its `1400/1500` completions remain dependency-reference executions of existing Key grammar, not new independent witnesses. `5846 BC` remains a generated Priestly head; its proposed `+30`-facing status and the derived `5816 BC` leveled companion are conjectural structural inferences only. File_52e independently retains `5816 BC` as a Secondary preparatory node and thereby corroborates the coordinate, but it does not prove the `5846→5816` rail assignment. `5816 BC` is not a transmitted LXX date or Primary anchor; `2906 BC` remains the Short physical source anchor even though it stands `30` above the `2876 BC` reconciliation node; `4346 BC` remains the MT common operator-parent. The conjectural `5816→4346→2876 BC` ladder may not reclassify any source state.
 
-### D.41.5 Current File_70 reciprocal Machine Guard — verbatim registration
+#### D.41.5 Current File_70 reciprocal Machine Guard — verbatim registration
 
 Machine Guard [FILE_70 FILE_70 SUPPLEMENT A RECIPROCAL ROUTING]:
 Final File_70 Supplement A remains a separate subordinate canonical document. It may develop the latent Key-of-23 fine resolution of File_70's already controlled `720/+30`, `690/720/750`, local `±2`, phase `0.5`, cumulative `12558/12600/12740`, Short/Long `+50/6480`, and Enoch/Christ fulcrum states, and may now integrate the Primary four-node `2946|2916|2906|2876 BC` reconciliation, the `4346 BC` common MT operator-parent, the `4346→2876→1406 BC→AD 65` carrier ladder and five-year companion, native `69×140/69×490` Cumulative–Pillar co-registration, the `4836→4346→6 BC→AD 30→AD 65` Danielic seam, and bounded LXX `30|1410|30`, `1380=690+690`, and `±720` corroboration. File_70 imports only the reciprocal pointer, proof-burden map, and claim ceilings. The supplement's `446` canonical rows, `53` Machine Guards, common-parent interpretation, generated centers, outer heads and seam coordinates, `5846/5816 BC` conjectural leveling, Pillar comparisons, and generated `24500` companion do not become File_70 proof rows, Machine Guards, Primary anchors, source chronology, or corrections of parent states. The LXX leveling remains Appendix-led conjecture, and the supplement does not replace File_70's governing *toledot* / Atonement-Weave theorem.
 
-### D.41.6 Affected-only reciprocal disposition
+#### D.41.6 Affected-only reciprocal disposition
 
 | File / control | Disposition |
 |---|---|
-| `File_70` | Bounded reciprocal full replacement required and completed. No arithmetic row added; one reciprocal guard replaced; inherited proof body unchanged. |
-| `File_70 Supplement A` | Trust-state-only source refresh records completed registration and routing; all `446` rows and `53` guard bodies unchanged. |
+| `File_70` | One reciprocal guard belongs to the main study. |
+| `File_70 Supplement A` | Keep the 446 proof rows separate from the main study’s 380 rows. |
 | Files 09, 13, 14, 20, 22, 43, 45, 46, 52e, 53, 68, and 69 | Newly material interfaces reviewed; no content amendment required. Existing anchors, operators, node classes, proof burdens, and claim ceilings are sufficient. |
 | Files 00, 01, 05, 06, 08, 10, 11, 12, 16, 17, 18, 21, 29, 34, 36/P19, 50c, 51a, 54, and 67 | Inherited affected interfaces reviewed; no content amendment required. |
-| `Restart Capsule v11.50` | Adds compact §10.28 and updates Appendix-AA routing; inherited Primary anchors line remains byte-exact. |
-| `490d Repository Style Guide v2.5`; `Project Procedures v3.5` | Pointer-only refresh to Register v1.51 / Capsule v11.50; no generic rule or workflow change. |
-| Publication layers | Archive v1.52 and Manifest v24 remain prior non-controlling records; indexes, landing pages, deployment, and external capture remain separate. |
 
-### D.41.7 Verification and trust state
+#### D.41.7 Guard scope and dependencies
 
-- Expanded Final Supplement A: `446/446` canonical rows PASS; `53/53` guards unique; independent Pass 2 and combined pressure test complete.
-- Guard fidelity: all `17` new Supplement guards and the one current File_70 reciprocal guard reproduced above verbatim.
-- Current File_70: inherited `380/380` arithmetic and `57/57` inherited guards unchanged; one replacement reciprocal guard yields `58/58` current guards.
-- Dependency review: newly material owner files already control `4346`, `4836`, `5816`, `2648/2666`, LXX actual/Maximum states, Danielic template, and the parent ladder; no reciprocal proof import required.
-- Node-class audit: no generated coordinate or conjectural leveling promoted to Primary-anchor status.
+File_70 has 58 guards, including one reciprocal guard. The source owners control `4346`, `4836`, `5816`, `2648/2666`, LXX actual/Maximum states, the Danielic template and the parent ladder. No generated coordinate or conjectural leveling is promoted to Primary-anchor status.
 
-## D.42 September 6 2026 Sothic/365-Day Companion and File_18 Lamech-`188` Registration
+### D.42 Sothic/365-Day Companion and File_18 Lamech-`188` Registration
 
-### D.42.1 Registration scope and trust boundary
+#### D.42.1 Registration scope and trust boundary
 
-This package centrally registers the bounded September 6 2026 Sothic/365-day companion vocabulary and closes the previously explicit File_18 control-registration debt. The content-source additions remain verification-complete bounded amendments; this control update does not claim a new full-file pressure test for File_12, File_22, or File_70 Supplement A and does not retroactively alter their inherited Final trust states.
+> **Reading 188.** Section D.43 allows a hypothesis about how 188 entered the transmitted figures. It remains outside the operative chronology. In both LXX counts File_18 combines a restored begetting age of 182 with the attested lifespan of 753, which the author prefers as original. Subtraction gives 571. The combined biography is reconstructed component by component. The 777 comparison belongs in the LXX appendix. Its MT source retains its own force.
+
+Use the bounded Sothic/365-day companion vocabulary with the individual checks on File_12, File_22 and File_70 Supplement A. For the File_18 classification read §D.43 as well.
 
 ```text
  3  File_12 Sothic guards
@@ -7682,9 +7837,11 @@ This package centrally registers the bounded September 6 2026 Sothic/365-day com
 12  new guard bodies registered at §D.42.
 ```
 
-File_70 Supplement A therefore advances from `53/53` to `59/59` centrally registered guards. File_70 itself remains `58/58`; no File_70 guard or arithmetic row changes in this package. File_18 receives a classification registration only and no new Machine Guard.
+Supplement A has 59 guards, including the six here. File_70 has 58 separately. For File_18 this section records a classification only.
 
-### D.42.2 Registered state vocabulary
+#### D.42.2 Registered state vocabulary
+
+> **Two 365-day comparisons.** The Sothic comparison H and exact extension G have different functions. Only G gives 365G = K. Preserve the failure to obtain 4383 in the fixed Long/Moses comparison even if a nearby phase or date would supply the number. See File_12 §5A and File_70 Supplement A §13.9.
 
 | State | Definition / boundary | Owner |
 |---|---|---|
@@ -7693,12 +7850,12 @@ File_70 Supplement A therefore advances from `53/53` to `59/59` centrally regist
 | Cainan-matched Sothic Creation | `9890+460−130=10220=7×1460`; corresponding actual cumulative/regular Cainan node classes; seven/ten-cycle companions | File_22 §5A |
 | 365-day Pillar companion states | `H` leaves `4.5` years to actual `4146n BC`; `G` lands at Rounded `4136n BC`; no Primary-anchor promotion | File_22 §9B |
 | Short twelve-node Sothic symmetry | January center `−2921`; uniform `5842`; affine involution; conditional template-placement uniqueness | File_70 Supplement A §13 |
-| Sothic–Mosaic/Joshua selection | one raw `1460` Sothic cycle carries `2936/2906` to `1476/1446`; `30|20|30`, `1380`, and `50` remain one correlated family | File_70 Supplement A §13.7 |
+| Sothic–Mosaic/Joshua selection | one raw `1460` Sothic cycle carries `2936/2906` to `1476/1446`; `30\|20\|30`, `1380`, and `50` remain one correlated family | File_70 Supplement A §13.7 |
 | Nested Sothic macro comparison | opposed `±720` preserves the 36-node comparison closure; remote SKL Creation/Flood propagation remains unproved | File_70 Supplement A §13.6 |
 | Long fixed-field negative result | the fixed Long/Moses matrix lacks `4383=3×1461`; no adjacent phase/date may be imported silently | File_70 Supplement A §13.9 |
-| Lamech-`188` classification — current qualification | `188` remains non-operative transmitted data, not a main-chain variant or operator. September 8 §D.43 permits structural examination of a possible Key-of-23 crossover without claiming a proven scribal mechanism; the earlier Lamech-only audit/proof ban is superseded to that extent. | File_18 §4A; current §D.43 |
+| Lamech-`188` classification — current qualification | `188` remains non-operative transmitted data, not a main-chain variant or operator. Section D.43 permits structural examination of a possible Key-of-23 crossover without claiming a proven scribal mechanism; the earlier Lamech-only audit/proof ban is superseded to that extent. | File_18 §4A; current §D.43 |
 
-### D.42.3 Verbatim Sothic Machine Guards
+#### D.42.3 Verbatim Sothic Machine Guards
 
 Machine Guard [SOTHIC CALIBRATION NON-COLLAPSE]:
 Keep `K=8400/23`, `S_K=336023/920`, and the ideal Julian mean `365.25` distinct. `H=2923/2921` is a Sothic-adjacent comparison and satisfies `365H≠K`; `G=1680/1679` is the distinct exact common-`K` 365-day extension. Neither silently replaces the default `25/23`, `70/69`, or `300/299` operator.
@@ -7736,15 +7893,15 @@ For the exact six-source Long field `2859t/2858n`, `2857t/2856n`, `2855t/2854n B
 Machine Guard [SOTHIC SUPPLEMENT INHERITED PROOF]:
 The new Sothic module leaves the inherited 446-row manifest, evidence weights, registered 53 guards, and earlier Enoch-centered theorems unchanged. The `2921 BC` common center is an existing generated-center co-registration, not a new Primary anchor. Appendix H's arithmetic inventory is separate from the inherited evidence count, and the six new local Sothic guards are centrally registered at State Vocabulary Register v1.52 §D.42, bringing the Supplement to `59/59` registered guards.
 
-## D.43 September 8 2026 Common LXX Lamech Reconstruction and Appendix Hierarchy
+### D.43 Common LXX Lamech Reconstruction and Appendix Hierarchy
 
-### D.43.1 Scope, author decision, and supersession
+#### D.43.1 Scope, author decision, and supersession
 
 File_18 retains the attested/transmitted LXX lifespan `753` (Genesis 5:31) as the author-preferred original LXX lifespan on textual and structural grounds. Attestation is a textual fact; the preferred-original judgment is the author-adopted conclusion, not a proved history of transmission. Restored operative begetting `182` pairs with `753` in both main Regular and Cumulative execution; `571` is calculated. Only the combined `182/753` biography is component-wise reconstructed: the lack of an identified surviving joint attestation does not make `753` unattested or reconstructed. This is not a universal historical nonexistence claim. Applying MT `777` to the LXX remains an Appendix B / downstream appendix overlay only; MT's own `777` is untouched.
 
 This entry supersedes the Lamech-specific July D.18 regular/cumulative split and qualifies D.42's prohibition on interpreting `188` numerically. `188` remains non-operative transmitted data; a Key-of-23 gain-transfer/conflation explanation may be retained as an author-favored but unproved hypothesis. Neither a new raw variant nor a new historical priority theorem is registered. All Sothic source states, twelve Sothic guards, and their inherited trust scopes are unchanged.
 
-### D.43.2 Registered source and comparison states
+#### D.43.2 Registered source and comparison states
 
 | State | Definition / controlling source |
 |---|---|
@@ -7758,7 +7915,7 @@ This entry supersedes the Lamech-specific July D.18 regular/cumulative split and
 | Rounded secondary comparison | File_51a Appendix A.5 preserves the former §17.4 five-before-Flood comparison, explicitly limited to the LXX `777` appendix layer. Rounded coordinates do not change. |
 | Non-operative downstream endpoint | File_17 §13A.4 labels `4026` as generated, non-operative comparison; File_00 gives the compact main-state pointer. |
 
-### D.43.3 Verbatim File_18 Machine Guards
+#### D.43.3 Verbatim File_18 Machine Guards
 
 Machine Guard [FILE_18 LXX REGULAR / CUMULATIVE]:
 
@@ -7768,15 +7925,15 @@ Machine Guard [FILE_18 LAMECH KEY / TRANSMISSION]:
 
 File_18 §4A records exact arithmetic within declared chronological states and an author-favored Key-of-23 crossover hypothesis. Neither harmonic compatibility nor a generated `+6` endpoint proves a historical scribal sequence or a joint `182/753` manuscript. The continuous LXX `3336 → 3267 → 2738 BC` comparison is cross-Gear (`69 + 529 = 598`), not a replacement of Shem's `600`-year lifespan. The MT `3127 → 3058 BC = 69` and `3056 → 2458 BC = 598` are separately located intervals; their relationship must not be presented as one attested continuous MT three-node partition. Gain-transfer, anchored expansion, and whole-biography translation must be distinguished. `188`-based comparison outputs remain non-operative, and applying `188` to the otherwise unchanged birth chain does not preserve its `1656` total.
 
-### D.43.4 Verification and publication boundary
+#### D.43.4 Verification boundary
 
-The v1.53 numerical-settlement package recorded focused exact-arithmetic, source-diff, protected-region, guard-fidelity, and affected-file checks and required a separate Adam–Noah Unity rerun. Its File_44 `8646` appendix-routing finding and then-unapplied amendment describe that earlier audit, not a fresh finding in this clarification.
+Use the same File_18 guard for the main LXX `753` and appendix-only `777` distinctions. The preferred-original judgment is a source qualification. The Adam–Noah Unity subtest needs its own run with these inputs. Check File_44’s `8646` appendix routing independently. Keep Reports I–IV and the research outputs separate from these focused checks.
 
-The v1.54 package clarifies source status and the preferred-original judgment without changing any chronological input, numeric table, equation, or operator. File_18 and this Register reproduce the revised existing Machine Guard verbatim. Both live WordPress chronology-table pages were checked and already display main LXX `753` and appendix-only `777`; targeted wording replacements are supplied. Reports I–IV, the research strategy, and Pro outputs remain unchanged. Generic Style Guide and Project Procedures rules are unchanged; their current pointers alone are refreshed. This is focused verification, not a full repository pressure test, new manuscript collation, separate source re-Finalization, Unity-research extension, website deployment, publication-manifest regeneration, Repository Change Archive replacement, or external archival capture.
+### D.44 Terah through Levi, Shem and the Cumulative week
 
-## D.44 September 13 2026 Pre-Pro Canonical Refresh
+#### D.44.1 Bounded Terah-inclusive localized `−33` scope
 
-### D.44.1 Bounded Terah-inclusive localized `−33` scope
+> **Three independent operations.** The localized −33 reaches Terah and stops before Noah and Shem. Use the Abraham–Levi portion when those are the endpoints being compared. In Regular SP the named +60 Terah alternative can extend back to Adam (§31.83). The Samaritan one-year companion belongs only to Noah and Shem (§D.50).
 
 Current operative rule: the localized `−33` corridor begins at **Terah** and continues through Abraham→Jacob/Levi. It remains bounded before Noah/Shem. This supersedes earlier current-control wording that named Abraham–Levi as the entire operative scope; historical notes describing Payne's Abraham–Levi usage remain historical/source commentary.
 
@@ -7806,14 +7963,16 @@ Key bounded relations:
 
 Qualified composite: `2263→2058=205`, with localized Abraham Call at `2058`. Net `+27` is not a fourth sibling position and not a global operator. `File_00` controls repository scope; `File_60` controls the detailed lattice; `File_01` carries the bounded Abraham/Terah dependency pointer; Files 04/16/61 retain downstream subset use.
 
-### D.44.2 Shem `2558/2556` role-state clarification
+#### D.44.2 Shem `2558/2556` role-state clarification
 
 - `2558 BC` = Shem Gear-2 triad / biological birth reference.
 - `2556 BC` = elected/covenant-line Gear-1 station, not a second biological birth.
 - File_47's cross-state construction intentionally uses `2558→2456=102` in Column A and `3058→2556=502` in Column B, giving `322+732=1054` against literal `3058→2006=1052`; the extra `2` is the explicit state overlap `2558→2556`, not elapsed historical time.
 - The co-shift `322/730` reading remains separately valid; neither reading corrects the other.
 
-### D.44.3 Cumulative seven-year object
+#### D.44.3 Cumulative seven-year object
+
+> **One choice for the linked lives.** In the Cumulative count the same selection carries back to Adam and forward through Moses. Use 123 − 120 for the middle three in the balanced week. The other arrangements below retain their named purposes. Declare the endpoints when using the 3.5-year interval and hence 7.5 years in §D.44.4. A local preference within a week, such as File_63’s in §D.27, leaves the full week available.
 
 The cumulative chronology's primary local object is a **seven-year week**. Whole-year decompositions are state-qualified:
 
@@ -7826,11 +7985,13 @@ The cumulative chronology's primary local object is a **seven-year week**. Whole
 
 The `.5` Tishri/Nisan phase is separate. Do not treat these partitions as simultaneously applied operators or infer independently precise `±2` at every later patriarch.
 
-### D.44.4 Aaron/Moses phase and lifespan guard
+#### D.44.4 Aaron/Moses phase and lifespan guard
 
 Aaron dies **before** Moses. Aaron's source lifespan remains `123`; Moses' remains `120`. Preferred phase handling: Aaron birth `1530t` with `1529n` allowed; Moses birth `1526n` with `1527t` allowed. Aaron dies on Av 1 in the repository's 1407 BC terminal chronology and is schematically represented about `1407t`; Moses dies later in the winter phase of 1406 BC and is schematically about `1406n`. West-Jordan crossing remains Nisan 10, `1406n`. The `3.5` relation is a phase-track separation, not a `121/124` lifespan variant.
 
-### D.44.5 File_18 LXX post-Cainan source-table correction
+> **The crossing and the rest.** Keep the named day of the crossing within the year opening at 1406n BC. The first year of rest opens at 1400n BC and closes at 1399n BC. Use that close for the full seven years from the crossing-year opening (File_06 and Capsule §1.1).
+
+#### D.44.5 File_18 LXX post-Cainan source-table correction
 
 File_18 §4.2 controls the corrected LXX Regular-Minimum triplet:
 
@@ -7842,21 +8003,21 @@ Serug  2230→1900 BC   lifespan 330   begetting 130
 
 The former `239/239/230` lifespans and `2253/2123/2000 BC` deaths in that LXX table were copy errors, not variants. Births and begetting ages remain unchanged. SP rows retaining `239/239/230` are not altered by this LXX correction. The File_18 Lamech `182/753` hierarchy remains governed separately by §D.43.
 
-### D.44.6 Already-applied Shelah control
+#### D.44.6 Already-applied Shelah control
 
 No new Shelah patch is required in this refresh. Current File_09 already carries the terminal seam `4398–4391 → 4358–4351 BC`, the `7+33 / 33+7` reversal, `7+483+7`, and completed `7+490+7` field. This entry records that the previously deferred Shelah correction is already canonical in the supplied File_09 source.
 
-### D.44.7 Verification / publication boundary
+#### D.44.7 Scope
 
-This is a bounded author-directed canonical refresh before the next Pro research chat. It changes only the named source-table cells, scope/role-state wording, and control registration. It does not claim a new whole-repository pressure test, change the current research dependency rank `49/66`, alter the 17 residual directions, execute the next File_62 audit, or revise the 80-stage audit archive.
+Apply these controls only to the named source-table cells, roles and registrations. The File_62 audit, research dependency analysis and research outputs remain separate.
 
-## D.45 2 Esdras Supportive Measured-Time Literature
+### D.45 2 Esdras Supportive Measured-Time Literature
 
-### D.45.1 Source and proof-burden routing
+#### D.45.1 Source and proof-burden routing
 
 `File_17` Appendix A controls edition-specific readings of Jewish 4 Ezra (English 2 Esdras 3–14), related transmission evidence, and the distinction between ancient textual statements and modern chronological applications. `File_07` §1.6A controls the declared Creation–Temple comparison; `File_15` §2.2A applies the existing authorized generational units. `File_08` and `File_18` remain date/display controllers. This addition supplies supportive literature, not a new repository axiom or primary chronological epoch.
 
-### D.45.2 Registered source and comparison states
+#### D.45.2 Registered source and comparison states
 
 | State | Controller and boundary |
 |---|---|
@@ -7869,31 +8030,36 @@ This is a bounded author-directed canonical refresh before the next Pro research
 | Optional paired expansion | Each `460 × 25/23 = 500` holds its earlier endpoint independently: `1046→546` and `1016→516 BC`. The `1046` input is reconstructed; this is not the restored-Cainan insertion or proof of ancient use of the operator. |
 | Era convention | Ordinary civil spans use `BC + AD − 1`; this projection is not a Mirror reflection. |
 
-### D.45.3 Verbatim Machine Guard
+#### D.45.3 Verbatim Machine Guard
 
-**Machine Guard [2 ESDRAS SUPPORTIVE LITERATURE].** Identify the book’s textual layer, passage, edition, variant, stated unit, chronology state, coordinate class, counting convention, and operator. Preserve the distinction between textual evidence, arithmetic, and interpretation. No unprinted 360-year unit becomes a textual datum; no truncated 5000 becomes the complete colophon; no generated AD 355/362/395/402 becomes a Primary anchor. No era-crossing projection becomes a Mirror reflection. The Messiah-death sequence remains distinct from the Christian Passion. Numbered AM years, completed years, ordinal narrative years, and month/day reconstructions remain separate.
+Machine Guard [2 ESDRAS SUPPORTIVE LITERATURE]:
+Identify the book’s textual layer, passage, edition, variant, stated unit, chronology state, coordinate class, counting convention, and operator. Preserve the distinction between textual evidence, arithmetic, and interpretation. No unprinted 360-year unit becomes a textual datum; no truncated 5000 becomes the complete colophon; no generated AD 355/362/395/402 becomes a Primary anchor. No era-crossing projection becomes a Mirror reflection. The Messiah-death sequence remains distinct from the Christian Passion. Numbered AM years, completed years, ordinal narrative years, and month/day reconstructions remain separate.
 
-### D.45.4 Affected-only reciprocal disposition
+#### D.45.4 Affected-only reciprocal disposition
 
 Integrated source destinations: `File_07` §1.6A; `File_15` §2.2A; `File_17` Appendix A and §1/§18 routes; `File_08` end of §1.4; `File_18` end of §2.1.2 and §9.2 route. `File_46` remains the existing operator controller; any separate Appendix B is conditional and must be recorded only if actually installed. Local maps, dependency rows, current metadata, and derived source copies are updated only where affected. The archive's dated Update Record records actual verification and publication status.
 
-### D.45.5 Verification and publication boundary
+#### D.45.5 Scope
 
-Verification of this update concerns its edition-specific evidence, stated chronology states, arithmetic, faithful guard registration, and reciprocal links. Record only the checks and deployment actually completed. No new whole-repository pressure test, new primary date, redefinition of a generation, Mirror operator, research stage, or external archival deposit is implied.
+Use the stated chronology, arithmetic, guards and reciprocal routes within this study. They introduce no new primary date, generation definition or Mirror operator.
 
-## D.46 File_52f Rounded Whole-Span Inverse Detailed Study — Revised Integration
+### D.46 File_52f Rounded Whole-Span Inverse Detailed Study
 
-### D.46.1 Identity, source status, and proof-burden routing
+#### D.46.1 Identity, source status, and proof-burden routing
 
-`File_52f.Rounded_Whole_Span_Inverse_Detailed_Study.md` is the Revised canonical-source integration of the research study formerly titled `File_52c — Rounded Whole-Span Inverse Detailed Study`, including its full LXX/SP Appendix D and September 29 continuation. The source's File_52c label was expressly tentative. File_52f is used to preserve the existing File_52c identity, its published second-order-closure work, and the active File_52a / File_52b square/gate-field dependencies. The older File_52c is not replaced, renamed, declared unexecuted, or assigned to the new study.
+> **Which File_52c is meant.** The second-order article *The Inverse of the Inverse* remains exploratory. File_52f is the canonical source for the whole-span study. Only its tentative title used the same number. Keep the dependencies on the second-order article where §D.46.5 names them (Capsule §10.33).
 
-The user requested integration of this study and updates to affected files on October 7 2026. This entry records that **Revised** integration; it does not claim a separate instruction to mark File_52f Final. The original study's September 26 pressure-test record and its later bounded amendment checks remain source-qualified history. Present integration verification does not promote every later addition to full pressure-tested status.
+`File_52f.Rounded_Whole_Span_Inverse_Detailed_Study.md` includes the LXX/SP Appendix D and the inverse-Flood continuation. Preserve the File_52a / File_52b square and gate-field dependencies on File_52c, the distinct second-order article.
 
 File_51a controls Rounded source chronology; File_51b controls formal Mirror mechanics; File_52a controls inverse architecture and the matching-anchor whole-span definition; File_52b controls the separate technical chains and inverse terminal notation. File_52f supplies the detailed whole-span application, narrative comparisons, bounded target ledger, the 12026 / 14726 BC backbone applications, and secondary LXX/SP study. The actual raw chronology, gear states, textual variants, calendar ratios, and Key operators remain governed by their named source files.
 
-### D.46.2 September 25 operator and rendering clarifications
+#### D.46.2 operator and rendering clarifications
 
-The following rules are convergence with explicit author amendments already present in current Files 51a/51b/52a/52b, centrally registered here on October 7. They are not first invented by File_52f.
+> **The AD 6 test.** In File_52f §8.6 and Appendix A, Rounded AD 6 has coordinate +5. From B BC the width is `5 − (1 − B) = B + 4`. The positive multiples of 23 come from 7816, 9426 and 2066 BC, giving 7820, 9430 and 2070 years. Civil elapsed time would use `B + 5` and select 8436, 5216 and 1996 BC instead. Both counts are three. Verify the dates as well as the count.
+
+> **Hybrid comparisons.** For a Rounded date paired with an Actual date, the author permits either a specified grid width or an exact dated interval. Choose one for the comparison. Nisan is the default for every chronology. Preserve an explicit Tishri setting. The two uses of 8280 and their separate endpoints are given in §§D.14.1–2. A single point reflects by the rule for its own coordinates (File_51b §§1.1a, 2 and 6A–B).
+
+Files 51a, 51b, 52a and 52b govern these rules. File_52f applies them.
 
 | Operation or convention | Current control |
 |---|---|
@@ -7911,7 +8077,9 @@ The ordinary A-space map in Capsule §1.14a remains correct for civil-coordinate
 
 Examples from the inherited author amendment remain exact: coordinates `−1405,+1405` display `1406 BC, AD 1406`, with `W_R=2810` and `C=2811`; `8606 BC → AD 1446` has `W_R=10050` and chosen `C=10051=19×529`; `41006 BC → AD 14011` has `W_R=55015` and chosen `C=55016=104×529`. The separately declared application `−14005+59800=45795` displays Rounded `AD 45796`; it does not retrospectively change the source span's 41006 BC anchor.
 
-### D.46.3 Registered File_52f state and claim boundaries
+#### D.46.3 Registered File_52f state and claim boundaries
+
+> **Five targets and two denominators.** In target order 6 BC, 1406 BC, 1446 BC, 1 BC, AD 6, the 64 routes give 9, 2, 0, 2, 3 positive hits. Adding 12026 BC contributes one at the Exodus (10580 = 460 × 23). Adding 14726 BC contributes one at 6 BC (14720 = 640 × 23). The two zero spans at 1406 and 1446 BC remain outside those counts. Jacob has two routes to one endpoint. For AD 6 the width from B BC is B + 4 on this grid. File_52f §§2.4 and 8 distinguish constructions, dates and independent trials.
 
 | State | Controller, working values, and boundary |
 |---|---|
@@ -7937,9 +8105,9 @@ Examples from the inherited author amendment remain exact: coordinates `−1405,
 | Partial-exploration status | Strong authorial assessment of the 12026/14726 anchor roles coexists with partial detailed exploration. Inverse terminal dates and the third-axis analogy retain their source qualifications. |
 | Anchor tier | New inverse heads, SP Fall selections, and generated AD labels are local/derived nodes under §D.3. No change to the Capsule Primary anchors inventory. |
 
-### D.46.4 File_52f Machine Guards — verbatim registration
+#### D.46.4 File_52f Machine Guards — verbatim registration
 
-The following 13 guards are copied from the current Revised File_52f integration source. Their named scope is File_52f; changing the research-stage label does not change their substantive source constraints.
+The following 13 guards reproduce the File_52f integration text. They govern File_52f. Their scope and substance remain unchanged in the Final edition.
 
 Machine Guard [FILE_52F WHOLE-SPAN ANCHORS]:
 Select the anchor from the original source date's ending digit before inversion. Use 6 / 1406 BC for dates ending in 6 and 1 / 1401 BC for dates ending in 1. Preserve the source date. The survey has two routes per source, not four. Its 1446 BC column is a comparison target, not a third inversion route.
@@ -7980,13 +8148,13 @@ The chart's unsuffixed 1400 BC arithmetic in §§3.13–3.14 corresponds to File
 Machine Guard [FILE_52F LEGACY EGYPTIAN OPERATOR]:
 Use 1496/1495 only for Appendix D.6.3's expressly selected legacy arithmetic comparison. Keep it distinct from File_12's Sothic-adjacent 2923/2921 companion and the ordinary ideal 1461/1460 relation. Its exact seven-year gain in the stated civil interval does not establish a physical calendar conversion or replace an active calendrical operator.
 
-### D.46.5 Reciprocal-source disposition and source hierarchy
+#### D.46.5 Reciprocal-source disposition and source hierarchy
 
 The new identity and detailed study are routed through File_00's source map and the existing inverse/Rounded handoffs in Files 51a/51b/52a/52b. The former File_52c second-order work and its specific §12 dependencies remain intact. File_51a's regular/cumulative lifespan-bifurcation wording now recognizes both Methuselah and Reu where its own tables differ; that is a bounded prose correction, not a changed lifespan.
 
 File_20 receives a bounded Fall-application reciprocal guard and File_54 a bounded identity/dependency pointer. Files 05/06/08/11/12/16/18/21/22/29/34/46/61 remain source controllers for the dependencies they already govern. No new inverse-derived date is inserted into their raw tables merely because File_52f compares it. The SP source roles, LXX source hierarchy, local legacy Egyptian ratio, and actual/Rounded 9890/9900 distinction are stated in the new study and this registration. Reciprocal source edits are limited to the actual affected routes; the release Update Record records exact changed filenames and verification.
 
-### D.46.5A Reciprocal Machine Guards — verbatim registration
+#### D.46.5A Reciprocal Machine Guards — verbatim registration
 
 The four new reciprocal guards are registered below, followed by the separately amended existing File_51a lifespan-rounding guard.
 
@@ -8010,25 +8178,28 @@ Source: `File_52b.Inverse_Number_Architecture_Technical_Tables.md`.
 Machine Guard [FILE_52B FILE_52F TECHNICAL BOUNDARY]:
 File_52f's 32-source whole-span manifest, two-construction backbone extension, and LXX/SP comparisons form a separate downstream study. They do not add rows to File_52b's begetting or lifespan chains, change those chains' held anchors, or reinterpret Appendix B's four-triad data as File_52f's proof. The tentative whole-span draft name File_52c is a provenance alias now assigned File_52f; the existing File_52c second-order and square-gate routes remain intact.
 
+> **Within Mod5 only.** The split calculation in the Methuselah guard below applies to Regular MT Mod5 (File_51a §3.4). Begin Mod50 again from the original ages. For a Regular Mod50 death subtract the rounded whole life from the Mod50 birth in BC years. In Regular MT Mod50 keep Jacob’s birth at 2006 BC, 600 years before the Conquest. In Cumulative MT Mod50 use consecutive rounded whole lives. Jacob’s opening there is 2106 BC (File_78 §4.1). For Mod500 project each Mod50 event from 6 BC, ties toward zero, then subtract the projected coordinates (File_78 §§2.2–2.3).
+
 Source: `File_51a.Rounded_Scaffold_Mod5_Architecture.md` §3.4; amended existing guard.
 
-Machine Guard [METHUSELAH BIFURCATION]: Regular chronology: round begetting and remaining independently, then sum. Cumulative chronology: round the total lifespan directly. The two MT divergences in this file are Methuselah, regular `185 + 780 = 965` versus cumulative `969 → 970`, and Reu, regular `30 + 205 = 235` versus cumulative `239 → 240`. Both rules are applied uniformly to the MT rows; preserve the distinct regular and cumulative results without reconciling them into one value.
+Machine Guard [METHUSELAH BIFURCATION]:
+Regular chronology: round begetting and remaining independently, then sum. Cumulative chronology: round the total lifespan directly. The two MT divergences in this file are Methuselah, regular `185 + 780 = 965` versus cumulative `969 → 970`, and Reu, regular `30 + 205 = 235` versus cumulative `239 → 240`. Both rules are applied uniformly to the MT rows; preserve the distinct regular and cumulative results without reconciling them into one value.
 
-### D.46.6 Verification, predecessor custody, and publication boundary
+#### D.46.6 Verification scope
 
-This is user-authorized integration of a Revised source, accompanied by current source/identity audits, bounded exact arithmetic and state checks, guard-fidelity checks, and inherited-content diffs. It is not separate Finalization, a new full-file or whole-repository Pressure Test, a new research-stage execution, or an external archival deposit. The original 64-route ledger, its two-construction extension, and the later Appendix D remain distinguishable.
+Distinguish the original 64-route ledger, its two-construction extension and the later Appendix D. The original pressure test and the focused checks apply only to their respective material.
 
-The exact live Register v1.56 predecessor is retained. Companion releases are Capsule v11.56, Style Guide v2.5 pointer edition, Procedures v3.5 pointer edition, Archive v1.59, and Manifest v31. Preserve predecessor control bytes before replacing their stable aliases. This file is a local release candidate; public source installation and verification are recorded only after actually completed.
+### D.47 File_71 Regular MT–SP–LXX Creation-to-Noah Comparative Engine — Final Registration
 
-## D.47 File_71 Regular MT–SP–LXX Creation-to-Noah Comparative Engine — Final Registration
+#### D.47.1 Identity, Finalization, and source ownership
 
-### D.47.1 Identity, Finalization, and source ownership
-
-`File_71.Regular_MT_SP_LXX_Creation_Noah_Comparative_Engine.md` is **Regular MT–SP–LXX Creation-to-Noah Comparative Engine**, finalized by explicit author instruction on **October 7 2026**. It develops the regular comparative geometry of original Report I, with secondary geometric, SKL/Berossus/Pillar, and Actual cumulative comparisons in bounded appendices.
+`File_71.Regular_MT_SP_LXX_Creation_Noah_Comparative_Engine.md` is **Regular MT–SP–LXX Creation-to-Noah Comparative Engine**. It develops the regular comparative geometry of original Report I, with secondary geometric, SKL/Berossus/Pillar, and Actual cumulative comparisons in bounded appendices.
 
 File_71 owns its comparative synthesis of inherited inputs: the `190/405` variant weave, `1250/650` manuscript gaps, `625/325` half-gap hub, named Gear/Key constructions, and candidate compression formulas. It is an **Actual Regular comparative file**, not a new raw chronology, a Rounded Scaffold execution, or an inverse-study controller. Ordinary MT states and the held `1446/1406 BC` anchors retain precedence. Source data, generic operators, calendar phases, and external chronology keep their existing owners.
 
-### D.47.2 Working states and boundaries
+#### D.47.2 Working states and boundaries
+
+> **Which five years.** The two Year 6 positions 4306 and 3901 BC are 405 years apart. Moving the younger endpoint to its Year 1 opening at 3906 BC gives 400. Applying the local +30 to 4306 gives 4336 and hence 430 to 3906 BC. File_71 §4.1 compares this with the SP sequence 4636 → 4606 → 4206 BC. Subtracting 2760 from all three SP labels gives 1876 → 1846 → 1446 BC.
 
 | State or object | Registered File_71 scope |
 |---|---|
@@ -8044,13 +8215,13 @@ File_71 owns its comparative synthesis of inherited inputs: the `190/405` varian
 | Actual cumulative preview | Files 09/22 retain week-head/phase control, including `5436/4836 BC` and Actual bridge `9890`; Rounded `9900` stays separate. Regular Cainan `130` and cumulative Cainan `460` are different quantities. No Regular Gear is assigned to the cumulative seven-year week. |
 | Claim levels | Exact arithmetic, generated correspondence, structural inference, and theological/literary interpretation retain separate proof burdens. The proposed compact grammar is conditional on imported source values, states, and held anchors; minimality, unique generation, independent-witness counts, and ancient transmission are not established by the formula list. |
 
-### D.47.3 Inherited controller scope
+#### D.47.3 Inherited controller scope
 
 File_18 controls raw MT/SP/LXX rows and source hierarchy; Files 00/02/11 control anchor, Gear, Flood, and node-class discipline; Files 07/14 control Creation/boundary roles; Files 01/05/06/13/16/60/63 control the Abrahamic, Exodus/Conquest, Christological, Covenant, and related imported targets. Files 17/46 retain exact expansion and precessional grammar; Files 21/24/34 and Supplement A retain external chronology; Files 09/22 retain the Actual cumulative bridge; Files 20/53 retain literal Jubilee/completion and BJ claim controls. Files 51a/54 supply state/claim-status exemplars; century-clean Actual spans do not thereby become Rounded executions.
 
-Inherited Register §§D.43–D.45 retain their source scopes. LXX main `182/753` is component-wise reconstructed, with calculated remainder `571`; the MT-derived LXX `777` is appendix-only. This entry records File_71's use of the published September 18 File_18 SP amendment. It **does not close the separate central Register/Capsule registration debt** recorded in File_18's current header; that source-wide registration remains pending unless separately completed and verified.
+Inherited Register §§D.43–D.45 retain their source scopes. LXX main `182/753` is component-wise reconstructed, with calculated remainder `571`; the MT-derived LXX `777` is appendix-only. For File_71’s use of File_18’s SP rule see §D.50 and Capsule §10.37.
 
-### D.47.4 File_71 Machine Guards — verbatim registration
+#### D.47.4 File_71 Machine Guards — verbatim registration
 
 The following six local guards retain their source names `REPORT I` in the assigned File_71 payload. File assignment does not change their substantive scope.
 
@@ -8072,45 +8243,47 @@ Local 2, decimal 20, and macro 720 belong to distinct scales. Civil cross-axis s
 Machine Guard [REPORT I COMPRESSION STATUS]:
 The master formulas compress a declared source-bound field. Retain the provisional minimum-grammar hypothesis and its open questions; do not present it as a proved unique generator, independent witness count, or ancient transmission theorem.
 
-### D.47.5 Verification, deployment, and trust boundary
+#### D.47.5 Scope
 
-The prior formal Pass 2 basis comprises **397 exact arithmetic checks passed**, review of **84 original source units**, representation of **549 original display occurrences**, and classification of **129 original-to-candidate changed ranges**. These are different counting units, not independent witness counts. Explicit October 7 Finalization follows that verified basis and preserves its source qualifications.
+Read File_71 with Capsule §10.34. Its checks are specific to this comparison. Each parent source and the separate inverse-family studies retain their own limits.
 
-Final status records the authorized completed revision and verification. **No new full-file or full-repository pressure-test certification is claimed.** Parent pressure-test scopes remain their own inherited, bounded records. Separate inverse-family work retains its existing controls and is not amended by File_71 registration.
+### D.48 File_72 Regular MT–SP–LXX Genealogical Comparative Synthesis — Final Registration
 
-Installation status must remain **prepared / registration pending** until Spot installs the File_71 payload, merges this entry and the paired Capsule route against the latest controls, and verifies the deployed retrieval links and actual section references. Only then record registration and publication as completed. The prepared fragment itself is not evidence of public deployment.
+#### D.48.1 Identity, Finalization, and source ownership
 
-## D.48 File_72 Regular MT–SP–LXX Genealogical Comparative Synthesis — Final Registration
+`File_72.Regular_MT_SP_LXX_Genealogical_Comparative_Synthesis.md` is **Regular MT–SP–LXX Genealogical Comparative Synthesis**. File_72 develops original Report II’s named-row comparison within File_71’s wider Regular Creation–Noah field.
 
-### D.48.1 Identity, Finalization, and source ownership
+File_72 owns the generation-resolved synthesis: the seven-position ladder and `3+3+1` grouping, the Kenan/Jared correspondences, the leveled post-Flood countdown, the signed pivot and three named `1656` endpoints, and its bounded calendar, corporate-Adam and biographical-matrix corroborations. It is an **Actual Regular comparative file**, not a second raw chronology, a Cumulative lifespan execution, a Rounded Scaffold, or a generic operator controller. File_71 remains its finalized local comparative parent.
 
-`File_72.Regular_MT_SP_LXX_Genealogical_Comparative_Synthesis.md` is **Regular MT–SP–LXX Genealogical Comparative Synthesis**, finalized by author authorization on **October 7 2026** after no outright canonical contradiction was found in the reviewed edition and its fresh source recheck. File_72 develops original Report II's named-row comparison within File_71's wider Regular Creation–Noah field. The original September 2 report and reviewed edition remain preserved as history.
+#### D.48.2 Working states and boundaries
 
-File_72 owns the generation-resolved synthesis: the seven-position ladder and `3+3+1` grouping, the Kenan/Jared correspondences, the leveled post-Flood countdown, the signed pivot and three named `1656` endpoints, and its bounded calendar, corporate-Adam and biographical-matrix corroborations. It is an **Actual Regular comparative file**, not a second raw chronology, a Cumulative lifespan execution, a Rounded Scaffold, or a generic operator controller. File_71 remains its finalized local comparative parent; public installation of File_71 is separately pending in the checked index and must precede File_72 publication.
+> **Which SP value is being used.** Here the full-430 G2 comparison adds 215 to the native BC labels. Reading the textual 53 gives Noah at 3707 BC. The completed 52 gives the primary 3708 BC. Read each with its own sum, differential and gaps. The architectural 205 for Terah leaves the textual SP lifespan of 145 intact. For the named +60 comparison see §31.83.
 
-### D.48.2 Working states and boundaries
+> **Counting years and names.** File_72 §4.2 gives six differences of 100 years and Nahor’s 50, exactly `6 × 100 + 50 = 650` years or 6½ units of 100. The 50 measures an age difference. In §4.3 count each person once from Adam. The thirteenth name is Shelah without second Cainan, or second Cainan when included. The author reads that position as a symbolic center. This simple count supersedes the provisional weighting discussed on 13 December.
 
 | State or object | Registered File_72 scope |
 |---|---|
 | Ordinary anchors and source rows | File_18 owns the ages and Regular chronology. MT endpoint `4114 BC`, Year-6 opening `4116 BC`, G2 Flood start `2458 BC`, fixed Arphaxad `2456 BC`, Abram `2166 BC` and Conquest `1406 BC` retain their imported roles. Tables repeat named executions rather than replace parent data. |
 | Comparison slice | The selected full-`430` plane translates native SP by `+215`; Terah `+60` is OFF and second Cainan is OFF unless explicitly named. Native LXX Cainan is not inserted twice. Restored MT/SP and LXX Cainan-OFF comparisons retain distinct source states. |
-| Raw and completed primary SP | Raw textual age `53`, running sum `707`, reached Noah companion `3707 BC`, differential `129` and gaps `1|649` remain adjacent to completed primary `52`, sum `706`, Noah `3708 BC`, differential `130` and gaps `0|650`. Raw `22+1` classification and the primary all-decadal path use different bases. |
+| Raw and completed primary SP | Raw textual age `53`, running sum `707`, reached Noah companion `3707 BC`, differential `129` and gaps `1\|649` remain adjacent to completed primary `52`, sum `706`, Noah `3708 BC`, differential `130` and gaps `0\|650`. Raw `22+1` classification and the primary all-decadal path use different bases. |
 | Person-stations and Flood boundaries | G2 primary SP birth/death `3708→2758 BC` and companion `3707→2757 BC` each retain `950`. Flood start `3108 BC` and close `3107 BC` are event boundaries; a person-companion shift does not move a Flood year or propagate to Enoch, Creation or fixed Arphaxad. |
 | Gear and selected biographies | G2 primary is the default. G1, cross-Gear and selected local companions are explicitly named. G1 Arphaxad-bound Shem births are LXX/SP `3206 BC` and MT `2556 BC`; G2 biological births are LXX/SP `3208 BC` and MT `2558 BC`. Qualified `500` and `502` relations retain their exact role-state. |
 | Post-Flood countdown | Cainan all OFF / all ON are separate leveled fields; restored Cainan shifts upstream rows through Arphaxad while the held downstream suffix retains its roles. The named `650,550,450,350,250,150,50` countdown closes at `0` at Terah. It is a declared Regular comparison, not Cumulative lifespan chronology. |
 | Inclusive counts and completed capacities | SP lifespans and capacity-to-close comparisons do not move selected deaths. Fixed G2 Enoch remains `3892→3527 BC`; the `180` half-calendar selects companion Noah, while the sixfold `420` selects Flood close. Historical `653/654` captions retain historical rather than current execution status. |
-| Variant magnitudes and architecture | Cainan/Terah `330+75=405`, Kenan/Jared flanks, signed pivot, and `600|1|349` biography reading retain their named source dependencies. SP architectural Terah `205` does not replace official SP lifespan `145`. Correlated constructions are not independent witnesses. |
+| Variant magnitudes and architecture | Cainan/Terah `330+75=405`, Kenan/Jared flanks, signed pivot, and `600\|1\|349` biography reading retain their named source dependencies. SP architectural Terah `205` does not replace official SP lifespan `145`. Correlated constructions are not independent witnesses. |
 | Generated nodes and corporate projection | Day-13/14 openings and closes derive from the Year-6 envelope. The corporate Eve `930` is a theological projection, not a literally attested individual lifespan. Generated centers, translated heads and matrix corners are not new Primary anchors. |
 | Scales and Keys | `25/23`, `70/69`, `300/299`, calendar days, ordinary years, scalar factors and year-of-years comparisons use their declared scale and parent grammar. Civil spans and shared labels do not merge events or open inverse/Mirror mechanics. |
-| Claim status | Exact conditional arithmetic supports retained positive structural and providential interpretations. Weighted generation `6.5` and its proposed center remain provisional because the full weighting algorithm is unsupplied. Minimality, unique generation, independent confirmation and historical transmission are not proved by the selected patterns. |
+| Claim status | Exact conditional arithmetic supports retained positive structural and providential interpretations. The `650` years comprise six centuries and one half-century. In the named genealogy Nahor counts once. Shelah occupies position `13` with second Cainan omitted, and second Cainan occupies it when included (File_72 §§4.2–4.3). Minimality, unique generation, independent confirmation and historical transmission are not proved by the selected patterns. |
 
-### D.48.3 Inherited controllers and source debt
+#### D.48.3 Inherited controllers and source debt
+
+> **LXX selection and the sixfold 70.** The joint LXX and SP Shem rows at 3206 and 3208 BC use LXX with Cainan omitted for comparison. With native Cainan, the respective LXX labels are 3336 and 3338 BC. In SP, 3707 − 3527 = 180 selects companion Noah. File_72’s “sixfold” comparison means **six periods of 70**, or 3527 − 3107 = 420 years to Flood close. To the opening the span is 419.
 
 File_18 retains raw MT/SP/LXX chronology and the Lamech hierarchy. Files 00/02/11 retain anchor, Gear, Flood and node-class discipline; Files 07/14 retain Creation and boundary roles; Files 01/05/06/15/16/63/69 retain the imported Abrahamic, Exodus/Conquest, generational, Covenant and related event roles. Files 12/17/46 retain calendar/Key/precessional grammar. Files 20/53 retain bounded BJ/Jubilees corroboration and literal-count qualifications; File_54 supplies claim-status precedent. File_71 owns the preceding macro comparison. Files 09/22/58–60/70 and Supplement A remain cumulative/context owners; Report III is the deferred research route.
 
-Inherited Register §§D.43–D.46 retain their source scopes. LXX operative `182/753` combines restored begetting with attested lifespan; calculated remainder is `571`. The combined biography is component-wise reconstructed, not jointly attested in the reviewed sources. Transmitted `188` remains non-operative; an origin hypothesis is unproved. LXX `777` remains an MT-derived, non-propagating appendix overlay. The published September 18 File_18 SP amendment is recognized without closing **its separate central Register/Capsule registration debt**. File_72 registration does not close that source-wide debt or alter other inherited trust scopes.
+Inherited Register §§D.43–D.46 retain their source scopes. LXX operative `182/753` combines restored begetting with attested lifespan; calculated remainder is `571`. The combined biography is component-wise reconstructed, not jointly attested in the reviewed sources. Transmitted `188` remains non-operative; an origin hypothesis is unproved. LXX `777` remains an MT-derived, non-propagating appendix overlay. Use §D.50 for File_18’s separate SP rule.
 
-### D.48.4 File_72 Machine Guards — verbatim registration
+#### D.48.4 File_72 Machine Guards — verbatim registration
 
 The following six guards retain their source labels `REPORT II` in the assigned File_72 payload. File assignment does not change their substantive scope.
 
@@ -8135,23 +8308,23 @@ Derive Day-13/14 opening and close from the Year-6 envelope. The corporate Eve 9
 
 
 Machine Guard [REPORT II CLAIM STATUS]:
-Retain positive structural and providential readings alongside exact conditional arithmetic. Correlated constructions are not independent witnesses. The weighted-center claim awaits a full algorithm; transmission and unique-generator hypotheses remain unproved.
+Retain positive structural and providential readings alongside exact conditional arithmetic. Correlated constructions are not independent witnesses. Transmission and unique-generator hypotheses remain unproved.
 
-### D.48.5 Verification, deployment, and trust boundary
+#### D.48.5 Scope
 
-The consolidated review represents **86 original source units** including the final ledger, **405 original display occurrences**, and **9 original tables**; the actual reviewed edition has **104 display blocks** and **21 tables**, with **452 exact checks passed**. Whole-file argument/context review identified no remaining blocking content finding. These are different counting units, not independent witness counts. Bounded Finalization preserves the reviewed mathematical blocks, table values, six guards and all research qualifications.
+Read File_72 with Capsule §10.35. Its checks are specific to the named rows. Each parent source and the separate inverse-family studies retain their own limits.
 
-Final status records the authorized completed revision and verification. **No new full-file or full-repository pressure-test certification is claimed.** Parent trust scopes remain their own bounded records; separate inverse-family work is unchanged.
+### D.49 File_73 Cumulative MT–SP–LXX Creation–Shem Comparative Synthesis — Final registration
 
-Installation status remains **prepared / registration pending** until Spot installs File_71 then File_72, merges the paired latest-control routes, and verifies public retrieval and actual section references. Record actual control versions and registration/publication completion only after deployment succeeds. This prepared fragment is not deployment evidence.
+Use `File_73.Cumulative_MT_SP_LXX_Creation_Shem_Comparative_Synthesis.md` for Actual cumulative comparative vectors, lifespan-based offset changes, MT/SP 600±120 rectangle, anchored Key constructions, 430/720 proposals and two separately calibrated flattening charts. Files 09/18/22 retain data and cumulative backbone; Files 46/51a/51b retain operator and Rounded/Mirror grammar. Files 71/72 retain preceding Regular synthesis.
 
-## D.49 File_73 Cumulative MT–SP–LXX Creation–Shem Comparative Synthesis — Final registration
+> **File_73 scope.** Its Cumulative comparisons retain their own selected boundaries. Use the Regular comparisons in §§D.47–48 only where the source relates them.
 
-Author-authorized Final October 7 2026; installation pending. Canonical source: `File_73.Cumulative_MT_SP_LXX_Creation_Shem_Comparative_Synthesis.md`. Owns Actual cumulative comparative vectors, lifespan-based offset changes, MT/SP 600±120 rectangle, anchored Key constructions, 430/720 proposals and two separately calibrated flattening charts. Files 09/18/22 retain data and cumulative backbone; Files 46/51a/51b retain operator and Rounded/Mirror grammar. Files 71/72 retain preceding Regular synthesis.
+Use the full-430, Terah +60 OFF, common Cainan OFF comparison unless locally stated. Cumulative Cainan is 460; Regular Cainan is 130. Compare corresponding members of seven-year envelopes. Selected Regular Shem 2556→1956 is G1/elected-line; default G2 remains 2558→1958. Derived SP/LXX Shem bands, generated Key coordinates and analytical translations are not new primary anchors. Creation flattening subtracts 9890; Shem flattening subtracts 2880; these do not establish one global map. Positive structural/theological interpretation and provisional historical/minimal-generator hypotheses retain their reviewed limits. For the File_18 SP rule see §D.50.
 
-Use the full-430, Terah +60 OFF, common Cainan OFF comparison unless locally stated. Cumulative Cainan is 460; Regular Cainan is 130. Compare corresponding members of seven-year envelopes. Selected Regular Shem 2556→1956 is G1/elected-line; default G2 remains 2558→1958. Derived SP/LXX Shem bands, generated Key coordinates and analytical translations are not new primary anchors. Creation flattening subtracts 9890; Shem flattening subtracts 2880; these do not establish one global map. Positive structural/theological interpretation and provisional historical/minimal-generator hypotheses retain their reviewed limits. File_18 SP registration debt remains separately owned.
+#### D.49.1 Verbatim guards
 
-### D.49.1 Verbatim guards
+> **A generated head and an independent date.** In File_73 the SP comparison uses 5316 − 2556 = 2760. Hold 2556 BC fixed and expand the interval by 25/23. The new head is 2556 + 3000 = 5556 BC. In Regular LXX with native Cainan, Terah +60 and the Year 6 opening separately give 5494 + 60 + 2 = 5556 BC. Each calculation supplies its own reason for the label. The two flattening rules also have different origins. Subtract 9890 from 14011 to reach 4121 for Creation, and 2880 from 5436 to reach 2556 for Shem.
 
 Machine Guard [REPORT III SOURCE AND DERIVED ROWS]:
 File_09/File_18 retain cumulative source ownership. SP/LXX Shem birth bands are derived +600 comparison rows; MT birth retains its source status. Files 71/72 retain Regular comparative ownership. Final status does not establish public installation.
@@ -8171,21 +8344,21 @@ Hold the named endpoint for each Key output. Generated 5556 and 14871–14864 ar
 Machine Guard [REPORT III CLAIM STATUS]:
 Exact conditional arithmetic supports the retained structural and providential reading. Repeated or correlated constructions are not independent witnesses. Minimal generators and historical encoding remain unproved; the two local charts do not establish a global map. Preserve all eight candidates and the open agenda.
 
-Reviewed arithmetic/source checks: 322 passed. Final metadata changes preserve mathematical blocks and tables. No new full-repository pressure test or completed deployment is claimed.
+#### D.49.2 Paired route
 
-### D.49.2 Paired route and current publication disposition
+Read File_73 with Capsule §10.36. The separate File_18 SP rule follows at §D.50 and Capsule §10.37.
 
-Restart Capsule §10.36 routes this registration. The Final source and the prepared registration wording above remain unchanged; Files 71–73 are staged together in order. The separately owned SP source-wide reconciliation follows at §D.50 / Capsule §10.37 and becomes complete only after its own deployed controls are verified. No current completion or new trust status is inferred from this merged candidate.
+### D.50 SP Noah, Shem and the Flood
 
-## D.50 September 18 SP Noah/Shem Correction — Central Reconciliation October 7 2026
+#### D.50.1 Scope, authority, and supersession
 
-### D.50.1 Scope, authority, and supersession
-
-This bounded entry registers the already author-authorized September 18 File_18 correction. The corrected September 18 SP companion pair supplies exposition; File_18 remains the chronology-table and local-permission owner. This is control reconciliation, not a new chronology operator, additional manuscript state, source-table revision, separate Finalization, or new full-file pressure test. The coordinated v1.58 / v11.57 copies are staged; installation and verification of the live aliases remain separate.
+File_18 owns the SP chronology tables and local permissions. The SP companion pair supplies exposition. This clarification adds no chronology operator or manuscript state. Review earlier File_47 calculations separately.
 
 The former §31.82 / §32J permission to ripple the SP companion backward toward Adam is withdrawn. It is not a dormant permission that may be restored by the legacy Toggle ON name. Independent SP Creation displays `4199/4200 BC`, ordinary source variants, actual/cumulative distinctions, and cumulative-propagated Shem `±2` remain under their existing owners. No Sothic equation, guard, registration, or trust status changes.
 
-### D.50.2 Registered state vocabulary and boundaries
+#### D.50.2 Registered state vocabulary and boundaries
+
+> **Count the ordinal once.** In native SP, from Lamech through Noah and Shem to the G2 Flood opening, three paths give the same 652 elapsed years. With both primaries use 52 + 500 + 100 (Lamech’s 53rd year). With Noah’s companion and Shem’s primary use 53 + 499 + 100 (Noah’s 500th). With both companions use 53 + 500 + 99 (Shem’s 100th). Counting both end years gives 653 on each path. From Noah’s companion at 3492 BC the opening in 2893 BC falls in his 600th year. A full 600 reaches the independent close in 2892 BC. All three paths hold Lamech fixed at 3545 BC, or 3760 BC with the full 430. **Scope of the Lamech comparison below.** Only the side comparison in File_18 §§3.1.3–4 extends the Gears back to Lamech. In that comparison G1 gives 3543 → 2891 BC or 3758 → 3106 BC, with 653 years counted inclusively. His death, the G1 Flood opening and fixed Arphaxad then share a date. Neither this comparison nor the SP companion changes the ordinary Lamech dates (Capsule §1.12).
 
 | State | Definition / permission | Owner |
 |---|---|---|
@@ -8200,533 +8373,884 @@ The former §31.82 / §32J permission to ripple the SP companion backward toward
 
 The full-430 comparison adds `215` to the native SP dates with Terah `+60` OFF and restored Cainan OFF. LXX retains native Cainan ON in the Flood table, with G2 Creation head `5494`; removed-Cainan `5364` must not be combined with native-ON Flood `3238`.
 
-### D.50.3 Current File_18 guard — verbatim central registration
+#### D.50.3 Current File_18 guard — verbatim central registration
 
 Machine Guard [FILE_18 SP NOAH/SHEM LOCALITY + FLOOD GEAR SEPARATION]:
 
 The SP companion operator is primary minus one for Noah/Shem person-stations only. Native G2 Noah is `3493/3492`, Shem `2993/2992`, Noah death `2543/2542`, and Shem death `2393/2392`. G1 Shem `2991/2990` with deaths `2391/2390` remains available under named bindings; only `2991→2891` is the displayed full-100 Arphaxad-bound relation. Do not propagate the companion into Adam through Lamech or Arphaxad onward, and do not transfer it to MT/LXX. Native G2 Lamech is `3545→2893`, `653` inclusive. Flood `2893→2892` is a start→close event pair, not a companion pair. All three traditions retain ordinary Flood Gears and independent one-year Flood spans; §3.1.4 supplies the exact table. LXX is native Cainan ON in that comparison. Keep the G2 `654+654` midpoint to fixed Arphaxad separate from the G1 Lamech-death / Flood-start / Arphaxad coordinate convergence.
 
-### D.50.4 Affected-only disposition and preserved controls
+#### D.50.4 Affected-only disposition and preserved controls
 
 | Source / control | Disposition |
 |---|---|
-| File_18 | Existing September 18 proof, tables, coordinates, local permissions, and guards preserved; header/status and October 7 registration record only. |
+| File_18 | Use the source proof, tables, coordinates, local permissions and guards. |
 | Register §§31.82 / 32J | Superseded upstream-ripple clauses replaced by the current local station and event rules; current File_18 guard registered above. |
 | Capsule §§1.5 / 1.7 / 1.12 / 1.16 / 2.2 | Legacy mechanism and unqualified SP Flood examples reconciled; independent Creation `4199/4200` displays and cumulative Shem `±2` preserved. §10.37 / Appendix AA routes this entry. |
-| Style Guide v2.5 / Procedures v3.5 | Header companion pointers only; generic rules and workflow unchanged. |
 | Files 11 / 12 / 22 / Supplement A | No source change. Existing Three-Gear, calendar, cumulative and Sothic ownership/trust scope retained. |
 | File_47 flags and earlier research products | Existing local flags are not silently reidentified with the new station lookup. Flag-level remapping, old execution domains/counts, checkpoints, and dependencies need their own source-qualified review before reuse where they depended on withdrawn propagation. No completed repair is claimed. |
-| Publication / preservation | This staged package changes no live URL, archive, publication manifest, research inventory, WP page or external deposit. A non-controlling update-record insert is supplied for installation. |
 
-### D.50.5 Verification and author-decision boundary
+#### D.50.5 Scope
 
-The inherited source coordinates settle this repair; no new substantive author choice is introduced. Focused checks cover baseline identity, allowed edit locations, exact File_18 guard reproduction, current native/comparison coordinates, local counting paths, fixed Arphaxad, ordinary Gears, and protected inherited controls. Sothic separate Finalization remains outside this task. No new full-file or whole-repository pressure test is claimed.
+Apply the local counting rules to the native and comparison coordinates. Keep Arphaxad fixed, retain ordinary Gears and check File_47 separately. This ruling leaves Sothic controls unchanged.
 
-## Current verification record — October 7 2026 — First upload and publication
+### D.51 File_74 · The Cross at the Center of Time — Gospel Calendars, the Hour and the Day-Year
 
-First-upload raw-source/control/index/manifest retrieval passed at 2026-10-07T23:18:14.536489Z: all 13 served objects exactly matched their uploaded source bytes and SHA-256 values.
+**Source and scope.** File_74 §0.1 supplies the following table verbatim. See Capsule §10.38 and File_00 §C.5. References within a table or guard lead to File_74 unless another source is named.
 
-Central registration verified by the independent audit at 2026-10-07T23:22:25.401217+00:00: Register v1.58 §§D.47–D.49 / Capsule v11.57 §§10.34–10.36 for Files 71–73, and separately owned SP reconciliation at §D.50 / §10.37. The File_18 SP central-registration debt is complete for these verified controls; downstream execution products are not thereby recertified.
+| State | Active selection | Limit |
+|---|---|---|
+| Passion year | AD 33n preferred. AD 30n remains possible and structurally active | AD 33t is the associated completion member. A second crucifixion is excluded |
+| Gospel lunar dates | Earlier month opening, Synoptic meal row. Later opening, Johannine sacrifice row | Friday Nisan 15 and 14 respectively. A slash joins states, never an uncertain fractional date |
+| Civil calculation | Proleptic Julian dates unless marked. Day begins at midnight | A civil boundary does not fix how a Gospel numbers its hours |
+| Solar calendar | Regular 364 days, Wednesday first day. Evening, standard morning and phased morning are explicitly distinguished | The fourth Passion row uses the phased morning selection |
+| Common form | 12 months of 30 days. Count leap months only when specified | Preserve the native interval when also expressing it in common form |
+| Clock | Equal-hour 06:00 dawn and 18:00 evening for comparisons | Chosen times do not recover exact moments of burial, Resurrection or Ascension |
+| Counting | Elapsed = end − start. Included dates = elapsed date intervals + 1 | Use the same basis on both ends. Count a shared boundary once |
+| Chronological anchors | Christ-frame epoch 6 BC, traditional Nativity 1 BC, covenant hinge AD 1 | Each answers a different question. Identify the reference before using a number as a year |
+| Claim status | Gospel notice, reconstruction, conditional arithmetic, structural inference, theological reading | A numerical equivalence alone cannot establish ancient observance or authorial intent |
 
-Independent served-source/guard audit verified at 2026-10-07T23:22:25.401217+00:00: 87 indexed source objects were accounted for with exact hashes (12 first-upload indexed objects plus 75 freshly retrieved unchanged objects), no unavailable target or comparison gap; 136 independent preservation/registration checks and 69 focused guard/control checks passed. All eighteen REPORT I–III guards, the File_18 locality/Flood guard, paired Capsule routes and protected inherited controls passed. The first-upload workbook matched the 90-row, 15-column manifest in 4 read-only checks. Receipt: `first-upload-qa/AUDIT-SUMMARY.json`.
+#### D.51.1 How to use the states
 
-WordPress publication verified at 2026-10-07T23:23:43.182753+00:00: the three canonical Files 71–73 landings, Knowledge Catalog, file-index landing list, Control Documents, Publication Manifest and File_00 landing all returned HTTP 200 with the intended active text and links. The public count is 80 research files; both v32 manifest links and all three canonical source links passed. The eight original research pages remain unchanged. All eight edited bodies were saved, reloaded and matched exactly through 2026-10-07T23:21:56.987Z (WP-SAVED-VERIFICATION.json); the navigation menu remains an exact 227-entry match. Receipt: `wordpress-closeout/PUBLIC-VERIFICATION.json`.
+File_13 §§6–7 controls Passion and Nativity dating. The following examples apply the selected File_74 clocks and origins.
 
-Dated recording state: at preparation on 2026-10-07T23:25:04.272061Z, this status-only record had not yet been uploaded; its later served-byte check is recorded separately. Recorded first-upload hashes identify the prior verified served stage, not these edited metadata bytes.
+| State and source | Selection and limits |
+|---|---|
+| Month opening and clock (§§1–2) | The earlier Synoptic month opens at sunset March 19, the later Johannine month at sunset March 20, AD 33. During daylight on Friday April 3 the earlier row therefore has the higher date. The month opening, day boundary and Gospel hour origin vary independently. |
+| Vertical comparison (§2.2) | At Friday noon, ordinal date plus fraction completed gives later lunar 14.75, earlier lunar 15.75, evening solar 17.75 and phased morning solar 18.25. The phased Nisan 15 starts Tuesday morning and ends Wednesday morning. Substituting the standard Wednesday morning start of File_12 §6.3.3 and File_69 §1.6 gives 17.25 and reduces the spread from 3.5 to 2.5. |
+| Horizontal comparison (§§2.1–2.4) | Wednesday 18:00 at the close of evening solar Nisan 15 to Sunday 06:00 gives 42 + 42 hours around Friday noon. Its 3.5 days and the vertical spread measure different quantities. For two equal periods staggered half a day, overlap and union are the period minus and plus half a day respectively. |
+| Calendar measures (§§3–4) | Fourteen regular quarters give 1274 days, represented by 1260 in common quarters. Starting fourteen days later at Tabernacles also gives 1260 native days without a leap week. Count elapsed to Nisan 1, then inclusively from that date through Pentecost. Common and regular 1260 + 75, later lunar 1270 + 65 and earlier lunar 1269 + 66 give 1335 included. File_12 §7A controls the 360-day cycle. The parallel 364-day correction is proposed. |
+| Civil counts (§§5–7) | January 1, AD 1 through April 3, AD 33 gives 11781 included dates. The 11760 comparison uses January 24 through April 5 instead. From Resurrection, May 14 is date 40 and May 15 completes 40 days. Keep the failed equal-spacing test with the reported sky positions (§7.1). |
+| Symbolic origins (§8.1) | File_13 §7 assigns December 25, 1 BC to −6 and January 1, AD 1 to +1. File_78 §§1.1–1.3 separately maps Day 265 to 6n BC or 7t BC before seasonal rounding. The running Christ-frame count opens Nisan 1, 6 BC at Julian February 21, JD 1719282.5. At an opening midnight, symbolic AD = JD − 1719282.5 + 1. Julian December 25, 1 BC gives 2135. The Exodus epoch opens 30 days later. |
+| Symbolic projections (§§8.2–8.5) | Use File_11 for the selected Noah and Shem Gear. Civil span = BC + AD − 1. With symbolic AD fixed, rebuilt BC = expanded span − AD + 1. Distinguish successive changes of fixed end, parallel operators and digit reversal with trailing zeros retained. Adjusted ministry counts use the specified AD 31 and 35 leap months. |
+| Thousand-year day (§9) | One hour represents 1000/24 years. Apply File_78 rounding to distances toward the chosen origin on a tie. With Sunday dawn fixed at 15500, Friday noon is 1750 years earlier, displayed as a distance of 1500. Fixing noon at zero gives two outer distances of 1750, displayed at ±1500. File_79 supplies the manuscript combinations. |
 
-The earlier staged/pending passages and preparation logs remain dated history. This current record supersedes those earlier preparation-status statements only for the stages expressly verified above. Current companion identities are Register v1.58, Capsule v11.57, Style Guide v2.5, Procedures v3.5, Archive v1.60 and manifest v32; this bounded metadata closeout does not allocate new versions.
+#### D.51.2 Machine Guards from File_74
 
-First-upload receipt: `FIRST-UPLOAD-HASH-VERIFICATION.json` (SHA-256 `f7909feada3cdf02420e79f30b3737eec60346fbf7d831f9d276c5a457b0bf0e`). The final status-only upload receipt must remain separate from the metadata being hashed.
+*File_74 · 0.2 File map*
 
-External deposit/recapture is not part of this closeout and no new external custody is claimed. Inherited proof, guards, source ownership, Primary anchors, Sothic working-amendment status and research qualifications remain unchanged; no new full-file/full-repository pressure test or separate Finalization is claimed. File_47 flags, prior execution counts/checkpoints and other products relying on withdrawn SP propagation still require their own source-qualified review.
+Machine Guard [ONE PASSION AND MULTIPLE DATE ORIGINS]:
+Resolve the event, calendar, month opening, day boundary, hour origin, counting convention and unit. Changing the label of an instant adds no elapsed time. Identify every mixed-row subtraction.
 
-## Revision Log — October 7 2026 Coordinated Files 71–73 Integration (v1.58)
+*File_74 · 2.4 Three days, Jonah and Lazarus*
 
-- Frozen public parent: Register v1.57. This combined candidate supersedes the SP-only v1.58 preparation copy without consuming another live version.
-- Added complete §§D.47–D.49, preserving all eighteen source guards verbatim and retaining original prepared publication/trust qualifications; paired Capsule routes are §§10.34–10.36.
-- §D.50 and its scoped supersession of old SP upstream wording are retained from the independently checked maintenance package; they are a separately verified step in the same proposed release.
-- No Final source byte, proof block, table, original guard, generic operator, inherited registration, Sothic Finalization state or Primary-anchor inventory is changed by the comparative registration.
-- Style Guide / Procedures active pointers, bounded File_00 routing and File_18 registration metadata are coordinated; Archive v1.60 / Manifest v32 are staged non-controlling records. Publication remains pending actual installation and verification.
+Machine Guard [PASSION HOURS]:
+When asked for “three days,” identify whether the question concerns included dates, a burial illustration, a same-row elapsed interval or a mixed-row figure. The 42-hour half starts at noon, while the 36-hour illustration starts at evening. Calendar offsets do not extend a burial.
 
-## Revision Log (v1.58)
+*File_74 · 5.3 Conception windows and 12060*
 
-- File: `State_Vocabulary_Register_v1.58`; revision date: October 7 2026.
-- Frozen parent: exact public v1.57 preserved in the staged package with SHA-256.
-- Passes completed: bounded intake, five-layer reconciliation and focused diff/arithmetic/source verification under the user-authorized adapted workflow.
-- Changes: §31.82 and §32J SP locality repaired; §D.50 added with the existing File_18 SP locality/Flood guard reproduced verbatim; Capsule v11.57 §10.37 coordinated. No source table or default operator changed.
-- Authorial-direction handling: current September 18 author-authorized File_18 rules applied; no new substantive decision; old dependent execution products remain separately qualified.
-- Trust: inherited Final source and Sothic amendment qualifications unchanged. Focused verification only, no new full-file pressure test or separate Finalization.
-- Cross-file state: five coordinated replacement sources supplied; live installation, publication records and preservation pending. Preserve v1.57 unchanged before alias replacement.
+Machine Guard [BIRTH ORIGINS AND COUNTING]:
+Do not silently replace the December 25 birth with the January 1 covenant date, the 30-day comparison or a 6 BC epoch. 11780 is elapsed. 11781 is inclusive. The 11760 interval changes both ends. The month-old comparison and the forty-day purification are separate.
 
-## Revision Log (v1.57)
+*File_74 · 8.4 Two ministry comparisons*
 
-- October 7 2026: registered the Revised File_52f detailed study and full Appendix D at §D.46; preserved its tentative File_52c research-stage alias and the existing canonical File_52c second-order identity.
-- Registered the September 25 source-ending anchor selector and symmetric Rounded q display; qualified the older §§D.12–D.14 anchor/rendering descriptions without changing valid segmented chains, actual dates, or expressly civil calculations.
-- Registered 13 File_52f Machine Guards verbatim from the integration source; local/source-derived anchor status and the frozen statistical scope remain explicit.
-- Companion controls: Capsule v11.56; Style Guide v2.5 and Procedures v3.5 pointer editions; Archive v1.59 / Manifest v31. Exact v1.56 parent preserved; deployment pending. No new full Pressure Test or separate File_52f Finalization is claimed.
+Machine Guard [COMPANION EPOCH AND EVENT CLASS]:
+Keep the day count, its opening JD and a mapped symbolic year in separate fields. Use an actual calendar conversion for a civil-date query. A shared feast name on two calendars does not identify the same Julian day.
 
-## Revision Log (v1.56)
+### D.52 File_75 · Constants, Prime Quadruplets and the Basel Sum
 
-- October 6 2026: registered §D.45 and the File_17 Appendix A.4 Machine Guard verbatim; added no primary epoch, generational unit, Mirror operation, or expansion operator.
-- Exact payload, arithmetic, insertion boundaries, reciprocal routes, and inherited-content diff checked locally. Files 07/08/15/17/18 and Capsule §10.32 are the affected source routes; File_46 is unchanged.
-- Archive v1.58 / Manifest v30 are prepared candidates. Public source replacement, browser verification, and external archival deposit are not claimed. The exact v1.55 predecessor is retained locally and must be preserved in the public archive before alias replacement.
+**Source and scope.** File_75 §0.1 supplies the following table verbatim. See Capsule §10.39 and File_00 §C.5. References within a table or guard lead to File_75 unless another source is named.
 
-## Revision Log (v1.54)
+| Object | Binding in this file |
+|---|---|
+| Chronology | Actual MT, Nisan default, 430 in Egypt, Terah +60 OFF and restored second Cainan OFF unless opened locally. Regular uses birth intervals. Cumulative places lifespans end to end. |
+| SP and LXX | SP in the main Φ comparison has +215 relative to its native position. LXX in the 780 comparison includes second Cainan once on the full-430 plane. BJ denotes the Book of Jubilees. |
+| Noah and Shem | G2 is the principal Noah-bound row. G1 is the explicitly selected alternative. G3 in §2 supplies a comparison boundary. A cross-Gear span joins endpoints from different rows. |
+| Precision | Actual, mod-5 Rounded, symbolic day–year labels and locally projected coordinates retain their own units. A numerically identical label can serve different roles. |
+| α | Use the inverse for the denominator. Distinguish the measured central input, the three-decimal working value and the exact 13-day companion. |
+| Φ | Smaller arm a, larger arm b, whole w. State which arm is held when computing a signed residual. |
+| e | Lower 299/110 for comparison, reciprocal 110/299 for contraction, upper 666/245 for expansion. |
+| Prime geometry | For a quadruplet opening at q, Raw uses −(q+8) and +q. Exact +30 uses −(q+24) and q−6. Round50 uses ± the nearest 50 to q+4 with the lower tie. Keep the civil B and M conventions, Mirror and signed rulers distinct. |
+| Basel | Z = π²/6, D = 6/π². Distinguish convergents from chronology-selected fractions. The 42-year node and 1556 BC are inferred. |
 
-- September 8 2026: clarified §D.43 and its existing File_18 guard; attested `753` versus restored `182`, calculated `571`, combined reconstruction, preferred-original judgment, and MT-derived appendix overlay are explicit.
-- Numerical settlement unchanged; prior v1.53 preserved; Capsule v11.53 and File_00 pointer aligned. Focused verification only; no live deployment or new research result claimed.
+#### D.52.1 How to use the states
 
-## Revision Log (v1.53)
+Files 09, 11, 18, 22 and 71–73 retain source chronology under File_75 §8. Compare the exact partition, the calculated fit and adjacent choices before interpreting a pattern.
 
-- September 8 2026: registered §D.43 and the two current File_18 guard bodies; aligned §31.85/§32J and Lamech-specific D.18/D.42 routes.
-- Source scope: File_18 substantive bounded amendment; File_00/File_17/File_46/File_51a affected-only routing and appendix changes. Capsule v11.52. The audit additionally identifies File_44's unmounted §6A.1 overlay display for a separate ready-to-apply appendix amendment; that public-source patch is not claimed applied here.
-- Inherited Sothic guards and all non-Lamech source states remain unchanged. Full diff and checks are supplied separately; no new full-file pressure test or deployment is claimed.
+| State and source | Selection and limits |
+|---|---|
+| Units and origins (§1) | Matched Creation boundaries differ by 9890 Actual, 9900 Rounded mod-5 and 10000 at mod-500. Physical Key residue N/40 days over N years remains distinct from transformed display-days, constant-fit errors and α fractions. |
+| Ark family (§§2.1–2.2, 2.5) | Cumulative 8575 + 600 + 3425 gives 12600, with 3425 = 25 × 137. On Regular rows G2 is primary. Each coordinated Noah birth to Shem death spans 1100. Centered on 2508 BC, the opposed G1→G3 and G3→G1 endpoints give 1096 and 1104 respectively. The proposed step 137k → 138k precedes the two alternative Key outputs 140k and 150k. |
+| Inverse α (§§2.3–2.4) | For n cycles compare 360n(x − 137) schematic days with the quoted inverse input 137.035999177(21), working 137.036 or companion 137 + 13/360. Multiply before rounding. Thus 30 × 12.96 rounds to 389 and moves the opening and close of Nisan 6 from elapsed 5 and 6 to 394 and 395 on the symbolic ruler of File_74 §8. |
+| Golden division (§3) | Report b − Φa or w − Φb in the chosen unit. The second error equals the first times −1/Φ. G2 SP Flood → MT Flood → Conquest on the full-430 comparison gives 650 + 1052 years. The main day test keeps a fixed and shortens b by 40 + 60 days. The closer Jericho fit remains secondary. |
+| Euler comparison (§4) | The 110/299 contraction holds Exodus fixed. The 666/245 projections hold Conquest fixed. The separate Key factor 300/299 takes 598 to 600. |
+| Prime rulers (§5.1) | Pn ranks openings q with q, q+2, q+6 and q+8 prime. P3 gives widths 210, 220 and 200 on Raw, Exact +30 and Round50 respectively. P1 and P2 share a single Round50 zero. |
+| Nested figures (§§5.2–5.4, 7) | Require three occupied points in order from one end, with 0 < S < L and vL = uS for L/S = u/v. For each ruler and ratio, group each length with its unordered supplying ranks, retaining long and short roles. Count the group once. Separate the 26 grouped records through P30 from externally supplied endpoints, reported 11/7 simulations and interpretation. Ties and screening affect results. |
+| Basel comparisons (§§6.1–6.2) | Separate convergents such as 23/14 and 227/138 from dated ratios such as 245/149. Fixing the denominator and testing Z gives a different residual from fixing the numerator and testing D. |
+| Hub and seasonal Mirror (§§6.3–6.4) | The Hub runs 69 years from Enoch’s taking to Noah’s G2 birth. With G3 Noah alone the gap is 67. Translating the earlier line by two years restores 69 locally. The 42-year division gives inferred 3100 BC on the ordinary line and 3102 BC on the translated line. In the seasonal table each Creation comparison adds 2160 to a selected Shem death. Use File_09 Appendix A for the Mirror. |
 
-## Revision Log (v1.52)
+#### D.52.2 Machine Guards from File_75
 
-- File: `State_Vocabulary_Register_v1.52`
-- Revision date: September 6 2026.
-- Prior version: v1.51 retained as the prior-edition record.
-- Changes: added §D.42; registered `12/12` Sothic Machine Guards verbatim; advanced Supplement A to `59/59` centrally registered guards; registered File_18 Lamech-`188` as textual-corruption audit only; recorded affected-only no-change review and source trust-state refreshes.
-- Restart Capsule: v11.51.
-- Boundary: no Primary anchor, raw chronology row, default Key, Mirror formula, inherited proof equation, generic Style Guide rule, Project Procedures workflow, Archive, Manifest, index, landing page, deployment, or external archive changed.
+*File_75 · 1.2 Hold an endpoint and state the unit*
 
-## Revision Log (v1.51)
+Machine Guard [CONSTANT COMPARISON]:
+Record the source and state of both endpoints, operation, fixed endpoint, unit and precision. A derived date may coincide with a separately sourced event. Retain both derivations. Translations, reciprocal ratios and repeated scalings of the same inputs cannot be counted as statistically independent confirmations.
 
-- File: `State_Vocabulary_Register_v1.51`
-- Revision date: August 28 2026
-- Prior version: v1.50 retained as the prior-edition record.
-- Changes: added §D.41; registered all `17` expanded Supplement A reopening guards and the one current File_70 reciprocal guard verbatim; recorded Supplement `446/53` and File_70 `380/58` trust states; completed affected-only no-change review.
-- Guard fidelity: `18/18` current §D.41 bodies reproduce the source bodies verbatim; inherited §D.40 remains byte-exact.
-- Restart Capsule: v11.50.
-- Boundary: no content-source arithmetic, chronology, source duration, parent guard, Mirror formula, generic Style Guide rule, Project Procedures workflow, Archive, Manifest, index, landing page, deployment, or external archive changed.
+*File_75 · 2.3 Three fractional inputs*
 
-## Revision Log (v1.50)
+Machine Guard [ALPHA RESIDUES]:
+Never use thirteen times n as nearest-day rounding of the total. Keep these three comparisons separate from the Key residue N/40. The exact thirteen-day companion is a calendrical hypothesis. Its use in the Creation and Passion interpretation retains File_29's analogy status.
 
-- File: `State_Vocabulary_Register_v1.50`
-- Revision date: August 27 2026
-- Prior version: v1.49 retained as the prior-edition record.
-- Changes: added §D.40; registered all `36` renewed Final Supplement A guards and the one current File_70 reciprocal guard verbatim; recorded Supplement A `324/40/678` trust state, File_70 `58/58` current guard route, affected-only no-change review, and no Primary-anchor promotion.
-- Guard fidelity: `37/37` new registrations reproduce the current source bodies verbatim; inherited §§D.36–D.39 remain unchanged.
-- Restart Capsule: v11.49.
-- Boundary: no content-source arithmetic, chronology, source duration, parent guard, Mirror formula, generic Style Guide rule, Project Procedures workflow, Archive, Manifest, index, landing page, deployment, or external archive changed.
+*File_75 · 3.4 The cumulative projection and the 5006 BC comparison*
 
-## Revision Log (v1.49)
+Machine Guard [PHI PHASE AND PROJECTION]:
+Keep the SP translation, selected Gears and opening or closing phase with the calculation. The 1470-year backward extension and Fibonacci continuations generate coordinates. The 5006 BC construction above can be recovered without mod-500. Its agreement with a later mod-500 date does not identify their event classes.
 
-- File: `State_Vocabulary_Register_v1.49`
-- Revision date: August 25 2026
-- Prior version: v1.48 retained as the prior-edition record.
-- Changes: aligned §D.38 and §D.39 trust-state wording to renewed Final File_70; retained all `57/57` File_70 guard registrations and all guard bodies unchanged.
-- Verification: exact comparison confirms no arithmetic, source coordinate, guard body, Primary anchor, Mirror formula, claim weight, dependency burden, reciprocal content source, or publication layer changed.
-- Restart Capsule: v11.48.
-- Status: Final File_70 trust-state alignment; pointer/control wording only.
-
-## Revision Log (v1.48)
-
-- File: `State_Vocabulary_Register_v1.48`
-- Revision date: August 25 2026
-- Prior version: v1.47 retained as the prior-edition record.
-- Changes: added §D.39; registered all `19` current File_70 guards absent from §§D.36–D.37; recorded full-pressure-test trust state and affected-only no-change review.
-- Guard fidelity: `19/19` new registrations reproduce the current File_70 bodies verbatim; total File_70 registration `57/57`.
-- Boundary: no arithmetic, source coordinate, guard body, Primary anchor, Mirror formula, dependency burden, reciprocal content source, or publication layer changed.
-
-## Revision Log (v1.47)
-
-- File: `State_Vocabulary_Register_v1.47`
-- Revision date: August 25 2026
-- Prior version: v1.46 retained as the prior-edition record
-- Restart Capsule: v11.46
-- Changes: added Part D §D.38; superseded one-sided `+2 / +720` operative wording with the complete nested Three-Gear topology; reproduced four amended source guards verbatim; preserved File_11 arithmetic and prior File_70 §§D.36–D.37.
-- Verification: exact guard fidelity; unit identities; affected-only diffs; File_18 raw-table invariance; File_50c scan invariance; Capsule Primary-anchor preservation; Markdown table, heading, and fence checks PASS.
-- Publication boundary: Repository Change Archive, Publication Manifest, indexes, landing pages, deployment, and external archival capture remain separate.
-
-## Revision Log (v1.46)
-
-- File: `State_Vocabulary_Register_v1.46`
-- Revision date: August 23 2026
-- Prior version: v1.45 retained as the prior-edition record
-- Restart Capsule: v11.45
-- Changes: added File_70 Jacob burial-day / day–year amendment at Part D §D.37; reproduced all eight new guards verbatim; retained §D.36 and its two reciprocal guards byte-for-byte; recorded affected-only no-change review of Files 00, 01, 04, 05, 12, 14, 15, 16, 17, 18, 29, 51a, 54, 61, 63, 68, and 69; no Primary-anchor promotion.
-- Verification: source/Register guard fidelity `38/38`; inherited guards `30/30`; new guards `8/8`; reciprocal guards `2/2`; D.36 preservation; Capsule route and Primary-anchor preservation; pointer-only Style Guide / Procedures diffs; Markdown table, heading, and fence checks PASS.
-- Reciprocal disposition: no reciprocal content-source replacement required; existing File_69/File_29 guards remain sufficient.
-- Publication boundary: Repository Change Archive, Publication Manifest, indexes, landing pages, deployment, and external archival capture remain separate.
-## Revision Log (v1.45)
-
-- File: `State_Vocabulary_Register_v1.45`
-- Revision date: August 22 2026
-- Prior version: v1.44 retained as the prior-edition record
-- Restart Capsule: v11.44
-- Changes: File_70 registered at Part D §D.36; `30/30` source guards reproduced verbatim; two reciprocal guards registered for Files 69 and 29; File_68 and thirteen additional reviewed files recorded as no-change; no Primary-anchor inventory change.
-- Verification: exact guard fidelity; Capsule route and Primary-anchor preservation; bounded reciprocal diffs; Markdown table, heading, and fence checks PASS.
-- Publication boundary: source/control/index/landing/deployment package prepared; Repository Change Archive and Publication Manifest await the author-supplied prior files; live authenticated upload not claimed.
-
-## Revision Log (v1.44)
-
-- File: `State_Vocabulary_Register_v1.44`
-- Revision date: August 21 2026
-- Prior version: v1.43 retained as the prior-edition record
-- Style Guide version: v2.5
-- Project Procedures version: v3.5
-- Restart Capsule version: v11.43
-- Changes: registered the Final File_69 Genesis *Toledot–Shemot* / regular-MT Atonement state set and fifteen new guards, completing `61/61`; recorded affected-only no-change review of Files 01, 04, 07, 11, 14, 15, 16, 18, 20, 22, 29, 43, 53, 54, 63, and 68; no reciprocal content-source replacement and no Primary-anchor promotion.
-- Verification: exact guard fidelity, prior-content preservation, heading/table/fence structure, File_69 metadata-only closure, Capsule route coherence, and pointer-only Style Guide / Procedures refresh PASS.
-- Publication boundary: Repository Change Archive, Publication Manifest, indexes, landing pages, deployment, and external recapture deferred.
-
-## Revision Log (v1.43)
-
-- File: `State_Vocabulary_Register_v1.43`
-- Revision date: August 20 2026
-- Prior version: v1.42 retained as the prior-edition record
-- Style Guide version: v2.5
-- Project Procedures version: v3.5
-- Restart Capsule version: v11.42
-- Changes: Final File_09 states and `27` guards registered; Final File_69 ten cumulative-substrate guards added to the inherited `36`; File_18/File_22/File_63 reciprocal guards registered; affected-only no-change review recorded for Files 14/20/53/61/62/68; no Primary-anchor promotion.
-- Verification: exact guard fidelity, source/replacement diffs, arithmetic endpoints, node-class firewalls, table structure, heading/fence balance, and publication-clean checks passed in the coordinated package.
-- Publication boundary: archive, manifest, index, landing-page, deployment, and external-recapture work deferred to the next coordinated release stage.
-
-## Revision Log (v1.42)
-
-- Revision date: August 18 2026.
-- Prior edition: v1.41 retained.
-- Scope: August 18 File_69 states, eight guards, five affected-only reciprocal guards, thirteen source insertions, Capsule v11.41, Archive v1.51, and Manifest v23.
-- Verification: `36/36` File_69 guards exact; five reciprocal guards exact; scope and Primary-anchor firewalls PASS.
-- Publication boundary: package prepared; live deployment and external recapture not claimed.
-
-## Revision Log (v1.41)
-
-- Revision date: August 17 2026.
-- Prior edition: v1.40 retained as the prior current edition.
-- Scope: File_69 §D.33 registration; all `28` File_69 Machine Guards reproduced verbatim; eight reciprocal-routing guards centrally registered for later bounded source insertion; Restart Capsule v11.40 routing; pointer-only Style Guide / Project Procedures maintenance.
-- Verification: File_69 working-state extraction, exact Machine-Guard comparison, reciprocal-guard inventory, Primary-anchor non-promotion, Markdown table/fence structure, and version-pointer coherence PASS.
-- Publication boundary: no regular source file, Archive, Manifest, index, landing page, derived publication layer, live deployment, or external preservation layer changed; Repository Change Archive v1.49 and Publication Manifest v21 remain current pending File_69 release work.
-
-## Revision Log (v1.40)
-
-- Revision date: August 13 2026.
-- Prior edition: v1.39 retained as the prior current edition.
-- Scope: File_68 §D.32 registration; all `66` File_68 Machine Guards reproduced verbatim; eight reciprocal guards; Restart Capsule v11.39 routing; pointer-only Style Guide / Project Procedures maintenance.
-- Verification: File_68 state-table extraction, exact guard comparison, reciprocal-guard comparison, Primary-anchor non-promotion, Markdown table/fence structure, and version-pointer coherence PASS.
-- Publication status: control and reciprocal replacement package prepared; Archive, Manifest, indexes, landing pages, live publication, and external preservation remain separate operations.
-
-## Revision Log (v1.40 — August 15 2026 publication-pointer closure)
-
-- Revision date: August 15 2026.
-- Edition remains `v1.40`; no new File_68 state, Machine Guard, reciprocal guard, Primary anchor, operator, or dependency boundary is introduced.
-- Scope: bounded publication-pointer closure after the coordinated File_67–File_68 release package.
-- Pointers: Repository Change Archive advanced from the pending v1.48 layer to the coordinated `v1.49` release; Publication Manifest advanced from pending v20 to `v21`.
-- Verification: File_68 remains registered at Part D §D.32 with `66/66` Machine Guards and eight reciprocal guards; the release package records `1581/1581` arithmetic rows, `453/453` claim controls, and `4324/4324` atomic controls.
-- Publication boundary: the control replacement is prepared for the stable alias; live overwrite and external archival recapture remain deployment operations.
-
-## Revision Log (v1.39)
-
-- Revision date: August 10 2026.
-- Prior edition: v1.38 retained as the prior current edition.
-- Scope: File_67 §D.31 registration; seven reciprocal guards; Restart Capsule v11.38 routing; Archive v1.48 / Manifest v20 coordination.
-- Verification: File_67 `21/21` guards reproduced verbatim; seven reciprocal guards registered; no Primary-anchor promotion; Register Markdown structure and fence balance verified.
-- Publication status: stable-alias replacement prepared; live overwrite and external preservation remain separate operations.
-
-## Revision Log (v1.38)
-
-- File: `State_Vocabulary_Register_v1.38`
-- Revision date: August 8 2026
-- Prior version: v1.37 retained unaltered as the prior-version record.
-- File_66 source state: Appendix B `485/485 PASS`; Appendix G `237/237 PASS`; `92/92` File_66 Machine Guards unique; all `B1–B470` equation cells unchanged; Appendix C byte-identical; center/midpoint terminology normalized; `648.5 BC` absent; `693.5 BC` retained as a civil-linear midpoint coordinate; `656 BC` retained only as a generated non-historical Manasseh mercy node.
-- Registration changes: the complete current File_66 working-state register and all ninety-two current File_66 Machine Guards replace the August 4 v1.37 snapshot at §D.30; §§0.7.17–0.7.32 terminology controls and the current claim-status register are registered; seven new reciprocal guards are registered from Files 01, 05, 08, 16, 19, 26, and 65; File_06 review closes with no source change.
-- Proof-burden status: no parent file is reopened substantively; no new Primary anchor is promoted; Appendix F remains author-proposed; Appendix G remains coordinate-completion/corroboration under its declared state controls.
-- Cross-file status: Restart Capsule v11.37 prepared together; Style Guide v2.5 and Project Procedures v3.5 receive pointer-only maintenance; Archive v1.47 and Publication Manifest v19 are coordinated release artifacts.
-
-## Revision Log (v1.37)
-
-- File: `State_Vocabulary_Register_v1.37`
-- Revision date: August 4 2026
-- Prior version: v1.36 retained unaltered as the prior-version record.
-- Passes completed: File_66 state / guard extraction; exact reciprocal-guard extraction from updated Files 10, 17, and 19; Primary-anchor non-promotion audit; post-final pressure-test trust-status audit; Register / Capsule pointer audit; Markdown table, heading, fence, and guard verification; machine diff.
-- Changes: (1) File_66 Convention Entry added at §D.30; (2) sixty-four File_66 Machine Guards registered verbatim; (3) exact reciprocal guards from Files 10, 17, and 19 registered; (4) finite arithmetic-fractal, Hezekiah sign, dual chronology, A7/A6, `185000/185150`, Isaiah 37, Precession-Square, statistical, terminal-ledger, and Joshua-reversal boundaries registered; (5) no unrelated Part A–D entry altered.
-- Arithmetic and statistical status: File_66 post-final pressure test returned Appendix B `176/176` PASS and additional body arithmetic `199/199` PASS; all `29` A7 qualifying mod-`11` spans and the accepted `p ≈ 0.00612` result were independently regenerated. No repository arithmetic is changed by this control registration.
-- Anchor status: no File_66 local Actual/Historical, Verbatim/Schematic, latent, conditional, astronomical, generated, preferred-comparison, appendix, statistical, or providential coordinate is promoted to the repository Primary anchors inventory.
-- Pressure-test status: File_66 is Final and full post-final pressure tested; the bounded reciprocal Files 10, 17, and 19 updates remain focused verified rather than newly full-pressure-tested.
-- Cross-file status: Restart Capsule v11.36 completed together; File_66 and Files 10, 17, and 19 received bounded control-pointer refreshes; Style Guide and Project Procedures active-companion pointers, Repository Change Archive v1.45 append, manifest, indexes, landing page, publication layers, and external archival capture remain separate tasks.
-
-## Revision Log (v1.36)
-
-- File: `State_Vocabulary_Register_v1.36`
-- Revision date: August 3 2026
-- Prior version: v1.35 retained unaltered as the prior-version record.
-- Passes completed: File_65 state / guard extraction; exact reciprocal-guard extraction from updated Files 08, 16, 29, and 64; Primary-anchor non-promotion audit; control-pointer audit; Markdown table, heading, fence, and guard verification; machine diff.
-- Changes: (1) File_65 Convention Entry added at §D.29; (2) nineteen File_65 Machine Guards registered verbatim; (3) exact reciprocal guards from Files 08, 16, 29, and 64 registered; (4) A7-primary / A6-audit, reverse `299/300`, local `886n BC`, central `1290`, exilic, Luke, and Ezekiel state boundaries registered; (5) no unrelated Part A–D entry altered.
-- Arithmetic status: no repository arithmetic is changed by this control registration; the Final File_65 manifest and independent Pass 2 recheck each returned `257/257 PASS`.
-- Anchor status: no File_65 local schematic, derived, phase, appendix, preferred-comparison, or providential coordinate is promoted to the repository Primary anchors inventory.
-- Pressure-test status: File_65 was not post-final pressure tested; this registration does not imply such status.
-- Cross-file status: Restart Capsule v11.35, Style Guide v2.5 pointer refresh, Project Procedures v3.5 pointer refresh, Repository Change Archive v1.45, manifest v17, indexes, and publication package prepared together; live upload and external archival capture remain external operations.
-- Status: v1.36 active; File_65 registration and File_08 / File_16 / File_29 / File_64 reciprocal-control maintenance complete.
-
-## Revision Log (v1.35)
-
-- File: `State_Vocabulary_Register_v1.35`
-- Revision date: July 27 2026
-- Prior version: v1.34 retained unaltered as the prior-version record.
-- Passes completed: exact extraction from the current pressure-tested File_64 state register, operator register, claim-status table, and forty-nine File_64-specific Machine Guards; exact reciprocal-guard extraction from updated File_04, File_08, and File_16; D.28 replacement audit; Primary-anchor non-promotion audit; Markdown table / fence / heading validation; machine diff.
-- Changes: (1) §D.28 replaced with the complete July 27 File_64 registration; (2) File_64 trust-status advanced to core `3076/3076` and closure `3078/3078`; (3) forty-nine File_64-specific guards registered verbatim, with `[FILE MAP RESTRAINT]` retained as the fiftieth Final-file guard; (4) fifty-four-table, 116-row Appendix C, 190-atomic-operation, 318-body-equation, 714-table-row, and 67-protected-section verification states registered; (5) Jacob final-`70`, triple-`430`, Jacob–Daniel, Cainan–Terah, dual-monarchy, paired-`930`, Bethel–Adam, double-`400`, triple-`460`, census-palindrome, radius-matrix, and Flood-corroboration states registered; (6) exact File_04, File_08, and File_16 reciprocal guards registered; (7) no unrelated Part A–D entry altered.
-- Arithmetic status: no repository arithmetic is changed by this control registration. All registered arithmetic remains controlled by the current Final source files and their stated operators.
-- Anchor status: no File_64 local schematic coordinate, derived construction coordinate, appendix phase coordinate, comparison endpoint, cumulative coordinate, or providential terminal is promoted to the repository Primary anchors inventory.
-- Cross-file status: Restart Capsule v11.33, Style Guide v2.5 active-companion pointer, Project Procedures v3.5 current-control pointer, Repository_Change_Archive v1.43, manifests, indexes, landing pages, archive deposits, and derived publication layers remain separate later tasks.
-- Status: v1.35 active; File_64 July 27 expanded registration and File_04 / File_08 / File_16 reciprocal-control maintenance complete.
-
-## Revision Log (v1.34)
-
-- File: `State_Vocabulary_Register_v1.34`
-- Revision date: July 26 2026
-- Prior version: v1.33 retained unaltered as the prior-version record
-- Style Guide version: v2.5
-- Project Procedures version: v3.5
-- Restart Capsule version: v11.32 retained as the current supplied Capsule; File_64 and File_63 pressure-test routing pending the next separate update
-- Passes completed: Final File_64 state / terminology / operator / claim / Machine Guard extraction; File_64 Pass 2 and full post-final pressure-test review; File_63 full post-final pressure-test and File_64 reciprocal-interface review; exact guard-fidelity audit; anchor-tier audit; dependency-boundary audit; machine diff and Markdown-structure verification
-- Changes: (1) File_64 Convention Entry added at §D.28; (2) twenty-eight File_64-specific Machine Guards registered verbatim, with `[FILE MAP RESTRAINT]` retained as the twenty-ninth Final-file guard; (3) File_64 historical/compositional, `300/299`, `430/450/490`, `1016 BC`, Samuel, epilogue, Temple-pair, Joshua–David, appendix, and outer-envelope states registered; (4) File_63 §D.27 updated for the full `2325/2325` post-final pressure test, `A1–A123` recomputation, `43/43` tables, `47/47` total guards, and bounded File_64 interface; (5) no Primary-anchor inventory promotion; (6) Capsule and Archive updates explicitly deferred to their own one-file turns
-- Verification result: File_64 `1025/1025` post-final pressure test PASS; File_63 `2325/2325` post-final pressure test PASS; exact Machine Guard fidelity, section ordering, table structure, guard counts, anchor restraint, and unchanged legacy-prefix integrity machine-checked
-- Pressure-test status: both File_63 and File_64 now fully post-final pressure tested; this Register replacement is bounded and machine-verified; no publication blocker
-- Authorial-direction handling: work proceeds one file at a time. This turn updates only the State Vocabulary Register; Restart Capsule, Repository Change Archive, manifest, indexes, landing page, and publication layers remain separate later tasks
-- Status: v1.34 active; File_64 registration and File_63 post-final trust-status routing complete
-
-## Revision Log (v1.33)
-
-- File: `State_Vocabulary_Register_v1.33`
-- Revision date: July 25 2026
-- Prior version: v1.32 retained unaltered as the prior-version record
-- Style Guide version: v2.5
-- Project Procedures version: v3.5
-- Restart Capsule version: v11.32
-- Passes completed: current File_63 state / terminology / operator / claim / Machine Guard extraction; focused-verification review for the four July 25 amendment packages; exact guard-fidelity audit; anchor-tier audit; File_59 / File_57 / File_13 dependency-boundary audit; machine diff and structural verification
-- Changes: (1) §D.27 expanded from thirty-six to forty-seven registered File_63 state rows; (2) seven terminology rows and six operator rows added; (3) eleven new File_63-specific Machine Guards added, bringing the registered File_63-specific total to forty-five and the Final-file total to forty-six with `[FILE MAP RESTRAINT]`; (4) `12000/12005/12075`, corporate Israel, `144000/144060/144900`, File_59 quarter-census, cumulative Jacob–Levi, Covenant-stars, common-seed dual-Key, double-`115`, tithe-remainder, Magi-restraint, and `400×364` states routed; (5) Capsule pointer advanced to v11.32 and Archive pointer to v1.42; (6) no Primary-anchor inventory promotion
-- Verification result: File_63 Pass 2 `600/600` PASS; focused Finalization package `176/176` PASS; bounded amendment packages `272/272`, `270/270`, `311/311`, and `396/396` PASS; exact Machine Guard fidelity, table integrity, section ordering, and unchanged legacy-content checks PASS
-- Pressure-test status: no full File_63 post-final pressure test yet performed; current trust label remains Final with focused bounded-verification support
-- Authorial-direction handling: Register, Capsule, and Archive routing applied under explicit author instruction; Style Guide pointer, manifest, indexes, landing page, raw-source index, and derived publication layers remain separate tasks
-- Status: v1.33 active; File_63 July 25 integrated amendment registration complete
-
-## Revision Log (v1.32)
-
-- File: `State_Vocabulary_Register_v1.32`
-- Revision date: July 24 2026
-- Prior version: v1.31 retained unaltered as the prior-version record
-- Style Guide version: v2.5
-- Project Procedures version: v3.5
-- Restart Capsule version: v11.31
-- Passes completed: Final File_63 state / terminology / operator / claim / Machine Guard extraction; Pass 2 and focused Finalization verification review; anchor-tier audit; precise / Rounded monarchy firewall audit; File_62 reciprocal-routing consistency refresh; machine diff and structural verification
-- Changes: (1) File_63 Convention Entry added at §D.27; (2) File_63 state, terminology, operator, claim-status, and thirty-four File_63-specific Machine Guard controls registered, with the repository-standard `[FILE MAP RESTRAINT]` retained as the thirty-fifth guard in the Final file; (3) File_62 §D.26 routed downstream to File_63 without dependency reversal; (4) stale File_61 / File_62 pending-Capsule wording refreshed to completed routing; (5) header advanced to v1.32 and Capsule pointer to v11.31; (6) no Primary anchors inventory promotion
-- Verification result: File_63 Pass 2 `600/600` PASS; focused Finalization package `176/176` PASS; Register section ordering, exact Machine Guard fidelity, table integrity, cross-file routing, and unchanged legacy-prefix integrity machine-checked
-- Pressure-test status: no File_63 post-final pressure test yet performed; current trust label remains Final with Pass 2 and focused Finalization verification only
-- Authorial-direction handling: File_63 registration, File_62 reciprocal pointer, and Capsule routing applied under explicit author instruction; archive and publication tasks intentionally deferred
-- Unresolved issues: Repository Change Archive, Publication Manifest, indexes, landing page, raw-source index, and derived publication layers remain pending separate review
-- Status: v1.32 active; File_63 registration and File_62 / Capsule routing complete
-
-
-## Revision Log (v1.31)
-
-- File: `State_Vocabulary_Register_v1.31`
-- Revision date: July 23 2026
-- Prior version: v1.30 retained unaltered as the prior-version record
-- Style Guide version: v2.5
-- Project Procedures version: v3.5
-- Restart Capsule version: v11.29 retained as the current supplied Capsule; File_62 Capsule routing pending separate author instruction
-- Passes completed: Final File_62 source extraction; full post-final `1071/1071` pressure-test review; state / operator / Machine Guard registration; anchor-tier, claim-status, dependency, and proposed-phase audits; bounded File_61 §D.25 consistency refresh against the already-corrected Final source; machine diff and exact-guard verification
-- Changes: (1) File_62 Convention Entry added at §D.26; (2) thirty-five File_62 state labels registered; (3) twenty-three operator / dependency controls registered; (4) thirty-seven File_62 Machine Guards registered verbatim; (5) File_61 §D.25 refreshed only for the six new half-clutch, male, Joseph-inheritance, Joshua-`216`, and Abrahamic half-scale state rows plus one renamed female full-clutch row, three operator controls, five changed guards, and two new guards already present in the corrected Final source; (6) File_61 / File_62 proof-burden routing recorded; (7) no Primary anchors inventory change; (8) header advanced to v1.31 while Restart Capsule remains v11.29 pending its separate update
-- Verification result: File_62 full post-final pressure test `1071/1071` PASS; corrected File_61 focused amendment test `2028/2028` PASS; Register insertion, state counts, guard counts, exact guard fidelity, section ordering, anchor restraint, and unchanged legacy-prefix integrity machine-checked
-- Pressure-test status: File_62 full post-final pressure test complete; File_61 bounded corrective amendment focused pressure tested; Register update bounded and machine-verified; no publication blocker
-- Authorial-direction handling: File_62 registration applied under explicit author instruction to update the State Vocabulary Register; the narrow File_61 refresh is included only to remove a direct contradiction with the already-corrected source; Capsule, Archive, Manifest, reciprocal dependency files, and publication layers intentionally deferred
-- Unresolved issues: Restart Capsule, Repository_Change_Archive, Publication Manifest, reciprocal dependency-file routing, and publication layers remain pending one-by-one review
-- Status: v1.31 active; File_62 registration and File_61 consistency refresh complete
-
-## Revision Log (v1.30)
-
-- File: `State_Vocabulary_Register_v1.30`
-- Revision date: July 21 2026
-- Prior version: v1.29 retained unaltered as the prior-version record
-- Style Guide version: v2.5
-- Project Procedures version: v3.5
-- Restart Capsule version: v11.28 retained as the prior current Capsule; File_61 Capsule routing pending separate author instruction
-- Passes completed: File_61 Final-source extraction; state / operator / Machine Guard registration; post-final `464/464` pressure-test review; anchor-tier audit; claim-status and dependency-routing audit; bounded machine diff
-- Changes: (1) File_61 Convention Entry added at §D.25; (2) forty-one File_61 state labels registered; (3) twenty-four operator / dependency controls registered; (4) thirty-three File_61 Machine Guards registered verbatim; (5) File_60 / File_22 / File_03 / File_04 / File_18 control boundaries preserved; (6) no Primary anchors inventory change; (7) header advanced to v1.30 while Restart Capsule remains v11.28 pending its separate update
-- Verification result: File_61 post-final pressure test `464/464` PASS; `288/288` arithmetic-ledger rows, `18/18` Markdown tables, thirty-three unique Machine Guards, and publication-clean status retained; Register insertion, header changes, entry counts, and exact guard fidelity machine-checked
-- Pressure-test status: File_61 full post-final pressure test complete July 21 2026; Register update bounded and machine-verified; no publication blocker
-- Authorial-direction handling: File_61 registration applied under explicit author instruction to update the State Vocabulary Register only; Capsule, Archive, Manifest, dependency files, and publication layers intentionally deferred
-- Unresolved issues: Restart Capsule, Repository_Change_Archive, Publication Manifest, dependency-file routing, and publication layers remain pending one-by-one review
-- Status: v1.30 active; File_61 registration complete
-
-## Revision Log (v1.29)
-
-- File: `State_Vocabulary_Register_v1.29`
-- Revision date: July 19 2026
-- Prior version: v1.28 retained unaltered as the prior-version record
-- Style Guide version: v2.5
-- Project Procedures version: v3.5
-- Restart Capsule version: v11.28
-- Passes completed: File_60 post-final pressure-test status extraction; state / Machine Guard retention audit; anchor-tier audit; dependency-boundary recheck; bounded machine diff
-- Changes: (1) File_60 post-final pressure-test status registered at §D.24; (2) existing nineteen state labels, eleven operator / dependency controls, and ten Machine Guards retained unchanged; (3) File_59 / File_22 / File_29 control boundaries reverified; (4) no Primary anchors inventory change; (5) header and active control pointers advanced to v1.29 / v11.28
-- Verification result: File_60 post-final pressure test `342/342` PASS; prior Pass 2 `168/168`, `12/12` tables, and ten unique Machine Guards retained; Register status-only update machine-diff checked
-- Pressure-test status: complete July 19 2026; `342/342` checks PASS; no publication blocker
-- Authorial-direction handling: post-final pressure-test registration applied under explicit author instruction
-- Unresolved issues: Repository_Change_Archive append pending because the active Archive source was not supplied
-- Status: v1.29 active; File_60 post-final pressure-test registration complete
-
-## Revision Log (v1.28)
-
-- File: `State_Vocabulary_Register_v1.28`
-- Revision date: July 19 2026
-- Style Guide version: v2.5
-- Project Procedures version: v3.5
-- Restart Capsule version: v11.27
-- Passes completed: exact-token novelty search; File_60 state / operator / Machine Guard extraction; anchor-tier audit; claim-status and dependency-routing audit; machine diff
-- Changes: (1) File_60 convention entry added at §D.24; (2) nineteen File_60 state labels and eleven operator / dependency controls registered; (3) ten File_60 Machine Guards registered; (4) File_59 / File_22 / File_29 control boundaries preserved; (5) no Primary anchors inventory change; (6) header and active control pointers advanced to v1.28 / v11.27
-- Verification result: File_60 Pass 2 reports `168/168` arithmetic checks PASS, `12/12` Markdown tables valid, and ten Machine Guards unique; Register insertion and header changes machine-diff checked
-- Pressure-test status: no post-final pressure test performed for File_60; this registration does not claim one
-- Authorial-direction handling: registration applied under explicit author approval of File_60 and direction to proceed with required next steps
-- Unresolved issues: Repository_Change_Archive append pending because the active Archive source was not supplied
-- Status: v1.28 active; File_60 registration complete
-
-## Revision Log (v1.27)
-
-- File: `State_Vocabulary_Register_v1.27`
-- Revision date: July 18 2026
-- Prior version: v1.26 retained unaltered as the prior-version record.
-- Passes completed: bounded File_59 Levitical / mod-100 amendment extraction; state / operator / Machine Guard registration; exact-token collision audit; mod-100 census-format verification review; focused arithmetic / table / state-firewall pressure-test review; anchor-tier audit; pointer audit; machine diff.
-- Changes: (1) File_59 §D.23 expanded for the `22/24` military-census mod-100 norm, MT Levitical dual-total state, dual-warrant `22300`, exact firstborn `273`, `270/273/300` kernel, Reuben–Levi half-week family, local / macro `460` translations, Isaac event-index, variant-reconciliation rails, Babylon `606–536 BC` fulcrum, Revelation Levi boundary after seven groups, and BC-side proof terminus; (2) eight File_59 operator controls added for the mod-100 scan, nearest-hundred display, firstborn kernel, inclusive Enochian closure, dual `460` translations, variant-rail translation, and Revelation Levi boundary; (3) File_59 Machine Guard inventory advanced from forty-eight to fifty-five; (4) claim-status and dependency routing expanded; (5) no Primary anchors inventory change; (6) Restart Capsule remains at v11.25 pending the author-requested separate successor update.
-- Pressure-test result: PASS. The controlling File_59 July 18 focused amendment test reports `382/382` executable checks, `24/24` military tribal totals matched, `22/24` mod-100 result verified, `78/78` Markdown tables structurally valid, `55/55` Machine Guards present and unique, and three protected prior proof spines byte-identical.
-- Arithmetic status: registration changes no File_59 arithmetic. It preserves `22000`, exact `22273`, rounded-display `22300`, and clan-subtotal `22300` as distinct states and retains the official `22500` mean.
-- Anchor status: no Primary anchors inventory change. All new Levitical coordinates, Isaac comparison dates, Revelation Levi-boundary coordinates, and Babylon rail members remain local, derived, conventional, dependency-controlled, structural, or providential states as declared.
-- Status: v1.27 active; Register replacement complete; Restart Capsule successor update pending by author direction.
-
-## Revision Log (v1.26)
-
-- File: `State_Vocabulary_Register_v1.26`
-- Revision date: July 16 2026
-- Prior version: v1.25 retained unaltered as the prior-version record.
-- Passes completed: bounded File_59 amendment extraction; state / operator / Machine Guard re-registration; exact-token collision audit; focused arithmetic and civil-span test review; anchor-tier audit; reciprocal route audit; Restart Capsule v11.25 pointer update; machine diff.
-- Changes: (1) File_59 §D.23 expanded for the Quadrant-Head Revelation Ladder, Judah restorative-pivot and dual-Key states, Jordan-crossing civil Cross-Mirror, bilateral `144000`, bilateral half-week, mirrored census-mean, and SKL counterpart-rail states; (2) File_59 operator controls expanded for civil forward conversion, `70/69`, quadrant allocation, crossed `2880`, and bilateral fields; (3) File_59 Machine Guard inventory advanced from thirty-one to forty-eight; (4) Restart Capsule pointer advanced to v11.25; (5) bounded reciprocal pointers refreshed where source files were available; (6) no Primary anchors inventory change.
-- Arithmetic status: registration changes no File_59 arithmetic. The controlling File_59 amendment retains the focused `162/162` post-amendment PASS, and the original proof-bearing §§2–11 and Appendix D remain unchanged.
-- Anchor status: no Primary anchors inventory change. All new quadrant, Judah, Mirror, bilateral, and SKL counterpart outputs remain local derived, display-only, dependency-controlled, providential, or appendix-only states under §D.23.
-- Status: v1.26 active.
-
-## Revision Log (v1.24)
-
-- File: `State_Vocabulary_Register_v1.24`
-- Revision date: July 12 2026
-- Prior version: v1.23 retained unaltered as the prior-version record.
-- Passes completed: author-invoked File_58 full post-final Pressure Test; independent arithmetic / ledger-conservation / phase / civil-span checks; Machine Guard / claim-status audit; refreshed dependency audit; bounded File_57 / File_20 focused pressure tests; machine diff.
-- Changes: (1) File_58 D.22 status advanced to Final post-final pressure tested; (2) File_57 D.21 and File_20 D.20 bounded routing updates marked focused pressure tested; (3) Restart Capsule pointer advanced to v11.23; (4) current version / status / pointer lines refreshed.
-- Pressure-test result: PASS. The File_58 source received only a bounded publication-clean correction removing two stale active `Pass 1B` labels. No arithmetic, anchor, operator, modal state, node-class, Machine Guard, claim-status category, theological claim, or dependency boundary changed.
-- Anchor status: no Primary anchors inventory change. File_58 appendix-only, rounded, shared-label, and Johannine proposal coordinates remain non-promoted under §D.22.
-- Status: v1.24 active.
-
-## Revision Log (v1.23)
-
-- File: `State_Vocabulary_Register_v1.23`
-- Revision date: July 12 2026
-- Prior version: v1.22 retained unaltered as the prior-version record.
-- Passes completed: author-invoked File_58 Finalization registration; Pass 2 result review; exact-token collision audit; state / operator / Machine Guard extraction; File_20 §D.20 and File_57 §D.21 routing correction; anchor-tier audit; pointer audit; machine diff.
-- Changes: (1) File_58 Convention Entry registered as Part D §D.22; (2) File_58 state labels and operator controls registered; (3) fifty File_58 Machine Guards registered; (4) File_20 item 22 routing changed from deferred to fulfilled by File_58; (5) File_57 §D.21 expanded for source-order / category-order methodology and full-corpus routing; (6) Restart Capsule pointer advanced to v11.22; (7) version/status lines updated.
-- Arithmetic status: registration changes no File_58 arithmetic. The controlling Final file retains the Pass 2 `253/253` arithmetic and `30/30` lint / dependency PASS results. No post-final pressure test is claimed.
-- Anchor status: no Primary anchors inventory change. File_58 uses existing dependency-controlled anchors; `1806 BC`, `1873 BC`, Benjamin `1906 BC`, and the Johannine `AD 31t/32n` / `AD 32t` proposal remain local, appendix-only, rounded, shared-label, or dependency-controlled states as declared.
-- Cross-file status: bounded File_57 and File_20 full replacements and Restart Capsule v11.22 are supplied. Repository_Change_Archive addendum supplied; publication manifest / indexes remain publication-stage follow-up.
-- Status: v1.23 active; File_58 Final July 12 2026; post-final Pressure Test not yet performed.
-
-## Revision Log (v1.22)
-
-- File: `State_Vocabulary_Register_v1.22`
-- Revision date: July 11 2026
-- Prior version: v1.21 retained unaltered as the prior-version record.
-- Passes completed: author-invoked File_57 Finalization registration; exact-token novelty and collision audit; Machine Guard extraction; claim-status and dependency routing; immediate post-final pressure-test confirmation; pointer audit; machine diff.
-- Changes: (1) File_57 Convention Entry registered as Part D §D.21; (2) File_57 state labels registered; (3) twelve operator controls registered; (4) eighteen File_57 Machine Guards registered; (5) File_20 Recommended Cross-File Update 22 was recorded at v1.22 as fulfilled by File_57 §3; this historical routing is superseded by v1.23, which assigns the full corpus to File_58 while retaining File_57 §3 as the compact precedent; (6) Restart Capsule pointer advanced to v11.21; (7) version/status lines updated.
-- Arithmetic status: registration changes no File_57 arithmetic. The controlling Final file passed `323/323` Pass 2 assertions and the post-final pressure-test suites.
-- Anchor status: no Primary anchors inventory change. `221766 BC`, `120966 BC`, `AD 119515`, `240486 BC`, `AD 239035`, `87486 BC`, and `AD 86035` remain File_57-derived comparison coordinates, not repository endpoint anchors.
-- Claim status: local list arithmetic and ledger states carry the primary proof; Issacharite-coterie, Messianic-awareness, and remote SKL / Berossus correspondences retain historical-critical / providential classifications. Direct dependence on a surviving Berossus text is not claimed.
-- Cross-file status: Restart Capsule v11.21 supplied as a full replacement. Recommended bounded pointers to Files 08, 12, 13, 19, 20, 21, 29, 34, 53, and 55 remain follow-up items. Repository_Change_Archive update remains pending until the current source is supplied.
-- Status: v1.22 active; File_57 Final and post-final pressure tested July 11 2026.
-
-## Revision Log (v1.21)
-
-- Date: July 10 2026.
-- Basis: the July 2026 `1876 BC` Nexus discussion record; File_20 §7A.10 / §8A bounded updates; focused arithmetic sentinels (36/36 PASS at drafting).
-- Changes: (1) §D.20 registered; (2) version / status lines updated. No pre-existing definition, Machine Guard, arithmetic value, anchor, modal state, node-class, sign convention, operator, slash-pair, range, envelope, Mirror protocol, claim-status label, theological claim, or dependency boundary altered.
-
-## Revision Log (v1.20)
-
-- Date: July 6 2026.
-- Basis: the deferred-item-6 resolution discussion; File_12 §7A and File_17 v5.3 bounded amendments; focused pressure tests (15/15 PASS).
-- Changes: (1) §D.19 registered; (2) version / status lines updated. No pre-existing definition, Machine Guard, arithmetic value, anchor, modal state, node-class, sign convention, operator, slash-pair, range, envelope, Mirror protocol, claim-status label, theological claim, or dependency boundary altered.
-
-## Revision Log (v1.19)
-
-- Date: July 6 2026.
-- Basis: author-directed bounded control-file update from the Regular / Cumulative chronology-page publication discussion record and the sixteen-file bounded corpus pass.
-- Changes: (1) Regular / Cumulative Page-Publication Convention Entry registered as Part D §D.18; (2) the D.18.2 state clusters registered by controlling file; (3) the D.18.3 non-propagation and non-collapse guard set registered; (4) three author-ruled supersessions recorded per the non-silent-repair rule; (5) the Long / Short terminology deprecation registered; (6) the explicit-versus-inferred node principle recorded as pending; (7) version / status lines updated. No pre-existing definition, Machine Guard, arithmetic value, anchor, modal state, node-class, sign convention, operator, slash-pair, range, envelope, Mirror protocol, claim-status label, theological claim, or dependency boundary altered.
-
-## Revision Log (v1.18)
-
-- File: `State_Vocabulary_Register_v1.18`
-- Revision date: July 2 2026
-- Prior version: v1.17 retained unaltered as the prior-version record.
-- Passes completed: bounded control-file update registering the File_56 Convention Entry at author-invoked Finalization, from the author-directed Creation-decade discussion record; same-pass supersession of the interim same-day Draft registration before installation; Machine Guard drafting; routed-amendment recording for File_07 §1, File_18 §6C.1, and the File_12 bibliography vector; pointer audit; machine diff.
-- Changes: (1) `File_56` Convention Entry registered as Part D §D.17; (2) nineteen File_56 state labels registered, including the SP Enochian Day-4 phase-anchor state (cumulative-only), Creation decade envelope with DecNorm 10 / DecSpread 10.5, Day-10 terminus node-class, implied Day-1 label states, Aaron-member Adam selection, 299-multiple Exodus lock state, 605 phase-invariant gap state, 12000 transposition state, Mirror-test landing state, Mirror-test principle, and the Tier states; (3) fourteen File_56 Machine Guards registered; (4) author-directed cross-file amendments to File_07 §1, File_18 §6C.1, and the File_12 bibliography vector recorded as routed amendments pending pressure test; (5) version/status lines updated.
-- Arithmetic status: no pre-existing arithmetic changed. The File_56 arithmetic-control ledger introduces new displayed calculations, all machine-verified at drafting and carried by File_56 §0.6.
-- Anchor status: no Primary anchors inventory change. The File_56 decade-boundary values (`13406 BC`; `13866 BC`; `14001 BC`; `14891 BC`; `13401 BC`; `1401 BC`) and the Mirror display labels (`AD 1406t`; `AD 1407n`) are derived display labels or Tier-2/local coordinates under §D.3, governed by File_56 and this entry; `13398 BC`, `13396 BC` context, and the tradition envelopes remain governed by their existing controlling files.
-- Cross-file status: Restart Capsule v11.16 and Style Guide v2.5 pointer refresh are supplied as full replacements. File_07, File_18, and File_12 receive bounded author-directed amendments supplied as full replacements, pressure tests pending. No content amendment is required for File_00, File_06, File_08, File_11, File_20, File_25, File_33, File_53, File_55, or Project Procedures v3.2. Repository_Change_Archive update remains pending until the current Archive source is supplied or explicitly authorized.
-- Status: v1.18 active; File_56 Final at author-invoked Finalization July 2 2026; full pressure test scheduled by author.
-
-## Revision Log (v1.17)
-
-- File: `State_Vocabulary_Register_v1.17`
-- Revision date: June 27 2026
-- Prior version: v1.16 retained unaltered as the prior-version record.
-- Passes completed: bounded File_50 public-clean control-registration follow-up for `File_50a`; direct-retrieval routing audit against File_50a_50b and File_50c; Machine Guard drafting; pointer audit; machine diff.
-- Changes: (1) `File_50a` Compact Convention Entry registered as Part D §D.16; (2) File_50a naturalized-grid state, Naturalized Master Table retrieval state, naturalization, Base-90 grid, Civil clutch, three-state Diff, P2 Grid Origin, P1 bypass, scale-reading states, Mod-7 admission-constraint state, and File_50c handoff state registered; (3) eight File_50a Machine Guards registered; (4) File_50a / File_50b / File_50c routing recorded; (5) version/status lines updated.
-- Arithmetic status: no underlying arithmetic changed; no new arithmetic claim was introduced by this registration.
-- Anchor status: no Primary anchors inventory change is required. File_50a civil outputs and table values are data-layer / coordinate-output states governed by File_50a and downstream controlling files, not newly promoted repository endpoint anchors.
-- Cross-file status: Restart Capsule v11.15 and Style Guide v2.5 pointer refresh are supplied as replacements. File_50a_50b, File_50c, and File_50d_50e public-clean files receive pointer-refresh / control-registration updates only. No content amendment is required for File_32, File_33, File_34, File_39, File_40, File_49, File_51a, File_54, or Project Procedures v3.2. Repository_Change_Archive update remains pending until the current Archive source is supplied or explicitly authorized.
-- Status: v1.17 active.
-
-## Revision Log (v1.16)
-
-- File: `State_Vocabulary_Register_v1.16`
-- Revision date: June 27 2026
-- Prior version: v1.15 retained unaltered as the prior-version record.
-- Passes completed: bounded public-clean cross-file update for `File_44`; exact-token extraction from `File_44` state register and Machine Guards; proof-burden routing check against `File_43` / `File_44` / `File_45`; pointer audit; machine diff.
-- Changes: (1) `File_44` Compact Convention Entry registered as Part D §D.15; (2) File_44 scaling-law protocol split state, P2 split controls, MirrorVolume / Seal700 provenance, `12558` exact-ratio expansion state, Creation-head 10x dependency-controlled triad, Flood Gear `1050` ladder, display-only macro motif, mod-50 gearbox display state, LXX Maximum Year-6 / Adam-state display, `5256 BC` shared date-label, and MT / SP / LXX witness-state commentary registered; (3) twelve File_44 Machine Guards registered; (4) File_43 / File_44 / File_45 proof-burden routing recorded; (5) version/status lines updated.
-- Arithmetic status: no underlying arithmetic changed; no new arithmetic claim was introduced by this registration.
-- Anchor status: no Primary anchors inventory change is required. File_44 values registered here are existing File_44 local states, dependency-controlled anchors, display motifs, or exact-ratio values under the controlling Final file.
-- Cross-file status: No content amendment is required for `File_44`, `File_43`, `File_45`, `File_32`, `File_33`, `File_42`, `File_14`, `File_15`, `File_17`, `File_22`, `File_51a`, `File_54`, Restart Capsule v11.14, Style Guide v2.5, or Project Procedures v3.2. Repository_Change_Archive update remains pending until the current Archive source is supplied or explicitly authorized.
-- Status: v1.16 active.
-
-## Revision Log (v1.15)
-
-- File: `State_Vocabulary_Register_v1.15`
-- Revision date: June 27 2026
-- Prior version: v1.14 retained unaltered as the prior-version record.
-- Passes completed: bounded post-revision cross-file audit for Final post-final pressure-tested `File_51b`; exact-token Register / Restart Capsule search; Machine Guard routing check; pointer audit; machine diff.
-- Changes: (1) `File_51b` Convention Entry registered as Part D §D.14; (2) formal Cross-Polarity Mirror mechanics, Protocol 1 / Protocol 2 target-generation, civil span target discipline, `8280`, LXX `5556 BC` actual Year-6 `11111` self-mirror, `11111 / 11110 / 11100 / 11109`, `11106 BC`, `11109`, biological / Levitical calendar-scaling restraint, File_51a §23.7 dependency, and File_52a / File_52b inverse-bridge firewall registered; (3) twelve File_51b Machine Guards registered; (4) Restart Capsule pointer advanced to v11.14; (5) version/status lines updated.
-- Arithmetic status: no underlying arithmetic changed; no new arithmetic claim was introduced by this registration.
-- Anchor status: no automatic promotion of File_51b translation-engine values to repository endpoint anchors. Key File_51b values are routed as state labels, local translation-engine constants, or display-state values under the controlling Final file and this Register entry.
-- Cross-file status: Restart Capsule v11.14 and Style Guide v2.5 pointer refresh are supplied as full replacements. No content amendment is required for `File_51a`, `File_52a`, `File_52b`, `File_54`, `File_55`, `File_00`, `File_12`, `File_13`, `File_14`, `File_16`, `File_18`, `File_20`, `File_21`, `File_22`, `File_31`, `File_34`, or Project Procedures v3.2. Repository_Change_Archive update remains pending until the current Archive source is supplied or explicitly authorized.
-- Status: v1.15 active.
-
-## Revision Log (v1.14)
-
-- File: `State_Vocabulary_Register_v1.14`
-- Revision date: June 27 2026
-- Prior version: v1.13 retained unaltered as the prior-version record.
-- Passes completed: bounded public-clean control update for `File_51a` and `File_55`; exact-token novelty search; Machine Guard routing check; pointer audit; machine diff.
-- Changes: (1) File_55 §D.11 expanded for the June 22 standard SKL Creation rail-contraction, selected `mod2160 → mod1440`, `±720 → ±480`, `+30 → +20`, nested Key-of-23 boundary, `430 / 432` dual-precessional state, and `3706 / 3226 / 2746 BC` adjacent-state robustness bracket; (2) four File_55 Machine Guards added for rail contraction, `+30 → +20` Key-of-23 boundary, `430 / 432` cross-state handling, and adjacent-state robustness restraint; (3) File_51a / File_51b handoff and rounded Conquest-block display guard registered as §D.13; (4) Restart Capsule pointer advanced to v11.13; (5) version/status lines updated.
-- Arithmetic status: no underlying arithmetic changed; no new arithmetic claim was introduced by this registration.
-- Anchor status: no Primary anchors inventory change is required. The added File_55 labels are derived marker states, Tier-2/local coordinates, or display-state labels under §D.3. `AD 1406 / AD 1401` are display labels, not repository endpoint anchors.
-- Cross-file status: Restart Capsule v11.13 and Style Guide v2.5 pointer refresh are supplied as full replacements. No content amendment is required for `File_34`, `File_21`, `File_24`, `File_54`, `File_52a`, `File_52b`, or Project Procedures v3.2. Raw `File_51b` is not required for this handoff registration; it remains needed only when `File_51b` itself is cleaned.
-- Status: v1.14 active.
-
-## Revision Log (v1.13)
-
-- File: `State_Vocabulary_Register_v1.13`
-- Revision date: June 26 2026
-- Prior version: v1.12 retained unaltered as the prior-version record.
-- Passes completed: bounded post-revision cross-file audit for Final post-final pressure-tested `File_52a` and `File_52b`; exact-token Register / Restart Capsule search; Machine Guard routing check; pointer audit; machine diff.
-- Changes: (1) File_52a / File_52b Convention Entry registered as Part D §D.12; (2) File_52a inverse-number architecture states and twelve Machine Guards registered; (3) File_52b technical-supplement states and thirteen Machine Guards registered; (4) File_52a / File_52b / File_52c dependency routing registered; (5) inherited non-load-bearing `AD 1405` Mirror-row removal recorded as a boundary state; (6) Restart Capsule pointer advanced to v11.12; (7) version/status lines updated.
-- Arithmetic status: no underlying arithmetic changed; no new arithmetic claim was introduced by this registration.
-- Anchor status: no automatic promotion of File_52a / File_52b inverse nodes to repository endpoint anchors. Existing File_52a / File_52b coordinates remain controlled by the final file sources and by the existing Restart Capsule inverse-number architecture.
-- Cross-file status: Restart Capsule v11.12 and Style Guide v2.5 pointer refresh are supplied as full replacements. No content amendment is required for File_00, File_51a, File_51b, File_52c, File_52d, File_52e, File_53, File_54, File_17, File_18, File_21, File_34, or Project Procedures v3.2. Repository_Change_Archive update remains pending until the current Archive source is supplied.
-- Status: v1.13 active.
+*File_75 · 4.4 Why 7006 and 16006 BC recur*
+
+Machine Guard [EULER ENDPOINTS]:
+Use 6068 BC for the ratio and the seven multiples of 666 to the Conquest. Use 6066 BC for the translated 600 years. The reciprocal 110/299 and the expansion 300/299 perform different operations. The 9890-year Creation difference has no single e conversion.
+
+*File_75 · 5.1 Sequence, date rails and three signed rulers*
+
+Machine Guard [PRIME RULERS / CIVIL RAILS]:  
+Files 32, 35 and 36 retain the civil rules. For P2 onward the base B and earlier M openings are `q−5` and `q+25` BC. P1’s base displays AD 1. The two signed A-space outputs are `q−16` and `q+14` with civil rendering. P2 gives 6 BC and 36 BC on B and M, but 6 BC and AD 25 on the A-space pair. Keep these operations distinct from Coordinate Mirror, the three search rulers and the Trunk’s 6 BC origin. Round50 prime coordinates do not come from rounding begetting ages.
+
+*File_75 · 6.3 The 69-year Hub and 42-year node*
+
+Machine Guard [HUB / EVENT STATUS]:  
+3102n BC is inferred. The agreement assigns no Genesis event to it. The shifted Enoch dates arise by translation. G3 already supplies its own Noah date. Keep same-Gear 600 separate from cross-Gear 598. Arphaxad 2456 BC coincides with G1 Flood and follows G2 Flood by two years.
+
+*File_75 · 6.4 Cumulative Creation, Shem and the seasonal Mirror*
+
+Machine Guard [SEASONAL BOUNDARY / PROJECTION]:  
+The final 1954 BC row continues the two-year spacing of Shem’s deaths. Do not create a fourth Gear. Use the seasonal Mirror of File_09 Appendix A. The signed 6 BC Trunk ruler does not generate these civil labels. The AD endpoints beyond the Conquest Mirror are arithmetic projections without an assigned historical event.
+
+*File_75 · 7.2 Sensitivity and claim status*
+
+Machine Guard [COUNT / INTERPRETATION]:  
+Do not combine the four Exact +30 entries with their same-side raw translations as independent evidence. The raw 11/7 tail changes markedly when the screening population changes. The 26 grouped records establish exact incidences under the declared rules. They supply no general probability for biblical design. The author reads the early Noah, Exodus and P4 matches as structurally significant and proposes the Basel sum as an organizing relation. The historical mechanism remains open.
+
+### D.53 File_76 · Square, Circle and Rainbow Geometry
+
+**Source and scope.** File_76 §0.1 supplies the following table verbatim. See Capsule §10.40 and File_00 §C.5. References within a table or guard lead to File_76 unless another source is named.
+
+| Object | Active binding |
+|---|---|
+| Year labels | Dates in a BC-only column decrease forward. Subtract later from earlier. Nisan is the norm. Keep a stated Tishri phase, month or day. Labels alone establish year differences. |
+| MT Actual | Full 430 years in Egypt, Terah +60 OFF, second Cainan OFF. Creation ends at 4114 BC. Gear 2 Noah 3058 BC, Flood start 2458 BC, closing year 2457 BC. Arphaxad fixed at 2456 BC. |
+| MT Shem | Noah-bound Gear 2 birth 2558 BC and death 1958 BC. Arphaxad-bound elected-line Gear 1 station 2556 BC and death 1956 BC. The stations express different relations of one patriarch. |
+| MT Rounded | File_51a mod-5. Noah 3056 BC, Shem 2556 BC, Flood and Arphaxad at 2456 BC, Noah’s death 2106 BC. Gear 1 supplies a corresponding field. A shared numeral preserves each source role. |
+| Cumulative | Lifespans placed end to end. Retain Actual seven-year envelopes, their internal members and the distinct Rounded Moses and Aaron lines. |
+| Comparisons | SP uses full 430 by adding 215 to its short-sojourn upstream labels unless explicitly marked native. Here native SP denotes the 215-year sojourn in File_18. Native LXX retains second Cainan once. G1 and G2 abbreviate Gear 1 and Gear 2. |
+| Christ datum | The study selects 6 BC as a reference. A centered ruler may give this position zero. That convention does not relocate the repository Mirror or introduce a civil year zero. |
+| Calendar | Twelve schematic months of thirty days. Nisan 1 opens the year. Start and end of a day differ by one day. The 363-day and 364-day registers enter only by explicit comparison. |
+| Output | A projected date is generated by a named operation. It gains an event name only from separate chronological evidence. A symbolic use of an area-number in years requires an explicit change of units. |
+
+#### D.53.1 How to use the states
+
+File_76 §0.3 retains the source responsibilities of Files 11, 18 and 47 for family comparisons and Files 09, 22 and 51a for Cumulative and Rounded inputs. Name the lengths and their units before comparing a whole with a part or two adjacent parts.
+
+| State and source | Selection and limits |
+|---|---|
+| Corresponding members (§§1, 6.3) | Match Actual Cumulative and Regular Creation boundaries for 9890 and Rounded pairs for 9900. From 14006 BC the 7000 side reaches 7006 BC and the working diagonal reaches 4106 BC. Matched Cumulative Noah to Flood spans 1550. Cross-member extremes depend on the register. |
+| Two bows (§1.2) | For 1050 + 600 + 1050, adding both overlapping 1650 spans gives the represented circumference 3300. Count the shared 600 once for 2700 elapsed. The displacement of starts is the diameter 1050. Apply the same rule to Joshua’s Regular and Cumulative placements, 70 + 40 + 70. |
+| Working geometry (§§2, 6) | L = 140/99 and U = 99/70 bracket √2. V = 100/70 represents completion. Q = 311/99 and P = 220/70 bracket π. Outer diameter 99 with 22/7 gives Cw = 311 + 1/7, with integer display Ci = 311. The exact diameter 70√2 with 22/7 gives area 7700. Keep 239 versus 240 triangle boundaries and the order of rounding explicit. |
+| Two Flood corrections (§3) | For a fixed numerator n and denominator d measured in years, the ideal addition to d is 360(n/π − d) days. R1 uses 7700 × 360 over (2451 × 360 − 5), opening Nisan 6 in the G2 closing year. R2 uses 1100 × 360 over (350 × 360 + 51), counting from the end of Nisan 6 to the end of Iyar 27. |
+| Whole dove day (§5) | Numbered day N = 360(y − 1) + 30(m − 1) + d opens at N − 1 and closes at N. The reconstructed second dove day 318 gives 100 or 99 to dry earth at 417 from opening or close. Closing boundaries 197 → 318 → 417 give 121 + 99 = 220. A close-to-opening count of 230 becomes 231 opening-to-opening. |
+| Nested circles (§§6.2–7) | Level 1 has diameter 70. Multiply diameter by √2 per step. The side-70 square is level 2. C₈ = 8C₂. Count backward from AD 33 Day 65 or 66 using the selected diameter and circle factor. Keep the forward Nisan 6 calculation separate. File_74 controls the two Gospel ordinals. |
+| Creation and crossing (§§8–10) | Native SP 4206–4205 BC and the two MT comparisons retain distinct derivations. From 14006–14005 BC, matching boundaries give 9800 and opening to opposite close gives 9801. Civil BC + AD − 1, symmetric Rounded BC + AD − 2 and phase-matched Actual Mirror pairs use their own labels. File_52a reverses a span’s significant digits with trailing zeros retained. Reversing two endpoint distances first changes the result. |
+| Pillars and test limits (§§11–12, Appendix A) | Separate the 360, proposed 363 and 364 comparisons. The Year 6 civil 4176 BC → AD 4105 and Year 7 close 4174n BC → AD 4107n each give 8280. In the failed 560-year joint Exodus test, LXX Reu supplies 792 and SP Shem 1760 in different witnesses. File_34 and File_79 retain their own Pillar and SKL states. |
+
+#### D.53.2 Machine Guards from File_76
+
+*File_76 · 0.3 Dependencies and proof limits*
+
+Machine Guard [GEOMETRY INPUTS]:
+Keep the source tradition, register, event, Gear, chosen boundary, unit and held endpoint with each ratio. A dated number can serve as a side in one construction and an arc in another. Reusing a length, translating both endpoints or taking a multiple does not supply another independent observation.
+
+*File_76 · 0.3 Dependencies and proof limits*
+
+Machine Guard [GEOMETRY CLAIM STATUS]:
+Distinguish textual quantity, model date, bounded inference, generated coordinate, exact conditional arithmetic, approximation and theological reading. The author reads inspired numerical and narrative language together. Arithmetic alone cannot establish an ancient drafter’s knowledge, a unique generating rule or a predicted future event.
+
+*File_76 · 2.2 Reconstructing the figure*
+
+Machine Guard [TWO CIRCLES]:
+In the side-70 square the diameter-70 circle touches the sides. The diameter-70√2 circle passes through the corners. Select the diameter and π approximation separately before assigning area or circumference. The same 11/14 appears in the area excess above 7700 and in the working quadrant above 77. The area excess follows from 99² − 2 × 70² = 1.
+
+*File_76 · 3.3 Holding the numerator fixed*
+
+Machine Guard [FLOOD PHASE AND DIVIDER]:
+For a ratio n/d the calculation n/(d + δ/360) holds n fixed. Moving a divider between two adjacent arms in a fixed total would lengthen one and shorten the other. Specify which object moves. The R1, R2 and eightfold executions use different origins. An unchanged fraction cannot settle a changed day label.
+
+*File_76 · 5.2 Intervening days and the Key*
+
+Machine Guard [FLOOD DAY SELECTION]:
+The generated points 337, 437, 475, 487 and 557 supply no further dated events. Dry earth stays on Day 417. No twenty-day addition applies to the entire 330 from 87 to 417 by uniform multiplication.
+
+*File_76 · 8.2 Where 222 comes from*
+
+Machine Guard [4206 AND THE WHOLE YEAR]:
+The regular MT mod-50 formation at 4206 BC is a fourth route to the numeral. It supplies no independent choice of Nisan boundaries for this comparison. Do not transfer the 222 to the mod-50 SP formation or add a second apparent age.
+
+*File_76 · 9.3 Three ways to give the crossing*
+
+Machine Guard [MIRROR LABELS]:
+The symmetric pair 8496 BC → AD 1406 spans 9900 Rounded units and 9901 civil years. The 6 BC centered construction in §1, civil counts, symmetric Rounded display and phase-resolved Mirror require their own declarations. A sign change on a real axis supplies no second imaginary axis.
+
+*File_76 · 12.2 What Shem’s diagonal does establish*
+
+Machine Guard [JOINT GEOMETRY]:
+For a proposed figure, first specify the narrative reason for the endpoints, tradition, Gear, date register, comparison plane, permitted operations and error measure. Record failures under the same rules. A cross-witness synthesis can have interpretive value even where the corresponding single-witness prediction fails. Do not report the Exodus pair as a successful joint prediction.
+
+*File_76 · A.3 Two provisional comparisons at larger scales*
+
+Machine Guard [PILLAR EXTENSIONS]:
+Keep inferred heptads, phase comparisons, calendar design and projected terminals explicit. The matching numbers invite interpretation. They neither license a general two-year extension of Rounded blocks nor establish additional historical dates.
+
+### D.54 File_77 · The Rounded MT Trunk and Its Branches
+
+**Source and scope.** File_77 §0.1 supplies the following table verbatim. See Capsule §10.41 and File_00 §C.5. References within a table or guard lead to File_77 unless another source is named.
+
+| Question | Active rule |
+|---|---|
+| Which main line? | Masoretic Text (MT), full 430 years in Egypt, Terah +60 OFF, no extra Cainan, no apparent-age increment. Use the Regular Rounded mod-5 table unless a different state is named. |
+| Which comparison? | The Actual MT uses Gear 2 for Noah and the Flood. Shem is 100 at the G2 Flood on the Noah-bound calculation and 100 at Arphaxad on the G1 elected line (§2.1). The G3 Flood enters the 598 comparison in §4.1. File_51a §3.1 also gives a strict comparator without the two years. Its 4112 BC is distinct from standard 4114 BC, Year 6 at 4116 BC and Rounded 4106 BC. |
+| What counts as time? | Regular ages allow overlapping lives. Cumulative counts concatenate whole lives backward from Moses’ death. A schematic generation allots one interval per position. Specify the line even when dates agree. |
+| What remains fixed? | Exodus 1446 BC, Conquest 1406 BC, Nativity reference 6 BC. The Conquest names Moses’ death and Israel’s entry at year precision. Joshua’s campaigns continue beyond that entry. |
+| Which calendar? | Nisan (n) normally, Tishri (t) where specified. Preserve finer dates. The Exodus begins on I/15, the Jordan arrival is I/10 and the Gilgal Passover I/14 (Numbers 33:3, Joshua 4:19 and 5:10). |
+| Which sign? | Signed master map from 6 BC unless a different origin is declared. Cross-era dates marked civil AD use ordinary elapsed years. Round AD is a symmetric display. Resolve the ruler in §1 before computing. |
+| Which companion? | Appendix A measures the weeks and generations about Christ. Appendix B uses the local flattened positions of the Jerusalem figure. |
+| Which claim? | A table entry is a source or model datum in its named state. Arithmetic can be exact. The geometry is a structural inference. Its Christological reading is typological. Deliberate ancient composition and providential synchronization are distinct claims. |
+
+#### D.54.1 How to use the states
+
+**Trunk and common square (File_77 §§2–3).** At Regular Mod5 the sequence Adam → Noah → Flood → Conquest is **4106 → 3056 → 2456 → 1406 BC**. Elapsed time is 1050 + 600 + 1050 = 2700. Adding two 1650 arcs counts Noah’s 600 twice. Actual G2 gives unequal spans of 1656 and 1652. Rounded Cumulative Adam at 14006 BC precedes Regular Rounded Adam by 9900 years. The circle and square use 22/7 and 99/70 as approximations. Translating all six boundaries of §3.1 forward by 5510 preserves the intervals.
+
+| Comparison | How to select the date |
+|---|---|
+| Mirror (§§1, 7.2, Appendices A–B) | On the continuous map, 6 BC is zero. BC B gives 6 − B and civil AD A gives A + 5. The joined display measures its positive side from AD 6, eleven civil years later. Protocol 1 pairs B BC with civil AD (B − 1), displayed as Round AD B. Protocol 2 pairs 7t BC with AD 7n and 6n BC with AD 6t. For a hybrid use Mod5 coordinates at both ends for width, or state both seasons and count civil elapsed years (File_51b §2, Capsule §§1.19, 1.20.3). |
+| Jared (§4.1) | Begin with Actual 3654 BC. Expanding by 300/299 with G1 Noah fixed gives 3656 BC, with G2 Flood fixed 3658 BC. Holding Exodus fixed and applying 25/23 gives 3846 BC. Regular Rounded Jared is 3646 BC. |
+| Jerusalem (§§5–7, 10) | Abram’s row translates the Trunk forward 1940 years. Distinguish Creation Pillars 4206/4106 BC, royal centers 1001/971 BC and File_79’s projective Pillars. The separate 1470-year family translation places Isaac at 596 BC, one year from 597 BC. |
+| Schematic generations (§§8–9) | Include second Cainan once and fix Moses’ close at 1406 BC. The 27 centuries start at 4106 BC. At 1606 BC Kohath’s century ends and Amram’s begins. Separately, File_61 §§6.8, 6.8E derive Amram’s latest death there with Kohath newborn at Entry and both lives laid end to end. For Gospel projections fix Christ at 6 BC, select the File_43 roster, opening or close, and proposed unit of 100, 70 or 40 years. |
+
+#### D.54.2 Machine Guards from File_77
+
+*File_77 · 1. Which Mirror?*
+
+Machine Guard [TRUNK ORIGIN AND LABEL]:
+Name the origin, how the opposite point was generated, and the AD display before comparing signed or cross-era figures. An inverse operation on digits is separate from reflection. The annual labels of Protocol 1 carry no automatic season. Protocol 2 reflects spring into autumn about the calendar pivot (§7.2).
+
+*File_77 · 2.1 Date register*
+
+Machine Guard [FLOOD AND LIFESPAN]:
+Keep the two bindings of Shem’s 100 together. In the table immediately above, Noah and the Flood stay at G2 even when Shem is G1. Moving the whole row to G1 is a separate operation. See File_11 §1.1 and File_18 §3.1.4. The Flood and Arphaxad’s birth share a mod-5 position. The cumulative Flood marks the close of Shem and opening of Arphaxad in the stacked count. Keep the Actual Moses-line cumulative Flood at 4831 BC distinct from the Actual envelope head at 4836 BC and the Rounded Moses-line Flood at 4836 BC.
+
+*File_77 · 4.1 Distinguish the Jared dates by what stays fixed*
+
+Machine Guard [JARED FIXED POINT AND AGE]:
+Keep the two mixed-Gear comparisons separate from a same-Gear biography. The 100 is Shem’s age at the G2 Flood when bound to Noah, or at Arphaxad’s birth when bound to Arphaxad. Noah’s age at Shem’s birth on the first reckoning is 500. The interval from G2 Noah to G1 Shem is 502. Gear 3 supplies the 2460 BC Flood endpoint here. No additional biographical age of 504 is required.
+
+*File_77 · 6.1 Why the four dates move together*
+
+Machine Guard [ABRAM TRANSLATION]:
+1116 BC is the position required by the translation. Leave the event unnamed. From 4106 BC the 2990 to that point becomes 3000 by 300/299, yielding a separate inferred 1106 BC. Jephthah’s 300 from eastern entry at 1407 BC reaches 1107 BC, 299 after western entry (Judges 11:26 and File_64). The +60 row’s 1466 BC preserves a length. Israel still crosses in 1406 BC.
+
+*File_77 · 8.1 Hold Moses’ close at 1406 BC*
+
+Machine Guard [CENTURY VERSUS BIOGRAPHY]:
+The extra position is 100 schematic years. Native LXX Cainan contributes 130 in Regular and 460 in Cumulative. Schematic Enoch’s close at 3406 BC and the Regular Rounded taking at 3121 BC belong to different counts. Keep the chosen fixed end when shortening the list.
+
+*File_77 · 9.3 From the Gospel chart to the king lists*
+
+Machine Guard [REFLECTED CENTURY ORDER]:
+Read down the Isaac, Jacob and Moses columns (last three) as close, midpoint and opening. S7-89–90 lists Jachin first, reversing this row order. With second Cainan, +2000 to +1900 is Isaac’s schematic century. In Regular MT the corresponding 2006–1906 BC runs from Jacob’s birth to age 100. At mod-50 these dates are the births of Jacob and Joseph (File_78 §10).
+
+*File_77 · 9.3 From the Gospel chart to the king lists*
+
+Machine Guard [THREE PILLAR FAMILIES]:
+The Creation Pillars (§2.4), the royal Pillars (§7.1) and the projective SKL positions (§9.3) have separate origins. All three SKL positions round to +29500 at mod-500. The proposed +30000 is obtained by moving both ends of a 30000-year month from evening to morning, −500 → +29500 versus 0 → +30000. This is a further half-day interpretation. File_79 treats the two origins and the variant dates.
+
+*File_77 · Appendix B. Jerusalem’s 770 years and the Peleg Mirror*
+
+Machine Guard [SEVEN PLACEMENTS ON THE FLATTENED RULER]:
+Use these plotted positions locally. The centered pair occurs once. The figure combines the era boundary with rounded long distances. The cumulative Flood opens at 4836 BC. Its 4831 BC member gives exactly 4900 civil years to AD 70. For Adam add 60 and 30 to 4106, 4111 or 4116 BC, giving 4196, 4201 or 4206 BC. Peleg’s Rounded dates are 3501 and 3496 BC. The Regular Flood is 2456 BC. A single civil conversion of every plotted point would lose those distinctions.
+
+### D.55 File_78 · Four Resolutions of the Chronology — Regular and Cumulative MT, SP and LXX
+
+**Source and scope.** File_78 §0.1 supplies the following table verbatim. See Capsule §10.42 and File_00 §C.5. References within a table or guard lead to File_78 unless another source is named.
+
+| State | Active choice |
+|---|---|
+| Witnesses | Masoretic Text (MT) first. Samaritan Pentateuch (SP) and Septuagint (LXX) retain distinct genealogies. |
+| Regular | Overlapping lives. For Adam through Jacob add father-to-son intervals backward from Jacob’s birth at 2006 BC. |
+| Cumulative | Whole lives laid end to end. Add backward from Moses’ death at 1406 BC through Levi, excluding Joseph and Aaron as additional lives. |
+| Sojourn | Full 430 years in Egypt. Use the equalized SP frame, adding 215 to the affected pre-Exodus dates of its shorter count. |
+| Variants | Terah at 70. Retain 2nd Cainan once in native LXX. MT and SP proceed directly from Arphaxad to Shelah. |
+| Actual | Ages and project dates before age rounding. Noah and Flood normally use Gear 2 (G2). The selected Shem column is bound to Arphaxad (G1). |
+| Rounded | Book labels Mod0.5, Mod5, Mod50 and Mod500 correspond to mod-0.5, mod-5, mod-50 and mod-500 here. A suffix 5, 50 or 500 on a table field identifies its resolution. |
+| Precedence | For a Mod50 or Mod500 date, the current Book 3 procedure in §§1–7 and File_79 §1 governs over earlier conflicting instructions. Other systems retain their own uses. |
+| Endpoints | Adam begins at formation. Enoch’s end is his taking. The principal Cumulative Flood is Shem’s close and Arphaxad’s opening. |
+| Phase | Nisan is the default for all chronologies unless otherwise stated. Preserve Tishri and finer dates where supplied. Apply §1.2 for the rounded position. |
+| Claim status | Textual ages, reconstructed dates, exact arithmetic under declared choices, structural inference and theological interpretation have distinct evidential force. |
+
+#### D.55.1 How to use the states
+
+**Day-year before Mod0.5 (File_78 §§1.1–4).** January 1, AD 1 represents AD 1. December 25, 1 BC (Day 265) represents 6n BC or 7t BC from the preceding evening. Five days intervene before the opening of Day 271, six steps between openings. Preserve the seven elapsed Julian days independently. John’s birth represents 186 BC and his conception 456 BC or optionally 466 BC (File_13 §7.3a, Capsule §1.11a).
+
+**Mod0.5 (§§1.2–3, 2.1).** Return to the literal event on the 360-day calendar. Through the close of Day 90 use this Nisan 1, from Day 91 through Day 270 use Tishri 1, and from the opening of Day 271 use next Nisan 1. Retain finer dates such as Adam’s Nisan 6. Both approximate conceptions undergo rounding.
+
+| Conception → birth → eighth-day naming | Earlier Mod0.5 sequence | Traditional Mod0.5 sequence |
+|---|---|---|
+| John | 7t BC → 6n BC → 6t BC | 2t BC → 1n BC → 1t BC |
+| Jesus | 6n BC → 6t BC → 5n BC | 1n BC → 1t BC → AD 1n |
+
+Six full years from the two openings reach 1t BC and AD 1n, seven reach AD 1t and AD 2n. The five-year repetition gives the Mod5 unit. The four half-day units are 0.5, 5, 50 and 500 years. At Mod500 the Regular Creation sequence LXX → SP → MT is 5506 → 4506 → 4006 BC, a day and a half.
+
+**Calculation (§§2–7).** For magnitude x = qu + r with 0 ≤ r < u use qu if 2r ≤ u, otherwise (q + 1)u. Restore the sign. Starting separately from 777 gives 775 at Mod5 and 800 at Mod50. Hold Jacob’s 130 + 430 + 40 = 600 intact. For a dated event, z = 6 − B for B BC or A + 5 for civil AD A. Projecting to Mod50 then Mod500 gives 257 BC → 256 BC → 6 BC. The Regular MT Trunk switches from Moses’ death at Mod5 to birth at Mod50. Birth, Exodus and death then stand at 1506, 1456 and 1406 BC. All three and the crossing project to 1506 BC at Mod500.
+
+**Inclusive SP (§§6.3–4).** In the equalized frame Lamech → Noah → Flood opening gives 52 + 600 or 53 + 599 to 3108 BC. The companion completes 600 at the close in 3107 BC. Only Noah and Shem have the one-year companion. Preserve Jared, Methuselah and Lamech’s inclusive 847, 720 and 653 as Cumulative inputs. For comparison, §7.2 removes native LXX second Cainan only in a matched list, taking 130 Actual or 150 Mod50 in Regular and 460 or 450 respectively in Cumulative.
+
+#### D.55.2 Machine Guards from File_78
+
+*File_78 · 0.3 Source ownership*
+
+Machine Guard [MOD50 AND MOD500 PRECEDENCE]:
+For biblical genealogies build Mod50 from the original ages under the specified anchors. For dated events use the appropriate date and origin. For SKL and Berossus apply the source variation before rounding (File_79 §1). In each case start Mod500 with the resulting Mod50 event dates and project each separately from 6 BC. Earlier contrary instructions for the same calculation are superseded. Preserve File_51a’s Mod5 method within Mod5, the Jubilees 49/50 comparisons in Files 53–54 and the prime-center Round50 of File_75 §5 within their own domains.
+
+*File_78 · 2.2 Ages, dates and ties*
+
+Machine Guard [AGE AND DATE ORDER]:
+At mod-500 use the mod-50 date of each endpoint. Directly rounding Adam’s 130 years to Seth would give zero. Even an existing duration can mislead. Cumulative Peleg’s 250 and Regular Peleg’s 250 have displayed widths of zero and 500 respectively. The positions of the endpoints determine the result.
+
+*File_78 · 2.3 Fixed intervals and Gears*
+
+Machine Guard [FLOOD AND SHEM]:
+Keep both readings of Shem’s 100 even when rounding merges the positions. Keep the person, event and Cumulative seam distinct. At 2556 BC one can be reading G1 Actual MT Shem, mod-5 MT Shem or the Regular mod-50 MT Flood and Arphaxad. Regular mod-50 MT Shem is 2656 BC. Cumulative dates have no automatic Regular Gear.
+
+*File_78 · 3.1 Adam through Jacob*
+
+Machine Guard [MOD-5 THEORETICAL]:
+File_51a §3.4 preserves the Regular MT death calculation as a secondary theoretical layer. Round the age at the son’s birth and the remaining years independently to fives, then add. For Cumulative mod-5 and for Book 3 Regular and Cumulative mod-50, round the whole life directly. Never use a mod-5 theoretical end to replace an Actual death or to seed mod-50.
+
+*File_78 · 4.2 Formation, Apparent Age and the Flood Week*
+
+Machine Guard [SAME LABEL DIFFERENT ROUTE]:
+At 14106 BC distinguish apparent Adam under lower ties from formation under upper ties. At 14006 BC distinguish Actual or mod-5 formation from the mod-500 projection. The Cumulative Adam-to-Moses sum measures stacked lifespans. The Regular years in Egypt measure elapsed narrative time.
+
+*File_78 · 7.2 Equalized and generated dates*
+
+Machine Guard [NATIVE WITNESS AND GENERATED DATE]:
+Equalized SP mod-50 formation before Key expansion is 4456 BC. The Actual SP shorter frame starts at 4199 BC and the equalized Actual frame at 4414 BC. Do not substitute 4356 BC from the fixed-LXX operation. Do not apply a Regular removal of 150 to a Cumulative line or propagate an optional insertion into a native-LXX count that already includes Cainan.
+
+*File_78 · 9.2 Civil dates, coordinates and labels*
+
+Machine Guard [CROSS-AXIS WIDTH]:
+State whether AD D is a civil date or a symmetric label. On the Nativity grid a positive mark +m at or beyond +6 is civil AD (m − 5), while the symmetric label is AD (m + 6). For symmetric labels the width is (B − 6) + (D − 6). Convert labels before civil arithmetic. Protocol 2 uses the separately phase-resolved Tishri/Nisan Mirror of Files 09 and 12. No suffix inference or Inverse operation is licensed by this grid.
+
+### D.56 File_79 · The Sumerian King List, Berossus and the Gospel Generations at Mod-500
+
+**Source and scope.** File_79 §0.1 supplies the following table verbatim. See Capsule §10.43 and File_00 §C.5. References within a table or guard lead to File_79 unless another source is named.
+
+| State | Binding for retrieval |
+|---|---|
+| Sumerian King List (SKL) | A / Short and B / Long have separate post-Flood totals and anchors. Either can be read at primary, +720 or −720. |
+| Berossus | List A. Its Alorus opening is his first king. SKL Pre-Creation precedes its first king Alulim. |
+| Base settings | Start at the primary. Local Gear offset zero. Apparent Mode +30 OFF unless opened. Larger BC numerals are earlier. |
+| Biblical count | MT = Masoretic Text, SP = Samaritan Pentateuch, LXX = Septuagint. Regular follows begetting ages, cumulative lays counted lives end to end. The Regular and cumulative Flood coordinates have distinct functions. |
+| Scale | One day for one year underlies mod-0.5, mod-5, mod-50 and mod-500. At the last scale 12 hours represent 500 years, a day 1000. |
+| Precedence | For SKL and Berossus at Mod50 and Mod500 use §1.2. This is the governing Book 3 procedure if an earlier calculation differs. Name the source variant first. |
+| Calendar | Nisan (n) is the norm, Tishri (t) where indicated. Keep a more precise date when specified. John the Baptist at 7t BC and Christ at 6n BC supply the seasonal half-year. |
+| Mirror | This comparison has local signed zero at 6 BC. Symmetric AD labels and civil AD years have different formulas. |
+| Scripture and inference | Exact differences follow from the chosen coordinates. The readings of Creation, judgment, atonement and restoration interpret those differences. They do not establish historical synchronization of the lists. |
+
+#### D.56.1 How to use the states
+
+**List openings (File_79 §§1–2, Appendix A).** Files 02, 21, 26, 34 and 50c supply the lists and source controls. In whole years BC, add the count to the anchor, then 432000 to the Flood.
+
+| List | Anchor and count | Flood | Opening |
+|---|---|---:|---|
+| Sumerian A / Short | 2906 + 17980, sum of 23 selected reigns | 20886 | 452886, Pre-Creation |
+| Sumerian B / Long | 2856 + 24510, transmitted dynastic total | 27366 | 459366, Pre-Creation |
+| Berossus A | 486 + 34080, computational anchor 50 years after restoration in 536 | 34566 | 466566, Alorus |
+
+Keep Nisan 1 for both Kish totals. The optional three months and 3½ days belong to En-tarah-ana in Short and the summary in Long. Apply 6530 − 50 = 6480 once from Short to Long through the Flood inclusive. Then follow each list’s kings and anchor. Retain 6480.25 in the separate Residue Protocol (§32N.2).
+
+**Order of operations (§1.2, File_11 §1.5, File_26 §8).** The MT ±2 years give ±720 days and hence ±720 years at the day-year scale. Select the macro position first. Every date at each position has a local +2 companion within the centered −2, 0, +2 range. Apply optional +30 last to the source track and anchor. The default Long comparison uses the middle 2886/2856 BC pair (apparent/base), with 2888/2858 companions. The overlap gives 2 + 28 + 2. In File_21’s four-state comparison, Short primary to Long +720 gives the maximum 6480 + 720 = 7200 before rounding.
+
+Round the distance from 6 BC to the nearest 50, then the resulting distance to the nearest 500. Ties go toward zero. Long Tammuz gives 131766 → 131756 → 131506 BC. All 31 ordinary triplets span 1500 at Mod500. With +30 only Short Enmendurana and Ubara-Tutu among 20 SKL rows span 1000, the two ends of one reign.
+
+**Month and Mirror (§§1.3, 5, 10).** The signed +500 displays as symmetric AD 506 or civil AD 495. The month runs from −500 to +29500 for evening Jachin or 0 to +30000 for morning Boaz. Long +720 to its own reflection gives 920000 directly. Opposed Short and Berossus positions give 919500. The seasonal shift and the overlap of two quarter-days are alternative explanations of the same proposed 500.
+
+**Gospel counts (§9, Files 43, 77).** Single-Ram Luke with second Cainan gives 75 intervals from Adam, 55 from Abram. Matthew with Jeconiah once gives 40 from Abram. Their difference from Abram gives 15 centuries. Across the Mirror use 75 + 40 = 115. Omitting second Cainan and counting Jeconiah twice gives 74 + 41, preserving the sum and shifting the midpoint.
+
+#### D.56.2 Machine Guards from File_79
+
+*File_79 · 1.2 How to calculate any ordinary row*
+
+Machine Guard [SKL SOURCE BEFORE ROUNDING]:
+For the king lists the sequence in §1.2 takes precedence over earlier descriptions of Mod50 and Mod500. The ±720 labels name source positions. Never add 720 to a Rounded primary and never add both the local and the scaled shift by default. File_50c’s 2886 BC terminal comparison row is also the Long +30 anchor. Keep 2906 and 2856 BC for the native whole-year calculations.
+
+*File_79 · 1.3 One date, three possible coordinate readings*
+
+Machine Guard [MIRROR ORIGIN]:
+Declare 6 BC here. File_51b’s pure Rounded coordinate uses a different origin, giving width `B+D−2` for symmetric labels. Civil elapsed time between actual BC and AD numerals uses `B+A−1`. There is no civil year zero. Reflection here changes a sign and does not apply the inverse-number operator.
+
+*File_79 · 5.2 Why morning adds a half-day*
+
+Machine Guard [PROJECTIVE PILLARS]:
+All three inherited positions round to +29500. The +30000 morning boundary is a construction. Preserve the source names in §5.1 and the two assigned functions in §5.2. These are projective comparisons and give no independent future event dates.
+
+*File_79 · 7.3 Long Tammuz to the MT*
+
+Machine Guard [TAMMUZ AND SHEM]:
+The ordinary Long primary reaches cumulative MT Shem’s **birth** in 126000. It takes 126500 to reach his MT death. At 126000 the death belongs to the cumulative LXX, or to the cumulative MT when starting from Long −720. Long primary +30 reaches 6006 BC after 126000.
+
+*File_79 · 10.1 Two routes to 920000*
+
+Machine Guard [HALF-DAY STATUS]:
+The ordinary paired result is 919500. Adding a proposed half-day once would give 920000, hence 1000000 by 25/23. Do not add both explanations, lengthen the seven-year week or change a source date.
+
+### D.57 Later rulings on previously registered studies
+
+#### D.57.1 File_60 · Levitical Covenant comparisons
+
+Read §D.24 with §D.44.1 for the bounded Terah rule. The table and twenty guards below reproduce File_60 §§0.4 and 0.6. For the direct 147 lattice, Joseph’s double 147, bilateral 175, the outer Terah–Abraham–Sarah approach, Jacob’s 1470, the Covenant–Babylon 1260 and the factorization of 458640, see also Capsule Appendix AA. File_59 controls the census. File_22 supplies the Cumulative 1796 BC boundary.
+
+| State | Primary values / forms | Node-class / function | Handling in `File_60` |
+|---|---:|---|---|
+| File_59 census dependency | `22000`; `22273`; `22300`; `23000`; `22080`; `579600`; `588000`; `602640`; `458640`; `37730` | imported census facts | File_59 controls derivation and textual provenance. |
+| Human-facing scribal state | `579600 = 161 × 3600` | simple factorization / intentionality candidate | Main opening. Plausibly scribal; not proven. |
+| Palindromic `6–161–6` display | `579600 = 100 × (6 × 161 × 6)` | author-defined symbolic enclosure | Secondary display of the same factorization; not a new operator. |
+| MT `+215` comparison | Levi `1919–1782 BC`; Ishmael `2080–1943 BC` | regular full-430-Egypt comparison | Used for the parallel `336` and birth/death displacement. |
+| MT Minimum / `−215` | Covenant `1866`; Ishmael `1865–1728`; Isaac `1851`; Jacob `1791–1644`; Levi `1704–1567`; Joseph `1700–1590` | principal regular state | Main same-side chronology of §§2–6. |
+| Localized LXX `−33` | Jacob `1973–1826`; call `1896`; Levi `1886–1749` | localized methodological variant | Compact corroborative section only. It is not a replacement chronology. |
+| Cumulative Moses/Nisan | Abraham `2435`; Isaac `2260`; Jacob `2080`; Levi `1933`; Kohath `1796`; Amram `1663`; Moses `1526` | lifespan-stacking trunk | Primary cumulative line. |
+| Cumulative Aaron/Tishri | corresponding `+3.5` coordinates | phase-resolved priestly trunk | Exact `.5` line; whole-year shorthand is display-only. |
+| Covenant two-son state | Covenant; Ishmael; Isaac; Levi | narrative / chronological convergence | Hagar and Sarah routes both terminate at Levi. |
+| Equal-`137` state | Ishmael and Levi | lifespan parallel | Produces identical birth and death displacement. |
+| Direct three-rail `147` lattice | `1851 → 1704`; `1791 → 1644`; `1714 → 1567` | intergenerational, lifespan, and call-to-priestly-close rails | Direct same-side arithmetic; Jacob’s full lifespan is the module. |
+| Jacobean `70` authorized unit | Jacob call age `77` to death age `147` | File_15 generational unit | Remains distinct from the full-lifespan `147` module. |
+| Joseph double-`147` state | `1700 → 1406 = 294 = 2 × 147` | double portion / fourth-generation continuation | Arithmetic fact; tribal interpretation is structural / typological. |
+| Birth-reconciliation ladder | `147 → 161 → 175`; successive `+14` | Isaac / Ishmael / Abraham values relative to Levi | Ishmael’s `147` is reconciled, not a textual lifespan. |
+| Death spine | `161 + 161 = 322` | Ishmael → Levi → Aaron | Main chronological spine. |
+| Bilateral `175` bookend state | `(161 + 161) × 25/23 = 175 + 175 = 350` | value-level Priestly expansion | Historical arms remain `161`; `175` values are transformed. |
+| Abrahamic seventh-generation state | Abraham → Isaac → Jacob → Levi → Kohath → Amram → Aaron/Moses | seven-position genealogical closure | Aaron/Moses birth opens and their terminal closes the seventh generation. |
+| Levi terminal calibration | `161`; `336`; `343` | Key / Priestly / Jubilee terminal forms | Comparison table; states remain distinct. |
+| Terah–Abraham–Sarah approach | `630/637`; `700/707`; `770/777` | outer heptadic envelope | Shows heptadic relations among decimal patriarchal / Mosaic nodes. |
+| Author-approved bounded Terah-inclusive `−33` state | `2203→1998`; `2296−33=2263`; composite `2263→2058`; `2263→1486=777` | bounded comparison / scope-hinge state | Extends the operative localized corridor to Terah only; does not globalize `−33` into Noah/Shem. |
+| Noah–Terah epoch-head state | two toledot heads; three sons; `±2` versus `+60` | literary / structural comparison | Variant mechanisms remain distinct. |
+| Covenant partition | `299 + 161 = 460` | `13 × 23` / `7 × 23` | Levitical atonement hinge. |
+| Joseph–Levi state | `276 = 12 × 23`; `299 = 13 × 23` | national twelve / priestly thirteenth | Structural and typological interpretation. |
+| Transformed `1566 BC` | `276 → 300`; `299 → 300` | common harmonic completion | Not a textual historical death date. |
+| Phase-resolved Mirror | `1447t/1446n BC` to AD terminal pairs | cross-axis coordinate-completion | Uses suffix inversion and civil span. |
+| Palindromic Curse | `131`; `3013 = 23 × 131`; `3275 = 5 × 131 × 5` | author-defined symbolic label | Local terminology; not standard mathematical nomenclature. |
+| Palindromic Blessing | `3773 = 7 × 77 × 7`; `37730 = 10 × 3773` | author-defined counterpart | Retained because File_59 carries `37730`; not a primary operator. |
+| Jacob return-scale state | `2006 → 536 = 1470 = 10 × 147 = 3 × 490` | personal-to-national restoration scale | Direct same-side chronology. |
+| `588000 = 1470 × 400` state | Prophetic-expanded census scalar | Jacob / Genesis 15 interpretation | Exact refactorization; providential interpretation. |
+| Census–Covenant–Babylon bridge | `[1866,1796] − 1260 = [606,536]` | regular / cumulative cross-modal rectangle | Exact arithmetic; does not merge node-classes. |
+| Abrahamic–Mosaic `458640` state | `637 × 720 = 458640` | regular Abraham-to-Aaron and Abraham-to-Exodus factorization | Exact refactorization of File_59’s bridge; structural / providential. |
+| Decimal–heptadic weave state | decimal source nodes; heptadic spans | synthesis | `70 = 7 × 10` is the main clutch; no new operator. |
+| Cumulative independent witness | `23`; `989`; `1029`; `2401`; `270/273`; `490`; `637`; `1260` | methodologically independent confirmation | Cumulative dates arise by lifespan stacking, not begetting-age succession. |
+| File_62 half-scale dependency state | `175 = 2 × 87.5`; `161 = 2 × 80.5`; `14 = 2 × 7`; `80.5 × 25/23 = 87.5` | downstream fractional application of File_60's full-scale Key | File_60 controls `161 × 25/23 = 175`; Final File_62 controls the half-scale Mosaic phase and dual-`490` development. |
+
+#### D.57.2 File_60 · Machine Guards with the Terah qualification
+
+Machine Guard [FILE_60 CENSUS DEPENDENCY BOUNDARY]:
+`File_59` controls the derivation and textual provenance of `602640`, `22000`, `22273`, `22300`, `23000`, `22080`, `579600`, `588000`, `458640`, and `37730`. File_60 may interpret these values but must not alter or silently rederive their census ledgers.
+
+Machine Guard [FILE_60 REGULAR / CUMULATIVE NON-COLLAPSE]:
+Cumulative dates are lifespan-stacking boundary coordinates. They are not ordinary regular births or deaths and do not constitute a fourth manuscript tradition.
+
+Machine Guard [FILE_60 VARIANT NON-COLLAPSE]:
+The MT `+215`, MT Minimum / `−215`, and localized LXX `−33` states are simultaneous comparison states. Do not present one as a correction of another.
+
+Machine Guard [FILE_60 LOCALIZED −33 RESTRAINT]:
+The localized `−33` Levi biography is methodological and subordinate. It may display exact harmonics without being promoted into a global LXX chronology.
+
+Machine Guard [FILE_60 TRANSFORMED COORDINATE RESTRAINT]:
+Coordinates generated by `25/23`, `70/69`, or `300/299`, including `1879`, `1742`, and `1566 BC`, are transformed harmonic coordinates. They are not automatically textual historical birth or death dates.
+
+Machine Guard [FILE_60 KEY-FAMILY NON-COLLAPSE]:
+`25/23`, `70/69`, and `300/299` are distinct operators. A common landing does not make the operators interchangeable.
+
+Machine Guard [FILE_60 MIRROR PHASE INVERSION]:
+A phase pair `Yt/(Y−1)n BC` mirrors as `AD (Y−1)t/Y n`. Do not preserve suffix order across polarity if doing so changes the internal half-year width.
+
+Machine Guard [FILE_60 AARON / MOSES PHASE]:
+Aaron’s death is most closely associated with `1407t BC`; Moses’ death and the western Conquest frame belong to `1406n BC`. Whole-year `1406 BC` shorthand must not erase the phase distinction where Mirror arithmetic is active.
+
+Machine Guard [FILE_60 SCRIBAL / PROVIDENTIAL RESTRAINT]:
+The immediate `579600 = 161 × 3600` integration may be classified as plausible simple scribal design. The larger Mirror, transformed-coordinate, cumulative, return-scale, and heptadic–decimal network remains structural and providential unless source-critical evidence establishes conscious design.
+
+Machine Guard [FILE_60 PALINDROMIC TERMINOLOGY]:
+The `6–161–6` enclosure, “Palindromic Curse,” and “Palindromic Blessing” are author-defined symbolic displays or labels. They are not standard mathematical categories or new operators, and the word “perfect” in this context is biblical-symbolic rather than the technical number-theory definition of a perfect number.
+
+Machine Guard [FILE_60 147 LIFESPAN / 70 AUTHORIZED NON-COLLAPSE]:
+The direct `147` lattice uses Jacob’s full lifespan as a Jubilee / lifespan-generation module. It does not replace File_15’s authorized Jacobean call-to-death unit `70`.
+
+Machine Guard [FILE_60 DIRECT / RECONCILED 147]:
+Isaac birth → Levi birth, Jacob birth → Jacob death, Jacob call → Levi death, and Joseph birth → Conquest are direct same-side arithmetic spans. Ishmael’s `147` is the lower reflected member of the `147 → 161 → 175` ladder disclosed through the fourteen-year displacement and the `161 × 25/23 = 175` expansion; it is not Ishmael’s textual lifespan.
+
+Machine Guard [FILE_60 175 VALUE / HISTORICAL SPAN RESTRAINT]:
+The historical Ishmael–Levi and Levi–Conquest arms remain `161`. Their `175` forms are Priestly-expanded values. Do not state that the untransformed Levi death at `1567 BC` stands literally `175` historical years from the `1406 BC` Conquest.
+
+Machine Guard [FILE_60 FULL-SCALE / HALF-SCALE NON-COLLAPSE]:
+File_60 controls the full-scale relation `161 × 25/23 = 175`. Final File_62's `80.5 × 25/23 = 87.5` is an exact half-scale downstream application. Do not replace File_60's full-scale proof with the proposed Mosaic phase pair, collapse the two node-classes, or promote `1527t/1526n BC` into File_60's Primary anchors.
+
+> **Scope of the Terah guard.** File_60 §4.4.2 and §D.44.1 supersede the word “exploratory” for the bounded Terah-through-Levi field. The active pairs are 2203 → 1998 and 2263 → 2058 BC under their stated conditions. A global extension to Noah or Adam remains exploratory. The 2133 BC position has no assigned sibling. Nahor at 2106 BC remains a candidate.
+
+Machine Guard [FILE_60 TERAH −33 SCOPE]:
+The Terah `+60 −33` display is a bounded exploratory extension of the localized `−33` family field. It does not globalize `−33`, alter the regular Terah chronology, or make Noah/Shem `±2` and Terah `+60` interchangeable operators.
+
+Machine Guard [FILE_60 WHOLE-YEAR / PHASE-RESOLVED AARON BIRTH]:
+The `1529 BC` Aaron-birth label is the whole-year discussion coordinate used in `2166 − 1529 = 637`. Where exact priestly phase arithmetic is active, the Aaron-side coordinate remains `1529.5 BC`. Do not substitute one execution state silently for the other.
+
+Machine Guard [FILE_60 CENSUS OPERATOR NON-COLLAPSE]:
+`579600 × 70/69 = 588000`, `579600 − 23000 = 556600`, the File_59 adjusted-coordinate route involving `23000` and `579600`, and `602640 − 144000 = 458640` are distinct operations. Do not merge scalar expansion, direct numerical remainder, coordinate translation, and census-mean decomposition.
+
+Machine Guard [FILE_60 REGULAR / CUMULATIVE 1260 BRIDGE]:
+The pair `1866/1796 BC` joins a regular Covenant node to a cumulative Levi-death / Kohath-birth boundary. The common `−1260` translation is an exact cross-modal structural bridge; it does not convert `1796 BC` into an ordinary historical date or create one continuous regular chronology from `1866 BC` to `1796 BC`.
+
+Machine Guard [FILE_60 1470 × 400 CLAIM STATUS]:
+`588000 = 1470 × 400` is an arithmetic refactorization of the already established census scalar. The identification of `1470` with Jacob birth-to-return and `400` with Genesis 15 is structural and providential interpretation, not an independent derivation or stand-alone proof of scribal intent.
+
+Machine Guard [FILE_60 458640 FACTORIZATION CLAIM STATUS]:
+`458640 = 637 × 720` is an exact Abrahamic–Mosaic refactorization of File_59’s established `458640 = 1274 × 360 = 1260 × 364`. It is not a new census derivation, a replacement for File_59’s calendar identities, or by itself proof of conscious authorial design.
+
+#### D.57.3 File_61 · Two tests and the Mystery Shiloh Date
+
+Read §D.25.1 with File_18 §1.3.2 and File_61 §§6.2A–6.8G. For the full 430 years in Egypt the unknown ages at fatherhood permit two separate tests.
+
+| State | Calculation and scope |
+|---|---|
+| Kohath born later | Levi has 94 years remaining. The maximum 444 years exceed 430 by 14. The opening, midpoint and close of the birth window are 1796, 1789 and 1782 BC. The LXX analogy is conditional. |
+| Kohath newborn at Entry | Levi’s remaining life overlaps. Give Kohath 133 years from 1876 to 1743 BC, then Amram 137 to **1606 BC**. This is the latest death under that assumption. The shortest vacancy is 80 years to Moses in 1526 BC. |
+| Fourth generation | The 80 years before Moses’ birth and his 80 to the Exodus produce four forties. Four hundreds reach the Incarnation at 6n BC. Luke’s figurative 77th position gives 7606 BC at 100 years per interval or 3046 BC at 40. In the latter reading the four forties occupy the center of 36 + 4 + 36 intervals. |
+| Mystery Shiloh Date | The author connects Jacob’s blessing of Judah at his death in 1859 BC to Amram’s limit 253 years later. Genesis 49:10 supplies the name by analogy. No letter values enter the calculation. From 1606 BC the Exodus and Tabernacle follow by 160 and 161 years. The Incarnation and its whole-year civil Mirror in AD 5 follow by 1600 and 1610. Revelation 19:12 supplies a theological conclusion without a predicted date. |
+| Separate uses of 1606 BC | File_77 §§8.1–2 use this year for Amram’s schematic birth on the century chart and for Matthew’s schematic Abram with forty intervals of forty years. Neither determines the limit from Entry. The Cumulative Amram boundary remains 1663 BC. |
+
+Machine Guard [FILE_61 HIDDEN-AGE CLAIM RESTRAINT]:
+Exodus 6 omits the ages at fatherhood. Intentional preservation of both `215` and `430` is an interpretation. Keep the two full-Sojourn tests separate. Use Levi’s `94` years before Kohath only in the maximum calculation. If Kohath was already present at Entry, those years overlap his life. Neither the analogy with the LXX nor the minimum `80`-year vacancy establishes a Regular birth date or an extra name in the Cumulative ledger.
+
+#### D.57.4 Earlier sources used with the six studies
+
+| Source | Convention and limit |
+|---|---|
+| File_13 §7.3a and File_78 §1 | Before Mod0.5, John’s conception gives 456 BC or optionally 466 BC, his birth 186 BC and Jesus’ birth 6 BC. The full 40 days to the offering give 490 or 500 to AD 35. Move both ends two years earlier for 458 or 468 BC to AD 33. On the longer route the 460 years to 6 BC expand by 25/23 to 500. The gain already includes the 40. |
+| File_20 §§7A.8.1–9 and Capsule §1.3a | Keep the 3896 BC symbolic New Year shared by SOR and BJ distinct from their 3894 and 3856 BC Creation labels. File_20 uses the declared 1981 BC Abram anchor with the 100, 60 and 130 intervals for the 1691 BC Entry. |
+| Files 26, 34 and 79 | The +2 companion is available on each king-list date. Preserve the default 2886/2856 pair and the separate ±720 positions. The optional 90 + 3½ days enter both Kish totals through different evidence. Use Nisan unless another phase is stated. |
+| File_32 §1.8a and File_50a §1.1b | For the P31 midpoint at 72186 BC use §31.151. Preserve the ordinary value separately. P45 extends to a quintuplet. The sixth candidate is composite. |
+| File_19 §3.4a and File_66 §§G.4.2, G.8 | See §D.30. The two 185000-year projections enclose 430² + 215 + 430² years with the middle interval from 801 to 586 BC. The 1380-year translation has a separate derivation. |
+| File_65 Appendix C and File_68 | The local 72-year restriction applies to File_65. File_68 retains its independently selected Enochic companion. |
+
+Machine Guard [FILE_65 `72`-YEAR APPENDIX ONLY]:
+
+Within File_65, the local `72`-year comparison remains recorded-not-adopted for the main Luke/Samaria proof. Its quotient identity, precessional comparisons, `AD 31` half-generation endpoint, `725 BC` landing, and author-directed `AD 34n/34t` shadow remain in Appendix C. This local restriction does not govern File_68, which independently controls an active Enochic precessional `72` companion ending at the common translated terminal `AD 65`.
+
+**Availability and selection of the SKL offset.** The Capsule’s wording below accompanies §D.38. A calculation starts with the base unless another member is selected. The words “only when explicitly opened” there refer to using the local offset in a calculation. Its availability at each position is unconditional.
+
+Machine Guard [NESTED `±2 / ±720` THREE-GEAR CONTROL]:
+The ordinary Three-Gear field is `+0/+2/+4` in absolute notation and `−2/0/+2` when centered on Gear 2 / Shem. Under the SKL `360:1` dilation, the centered field is `−720/0/+720`. The local and macro wheels are homologous scale states but non-interchangeable units. Every Berossus and SKL date has a local `+2` counterpart at each macro position, even if only the base is printed. State which local member a calculation uses. Existing `+2` and `+720` rows are selected-member displays, not the complete wheel. The `+30 Apparent Mode` is orthogonal and applied last; `7200=6480+720` remains a distinct maximum/container state. Mirror inversion may reverse Gear-facing order, but it does not rename source-coordinate states, alter suffix rules, or collapse local, macro, and maximum units.
+
+#### D.57.5 Revised instructions from earlier studies
+
+These source passages complete the registration of revised guard wording across this review. Read a local section number within the study that introduces it. The original source has the surrounding derivation and any continuation. The earlier test and publication statements describe their named editions. In the king-list entries, the maximum of 7200 concerns File_21’s four-state comparison. See §D.56.1 for its scope.
+
+*File_00 · source line 410*
+
+Machine Guard [FILE_20 JUBILEES 6 / CROSS-MIRROR CONTROL]:
+File_20 source-controls the BJ / Jubilees `364`-day calendar claim through Jubilees 6:30, 6:32, and 6:38 with Jubilees 6:23–38 as context. File_20 §12.8.3 uses civil elapsed years for its LXX projections. Keep the calculation distinct from inverse-number logic and the rules for generating Mirror dates.
+
+*File_18 · source line 80*
+
+Machine Guard [FILE_18 FILE_25 FILE_69 CAINAN-FINGERPRINT ROUTING]:
+
+Final File_69 may use File_18's restored/native-second-Cainan `27`-generation Adam-to-Moses inventory and File_25 / File_29's same-name Kenan–Cainan `70+840=910` corroboration to state the external `14+13` / internal `13+14` reverse fingerprint. File_18 remains the raw table and count controller; File_25 remains the Decimal Invariance / `910` reference controller. In LXX, do not add another `+130` to native Cainan. The `26/27/28` states alter attribution or the figurative bookend only and do not move the fixed date grid.
+
+*File_18 · source line 87*
+
+Machine Guard [FILE_18 FILE_25 FILE_29 FILE_53 FILE_69 JECONIAH–CAINAN ROUTING]:
+
+Final File_69 may compare Jeconiah's six-year-forwarded row with first Kenan's `70+840=910` anatomy and may compare Jeconiah's `41↔42` overlap with second Cainan's `26↔27` retention/expunction as analogous one-position count-clutches. File_18 retains the raw table and Adam-to-Moses count states; File_25 retains Decimal Invariance and the `910` reference field; File_29 retains the `7/13` theological grammar; File_53 retains Cainan-expunction and BJ claim-status control. Analogy does not create identity, and native LXX Cainan receives no additional `+130`.
+
+*File_18 · source line 95*
+
+Machine Guard [FILE_18 FILE_09 FILE_69 RESTORED-CAINAN / APPARENT-ADAM ROUTING]:
+
+`14501–14494 BC`, Moses-side center `14496 BC`, Aaron whole-year node `14499 BC`, and Aaron phase-resolved node `14499.5 BC` are derived companion values generated from File_18 source rows under `+460` and localized `+30`. They are not inherited raw data, do not revise the base Apparent-Adam or restored-Cainan Creation rows, and are not repository Primary anchors. Final File_09 controls their cumulative derivation; Final File_69 controls only the downstream genealogical interpretation.
+
+*File_18 · source line 434*
+
+Machine Guard [FILE_18 SKL NESTED THREE-GEAR RAILS]:
+
+File_11's ordinary Three-Gear field is `+0/+2/+4` in absolute notation and `−2/0/+2` when centered on Gear 2 / Shem. Under the SKL `360:1` scalar, the centered field is `−720/0/+720`. Sumerian A / SKL Short, Sumerian B / SKL Long, `+30 Apparent Mode`, the local and macro wheels, and `+6480` remain distinct states and units. Existing `+2` and `+720` table rows are selected-member displays, not the complete topology; each admitted macro member may carry a nested local `−2/0/+2` subrail only when explicitly opened. No nested subrail creates a new raw table row, source witness, or Primary anchor.
+
+*File_18 · source line 702*
+
+Machine Guard [FILE_18 PENTATEUCHAL FUNNEL]:
+
+Do not collapse the `12–8–4–2–0` variant-count ladder into a mere boundary note or an MT-only phenomenon. When the 2nd Cainan hinge is active, the ladder forms an all-even structural funnel that maps onto Creation → Flood, Flood → Abraham, Abraham → Entry into Egypt, and Egypt → Conquest / Moses death across MT, SP, and LXX. Also do not give 2nd Cainan eight possible dates. 2nd Cainan remains in the four-position block; Arphaxad / Flood is the first upstream eight-position row. In LXX, Cainan is native to the baseline; do not add `+130` to the active LXX baseline unless a theoretical removal / reinsertion state is explicitly opened.
+
+*File_18 · source line 743*
+
+Machine Guard [FILE_18 27-GENERATION / TEBAH PATTERN]:
+
+Do not cite the 27-generation pattern unless restored/native 2nd Cainan is active. In MT / SP, restored 2nd Cainan is required for `27 = 3 × 3 × 3`; without it the count is `26`. In LXX, Cainan is already native, so do not add another `+130`. The tebah / ark correspondence is typological and theological; it explains meaning but does not replace the arithmetic count or create a new chronological operator. This secondary `12 + 8 + 4 + 2 + 1` completion layer must not overshadow the primary `12–8–4–2–0` variant-count ladder or the 8-date / 4-date / 2-date / 0-date table-source mechanics.
+
+*File_11 · source line 223*
+
+Machine Guard [FILE_11 GEAR-3 CHECK]:
+
+A discrepancy of two years calls for checking the endpoints and the stated operation. For MT or SP, establish whether the source actually opens the `+2` Hamitic / Gear-3 extension. The `1830`, `2300` and `7800` comparisons in §4 do not authorize an adjustment elsewhere. Identify the active Gear, operator and dependency before using a shift.
+
+*File_11 · source line 243*
+
+Machine Guard [FILE_11 MIRROR / CIVIL / RESIDUE FIREWALL]:
+
+At matching seasons civil cross-axis spans use `BC + AD − 1`. For differing boundaries include the signed phase change (§7). Mirror target generation, Key-of-23 whole-year conversion, and Residue Protocol drift-to-day arithmetic are distinct operators. Do not substitute one for another.
+
+*File_11 · source line 459*
+
+Machine Guard [CUMULATIVE GEAR PROPAGATION]:
+Carry the selected position once through the chain. Compare head with head, corresponding internal member with corresponding member, or close with close. Label any mixed comparison of members. This is a question of boundaries within the chain. Do not impose a Regular Gear independently on each cumulative row, add ±2 afresh at each generation or use 7.5 in place of 7 without stating the seasonal phase.
+
+*File_11 · source line 510*
+
+Machine Guard [GEARS BEFORE ROUNDING]:
+The canonical Mod50 and Mod500 procedures are in File_78 §§1–7 and File_79 §1.2. Derive biblical Mod5 and Mod50 independently from original ages. Round a midpoint age down. For Mod5 Regular MT ends follow the split-lifespan convention of File_51a §3.4. Use whole lives for Regular Mod50 ends and for linked Cumulative lives. In this full-430 MT Mod50 reconstruction keep the 600 years from Jacob’s birth to the Conquest intact. On the king lists project selected source positions to Mod50. For Mod500 project each selected Mod50 event separately on the grid from 6 BC. Round its distance with ties toward zero, restore its side of the origin and measure between the resulting positions. A shared position preserves the event identities. For the original interval use the unrounded inputs.
+
+*File_11 · source line 1004*
+
+Machine Guard [FILE_11 GEAR CHECK]:
+For SP or MT, examine a two-year difference in `1830`, `2300` or `7800` under §0.6. Use the Hamitic `+2` only where the active Gear, operator and source expressly allow it. Keep any backward comparison local.
+
+*File_02 · source line 167*
+
+Machine Guard [FLOOD STATE IDENTITY]:
+
+A shared Flood label does not create identity unless tradition, state, node-class, and operator agree. MT Minimum-Regular, MT Standard-Normal, the native SP G2 Flood start and close, LXX Regular-Minimum, cumulative MT, restored cumulative 2nd Cainan, and SKL states must remain distinct.
+
+*File_20 · source line 254*
+
+Machine Guard [ATTESTED-DATE NON-REHABILITATION]:
+Use Abram’s BJ birth at 1981 BC and the ages 100, 60 and 130 to date the line through entry into Egypt. A conflicting jubilee or week date cannot displace an event on this line. For Isaac the accepted conception and birth pair is AM 1975/1976. Section 8A retains AM 1986/1987 for the festival and symmetry comparisons (§§7A2.6–7).
+
+*File_51a · source line 1567*
+
+Machine Guard [230-LATTICE DOMAIN SPLIT]:
+§4A.8 concerns the Rounded births and events before the addition of death dates.
+§16.3 concerns the rounded cumulative lifespan propagation of §16.2.
+The two domains are related, but they must not be collapsed into a single lattice.
+
+*File_21 · source line 229*
+
+Machine Guard [SKL SHORT / LONG]:
+Sumerian A / SKL Short and Sumerian B / SKL Long are complementary chronological constructions. Keep both. Neither corrects the other. These labels alone establish no division into manuscript traditions.
+
+*File_21 · source line 232*
+
+Machine Guard [SKL NESTED `±2 / ±720 / 7200` THREE-GEAR CONTROL]:
+File_11's ordinary Three-Gear field is `+0/+2/+4` in absolute notation and `−2/0/+2` when centered on Gear 2 / Shem. Under the SKL `360:1` dilation, the centered field is `−720/0/+720`. The local and macro wheels are homologous scale states but not interchangeable units; every date in Berossus and the SKL has a local `+2` counterpart within `−2/0/+2` at each macro position. Name the selected member when calculating. Existing `+2` and `+720` rows are selected-member displays, not the whole wheel. The `+30 Apparent Mode` is orthogonal and applied last; `7200 = 6480+720` remains a distinct maximum/container state. Mirror inversion may reverse Gear-facing order, but it does not rename the coordinate states or collapse local, macro, and maximum units.
+
+*File_21 · source line 241*
+
+Machine Guard [FRACTIONAL TAIL]:
+Use Nisan 1 and whole years for the dates. For the optional detailed comparison, count `3 months and 3.5 days` once in each full duration. Short receives them from En-tarah-ana’s reign and Long from the dynasty summary. Keep them separate in whole-year calculations. The month/day function remains controlled by `File_34` unless the local File_21 section explicitly applies it as an operator.
+
+*File_34 · source line 301*
+
+Machine Guard [SKL WHOLE-YEAR / FRACTIONAL-DATUM FIREWALL]:
+Do not collapse SKL whole-year totals `17980` and `24510` with the appended textual datum `3 months and 3.5 days`. Set dates to Nisan 1 using whole years. The optional detailed reading includes the fraction once per count, through the fourth reign for Short and through the dynastic summary for Long.
+
+*File_34 · source line 304*
+
+Machine Guard [FILE_34 NESTED `±2 / ±720` THREE-GEAR CONTROL]:
+File_11's ordinary Three-Gear field is `+0/+2/+4` in absolute notation and `−2/0/+2` when centered on Gear 2 / Shem. File_34's Cosmic Pixel field is the exact SKL `360:1` dilation `−720/0/+720`. The local and macro fields are homologous but non-interchangeable units; each macro member has its own local `−2/0/+2` positions. The +2 counterpart is always present. Identify the member used for a particular comparison. Existing `+2` and `+720` rows are selected-member displays. The `+30 Apparent Mode` remains orthogonal and applied last. Mirror inversion may reverse Gear-facing order, but it does not rename source-coordinate states or alter the File_34 SKL/Berossus derivation.
+
+*File_34 · source line 322*
+
+Machine Guard [NO FORMAL RESIDUE LOCAL STATE]:
+This study does not open formal Residue Protocol in `File_34`. The `2400` expansion difference and `720` Cosmic Pixel remain their own named states unless a controlling dependency explicitly opens Residue Protocol.
+
+*File_34 · source line 343*
+
+Machine Guard [NO FORMAL MIRROR / PRIME LOCAL STATE]:
+This study opens civil cross-axis Pillar spans, not File_32 Prime Mirror, inverse-number architecture, or prime-grid validation. Files_31–33 remain non-active for this File_34 study by author direction.
+
+*File_24 · source line 208*
+
+Machine Guard [FILE_24 SKL SOURCE-TOTAL DISTINCTION]:
+Set Kish dates to Nisan 1 using whole years. Sumerian A / SKL Short sums the selected reigns (`17980`), and Sumerian B / SKL Long reads the closing summary (`24510`). Use the Short whole-year sum for the `18000` cipher. For the optional fraction in both counts see §2 and `File_34` §4.1.
+
+*File_24 · source line 214*
+
+Machine Guard [FILE_24 SHORT / LONG COMPLEMENTARY VARIANTS]:
+Sumerian A / SKL Short and Sumerian B / SKL Long are complementary chronological constructions. The Short field uses `20916/20886 BC → 2936/2906 BC = 17980`. The Long field uses `27396/27366 BC → 2886/2856 BC = 24510`. The terminal anchors are separated by `50` years on both base and `+30` rails. Preserve both calculations. Their labels alone establish no distinction between manuscripts.
+
+*File_51b · source line 206*
+
+Machine Guard [PROTOCOL 1 / PROTOCOL 2 NON-COLLAPSE]:
+Protocol 1 is pure rounded A-space integer Mirror. Protocol 2 is Tishri/Nisan midpoint-pivot Mirror. They are not interchangeable, and Protocol 2 is not a blanket `+1` correction to Protocol 1. A hybrid may be examined under either rule. State the choice and keep it throughout the calculation (§1.1a).
+
+*File_51b · source line 209*
+
+Machine Guard [CIVIL CROSS-AXIS SPAN]:
+After the AD target-state is generated, every executable civil cross-axis span uses `BC + AD − 1`. Do not introduce a second span operator. The integer result measures elapsed years for matching seasons. Retain the signed half-year difference when the seasons differ.
+
+*File_51b · source line 400*
+
+Machine Guard [CROSS-MODAL MIRROR]:
+Keep the original variant settings. In the Year 6 comparison, Rounded 4166 excludes Shem’s +2 and Actual Year 6 carries the ordinary MT setting. In the Year 7 comparison, Actual 4174 carries that setting and the +2 belongs to the older local scaffold calculation. The 4108 comparison supplies neither a primary Mod5 anchor nor a direct seasonal reflection to AD 4107n. Do not extend the Regular Gears to Adam.
+
+*File_15 · source line 207*
+
+Machine Guard [CUMULATIVE CAINAN DEPENDENCY]:
+
+The `MT + Cainan` row preserves the source value `14466 BC → 6 BC = 14460`. It is classified as restored cumulative 2nd Cainan by dependency. It remains dependency-controlled until the active Cainan state is confirmed by `File_07`, `File_09`, `File_16`, Restart Capsule v11.15, or another controlling source.
+
+*File_53 · source line 162*
+
+Machine Guard [FILE_53 BJ RECONSTRUCTION / SURFACE-LEDGER SPLIT]:
+From Abram to the entry into Egypt use the reconstruction in File_20 §§7.1 and 7A2.5. Begin with the BJ birth of Abram at 1981 BC. Applying the MT ages 100, 60 and 130 gives 1881, 1821 and 1691 BC. Preserve the transmitted jubilee dates separately. They govern a description of what BJ prints, even when the calculation of an age follows the reconstruction.
+
+*File_06 · source line 279*
+
+Machine Guard [FILE_06 1411 CONQUEST-SIDE TARGET]:
+
+The Track A arithmetic checks only with `1411 BC`: `14011 − 1411 = 12600`. The standard Conquest anchor `1406 BC` produces `14011 − 1406 = 12605` and is therefore not the active endpoint in Track A. File_56 §0.4 and the State Vocabulary Register §D.17.3 preserve `1411 BC` as the source-retained Track A target. The parallel Day-10 comparison in File_56 uses a different pair, `14001 − 1401 = 12600`. These references identify which endpoint to use. The independent derivation of `1411 BC` is a separate question.
+
+*File_59 · source line 426*
+
+Machine Guard [FINAL-STATE CONTROL]:
+This source is Final and retains its prior post-final pressure tests. The July 18 Levitical and mod-100 amendment is locally focused verified. The July record distinguished seven new local guards. For the subsequent registration see Register §D.23.3 and Capsule Appendix AA. File_59 remains the source for the equations.
+
+*File_30 · source line 198*
+
+Machine Guard [FINAL SOURCE / PRESSURE-TEST BOUNDARY]:
+This source is Final. The post-final pressure test applies to the earlier edition. Finalization closes the ordinary File_30 revision sequence, but it does not revise another repository file, promote dependency-controlled material into local proof, or convert Appendix A / `File_31` residue into File_30 evidence. Future changes require an explicit cross-file update, post-final patch, or new revision pass.
+
+*File_32 · source line 339*
+
+Machine Guard [File_37 DEPENDENCY]:
+The P23-P46-P69-P92 tetrad and ±2 variance mechanics are dependency-controlled by supplied later `File_37` source context. Do not treat the tetrad as locally rederived in `File_32`. When the `189000`, `125580` or `327600` claims are cited, state whether the active value is prime start, base rail, M rail, Coordinate Mirror, or P23 `k+8` end-value state.
+
+*File_32 · source line 360*
+
+Machine Guard [PASS 2 LIMIT]:
+Classifying modal states, node-classes, signs, labels, rails and Mirror / civil / inverse / SKL boundaries gives no authority to change arithmetic, recompute statistics, revise argument weight or resolve missing dependencies.
+
+*File_32 · source line 363*
+
+Machine Guard [PASS 3 LIMIT]:
+The arithmetic check covers visible calculations only. Identify checked, audit-controlled, dependency-controlled and out-of-scope calculations. It does not recompute Formation Wobble, independently verify `File_37` or establish interpretive weight.
+
+*File_32 · source line 366*
+
+Machine Guard [PASS 4 LIMIT]:
+Classify theorem language, arithmetic, statistical results, structural inferences, typological readings, theological notes, providential synchronizations and dependency or appendix limits. This classification leaves arithmetic, statistical calculations and unresolved source questions unchanged.
+
+*File_32 · source line 369*
+
+Machine Guard [CLARIFICATION ADDENDUM LIMIT]:
+The clarification covers the P24 apparent rail, symbolic and precise AD states, and the supplied dependencies. It does not extend to other files, recomputation of Formation Wobble or verification of external historical claims.
+
+*File_32 · source line 372*
+
+Machine Guard [FOUNDATIONAL NAMESPACE PASS LIMIT]:
+The prime / civil namespace governs P2 §§3.1–3.3. It authorizes neither a `+60` rail nor changes to unrelated arithmetic or later studies.
+
+*File_32 · source line 375*
+
+Machine Guard [SOURCE LABEL NON-PROMOTION]:
+Source labels such as `VERIFIED`, `VALIDATED`, `[ESTABLISHED]`, `[LOCKED]`, “No axiom violations detected,” “prediction,” “confirmation,” “theorem,” and “axiom” remain source-retained labels unless the local calculation, source-control, and dependency state support a stronger classification.
+
+*File_32 · source line 872*
+
+Machine Guard [STATISTICAL SCOPE]:
+For the Formation Wobble, exclude the exceptional P1. Scan the first `48` ordinary Prime Quadruples, P2–P49 inclusive. A sample of size `n` runs from P2 through P(n + 1). For the Direction Summary, average the 21 deviations for `n = 10` through `n = 30`. The value at `n = 48` is a separate boundary check. This test makes no claim of persistence beyond the Formation Era.
+
+### D.58 Index of local state vocabulary and Machine Guards
+
+This index registers each Final study’s working vocabulary and local instructions by reference to the named source. Use the indicated section together with its exceptions and the governing entries above. Source line numbers refer to the unwrapped Markdown of Review 28a. A range groups nearby starting lines. Read the entire instruction in that source. The same label can occur in different files or at different points within one file.
+
+The 85 studies contain 1685 plain bracketed declarations and 13 additional forms, including qualified headings and local instructions in prose. These are occurrences. Documents without a bracketed guard still control their own methods. Control-file instructions stay with the controls. File_28 supplies retirement history only. For individual labels and locations the transfer includes `checks28a/Guard-index.csv`.
+
+| Study | State vocabulary starts at | Plain | Other | Guard starting lines in Review 28a |
+|---|---|---:|---:|---|
+| File_00 | §0.1 | 65 | 0 | 278–465, 667–684, 1225, 1821, 2145, 2184, 2692, 2703, 3005 |
+| File_18 | §0.1 | 30 | 0 | 80–87, 95, 408–510, 702, 743 |
+| File_11 | §0.1 | 14 | 0 | 209–243, 385, 459, 510, 1004–1007 |
+| File_02 | §0.4 | 10 | 0 | 167, 179, 187–199, 217, 232, 242–246 |
+| File_07 | §0.1 | 43 | 0 | 338–498, 506, 3400, 3589 |
+| File_09 | §0.1 | 27 | 0 | 62, 280–284, 296, 310–314, 358, 378, 409, 445–465, 483–527 |
+| File_20 | §0.1 | 19 | 0 | 68–74, 224–257, 281, 399–408 |
+| File_22 | §0.1 | 7 | 2 | 71–77, 95, 154–158, 839–842, 1257, 1935 |
+| File_47 | §0.1 | 3 | 0 | 103–106, 916 |
+| File_71 | §0.2 | 6 | 0 | 95–110 |
+| File_72 | §0.1 | 6 | 0 | 87–102 |
+| File_73 | §0.1 | 6 | 0 | 85–100 |
+| File_12 | §0.1 | 22 | 0 | 80–86, 242–306, 767–773 |
+| File_51a | §0.1 | 16 | 0 | 117, 258, 291, 373–376, 435, 456–458, 927, 1398, 1567, 1700, 1959, 2321–2327 |
+| File_44 | §0.4 | 12 | 0 | 84–117 |
+| File_77 | §0.1 | 8 | 0 | 84, 126, 233, 313, 419, 485–488, 573 |
+| File_78 | §0.1 | 7 | 0 | 74, 195, 216, 252, 340, 573, 656 |
+| File_21 | §0.1 | 23 | 0 | 226–250, 259–289, 903–906, 2072 |
+| File_34 | §0.1 | 32 | 0 | 102, 260, 289–367, 450, 689, 853 |
+| File_50c | §0.2 | 8 | 0 | 117–138 |
+| File_50d_50e | §0.3 | 5 | 0 | 94–106 |
+| File_10 | §0.1 | 12 | 0 | 220–253 |
+| File_24 | §0.1 | 28 | 0 | 202–283 |
+| File_26 | §0.1 | 20 | 0 | 158–220 |
+| File_41 | §0.1 | 7 | 0 | 182–197, 636 |
+| File_51b | §0.1 | 13 | 0 | 200–234, 400 |
+| File_55 | §0.2 | 37 | 0 | 135–198, 1325, 2800, 2978, 4290–4311, 4550–4559 |
+| File_79 | §0.1 | 5 | 0 | 99, 108, 212, 307, 400 |
+| File_13 | §0.1 | 18 | 0 | 68, 206–214, 222, 242, 274, 282, 296, 307, 315, 329, 349, 371, 379–385, 528, 777 |
+| File_15 | §0.1 | 11 | 0 | 59, 195–231 |
+| File_17 | §0.1 | 22 | 1 | 61–74, 184–250, 791, 1557 |
+| File_43 | §0.1 | 20 | 0 | 54–60, 141–174, 319, 364, 483, 924–927, 997 |
+| File_53 | §0.2 | 12 | 0 | 55–61, 141–162, 1158, 1392 |
+| File_54 | §1 | 4 | 0 | 69–75, 158, 637 |
+| File_58 | §0.2 | 51 | 0 | 64, 177, 233–375, 1658 |
+| File_62 | §0.5 | 38 | 0 | 62, 240–348 |
+| File_74 | §0.1 | 4 | 0 | 67, 149, 279, 414 |
+| File_01 | §0.1 | 11 | 0 | 124–164 |
+| File_03 | §0.1 | 6 | 0 | 74, 124–136 |
+| File_04 | §0.1 | 14 | 0 | 100–152 |
+| File_16 | §0.1 | 29 | 0 | 184, 232–339 |
+| File_05 | §0.1 | 10 | 0 | 40–46, 100–128 |
+| File_06 | §0.1 | 20 | 0 | 52–58, 211–279 |
+| File_08 | §0.1 | 22 | 0 | 85–92, 183, 288, 323–391 |
+| File_19 | §0.1 | 16 | 0 | 144, 228–271 |
+| File_57 | §0.2 | 22 | 0 | 147–180, 203, 327, 417, 1289, 1579, 2029, 2196, 2278, 2402, 2599 |
+| File_59 | §0.2 | 55 | 0 | 261–426 |
+| File_64 | §0.3 | 52 | 0 | 77, 282, 346–493 |
+| File_66 | §0.4 | 93 | 0 | 76, 562–834 |
+| File_67 | §0.5 | 22 | 0 | 70, 280–340 |
+| File_14 | §0.1 | 11 | 0 | 60, 134–174 |
+| File_23 | §0.1 | 21 | 0 | 408–468 |
+| File_25 | §0.1 | 20 | 0 | 66–72, 145, 231–276, 397 |
+| File_27 | §0.1 | 7 | 0 | 135–153 |
+| File_29 | §0.1 | 15 | 0 | 80–93, 117–129, 316–328, 338–341 |
+| File_30 | §0.1 | 8 | 0 | 198–210, 220–226 |
+| File_31 | §0.1 | 8 | 0 | 225–246 |
+| File_33 | §0.1 | 15 | 3 | 153, 193, 222–255, 1032, 3298, 3311, 3685 |
+| File_35 | §0.1 | 16 | 0 | 190–229, 588, 599 |
+| File_45 | §0.4 | 12 | 1 | 97–130, 552 |
+| File_46 | §0.1 | 3 | 0 | 60–63, 313 |
+| File_56 | §0.1 | 14 | 0 | 119–158 |
+| File_60 | §0.4 | 20 | 0 | 212–269 |
+| File_61 | §0.5 | 35 | 0 | 247–349 |
+| File_63 | §0.2 | 48 | 0 | 100, 196, 358–493 |
+| File_32 | §0.1 | 32 | 0 | 239, 306–375, 431, 444, 512, 872, 1978, 2238, 2314 |
+| File_36 | §0.2 | 1 | 3 | 116, 128–132, 267 |
+| File_37 | §0.1 | 11 | 1 | 149–179, 875 |
+| File_38 | §0.1 | 6 | 0 | 130–145 |
+| File_39 | §0 | 4 | 0 | 95–98, 364, 398 |
+| File_40 | §0.1 | 1 | 1 | 144, 267 |
+| File_42 | §0.1 | 8 | 0 | 125, 164, 206, 240, 265–272, 391, 571 |
+| File_48 | §0.1 | 0 | 0 | — |
+| File_49 | §§0.1, 1 | 0 | 0 | — |
+| File_50a_50b | A §1, B §1 | 0 | 1 | 237 |
+| File_75 | §0.1 | 8 | 0 | 86, 151, 257, 311, 334, 485, 509, 532 |
+| File_76 | §0.1 | 9 | 0 | 81–84, 161, 215, 299, 404, 461, 560, 606 |
+| File_52a | §0.1 | 13 | 0 | 114, 182–215 |
+| File_52b | §0.1 | 14 | 0 | 118, 188–224 |
+| File_52f | §0.1 | 13 | 0 | 129–165 |
+| File_68 | §0.2 | 68 | 0 | 67, 74, 431–624, 7857 |
+| File_69 | §0.2 | 62 | 0 | 77, 473–653 |
+| File_70 | §0.1 | 58 | 0 | 434–605 |
+| File_70 Supplement A | §0.2 | 59 | 0 | 329–485, 2682–2697 |
+| File_65 | §0.2 | 22 | 0 | 68–75, 173–249 |
+

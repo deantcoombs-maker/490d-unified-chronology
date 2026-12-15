@@ -1,33 +1,34 @@
 File: File_59
+
 Title: The Numbers Census–Revelation Matrix — The `604086 BC` Census Head, the `±910` Babel–Sinai–Zion Rail, and the SKL/Berossus Creation–Flood Structure
-Status: Final; post-final pressure tested July 16 2026; author-invoked Finalization complete; independent Pass 2 Verification Pass retained; bounded Christological, Quadrant-Head / Judah, and Jordan-Crossing amendments retained; bounded Levitical Firstborn-Reconciliation Matrix and tribal mod-100 dual-warrant amendment applied and focused pressure tested July 18 2026; bounded File_60 reciprocal chronology pointer applied July 19 2026
-Finalization status: Complete July 16 2026; prior finalization and post-final pressure-test controls retained; bounded Levitical amendment and mod-100 dual-warrant refinement integrated July 18 2026 without reopening the original military-census, SKL / Berossus, Pillar, or Jordan-Mirror proof spines
-Pressure-test status: Current; original full post-final pressure test complete July 16 2026 — `300/300` checks PASS; Quadrant-Head / Judah / Jordan-Mirror focused test complete — `162/162` PASS; July 18 Levitical amendment and mod-100 dual-warrant focused arithmetic, census-format, table, guard, state-firewall, bounded-diff, dependency, and publication-clean test complete — `382/382` checks PASS; `78` Markdown tables structurally valid; `55` Machine Guards present and unique; no prior proof-bearing arithmetic correction required
-Reciprocal-routing verification status: File_60 pointer applied and bounded machine-diff checked July 19 2026; no new pressure test was performed for the pointer-only update
-Register Agreement status: Checked against State_Vocabulary_Register v1.28 Part D §§D.23–D.24 and Restart Capsule v11.27. File_59’s fifty-five Machine Guards remain registered at §D.23; File_60 supplies the separate chronological-warrant state at §D.24. No File_59 arithmetic value, anchor, coordinate, operator, sign convention, Mirror protocol, claim-status label, theological claim, or dependency boundary is altered
-Source-history status: New repository file generated from the Numbers 1 / Numbers 26 / Revelation / SKL discussion record
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Comparative; Regular; Rounded by dependency; Calendar; Prophetic; Theological; SKL; Berossus; Deep Time
+
 Traditions: MT; SP; LXX; BJ / Jubilees by dependency; Hebrew Bible; NT / Revelation; NT / Luke; NT / Matthew; NT / John; Enochian; SKL; Berossus; Rounded MT by dependency
+
 Canonical source: Markdown
-Classification: Applied List–Chronology / Census Matrix / Deep-Time Comparative Synthesis
-UUID: PROTOCOL_NUMBERS_CENSUS_REVELATION_SKL
-Primary textual corpus: Numbers 1–4; Numbers 10–11; Numbers 26; Genesis 10–11; Genesis 15; Genesis 21–22; Genesis 24; Genesis 35; Genesis 29–30; Daniel 9; Daniel 12; Ezra 2–3; Nehemiah 7; Matthew 2; Luke 2–3; John 1; John 3; John 6; John 8; John 12; John 19; Hebrews 4; Revelation 5; Revelation 7; Revelation 11–15; Jubilees 16 by dependency; 1 Chronicles 7 and 12 by methodological comparison
-Primary historical anchors: 1446 BC; 1406 BC; 2356 BC; 606/605 BC; 537/536 BC; 6 BC
-Local anchor-comparison states: 1476/1446 BC; 1436/1406 BC; 2046/2016/2006/1976 BC; 1896/1866/1856/1826 BC; 606/576/566/536 BC; 1881/1851 BC; 1879.5/1849.5 BC; 1836/1811/1671 BC; AD 5; AD 25; AD 35; AD 1445; AD 1475
-Local primary derived coordinate: 604086 BC
-Secondary derived coordinates: 604996 BC; 604106 BC; 604116 BC; 604076 BC; 604046 BC; 603176 BC; 602636 BC; 602606 BC; 568116/568086 BC; 532116/532086 BC; 496116/496086 BC; 460996 BC; 460116/460086 BC; 459176 BC; 458676/458646/458636/458606 BC; 146356 BC; 145446 BC; 144536 BC; 144006 BC; 118086 BC; AD 61915; AD 142555; AD 143995; AD 261365/261395
-Primary census values: 603550; 601730; 602640; 1820; 910; 22000; 22273; 22300; 23000; 22500
-Primary census numeral-format result: `22/24 = 11/12` tribal totals divisible by `100`; exceptions `45650` and `43730`; nearest-hundred firstborn display `22273 → 22300`
-Primary Levitical reconciliation values: 270; 273; 300; 350; 364; 365; 22080; 22540; 579600; 37730; 37030
-Primary returnee comparison total: 42360
-Primary Revelation / calendar values: 666; 1600; 144000; 1260; 1274; 360; 364
-Primary deep-time comparison anchors: 460086 BC; 459366 BC; 458646 BC; 452886 BC; 453606 BC; 269286 BC; 268566 BC; 262806 BC; 262086 BC; 28086 BC; 27366 BC; 21606 BC; 20886 BC; 466566 BC; 34566 BC; AD 29515
-Related files: File_00; File_04; File_05; File_06; File_08; File_12; File_13; File_14; File_15; File_16; File_17; File_18; File_19; File_20; File_21; File_24; File_29; File_34; File_41; File_43; File_51a; File_51b; File_54; File_55; File_57; File_58; File_60
-Major operators: two-census mean; two-census full difference; two-census half-difference; tribal mod-100 frequency scan; nearest-hundred firstborn display `22273 → 22300`; firstborn adjustment `r ∈ {270,273,300}`; inclusive Enochian completion; same-side BC span; backward same-side projection; forward-time same-side BC projection by subtraction; civil cross-axis span `BC + AD − 1`; civil forward conversion `AD = span − BC + 1`; count-to-chronology; `+20` census-threshold anchor; `+30` Joshua / Levitical-service anchor; forty-year wilderness shift; `−600000` rounded contraction; local `22080 = 48 × 460` translation; macro `579600 = 1260 × 460` translation; variant-rail translations `1440/1290`; Revelation Levi-boundary subtraction `7 × 12000`; dual and bilateral `144000` placement; `±910` rail; Revelation quadrant allocation `3 × 12000 = 36000`; Prophetic `360`; Enochian `364`; SKL `360:1` by dependency; precessional day `72`; Great Year `25920`; SKL `+720` rail; SKL / Berossus `6480` shift; Prophetic Key `70/69`; Key of 23 `25/23`; crossed `2880 = 1440 + 1440` corridor; bilateral half-week arms; source-order running total; reverse source-order running total; marching-camp category order; birth-order exploratory order; asymmetric maximum envelope `1820 + 30 = 1850`
-Major modal states: Numbers 1 narrative-date state; Numbers 1 first-census textual state; Numbers 26 second-census textual state; military-census mod-100 norm state; two-census mean state; census difference state; census half-difference state; official Levitical pair state; MT Levitical dual-total state; dual-warrant `22300` state; firstborn excess `273` state; `270/273/300` firstborn-reconciliation kernel; Reuben–Levi `1260/1274/1275` half-week state; dual `460` translation state; Isaac event-index state; Sojourn-`215` / LXX `−33` variant-reconciliation state; Babylon `606–536 BC` fulcrum state; Revelation Levi-boundary-after-seven-groups state; primary `1446 BC` anchor state; age-`20` `1466 BC` state; Joshua / age-`30` `1476 BC` state; census-head `604086 BC` state; `600000` Creation-translation state; initial `144000` placement state; terminal `144000` placement state; commutative census-square state; Babel–Sinai–Zion `±910` state; three-mountain `144000` rail state; Lamb-anchor `6 BC` state; Christological census-birth state; Bethlehem-to-Temple presentation / Zion-sanctuary state; Egypt flight-return state; Johannine incarnation-descent state; Johannine lifted-up cross / sacrificial-height state; normalized tribe-comparison order state; Numbers 1 source-order state; Numbers 26 source-order state; marching-camp quadrant state; reverse-running-total state; birth-order exploratory state; quadrant-head Revelation ladder state; Reuben South-camp reconciliation state; Judah restorative-pivot state; Judah `21–25` scalar ladder state; Judah Prophetic-Key and Priestly-Key dual-expansion state; `60`-year residual / `21600` macro-scalar state; Ephraim Jubilee-head state; Dan Priestly–Jubilee / Egypt-field state; Jordan-crossing civil Cross-Mirror appendix state; crossed `2880` corridor state; bilateral `144000/288000` state; Luke `36 BC / 6 BC / AD 5 / AD 35` four-point center; bilateral `1260 × 364` half-week state; mirrored census-mean state; SKL Creation counterpart-rail state; SKL Short / Long dependency states; SKL four-state matrix state; Berossus outer-node state; `400 + 1200 = 1600` state; `666000` forward cross-axis state; Pillar-midpoint state; Levitical `2.5` calendar-calibration state; Key-of-23 providential-extension state; individual-tribe exploratory state; File_60 Levitical Covenant Spine dependency state
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.27; Project Procedures v3.5; State_Vocabulary_Register v1.28; prior File_59 Final and post-final pressure-tested source; File_04; File_14; File_15; File_16; File_17; File_20; File_55 dependencies; File_60 Final as downstream chronological warrant; author Levitical discussion record through July 19 2026; bounded Levitical Firstborn-Reconciliation Matrix rewrite; author-directed tribal mod-100 dual-warrant refinement; bounded File_60 reciprocal pointer; prior revision bases retained
+
+Revision basis: Repository_Change_Archive · File_59
 
 # File_59 — The Numbers Census–Revelation Matrix
+
+**Reading the study.** File_59 §§2.1–5.4 asks how the two military rosters yield a midpoint and two placements of Revelation’s 144000, with Levi treated separately in §7B.
+
+At §1.7 the calculation starts from the Exodus in 1446 BC. Numbers 1.1 places the actual count in the second month of the second year. The mean of the two rosters is 602640, and adding that number to 1446 gives the comparison date 604086 BC. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -67,14 +68,7 @@ File_60 chronological-warrant note:
 Source-control note:
 The Hebrew Bible is the primary textual base for the two military censuses, the separate Levitical censuses, the firstborn total and redemption excess, the Table of Nations, the patriarchal event states, Danielic spans, and the returnee registers. Across the twenty-four military tribal totals, `22/24 = 11/12` are divisible by `100`; only first-census Gad `45650` and second-census Reuben `43730` are exceptions. The MT preserves both the stated Levitical total `22000` and the arithmetic clan-row sum `22300`; independently, the exact firstborn total `22273` rounds to the same `22300` under the dominant census mod-100 register. `File_59` makes no text-critical repair and keeps the exact, rounded-display, official-total, and clan-subtotal states distinct. `File_20` controls the derivative Jubilees 16 Isaac-gestation and sacrificial comparison. Luke supplies the census-birth, Bethlehem / city-of-David, and Jerusalem Temple-presentation states; Leviticus 12 supplies the forty-day male-child purification frame; Matthew supplies the flight to Egypt and return; John supplies the incarnation-descent and lifted-up cross vocabulary; Revelation supplies the `666`, `144000`, `1600`, and tribal-order comparison states. SKL and Berossus coordinates remain dependency-controlled by `File_21` and `File_34`; `File_59` does not rederive their textual provenance.
 
-Verification, Finalization, and pressure-test note:
-This source has undergone independent machine diff, complete arithmetic-ledger execution, citation audit, dependency-routing audit, and change-class verification. Corrections were limited to source-control, dependency wording, claim calibration, terminology, proof-inventory completeness, grammar, and pass-state metadata. Author-invoked Finalization was completed July 16 2026. The subsequent full post-final pressure test independently executed the arithmetic, table-conservation, source-citation inventory, state-firewall, dependency-routing, claim-status, and publication-clean suites and passed `300/300` checks. No arithmetic result, historical anchor, derived coordinate, operator, modal-state logic, node-class, theological claim, or dependency boundary was changed.
-
-Focused post-Pass-2 verification note:
-The author-directed Christological addition and clarification were checked as a bounded theological / source-control update. Luke 2:1–7, Luke 2:22–38, Leviticus 12:2–4, Matthew 2:13–23, John 1:14, John 3:13–14, John 6:38, John 8:28, John 12:32–34, and John 19:17–18 were added or clarified without changing any proof-bearing arithmetic, chronology coordinate, SKL / Berossus state, or dependency boundary. Bethlehem remains distinct from Mount Zion; Luke’s Bethlehem-to-Jerusalem Temple sequence supplies the explicit sanctuary / Zion connection, and the cross remains a typological sacrificial height grounded in Johannine “lifted up” language rather than a textual mountain-name.
-
-Levitical amendment verification note:
-The July 18 bounded amendment adds §7B, Appendix L, seven Machine Guards, and state / dependency routing internal to File_59. It preserves the official `22000/23000`, the exact firstborn `22273`, the nearest-hundred firstborn display `22300`, and the MT clan-row subtotal `22300` without text-critical repair; verifies the `22/24` military mod-100 norm; recomputes the `270/273/300`, dual-`460`, Isaac / Jacob, Babylon, and Revelation-Levi equations; and terminates the proof-bearing extension at `606–536 BC`. Prior military-census, SKL / Berossus, Pillar, Judah, and Jordan-Mirror results remain unchanged.
+**Reading the two counts.** Section 7B and Appendix L distinguish the official Levitical totals `22000/23000`, the exact firstborn count `22273`, its rounded display `22300` and the independently obtained MT clan subtotal `22300`.
 
 ## 0. File-function and controls
 
@@ -91,7 +85,7 @@ Textual data and arithmetic facts carry the base layer. Structural inference may
 
 | State | Primary value or form | Node-class / function | Handling in `File_59` |
 |---|---:|---|---|
-| File identity state | `File_59`; Numbers Census–Revelation Matrix | applied list–chronology / census-matrix file | Final source; prior Pass 2 and post-final pressure tests retained; bounded Levitical amendment focused verified July 18 2026. |
+| File identity state | `File_59`; Numbers Census–Revelation Matrix | applied list–chronology / census-matrix file | See §7B and Appendix L for the firstborn and Levitical counts. |
 | Numbers 1 first-census textual state | `603550` | military personnel ledger | Textual total for fighting-age males twenty years old and upward, Levi excluded. |
 | Numbers 26 second-census textual state | `601730` | military personnel ledger | Textual total for the land-entry generation, Levi excluded. |
 | Military-census mod-100 norm state | `22/24 = 11/12`; exceptions `45650`, `43730` | census numeral-format state | Eleven of twelve tribal totals in each census are divisible by `100`; this establishes `22273 → 22300` as the locally normative nearest-hundred census display without replacing the exact firstborn total. |
@@ -182,14 +176,14 @@ Textual data and arithmetic facts carry the base layer. Structural inference may
 | §11 | Key-of-23 providential extension | `25/23`; bifurcated expansion; Creation / Flood closure |
 | §12 | Canonical and theological synthesis | Moses / Lamb; Babel / Sinai / Zion; census-birth; incarnation descent; Egypt return; lifted-up cross |
 | §13 | Findings, limitations, and conclusion | graded claim matrix; permanent restraints |
-| Appendix A | Numbered arithmetic ledger | post-final pressure-tested proof-bearing equations |
+| Appendix A | Numbered arithmetic ledger | proof-bearing equations |
 | Appendix B | Full census and order tables | source, normalized, camp, running-total, Levitical tables |
 | Appendix C | Coordinate and rail ledger | operator-indexed derived coordinates |
 | Appendix D | Full Key-of-23 derivation | providential extension and diagrams |
 | Appendix E | Individual-tribe exploratory register | Naphtali, Simeon, Benjamin, Levi, birth-order probes |
 | Appendix F | Enoch / Enmendurana internal corroboration | secondary SKL interior-node checks |
 | Appendix G | Textual and chronological source controls | citations, roster variants, node descriptions |
-| Appendix H | Dependency map and applied cross-file updates | completed routing and control registration |
+| Appendix H | Dependency map | Sources and limits of the comparisons |
 | Appendix I | Future-study and null-test protocol | complete-scan methodology and failure reporting |
 | Appendix J | Extended quadrant-head arithmetic | Reuben, Judah, Ephraim, Dan; reverse-total and Key ladders |
 | Appendix K | Jordan-crossing civil Cross-Mirror | crossed `2880`; bilateral `144000`; bilateral half-week; SKL counterpart rail |
@@ -430,7 +424,7 @@ Hebrews 4 supports the incomplete-rest / greater-rest typology. It does not stat
 
 
 Machine Guard [FINAL-STATE CONTROL]:
-This source is Final and retains its prior post-final pressure tests. The July 18 Levitical and mod-100 amendment is locally focused verified. Prior control-file registration remains a routing and retrieval layer; the seven new local guards await bounded registration and do not alter the authority of the controlling File_59 source.
+This source is Final and retains its prior post-final pressure tests. The July 18 Levitical and mod-100 amendment is locally focused verified. The July record distinguished seven new local guards. For the subsequent registration see Register §D.23.3 and Capsule Appendix AA. File_59 remains the source for the equations.
 
 ## 1. Textual corpus and ledger boundary
 
@@ -2041,8 +2035,6 @@ round_100(22273) = 22300 = 7500 + 8600 + 6200
 
 **Theological conclusion:** the pattern coheres with the biblical movement from scattered nations to covenant assembly to sanctuary restoration, and from Moses to the census-born Christ and the Lamb. The Levitical matrix adds unity through preserved distinction: tribes, textual totals, and chronology witnesses retain their kinds and operators while participating in one coherent whole. This conclusion is typological and providential; it does not replace textual exegesis, text-critical judgment, or the arithmetic proof layers.
 
-**Status conclusion:** this source remains Final. Its prior Pass 2 verification, full post-final pressure test, Register v1.26 routing, and July 16 amendments remain in force; the July 18 Levitical amendment is locally focused-pressure-tested and awaits separate bounded Register / Capsule routing.
-
 ## Appendix A. Numbered arithmetic ledger
 
 The ledger below is the verified proof inventory. IDs identify the domain and do not collapse arithmetic fact into theological or authorial claim status.
@@ -2681,61 +2673,53 @@ Bethlehem and Mount Zion remain distinct locations. The connection need not rest
 | `File_20` | Jubilees 16 `273/280`; Isaac `1881/1866 BC`; MT transfer `1851/1836 BC` | BJ remains derivative; Isaac age `15` is not supplied by Genesis 22 |
 | `File_55` | `1476/1446/1406/1366 BC`; `460` rail; appendix-control precedent | Joshua states and local File_59 coordinates remain distinct |
 
-## Appendix H. Dependency map and applied cross-file updates
+## Appendix H. Dependency map
 
-### H.1 Original File_59 integration map
+### H.1 Census and comparison sources
 
-| File | Material imported by `File_59` | Local proof burden | Applied original update |
-| --- | --- | --- | --- |
-| `File_57` | selected-list method; Davidic / Issachar witnesses | methodology remains external | full Numbers-census corpus routed to File_59 |
-| `File_58` | `182`; `1260/1274`; Numbers-list precedent | comparative dependency | File_59 bridge pointer added |
-| `File_13` | `6 BC` Christological hinge and claim-status control | Gospel texts carry local census / descent / lifted-up data | original Christological-synthesis pointer added |
-| `File_19` | `185000`; Pillar routing | dependency-controlled | bounded `AD 61915` comparison pointer added |
-| `File_21` | SKL four-state matrix; terminal rail | dependency-controlled | census-head comparison pointer added |
-| `File_34` | Berossus outer pair; `6480` rectangle | dependency-controlled | bounded outer-rectangle pointer added |
-| `File_41` | actual `AD 29515` Pillar | dependency-controlled | `32400` midpoint comparison pointer added |
-| `File_51a` | Rounded Creation, Peleg, Adam death | dependency-controlled | `600000` Rounded-interface pointer added |
-| `File_55` | Joshua / threshold and SKL terminal states | dependency-controlled | original comparison pointer added |
-
-### H.2 Quadrant-Head / Judah / Jordan-Mirror reciprocal map
-
-| File or control | New amendment dependency | Applied maintenance result |
+| File | Material imported by `File_59` | Local proof burden |
 | --- | --- | --- |
-| `File_13` | `6 BC`; `AD 25/30`; Lion-of-Judah / `1260` claim restraint; Jordan-Mirror Christological states | bounded Judah / Lion / `1260` and Jordan-Mirror synthesis pointer applied and focused checked |
-| `File_16` | `1476 BC → AD 25 = 1500`; adjacent `AD 25/30` bracket | bounded Judah / ministry-bracket pointer applied and focused checked; Bullseye inventory unchanged |
-| `File_17` | exact `1380 × 70/69 = 1400` and `1380 × 25/23 = 1500` instances | bounded dual-Key instance pointer applied and focused checked; ratio families unchanged |
-| `File_21` | `453606 BC`, `2886/2856 BC`, and `261366/261396 BC` SKL source rails | bounded Judah restorative-pivot / SKL counterpart-rail pointer applied and focused checked |
-| `File_41` | `AD 1445` Exodus counterpart precedent | bounded Jordan-crossing crossed-corridor pointer applied and focused checked; `AD 1446` remains a distinct File_20 state |
-| `File_54` | `36 BC` rail; `6 BC` hinge; `AD 35` secondary terminal | bounded Luke four-point center / bilateral-half-week pointer applied and focused checked |
-| `File_55` | `2886/2856 BC` terminal pair and `261366/261396 BC` Creation rails | bounded terminal-pair / SKL counterpart-rail pointer applied and focused checked |
-| `File_06` | Joshua / Jesus and incomplete-rest / greater-rest typology | dependency routing registered in File_59, Register, and Capsule; no local source-body amendment in this package |
-| `File_20` | civil forward Cross-Mirror conversion and `AD 1446` adjacent display | dependency routing registered in File_59, Register, and Capsule; no local source-body amendment in this package |
-| `File_43` | Luke `36 BC` rail and signed-bridge distinction | dependency routing registered in File_59, Register, and Capsule; no local source-body amendment in this package |
-| `File_51b` | pure Protocol 1 / local civil-projection firewall | dependency routing registered in File_59, Register, and Capsule; no local source-body amendment in this package |
-| 490d Repository Style Guide v2.5 | companion-control pointers only | refreshed to State Vocabulary Register v1.26 / Project Procedures v3.5 / Restart Capsule v11.25; no substantive rule changed |
-| Restart Capsule | repository routing and selected File_59 state summary | Restart Capsule v11.25 applied; no Primary anchors inventory change |
-| State Vocabulary Register | File_59 amendment states, operators, and `48` Machine Guards | State Vocabulary Register v1.26 §D.23 applied |
+| `File_57` | selected-list method; Davidic / Issachar witnesses | methodology remains external |
+| `File_58` | `182`; `1260/1274`; Numbers-list precedent | comparative dependency |
+| `File_13` | `6 BC` Christological hinge and claim-status control | Gospel texts carry local census / descent / lifted-up data |
+| `File_19` | `185000`; Pillar routing | dependency-controlled |
+| `File_21` | SKL four-state matrix; terminal rail | dependency-controlled |
+| `File_34` | Berossus outer pair; `6480` rectangle | dependency-controlled |
+| `File_41` | actual `AD 29515` Pillar | dependency-controlled |
+| `File_51a` | Rounded Creation, Peleg, Adam death | dependency-controlled |
+| `File_55` | Joshua / threshold and SKL terminal states | dependency-controlled |
 
-### H.3 Prior control-document and proof-boundary closure
+### H.2 Quadrant heads, Judah and the Jordan Mirror
 
-The original File_59 integration and the Quadrant-Head / Judah / Jordan-Mirror maintenance phases remain complete. File_59 remains the local proof file for the reverse-total, quadrant-head, dual-Key, civil Cross-Mirror, bilateral Revelation, and SKL counterpart-label constructions. The reciprocal files retain their own source-state and operator authority. No File_59 local coordinate is promoted to repository Primary-anchor status.
+| File or control | Dependency |
+| --- | --- |
+| `File_13` | `6 BC`; `AD 25/30`; Lion-of-Judah / `1260` claim restraint; Jordan-Mirror Christological states |
+| `File_16` | `1476 BC → AD 25 = 1500`; adjacent `AD 25/30` bracket |
+| `File_17` | exact `1380 × 70/69 = 1400` and `1380 × 25/23 = 1500` instances |
+| `File_21` | `453606 BC`, `2886/2856 BC`, and `261366/261396 BC` SKL source rails |
+| `File_41` | `AD 1445` Exodus counterpart precedent |
+| `File_54` | `36 BC` rail; `6 BC` hinge; `AD 35` secondary terminal |
+| `File_55` | `2886/2856 BC` terminal pair and `261366/261396 BC` Creation rails |
+| `File_06` | Joshua / Jesus and incomplete-rest / greater-rest typology |
+| `File_20` | civil forward Cross-Mirror conversion and `AD 1446` adjacent display |
+| `File_43` | Luke `36 BC` rail and signed-bridge distinction |
+| `File_51b` | pure Protocol 1 / local civil-projection firewall |
 
-### H.4 Levitical amendment routing status
+### H.3 Limits of the argument
 
-| File or control | Levitical amendment dependency | July 18 status |
-|---|---|---|
-| `File_04` | Jacob `+215 Position`, LXX `−33`, age-`77 → 147` rail | source dependency confirmed; reciprocal pointer recommended |
-| `File_14` | `270/280` gestation non-collision | source dependency confirmed; reciprocal pointer recommended |
-| `File_15` | authorized `40/70/100`; Jacobean `70` | source dependency confirmed; reciprocal pointer recommended |
-| `File_16` | Sojourn-`215` / LXX-`33` firewalls; exile-restoration field | source dependency confirmed; reciprocal pointer recommended |
-| `File_17` | half-week, full-week, and `2670/2700/2730` grammar | source dependency confirmed; reciprocal pointer recommended |
-| `File_20` | Isaac `273/280`, animal ledger, birth / sacrifice transfer | source dependency confirmed; reciprocal pointer recommended |
-| `File_55` | Joshua terminal `1366 BC`; `460` rail | source dependency confirmed; reciprocal pointer recommended |
-| State Vocabulary Register | six new guards and bounded File_59 states | pending separate bounded registration |
-| Restart Capsule | Levitical theorem and BC-side terminus routing | pending separate bounded update |
-| Repository Change Archive | amendment history | pending archive entry |
+File_59 remains the local proof file for the reverse-total, quadrant-head, dual-Key, civil Cross-Mirror, bilateral Revelation, and SKL counterpart-label constructions. The reciprocal files retain their own source-state and operator authority. No File_59 local coordinate is promoted to repository Primary-anchor status.
 
-The File_59 source rewrite and local focused verification are complete. No reciprocal source-body or control-document update is claimed as applied in this artifact. The local source remains authoritative for the new equations until bounded routing is completed.
+### H.4 Levitical comparison sources
+
+| File or control | Levitical comparison |
+|---|--- |
+| `File_04` | Jacob `+215 Position`, LXX `−33`, age-`77 → 147` rail |
+| `File_14` | `270/280` gestation non-collision |
+| `File_15` | authorized `40/70/100`; Jacobean `70` |
+| `File_16` | Sojourn-`215` / LXX-`33` firewalls; exile-restoration field |
+| `File_17` | half-week, full-week, and `2670/2700/2730` grammar |
+| `File_20` | Isaac `273/280`, animal ledger, birth / sacrifice transfer |
+| `File_55` | Joshua terminal `1366 BC`; `460` rail |
 
 ## Appendix I. Future-study and null-test protocol
 
@@ -3259,57 +3243,16 @@ These equations are retained because they disclose the Prophetic and Priestly ex
 
 is mathematically correct but not used as proof in File_59. Likewise, the civil continuation beyond `536 BC` is not executed here. The BC-side Levitical argument is complete at the captivity-restoration fulcrum.
 
-## Post-final pressure-test audit notes
+## Limits of the census comparisons
 
-Audit note: `604086 BC` remains a local primary derived coordinate. Finalization does not promote it automatically to repository-wide Primary-anchor status; any promotion requires a separate control-file decision.
+`604086 BC` remains a local primary derived coordinate. Promotion to a repository-wide Primary anchor would require a separate control decision.
 
-Audit note: the verse-level source ledger was independently checked against the cited biblical passages during Pass 2 and re-audited by citation inventory during the post-final pressure test. Numbers 11:21 remains the source of the declared `600000` subtraction constant; the textual / typological status of the Zion designation remains explicit.
+Ordinary individual-tribe, birth-order, and Enoch interior observations remain appendix-only. The four quadrant heads are treated as a deterministic structural class in §7A and Appendix J; this does not promote the remaining tribal rows.
 
-Audit note: every numbered arithmetic-ledger row, all census totals, differences, averages, running totals, camp totals, cross-axis spans, SKL / Berossus rows, Great-Year relations, Pillar states, Key-of-23 branches, and appendix-only exploratory equations were independently recomputed during the post-final pressure test. No arithmetic correction was required.
+The Levitical comparison preserves the stated `22000`, exact `22273`, nearest-hundred display `22300`, and arithmetic clan-row sum `22300`. The rounded display is warranted by the verified `22/24 = 11/12` military mod-100 norm; the clan subtotal is independently generated by the transmitted rows. File_59 makes no scribal judgment. The official mean remains `22500`; the dual-warrant `22650` mean is opened only in the declared `300` state.
 
-Audit note: ordinary individual-tribe, birth-order, and Enoch interior observations remain appendix-only. The four quadrant heads are now treated as a deterministic structural class in §7A and Appendix J; this does not promote the remaining tribal rows.
+The Levitical proof terminates at the `606–536 BC` restoration field. The correct bilateral identity `630000 + 630000 = 1260000 = 1260 × 1000` is retained only as an omitted-continuation note in Appendix L.7.
 
-Audit note: the Key-of-23 section remains compact in the main body and fully expanded in Appendix D under providential claim restraint.
+## Scope of the argument
 
-Audit note: the bounded Christological addition and clarification add no arithmetic or chronological derivation. They distinguish Bethlehem from Mount Zion while recognizing Luke’s explicit movement from the Bethlehem birth to the Jerusalem Temple presentation at the completion of the forty-day purification period, classify Matthew’s Egypt-and-return sequence as recapitulation, and ground the sacrificial-height reading of the cross in John’s “lifted up” language rather than a textual mountain designation.
-
-Audit note: the July 18 Levitical amendment preserves the stated `22000`, exact `22273`, nearest-hundred display `22300`, and arithmetic clan-row sum `22300`. The rounded display is warranted by the verified `22/24 = 11/12` military mod-100 norm; the clan subtotal is independently generated by the transmitted rows. File_59 makes no scribal judgment. The official mean remains `22500`; the dual-warrant `22650` mean is opened only in the declared `300` state.
-
-Audit note: every new §7B and Appendix L equation was independently recomputed under the stated same-side, inclusive, and factor-expansion operators. The exact-`273` raw values `727/2547` and inclusive values `728/2548` remain explicitly separated.
-
-Audit note: the Levitical proof terminates at the `606–536 BC` restoration field. The correct bilateral identity `630000 + 630000 = 1260000 = 1260 × 1000` is retained only as an omitted-continuation note in Appendix L.7.
-
-## Cross-file update status
-
-The original reciprocal updates and the Quadrant-Head / Judah / Jordan-Mirror maintenance remain complete. The July 18 Levitical amendment is registered in State Vocabulary Register v1.27/v1.28 §D.23 and routed by Restart Capsule v11.26/v11.27. The July 19 File_60 pointer now supplies independent chronological warrant for the `161/299/460` grammar. No File_59-local census proof is exported to File_60, and no File_60 transformed or Mirror coordinate is imported as a File_59 input.
-
-## Post-registration maintenance closure
-
-File_59’s fifty-five Machine Guards and bounded Levitical states are registered at State Vocabulary Register v1.28 Part D §D.23 and routed by Restart Capsule v11.27. File_60 is registered separately at §D.24. No File_59 local derived coordinate is promoted to repository Primary-anchor status, and the pointer update changes no arithmetic, table, anchor, operator, or claim-status layer.
-
-## Revision Log addendum — File_60 reciprocal pointer, July 19 2026
-
-- Change class: bounded dependency and routing update only
-- Changes: File_60 added to the header dependency list and Related Repository Files table; chronological-warrant note added; Register / Capsule pointers advanced to v1.28 / v11.27; post-registration closure refreshed
-- Verification: machine diff confirms no change to File_59 census equations, tables, anchors, operators, Machine Guards, or proof-bearing sections
-- Pressure-test status: prior File_59 pressure tests retained; no new pressure test performed for this pointer-only update
-- Status: reciprocal File_60 routing complete
-
-## Revision Log
-
-- File: `File_59`
-- Revision date: July 18 2026
-- Prior finalization date: July 16 2026
-- Style Guide version: v2.5
-- Restart Capsule version: v11.25 prior route; Levitical amendment routing pending
-- Project Procedures version: v3.5
-- State Vocabulary Register version: v1.26 prior route; seven new File_59-local guards pending bounded registration
-- Passes completed: prior Pass 0 / Pass 1 / independent Pass 2 / Finalization / full post-final pressure test retained; prior Christological and Quadrant-Head / Judah / Jordan-Mirror amendments retained; bounded Levitical Firstborn-Reconciliation Matrix and tribal mod-100 dual-warrant rewrite complete; focused arithmetic, census-format, table, guard, bounded-diff, dependency, state-firewall, and publication-clean pressure test complete
-- Focused test status: prior `300/300` and `162/162` tests retained; July 18 focused Levitical / mod-100 pressure test `382/382` PASS; no arithmetic correction required
-- Table / guard status: `78` Markdown tables structurally valid; `55` Machine Guards present and unique
-- Citation / source status: Numbers 3 firstborn, excess, clan rows, and official total states integrated; Revelation 7 Levi order narrowed to eighth after seven groups; File_04 / File_14 / File_15 / File_16 / File_17 / File_20 / File_55 dependencies made explicit
-- Unresolved issues: null-model scope; individual-tribe intentionality; historical cause of the `22000/22300` dual state remains outside the local proof; possible future promotion of `604086 BC`; authorial versus providential status of the Levitical / Revelation structure; control-document and reciprocal routing for the July 18 amendment
-- Author decisions made: preserve MT `22000`, exact `22273`, rounded-display `22300`, and clan-subtotal `22300` without repair or collapse; recognize the `300` state as independently warranted by the `22/24` military mod-100 norm and the three-clan subtotal; promote the Levitical firstborn-reconciliation matrix into §7B; place full arithmetic in Appendix L; terminate the proof-bearing extension at `606–536 BC`; omit the larger AD / bilateral continuation from the proof; retain the correct `1260000 = 1260 × 1000` identity only as an omitted-continuation note
-- Authorial-direction handling: new states, seven Machine Guards, compact main-body theorem, dual-warrant mod-100 control, complete appendix ledger, theological differentiated-unity synthesis, and explicit pending-routing status added; no prior military-census, SKL / Berossus, Pillar, Judah, Jordan-Mirror, or Christological proof-bearing arithmetic altered
-- Cross-file update status: dependencies identified; reciprocal and control-file updates recommended but not applied in this artifact
-- Status: Final; prior post-final pressure tests retained; bounded Levitical and mod-100 dual-warrant amendment focused pressure tested July 18 2026; local source complete; external control routing pending
+All twelve tribal pairs in §2.1 and their twelve reverse totals in Appendix B.7 agree. Judah’s gain of 1900 becomes 43200 only when the eight following tribes are included. In §7B.2 the exact excess of 273 leaves 727 and a span of 2547. Counting both ends yields 728 and 2548. The two routes to 22300 use distinct evidence. The decomposition in §2.5 is exact, while identifying its calendar factors with Revelation and interpreting the crossed spans in Appendix K require further assumptions.

@@ -1,20 +1,36 @@
 File: File_26
-Title: The Precessional Bridge — The 430/432 Shift from 18726 BC
-Status: Final; pressure tested; bounded File_66 reciprocal pointer applied August 8 2026
-Pressure-test status: Current; publication-clean verification complete; May 28 2026 pressure-tested status retained.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed. Current bounded reciprocal routing is aligned to State_Vocabulary_Register v1.38 / Restart Capsule v11.37; no pre-existing proof-bearing arithmetic or Primary anchor is changed.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Primary domain: SKL; Prophetic; Comparative; Calendar; Theological; Mirror; Deep Time
-Traditions: SKL; Hebrew Bible; MT; Exodus / Mosaic; Abrahamic; Danielic / prophetic; Egyptian calendar comparison
-Canonical source: Markdown
-Primary anchors: 434886 BC; 29516 BC; 27366 BC; AD 27366; 20916 BC; 20886 BC; 18766 BC; 18756 BC; 18726 BC; 2166 BC; 10136 BC; 10126 BC; 10086 BC; 1846 BC; 1526 BC; 1486 BC; 14466 BC; 1446 BC; 1406 BC; 586 BC; 2906 BC; 2886 BC; 2856 BC; AD 29515; AD 33 by dependency
-Related files: File_00; File_01; File_03; File_05; File_12; File_15; File_16; File_17; File_19; File_21; File_24; File_25; File_30 by dependency; File_51a; File_54; File_66
-Major operators: same-side BC span; civil cross-axis span `BC + AD − 1`; SKL rounded mod-10 Mirror display `BC + AD − 2`; authorial forward-time `+` display; SKL `+30` rail-label addition; Pillar Mirror counterpart display label; `18726 − 2166 = 16560`; `18726 − 1526 = 17200`; `18726 − 1446 = 17280`; `27366 − 18726 = 8640`; `18726 − 10086 = 8640`; `10086 − 1446 = 8640`; `27366 − 1446 = 25920`; `18726 − 10126 = 8600`; `10126 − 1526 = 8600`; `10086 − 1486 = 8600`; `29516 − 27366 = 2150`; `29516 − 20916 = 8600`; `29516 − 18766 = 10750`; `29516 − 14466 = 15050`; `1446 + 29515 − 1 = 30960`; `586 + 29515 − 1 = 30100`; `434886 − 2886 = 432000`; `434886 − 1446 = 433440`; `434886 + 29515 − 1 = 464400`; `434886 + 27366 − 2 = 462250`; `430 × 40`; `432 × 40`; `120 × 72`; `120 × 71⅔`; `240 × 72`; `240 × 71⅔`; `360 × 72`; `360 × 71⅔`; `1290 × 336`; `1290 × 360`; `215 × 2150`; `430 × 1008`; `430 × 144 × 7`; `6450 × 72`; `6480 × 71⅔`; `18 × 25800`
-Major modal states: File_24 extra state; Nangishlishma-start / Abraham lock state; pre-branching `18726 BC` state; Balih standard / hidden-`50` start state; Historical Lock / `430` state; Cosmic Lock / `432` state; Standard `8640` precessional-season triad; Alternate `8600` precessional-season triad; `2160/2150` precessional-month dual state; Moses three-`40` life-division state; Egyptian three-season comparison state; Famine Window integration state; `1876 BC` Nexus 10x rail comparison state; Pillar Mirror counterpart display state; `AD 29515` actual Pillar state by File_19 / File_21 dependency; remote `434886 BC` Danielic / adjusted Pre-Creation circuit state; Priestly `1290 × 336` Exodus state; Prophetic `1290 × 360` Pillar state; SKL rounded mod-10 Mirror `AD 27366` counterpart state; Decimal Invariance / `10x` display state by File_25 dependency; no-formal-Mirror local state except explicitly bounded Pillar / SKL mod-10 Mirror display; no-Residue local state; Rounded Scaffold non-retrojection state
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; prior finalized File_26 source; File_00; File_01; File_03; File_05; File_12; File_15; File_16; File_17; File_19; File_21; File_24; File_25; File_51a; File_54; Repository_Change_Archive (non-controlling history).
 
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
+Title: The Precessional Bridge — The 430/432 Shift from 18726 BC
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
+Primary domain: SKL; Prophetic; Comparative; Calendar; Theological; Mirror; Deep Time
+
+Traditions: SKL; Berossus; Hebrew Bible; MT; SP; LXX; Exodus / Mosaic; Abrahamic; Danielic / prophetic; Egyptian calendar comparison
+
+Canonical source: Markdown
+
+Revision basis: Repository_Change_Archive · File_26
+
 # File_26 — The Precessional Bridge: The 430/432 Shift from 18726 BC
+
+**Reading the study.** Sections 2–5 compare the spans from Nangishlishma’s start in 18726 BC to Moses’ birth and the Exodus under two precessional rates.
+
+The 430 and 432 in §2 count groups of 40 years. Both spans cover 240 precessional units, at 215/3 years per unit for the birth and 72 for the Exodus. Nisan is the default unless the passage names another setting.
+
+**Every Berossus and SKL date has a local +2 counterpart.** The tables normally show the base date. [Section 8](#8-how-the-count-reaches-ad-33) shows how the two positions of the same event lead to AD 35n and AD 33n. [Section 8.4](#84-how-the-dates-interlock-at-2856-bc) starts from the default SKL Long pair **2886/2856 BC** and compares Noah’s death and Creation.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -24,6 +40,7 @@ Current refresh note: Public-clean trust-status equalization aligns active contr
 | `File_01` | Controls Abraham birth at `2166 BC`, the landing point for the pre-branching `18726 BC → 2166 BC = 16560` display. |
 | `File_03` | Controls Joseph biography and the `1876 BC` Entry field where Joseph-related homage or nations-bowing comparison language is later indexed. |
 | `File_05` | Controls the primary Exodus anchor `1446 BC`, Moses / Exodus state language, the `430/432` precessional pair, and the Famine-window paired target field. |
+| `File_11`, `File_14`, `File_18` and `File_71` | §8.4 uses the Regular Noah positions, the SP full Sojourn, the link to the 2700 years and the three traditions’ Creation markers. |
 | `File_12` | Controls the Priestly `336`-day Ledger where the remote `1290 × 336` Exodus route is opened by comparison. |
 | `File_15` | Controls Moses' `40`-year generational unit and the larger `40/70/100` generational-unit register where Moses' three `40` divisions are invoked. |
 | `File_16` | Controls the `1876 BC` Nexus, the `1878–1871 BC` Famine Window, the `1846 BC` Affliction-start state, the `430/400` distinction, and `10x` scaling where the Nexus is compared. |
@@ -32,7 +49,7 @@ Current refresh note: Public-clean trust-status equalization aligns active contr
 | `File_21` | Controls SKL scalar, SKL `+30` rail, SKL Short / Long terminology, SKL rounded mod-10 Mirror display `BC + AD − 2`, Jachin `AD 29515`, and the remote `434886 BC → AD 29515 = 464400` Pillar route by dependency. |
 | `File_24` | Immediate parent file. Controls the First Dynasty of Kish `23`-kings cipher, Nangishlishma hidden-`50`, Balih standard / hidden-`50` dates, En-tarah-ana coordinate states, `18726 BC → 2166 BC = 16560`, `27366 BC → 1446 BC = 25920`, and the downstream `2906/2856 BC` terminal field. |
 | `File_25` | Controls Decimal Invariance, 10x display vocabulary, decimal-shadow display, biblical 10x Mirror-scale display, SKL / Rounded mod-10 display, and BC/AD counterpart display-label handling. |
-| `File_30` | Dependency-controlled target file for the AD 33 convergence claim. `File_26` preserves the target vector but does not locally verify File_30's `490/4900` prophetic count. |
+| `File_30` | §§4.3–5 place the Passion at AD 33n within the final 70 years of the 4900. Section 8 here compares that date with File_21 §5.3. |
 | `File_51a`; `File_54` | Provide Rounded Scaffold non-retrojection and later-file claim-status restraint. |
 
 External source-control note:
@@ -45,7 +62,7 @@ https://en.wikipedia.org/wiki/Egyptian_calendar
 This external source-control note is used only for the calendrical analogy that the ancient Egyptian civil calendar had three `120`-day seasons within the `360`-day body of the year, with five epagomenal days outside the year proper. It does not supply the repository's SKL, biblical, precessional, or theological interpretation.
 
 Dependency note:
-`File_26` is a companion to `File_24`. It does not rederive the full First Dynasty of Kish cipher, the SKL rail system, the En-tarah-ana coordinate quartet, the File_21 Pillar framework, or the File_30 AD 33 target. It isolates the pre-branching value of `18726 BC` and tests its `430/432`, `8640/8600`, `1876 BC` Nexus, Pillar, and remote Pre-Creation interfaces.
+`File_26` is a companion to `File_24`. It does not rederive the full First Dynasty of Kish cipher, the SKL rail system, the En-tarah-ana coordinate quartet, the File_21 Pillar framework, or the full 4900-year chronology of File_30. Section 8 checks the dates used in the comparison. It isolates the pre-branching value of `18726 BC` and tests its `430/432`, `8640/8600`, `1876 BC` Nexus, Pillar, and remote Pre-Creation interfaces.
 
 
 File_66 reciprocal half-scale note:
@@ -57,9 +74,6 @@ Final `File_66` uses the exact half-scale pair `215/216` as a bounded comparison
 
 Active state:
 File_24 extra state; Nangishlishma-start / Abraham lock state; pre-branching `18726 BC` state.
-
-Publication-cleanup note:
-This public-clean source preserves the Final and pressure-tested status in the header. Detailed pass logs, pressure-test records, and replacement-workflow notes are archived rather than repeated in the public body.
 
 In `File_24`, Nangishlishma is the third king in the First Dynasty of Kish `23`-kings arrangement. He carries the visible `670` and the hidden-completion grammar:
 
@@ -96,7 +110,7 @@ A shared number, reign value, date-label, SKL rail, biblical anchor, harmonic, M
 | Nangishlishma-start / Abraham lock state | `18726 BC`; `2166 BC`; `16560` | pre-branching SKL-to-Abraham display | Core local anchor. Same-side BC arithmetic: `18726 − 2166 = 16560`. |
 | Nangishlishma hidden-`50` grammar | `670`; hidden `50`; `670 + 50 = 720` | third-king hidden-completion grammar | Preserved by dependency from `File_24`. In this file, it explains why `18726 BC` matters before the later `+50` branch appears. |
 | En-tarah-ana downstream `+50` state | En-tarah-ana coordinate states by `File_24` dependency | later branch-state | Not locally rederived. En-tarah-ana is the downstream branch where the hidden `50` grammar becomes visible in the coordinate system. |
-| Short / Long terminal rail state | `2906 BC`; `2856 BC`; related `2936/2906 BC` and `2886/2856 BC` rail-pairs | First Dynasty of Kish terminus field | Dependency-controlled by `File_24` / `File_21`. `File_26` names the terminus field but does not rederive it. |
+| Short / Long terminal rail state | `2906 BC`; `2856 BC`; related `2936/2906 BC` and `2886/2856 BC` rail-pairs | First Dynasty of Kish terminus field | Files 24 and 21 supply the totals. Section 8.4 uses the default Long pair `2886/2856 BC` (Apparent Age / base) with the local +2 and the two 720-year shifts. |
 | Balih standard / hidden-`50` start state | `10136 BC`; `10086 BC`; Balih reign `400` | Etana endpoint / Balih-start boundary | Imported from `File_24`. `10086 BC` becomes the central standard-precessional `8640` landing in this file. |
 | Historical Lock / `430` state | `18726 BC → 1526 BC = 17200`; `430 × 40 = 17200` | Moses birth / historical generation lock | Core local state. |
 | Cosmic Lock / `432` state | `18726 BC → 1446 BC = 17280`; `432 × 40 = 17280` | Exodus / cosmic generation lock | Core local state. |
@@ -118,7 +132,7 @@ A shared number, reign value, date-label, SKL rail, biblical anchor, harmonic, M
 | Prophetic `1290 × 360` Pillar state | `434886 + 29515 − 1 = 464400 = 1290 × 360` | Daniel 12 / Projective Pillar route | Uses ordinary civil cross-axis arithmetic to the actual Pillar `AD 29515`. The Pillar remains Projective Boundary / Temple-Time, not ordinary historical chronology. |
 | SKL rounded mod-10 Mirror `AD 27366` counterpart state | `434886 + 27366 − 2 = 462250 = 215 × 2150` | SKL Mirror-side counterpart display | Valid only under File_21's SKL rounded mod-10 Mirror display. Ordinary civil cross-axis arithmetic would give `434886 + 27366 − 1 = 462251`, so this row must be explicitly state-labeled. |
 | Egyptian three-season comparison state | three seasons of `120` days each | calendrical analogy | External source-control comparison only. Does not prove the SKL or biblical arithmetic. |
-| File_30 AD 33 target vector | AD 33 by dependency | Scripture / Stars convergence claim | Preserved as dependency-controlled target vector. Not locally verified. |
+| AD 33n comparison | `45968n BC → AD 33n` over `46000` years | Local +2 at the close of the SKL Long Enoch reign | The common factor 46 connects this interval with `16560` in §1. File_30 supplies the ministry comparison. |
 | No-formal-Mirror local state | no formal Mirror protocol active except bounded display rows | firewall | `File_26` does not open Protocol 1, Protocol 2, or inverse-number reversal. The bounded Pillar and SKL mod-10 display rows are explicitly labeled. |
 | No-Residue local state | no Residue Protocol active | firewall | Do not treat the `80`, `120`, `240`, `8600`, `8640`, or `6480` displays as residue arithmetic. |
 | Rounded Scaffold non-retrojection state | clean values such as `8600`, `8640`, `16560`, `17200`, `17280`, `25800`, `25920` | actual / local-state harmonic displays | Clean values are not File_51a Rounded Scaffold values unless a later section explicitly opens that state. |
@@ -135,7 +149,7 @@ A shared number, reign value, date-label, SKL rail, biblical anchor, harmonic, M
 | §5 | Adds the `8600` alternate precessional-season / Famine Window integration | `120 × 71⅔ = 8600`; `2150/2160`; `1876` 10x Nexus comparison |
 | §6 | Adds the Pillar / `10x` Mirror-side extension | `29516 BC`; `AD 29515`; `4300`; `10750`; `15050`; `30960` |
 | §7 | Adds the remote `434886 BC` Pre-Creation / Danielic circuit | `1290 × 336`; `1290 × 360`; `215 × 2150`; `BC + AD − 2` |
-| §8 | Records cross-file target vectors and claim-status controls | File_24; File_05; File_16; File_17; File_21; File_25; File_30 dependency |
+| §8 | Every Berossus and SKL date has a +2 counterpart. Two counts use 46. Section 8.4 illustrates the two-year steps at 2856 BC. | File_11 §1.3, File_18 §7.4.3, File_21 §5.3, File_24 §6.4, File_30 §§4.3–5, File_31 §5, File_34 §2.2 and File_71 §1.2 |
 | §9 | Synthesizes the enlarged argument | `18726 BC`; `8640/8600`; `430/432`; Pillar; `434886 BC` |
 | Appendix A | Preserves the local File_24 parallel matrix reference | standard / hidden-`50` First Dynasty of Kish columns |
 
@@ -543,6 +557,8 @@ The pair `18766/18756 BC` therefore brackets the `1876 BC` Nexus at the `10x` sc
 Author-supplied interpretation:
 `1875.6 BC` is retained as the Joseph homage / nations-bowing display one year after the `1876 BC` Entry into Egypt. Under this typological reading, the SKL field represents the nations, and the `18756 BC` rail-label becomes a `10x` witness to the `1876 BC` Nexus field.
 
+At the decimal scale the full year runs from 1876.6 to 1875.6 BC. The distance from the integer label 1876 to 1875.6 is 0.4 year. The association with the year following Entry belongs to the typological reading above.
+
 Claim-status restraint:
 This is a local `10x` comparison and typological / providential synchronization note. It is not a new historical anchor, not a formal statistical proof, and not a replacement for File_16's Famine Window controls.
 
@@ -916,18 +932,110 @@ The `434886 BC` extension demonstrates that the File_26 pattern persists at a la
 Claim-status restraint:
 This persistence is structurally significant and may be treated as providential synchronization. It should not be worded as a formal probability result unless a later file supplies a statistical model.
 
-## 8. Cross-file target vector
+## 8. How the count reaches AD 33
 
-Active state:
-Dependency-controlled File_30 target vector; claim-status restraint.
+The connection is **46**. The precessional comparison counts `46 × 360` years to the Exodus. The Temple comparison counts `46 × 1000` years to the Passion. To see why the second count lands at AD 33, first identify the two dates for the same event.
 
-`File_26` preserves the source claim that the `432` / precessional Cosmic Count should be cross-verified against `File_30`, where the `490/4900` prophetic count targets AD 33.
+### 8.1 Every Berossus and SKL date has a local +2 counterpart
 
-Dependency note:
-`File_30` is not opened in this file. The AD 33 convergence remains dependency-controlled until `File_30` supplies the local `490/4900` calculation.
+**Always read the +2 alongside the base date**, even where a table prints only the base. This holds for every date in Berossus and in both the Short and Long forms of the Sumerian King List (SKL). For a BC date, adding 2 to the year number places the same event two years earlier. The relationship corresponds to the move from Gear 2 to Gear 3 in the biblical Cumulative chronology.
 
-Claim-status note:
-The convergence of `File_26`'s precessional bridge and `File_30`'s scriptural / prophetic count may be described as providential synchronization or a theological integrity witness. It should not be worded as independent proof inside `File_26` unless `File_30` is opened and the local arithmetic is checked.
+For each list, read the dates down one column at a time. Moving to the `+2` column shifts both ends of each reign by two years. A succession of reigns therefore preserves the original durations. The shift never accumulates from king to king.
+
+| Source and event | Base (BC) | Local +2 (BC) |
+|---|---:|---:|
+| Berossus · Xisouthros begins | 99366n | 99368n |
+| Berossus · Flood | 34566n | 34568n |
+| SKL Short · Flood | 20886n | 20888n |
+| SKL Long · Enmendurana begins | 66966n | 66968n |
+| **SKL Long · Enmendurana ends and Ubara-Tutu begins** | **45966n** | **45968n** |
+| SKL Long · Flood | 27366n | 27368n |
+
+For example, Xisouthros reigns `99366 − 34566 = 99368 − 34568 = 64800` years. On the Long list Ubara-Tutu reigns `18600` years. Count back from the Flood to recover his opening in either column.
+
+- **Base** · `27366 + 18600 = 45966` BC.
+- **Local +2** · `27368 + 18600 = 45968` BC.
+
+The preceding reign lasts `21000` years in each column. The chronology associates its close with Enoch’s ascension (`File_21` §5.3 and Table 6.1, `File_31` §5). The Berossus dates follow `File_34`, List A.
+
+The table shows the middle and earlier members of the full local `−2 / 0 / +2` range. It uses Nisan (`n`) and the unrounded dates, with no `+30` Apparent Age adjustment. The larger `−720 / 0 / +720` year positions are a separate comparison. The three years between Aaron and Moses enter the biblical Cumulative calculation alone.
+
+### 8.2 The 46000 years from the close of the Enoch reign
+
+In `File_21` §5.3 the 46 years of the Temple in John 2:20 are read at a thousand years to one. Hold the interval at **`46 × 1000 = 46000` years**. Moving the starting date two years earlier moves the end two years earlier as well.
+
+| Long starting date | Nisan endpoint | Elapsed civil years |
+|---|---|---:|
+| 45966n BC · base | AD 35n | `45966 + 35 − 1 = 46000` |
+| **45968n BC · local +2** | **AD 33n** | `45968 + 33 − 1 = 46000` |
+
+Civil BC/AD reckoning has no year zero. To find the endpoint directly, calculate **`46000 − 45968 + 1 = 33`**. Both endpoints follow from the same duration. The `+2` is already present in `45968n BC`.
+
+### 8.3 Where the two uses of 46 meet
+
+Return to §1 and `File_24` §6.4. The same `16560` years connect Nangishlishma’s opening to Abram’s birth and the two En-tarah-ana positions to their respective Exodus dates.
+
+| Starting point (BC) | Endpoint (BC) | Years |
+|---|---|---:|
+| 18726n · Nangishlishma | 2166n · Abram’s birth | `18726 − 2166 = 16560` |
+| 18056n · En-tarah-ana | 1496n · schematic Exodus | `18056 − 1496 = 16560` |
+| 18006n · En-tarah-ana after the proposed 50-year gap | 1446n · primary Exodus | `18006 − 1446 = 16560` |
+
+These spans give **`16560 = 46 × 360`**. The common multiplier links them to **`46000 = 46 × 1000`**. Each calculation keeps its own starting point, unit and endpoint.
+
+`File_30` §§4.3–5 places the Passion at **AD 33n**, three and a half years after AD 29t, within the final 70 years of its `4900`-year count. For example, the full count from `4836n BC` ends at `AD 65n` (`4836 + 65 − 1 = 4900`). The author reads the agreement at AD 33 as providential synchronization. The arithmetic establishes the intervals. The proposed significance of the shared 46 is interpretive.
+
+### 8.4 How the dates interlock at 2856 BC
+
+**The default SKL Long pair is 2886/2856 BC** (Apparent Age / base). Begin at **2856 BC**, the end of the First Dynasty of Kish in the SKL Long count (`27366 − 24510 = 2856`). Its local +2 gives **2858 BC**. Applying +30 to each gives **2886 BC** and **2888 BC**.
+
+Read the **middle row** first. The bold dates are the default pair. The table places the base first, so the BC numbers increase from left to right. To reproduce any row, select the 720-year shift, take the base and its local +2, then apply +30 to both for Apparent Age. All dates are unrounded and use Nisan.
+
+| SKL Long position | Base | Base +2 | Apparent +30 | Companion (+2 then +30) |
+|---|---:|---:|---:|---:|
+| +720 years | 3576 | 3578 | 3606 | 3608 |
+| **Default (0)** | **2856** | 2858 | **2886** | 2888 |
+| −720 years | 2136 | 2138 | 2166 | 2168 |
+
+**Across each row**, two spans of 30 years overlap. In the middle row they run from 2886 to 2856 and from 2888 to 2858 BC. That leaves `2886 − 2858 = 28` years between the inner dates. The whole pattern is **2 + 28 + 2 = 32 years**. In the biblical Cumulative chronology the two outer steps frame the three years between Aaron and Moses, giving **2 + 3 + 2 = 7 years**. The two systems share the outer steps. Each supplies its own middle interval.
+
+**Down each column**, the middle date has a counterpart 720 years earlier and another 720 years later. The first and last rows are therefore `720 + 720 = 1440` years apart at every corresponding date.
+
+#### Noah’s death in Regular chronology
+
+Read the last two columns of the default and −720 rows in Gear 1, Gear 2 order. Both traditions use the full 430-year Sojourn. The MT here omits the second Cainan. Noah dies 350 years after each corresponding Flood opening (`File_11` §1.3 and `File_21` §35.4).
+
+| Regular chronology | Gear 1 (BC) | Gear 2 (BC) |
+|---|---:|---:|
+| LXX with native second Cainan, Terah +60 off | 2886 | 2888 |
+| MT, Terah +60 off | 2106 | 2108 |
+| MT, Terah +60 on | 2166 | 2168 |
+
+Applying Terah’s 60 years to the MT places both dates of Noah’s death exactly 720 years from their LXX counterparts. **`2886 − 2166 = 2888 − 2168 = 720`**. This is what the author means by *teeth on a cog*. Once 2886 aligns with 2166, the same movement aligns 2888 with 2168. In §8.2 the two starting dates likewise carry the same 46000 years to AD 35n and AD 33n. Gear 1 and Gear 2 here name Noah’s Regular positions. The Cumulative analogy in §8.1 concerns Gear 2 and Gear 3.
+
+#### Creation and the 1440 years
+
+For Creation, **change the Terah settings**. Apply +60 to the LXX and SP and leave it off for the MT. Only the LXX includes the second Cainan in this comparison. Compare the same marker in each tradition. Apparent Age is 30 years before the opening of Year 6.
+
+| Regular Creation (BC) | Year 7 closes | Year 6 opens | Apparent Age |
+|---|---:|---:|---:|
+| LXX with native second Cainan and +60 | 5554 | 5556 | 5586 |
+| SP with full Sojourn and +60 | 4474 | 4476 | 4506 |
+| MT without +60 | 4114 | 4116 | 4146 |
+
+The SP close follows from `4199 + 215 + 60 = 4474`, and its Apparent Age date follows from `4476 + 30 = 4506`. The special Samaritan inclusive reckoning stays with Noah and Shem. At Creation the two years mark the interval from the opening of Year 6 to the close of Year 7. No Regular Gear is assigned to Adam (`File_14` §3.4 and `File_71` §1.2).
+
+In every column the SP divides the 1440 years into **1080 from the LXX and 360 to the MT**. For example, `5556 − 4476 = 1080` and `4476 − 4116 = 360`. Thus the SP lies one quarter of the way from the MT back to the LXX.
+
+Each SKL row has four positions and each Creation row has three. Both span 32 years. Compare the **shortest and longest** counts between the two outer SKL rows with those between the LXX and MT.
+
+| Comparison | SKL +720 to −720 | LXX to MT at Creation |
+|---|---:|---:|
+| Nearest ends | `3576 − 2168 = 1408` | `5554 − 4146 = 1408` |
+| Corresponding positions | `3578 − 2138 = 1440` | `5556 − 4116 = 1440` |
+| Farthest ends | `3608 − 2136 = 1472` | `5586 − 4114 = 1472` |
+
+These are `1440 − 32`, `1440` and `1440 + 32`. For the related 2700-year count that follows the Year 6 and Apparent Age dates separately, see `File_18` §§7.4.3–4.
 
 ## 9. Synthesis
 
@@ -1003,8 +1111,8 @@ The remote Pre-Creation circuit extends the Pillar material beyond the local Flo
 ```markdown
 434886 BC → 2886 BC = 432000
 434886 BC → 1446 BC = 433440 = 1290 × 336
-434886 BC → AD 29515 = 464400 = 1290 × 360
-434886 BC → AD 27366 = 462250 = 215 × 2150
+434886 BC → AD 29515 = 464400 = 1290 × 360    [Civil elapsed years, BC + AD − 1]
+434886 BC → AD 27366 = 462250 = 215 × 2150    [SKL Rounded mod-10 Mirror, BC + AD − 2. Civil span 462251 years.]
 ```
 
 The complement between the Priestly and Prophetic routes is exact:
@@ -1093,18 +1201,13 @@ The chart also displays `434886–434856 BC`. File_26 currently opens only `4348
 
 | Issue | Current handling |
 |---|---|
-| File_30 AD 33 target | Dependency-controlled. `File_26` preserves the target vector but does not locally verify File_30's `490/4900` count. |
 | En-tarah-ana downstream `+50` coordinate derivation | Controlled by File_24 / File_21 / File_34. `File_26` does not rederive those coordinates. |
 | Joseph homage / nations-bowing `1875.6 BC` display | Retained as author-supplied local `10x` comparison. Recommended for File_03 or File_16 indexing if it becomes a stable repository node. |
 | `18756/18766 BC` 10x Nexus rail | Retained as bounded File_26 comparison. Recommended for File_21 / File_24 cross-check if future files use it as more than a File_26 state. |
 | `434856 BC` companion rail | Not opened. Would require separate state-control from `2856 BC` by `432000`. |
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
+Section 8 traces AD 33n to the 46000 years from the Long +2 position. The interpretation of the shared 46 connects the two scales.
 
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
+The 80-year difference in §2 is the same difference twice over at the seasonal scale in §5. The ages 40 and 80 follow from the two intervals from 10086 BC. The end of the 8600 from 18726 BC is 10126 BC, a comparison point ten years after the standard Balih start. The proposed interpretation of these repetitions goes beyond the numerical result.

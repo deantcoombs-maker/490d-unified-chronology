@@ -1,24 +1,34 @@
 File: File_04
+
 Title: Jacob as Jubilee Standard and the LXX 33 + 397 Sojourn Interpretation
-Entity: Jacob (Israel)
-Classification: Patriarch / The Jubilee Clock
-UUID: PATRIARCH_JACOB
-Status: Final; bounded September 13 2026 Terah-inclusive `−33` scope pointer applied; bounded September 13 Payne/Zondervan provenance clarification applied; post-final pressure test complete; File_18 2nd Cainan variant-boundary and Pentateuchal Funnel structural-harmony clarifications applied; 1876 Cainan macro-vector cross-file update applied; bounded File_62 male `7+33` / localized `−33` reciprocal pointer applied July 23 2026; bounded File_64 Jacob final-`70` / paired-`930` reciprocal pointer applied July 27 2026
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; publication-clean verification complete; detailed pressure-test record archived rather than repeated in the public file body; focused reciprocal-routing verification complete July 27 2026 for the bounded File_64 pointer; no new full pressure test claimed for the File_62 or File_64 pointer-only updates.
-Reciprocal-routing verification status: Final File_62 pointer applied and bounded machine-diff checked July 23 2026; Final full post-final pressure-tested File_64 pointer applied and focused machine-diff, dependency, state-firewall, Machine-Guard, Markdown-structure, and publication-clean checks completed July 27 2026; no new full pressure test was performed for either pointer-only update.
-Register Agreement status: Checked against State_Vocabulary_Register v1.34 and Restart Capsule v11.33; bounded File_62 and File_64 dependency routing only. The July 27 expanded File_64 amendment states remain Final-local pending separate Register / Capsule routing. The File_64 pointer adds no File_64-derived coordinate to File_04's Primary-anchor inventory or biography tables and changes no pre-existing File_04 arithmetic, anchors, modal-state logic, node-class, operator, sign convention, slash-pair, range, envelope, Mirror protocol, claim-status label, theological claim, or dependency boundary.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Regular; Comparative; Cumulative; Theological
+
 Traditions: MT; SP; LXX
+
 Canonical source: Markdown
-Primary anchors: 2006 BC; 1973 BC; 1929 BC; 1896 BC; 1909 BC; 1876 BC; 1843 BC; 1859 BC; 1826 BC; 1782 BC; 1749 BC; 1446 BC; 1406 BC; 1936/1933 BC
-Related files: `File_00`; `File_01`; `File_02`; `File_03`; `File_16`; `File_17`; `File_18`; `File_51a`; `File_54`; `File_61`; `File_62`; `File_64`; Restart Capsule v11.33; State Vocabulary Register v1.34
-Major operators: same-side BC span; `+215 Position`; MT Minimum `−215`; LXX `−33`; LXX `33 + 397`; `147 = 3 × 49`; `+60 Terah`; `2nd Cainan`; Cainan macro-vector B6 by `File_16` dependency; subordinate Ramesside path; `70 × 7`; `7³`; Aaron/Moses `L = 3.5`; EnvNorm `7`; EnvSpread `7.5`
-Major modal states: `+215 Position`; MT Minimum; LXX `−33`; LXX `33 + 397`; shared `1876 BC` year-label; subordinate Ramesside Exodus state; `+60 Terah`; dependency-controlled `2nd Cainan`; Cainan macro-vector B6 dependency state; File_18 2nd Cainan variant-boundary state by dependency; File_18 Pentateuchal Funnel state by dependency; Levi death-state pair; Aaron/Moses Nisan/Tishri birth-phase register; File_62 male `7+33` downstream hybrid state; File_64 Jacob final-`70` / paired-`930` downstream dependency state
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.33; State Vocabulary Register v1.34; Project Procedures v3.5; `File_00`; `File_01`; `File_02`; `File_03`; `File_16`; `File_17`; `File_18`; `File_51a`; `File_54`; corrected Final `File_61`; Final `File_62`; Final full post-final pressure-tested `File_64`; prior finalized source; bounded File_64 reciprocal-routing audit July 27 2026; Repository_Change_Archive (non-controlling history)
-Current refresh note: Bounded File_62 / File_64 reciprocal routing aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.33, State_Vocabulary_Register v1.34, and Project Procedures v3.5. File_64 uses File_04's standard `1929/1909/1859 BC` final-life rail and localized LXX `1896/1876/1826 BC` rail in its downstream Jacob final-`70`, triple-`430`, and paired-`930` synthesis. File_64 locally derives the intermediate `1922/1889 BC` marriage coordinates from Genesis 29's seven-year service; those dates remain File_64 comparison coordinates and are not inserted into File_04's Primary anchors or biography tables. The update changes no File_04 proof-bearing arithmetic, chronology row, modal-state logic, node-class, operator, sign convention, slash-pair, range, envelope, Mirror protocol, claim-status label, theological claim, or dependency boundary. Detailed history remains in Repository_Change_Archive.
+
+Revision basis: Repository_Change_Archive · File_04
 
 # File_04 — Jacob as Jubilee Standard and the LXX 33 + 397 Sojourn Interpretation
+
+**Reading the study.** File_04 §§1.1–2.3 compares three Jacob chronologies and derives the proposed 33 years in Canaan and 397 in Egypt from the age at return and the age at Entry.
+
+In §2.2 the local LXX reading places Jacob’s return at age 97 in 1876 BC and his Entry into Egypt at age 130 in 1843 BC. The MT long stay assigns 1876 BC to Entry itself. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## 0. File-function
 
@@ -68,13 +78,12 @@ The following states are active in `File_04`. They are simultaneous, non-competi
 | §2 | Defines the LXX `33 + 397` interpretation and local convergence subset | LXX Exodus 12:40; `33 + 397`; `+60 Terah`; subordinate Ramesside path; `2nd Cainan` dependency |
 | §3 | Preserves and checks the Jacob logic engine with claim-status control; adds bounded downstream File_62 and File_64 routing notes | `147 = 3 × 49`; `−33`; Levi death-state pair; `70 × 7`; `7³`; Aaron/Moses `L = 3.5`; downstream `7+33` hybrid; Jacob final-`70` / paired-`930` dependency |
 | §4 | Lists cross-file dependencies | `File_00`; `File_01`; `File_03`; `File_16`; `File_17`; `File_18`; `File_51a`; `File_61`; `File_62`; `File_64` |
-| Revision and archive note | Records public-clean archive routing and preservation controls | publication cleanup |
 
 ### 0.3 Modal-state processing rules
 
 1. `1876 BC` is a shared year-label, not a single event. Identity requires state, node-class, tradition, and operator agreement.
 2. The `+215 Position`, MT Minimum `−215`, and LXX `−33` rows are simultaneous comparison states. No row replaces another row.
-3. The LXX `−33` value and the LXX `−33` scope are distinct. The value derives from Exodus 12:40 interpretation. The Abraham–Levi localization is the repository’s standard methodological default.
+3. The LXX `−33` value and the LXX `−33` scope are distinct. The value derives from Exodus 12:40 interpretation. The standard application extends from Terah through Levi, as explained in §2.5.
 4. The LXX `33 + 397` state answers the question: when did the “children of Israel” first dwell together as a complete Jacob-family unit?
 5. The Sojourn 215, Exodus 215, and LXX `−33` states are not interchangeable. The Sojourn 215 divides the Sojourn. The Exodus 215 shifts the whole system into the subordinate Ramesside state. The LXX `−33` identifies the family-unit interval within the Sojourn field.
 6. The subordinate Ramesside path uses `1231 BC` as a subordinate Exodus lens. It must not replace the primary `1446 BC` Exodus anchor.
@@ -193,12 +202,6 @@ Claim-status labels are used where they prevent confusion between arithmetic, te
 
 Argument-scope result:
 The file’s claims are preserved with reduced rhetorical force. The arithmetic and state controls remain primary; interpretive language is labeled and restrained.
-
-### 0.8 Publication-cleanup control
-
-This public-clean source preserves the Final and post-final pressure-tested file status. Detailed finalization, pressure-test, and cross-file update records are archived rather than repeated in the public body.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, theological claims, or dependency boundaries are changed in this cleanup.
 
 ## 1. Chronological matrix
 
@@ -325,7 +328,7 @@ State note:
 | SP-215 / Sojourn-215 convergence field | Abraham’s Call / Death of Terah | Call / death node | dependency-controlled convergence witness |
 | `+60 Terah` | Death of Terah = Call of Abraham | variator convergence node | structural inference from textual harmonization |
 | subordinate Ramesside path | Abraham’s Call / Death of Terah | subordinate-lens convergence node | dependency-controlled arithmetic witness |
-| `2nd Cainan` dependency field | Death of Cainan | cumulative-to-regular convergence witness | dependency-controlled by `File_16` |
+| `2nd Cainan` dependency field | Regular death of second Cainan and separate target of the Cumulative comparison | Regular death and projected date | dependency-controlled by `File_16` |
 
 Arithmetic note:
 The shared year-label is produced by several different arithmetic paths, checked locally where the operator is active. The equality of the year-label does not create event identity.
@@ -405,7 +408,7 @@ This provides the fourth direct chronological fork in the broader `File_16` conv
 | 3 | Ramesside | `1231 BC + 430 + 215` | `430 + 215 = 645`; `1231 + 645 = 1876` | `1876 BC`, Call of Abraham / Death of Terah | arithmetic fact inside subordinate state; dependency-controlled witness |
 | 4 | LXX `33 + 397` | `33` Canaan + `397` Egypt | `33 + 397 = 430`; `1876 − 1446 = 430` | `1876 BC`, Jacob’s return from Haran | structural inference with external scholarly precedent (Payne 1975); arithmetic fact |
 | 5 | `+60 Terah` | Abraham’s birth at Terah’s 130th year, not his 70th | `205 − 75 = 130`; `130 − 70 = 60` | `1876 BC`, Death of Terah = Call of Abraham | textual harmonization; structural inference |
-| 6 | `2nd Cainan` | Dependency-controlled cumulative-to-regular gear; full mechanism in `File_16` | dependency-controlled | `1876 BC`, Death of Cainan | dependency-controlled |
+| 6 | `2nd Cainan` | Regular lifespan in File_18 §1.3.1 and separate Cumulative projection in File_16 §3 | `2336 − 460 = 1876` and `4396 − 2520 = 1876` | Regular death of second Cainan at `1876 BC` and the same target date in B6 | dependency-controlled |
 
 Node-class note:
 Rows 1 and 4 both concern Jacob but use different states and different event nodes. Row 1 is Jacob’s Entry under the MT / `+215 Position`. Row 4 is Jacob’s return from Haran under the LXX `−33` / `33 + 397` state.
@@ -440,7 +443,7 @@ The repository resolution is the `+60 Terah` mechanism: Abraham was born when Te
 135 − 75 = 60
 ```
 
-This makes Terah’s death coincide with Abraham’s Call at age 75. The `+60 Terah` adjustment is a separate variant mechanism that independently targets `1876 BC` as the moment when Death of Terah = Call of Abraham.
+This makes Terah’s death coincide with Abraham’s Call at age 75. The year of that coincidence depends on the Abraham date selected. Birth at 1951 BC places the Call and Terah’s death in 1876 BC. Birth at 2166 BC places them in 2091 BC.
 
 Claim-status note:
 Acts 7:4, Genesis 11:26, Genesis 11:32, and Genesis 12:4 provide the textual data. The calculations are arithmetic facts. The `+60 Terah` resolution is a structural inference used by the repository to harmonize the textual data.
@@ -461,7 +464,7 @@ The standard repository scope is now the **bounded Terah-through-Levi corridor**
 `File_04` does not add Terah rows to its Jacob tables. Its local arithmetic remains the Jacob-family subset (`1929/1909/1859 → 1896/1876/1826`, Entry `1876→1843`, Levi death `1782→1749`). The detailed Terah `2203→1998` and composite `2263→2058` states are controlled by `File_60`; `File_00` controls repository-wide scope.
 
 Claim-status note:
-The `−33` value is textual under the LXX reading. The Terah extension is structural/methodological. Global Noah/Adam `−33` remains exploratory and dependency-controlled by `File_00` and `File_16`.
+The 33 years follow from the LXX reading combined with the age calculation in §2.2. The Terah extension is structural/methodological. Global Noah/Adam `−33` remains exploratory and dependency-controlled by `File_00` and `File_16`.
 
 Arithmetic note:
 No global `−33` arithmetic is executed in `File_04`. The local `−33` arithmetic is checked only in the Jacob matrix, the LXX `33 + 397` table, and the Levi death-state pair.
@@ -708,12 +711,6 @@ The cross-reference index functions as dependency control. It does not import fu
 Claim-status note:
 Cross-file references do not make the referenced material locally proven inside `File_04`. They identify which file supplies the governing proof, operator, modal-state rule, or later expansion.
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
-
-No pre-existing arithmetic, Primary anchors, biography rows, node-classes, sign conventions, local operators, slash-pairs, ranges, envelopes, Mirror protocols, claim-status labels, theological claims, or dependency boundaries are changed. The bounded amendment adds one downstream dependency state and one non-retrojection Machine Guard for Final File_64.
+Jacob’s 147 years survive both translations, hence the three jubilees in §3.1. The wording of Exodus 12:40 supports examining both countries. Selecting the household’s return as the start and deriving the split require the interpretation in §§2.1–2.2. In §3.2 the 110-year parallel crosses two biographies, whereas the 490 and 343 to Conquest in §§3.3–3.4 use the shifted dates.

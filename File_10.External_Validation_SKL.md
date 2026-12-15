@@ -1,26 +1,34 @@
 File: File_10
+
 Title: External Validation
-Legacy source title: EXTERNAL_VALIDATION.md
-Entity: THE WITNESSES
-Classification: External Validation / Deep Time
-UUID: SYS_VALIDATION
-Status: Final; post-final pressure tested; File_19 Pillar-state cross-file update applied and focused pressure tested under current Register Agreement; 1876 Cainan macro-vector cross-file update applied; File_34 post-final citation-control update applied and focused pressure tested under current Register Agreement; bounded File_64 reciprocal Temple / Palace corroboration pointer applied July 26 2026; bounded Final File_66 Precession-Square reciprocal pointer applied August 4 2026
-Pressure-test status: Current; prior post-final and focused pressure-tested results retained; focused reciprocal-routing verification complete August 4 2026 for the bounded File_66 Precession-Square pointer and arithmetic examples; no new full pressure test is claimed and no File_66 post-final pressure-tested status is claimed.
-Reciprocal-routing verification status: Bounded File_64 and Final File_66 pointers applied and focused machine-diff, arithmetic, dependency, Machine-Guard, Markdown-structure, and publication-clean checks completed through August 4 2026; no new full pressure test was performed for either pointer-only update.
-Register Agreement status: Checked against State_Vocabulary_Register v1.37 Part D §D.30 and Restart Capsule v11.36; the bounded Final File_66 dependency pointer and File_10 non-collapse guard are registered. File_66 remains controlling for `185150`, the A7 Judah chronology, statistical result, and sister-city synthesis; no File_10 Primary anchor, external witness, endpoint-generation operator, or Precession-Square definition is changed.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Comparative; Statistical; Calendar; Theological
+
 Traditions: MT; SP; LXX; BJ / Jubilees; SKL; Berossus
+
 Canonical source: Markdown
-Primary anchors: 2908/2906 BC; 2938/2936 BC; 2858/2856 BC; 2888/2886 BC; 568/566 BC; 538/536 BC; 518/516 BC; 488/486 BC; 539t/538n BC; 537t/536n BC; 536 BC; 486 BC; 1496/1456 BC; 1446/1406 BC; 1016/996 BC; 966/946 BC; 586 BC; 25920; 25921; 259200; 259210; 2886 BC; 2876 BC; 453600; 21600; 1080; 300; 1380; 1440; 1260; 1876 BC; 6480
-Dependency-controlled anchors: 34566 BC; 33846 BC; 28086 BC; 27366 BC; 21606 BC; 20886 BC; 30486 BC; AD 29515
-Related files: File_00; File_02; File_16; File_17; File_19; File_34; File_35; File_51a; File_54; File_64; File_66; Restart Capsule v11.36; 490d Repository Style Guide v2.5; Project Procedures v3.5; State Vocabulary Register v1.37
-Major operators: same-side BC span; civil cross-axis span `BC + AD − 1` if opened; Cainan macro-vector B6 by dependency; `2300`; `2520`; `2730`; audit-controlled `2307` companion; SKL +30 Apparent Mode; SKL +2 local rail; SKL +720 scale-state; Berossus +50 pivot; File_34 Precessional Envelope; File_34 Sanctuary Fractal; File_34 SKL-to-Berossus `2370` corridor by dependency; File_34 `30 + 20 + 30` restoration corridor by dependency; paired slash-display arithmetic by dependency; Nisan / Tishri phase-chain arithmetic by dependency; File_35 Half-Step context-only state; `(7 × 23)^2 × 10`; `161 × 161`; `25920 × 10`; `25921 × 10`; Jubilee `49`; `529 × 49`; downstream File_66 Priestly root `161 × 25/23 = 175`; downstream File_66 capstone `185150 × 7 = 50 × 25921`; downstream two-axis display `25921 × (25/23)^2 = 175²`; `30 × 49`; `10 × 2160`; `3 × 360`; `3 × 100`; `3 × 460`; `3 MSS × 4 variants × 2 Cainan`; `4 × 360`; `3.5 × 360`; `1500 × 336`; `586 BC + 1290`
-Major modal states: Smith LXX reconstruction witness; providential multi-tradition system state; Cainan macro-vector B6 state; audit-controlled `2307` / solar companion state; shared mathematical grammar state; theological non-literal chronology state; Rudd LXX source-control witness; BJ / Jubilees repository-context state; SKL/Sumerian external synchronization field; Sumerian A / SKL Short; Sumerian B / SKL Long; Berossus literal historical field; Berossus computational anchor field; 50-year pivot state; File_34 Precessional Envelope context state; File_34 Sanctuary Fractal context state; File_34 post-final SKL / Berossus dependency state; File_34 SKL-to-Berossus `2370` corridor state; File_34 `30 + 20 + 30` restoration corridor state; paired slash-display arithmetic state; Nisan / Tishri phase-chain state; File_35 context-only Half-Step state; File_64 Judges-derived Temple / Palace corroboration state; Precession Square state; base precessional register state; 10x precessional scale-state; File_66 Hezekiah Precession-Square application state; Sumerian Mirror corroboration state; Mirror providential synchronization state; manuscript-gap comparison state; 24-variant grid state; Elastic Gap Protocol state; 1876 BC convergence year-label; Bullseye Protocol qualitative convergence state; File_34 dependency state
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.36; State Vocabulary Register v1.37; Project Procedures v3.5; prior finalized source; Final File_64 as downstream internal biblical corroboration; Final File_66 as downstream Hezekiah Precession-Square application; bounded reciprocal-routing updates through August 4 2026; Repository_Change_Archive (non-controlling history)
-Current refresh note: The August 4 2026 bounded File_66 pointer records a downstream application of File_10’s existing `25921 = 161² = (7 × 23)² = 23² × 49` square/Jubilee state. File_66 combines that controller value with File_17’s `25/23` operator and its own independently derived `185150` companion to obtain `161 × 25/23 = 175`, `185150 × 7 = 50 × 25921`, and the secondary display `25921 × (25/23)² = 175²`. This pointer does not add a new external witness, move the `2876/2886 BC` Precession-Square/SKL coordinates, redefine `25921`, or import File_66’s Judah chronology, statistical result, or theological synthesis into File_10. Detailed history remains in Repository_Change_Archive.
+
+Revision basis: Repository_Change_Archive · File_10
 
 # File_10 — External Validation
+
+**Reading the study.** File_10 §§1–6 separates support for LXX reconstruction from the proposed coordination of the king lists, the precessional square, manuscript differences and the 1876 BC inventory.
+
+Section 3 uses the same Short Alulim opening at 262086 BC for both subtractions. Subtracting 259200 reaches the Long +30 comparison at 2886 BC. Subtracting 259210 reaches 2876 BC, thirty 49-year jubilees before the Conquest. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -37,7 +45,7 @@ Current refresh note: The August 4 2026 bounded File_66 pointer records a downst
 | `File_51a` | Procedural and Rounded Scaffold precedent for state-register and pass-structure handling. |
 | `File_54` | Later-file exemplar for claim-status restraint, Mirror classification, shared-tradition evidence, and non-inflated comparative synthesis. |
 | `File_64` | Final post-final pressure-tested internal biblical corroboration of the schematic `1016/996 BC` Temple / Palace pair. Its direct `430`, explicit `450`, and Joshua-extended `490` routes converge on `1016 BC`; the explicit `450` route continues through the final Samson `20` to `996 BC`. File_10 imports only this pair-level corroboration, not the Judges duration ledger as an external witness or as a local derivation of the Kings `+50`. |
-| Restart Capsule v11.36 | Current repository-wide anchor, operator, modal-state, and dependency control; File_66-specific states remain Final-local pending registration. |
+| Restart Capsule v11.59 | See §10.17 and Register §D.30 for File_66. |
 
 Dependency note:
 `File_34` remains the dependency controller for SKL / Berossus derivation. `File_35` is retained as context-only dependency material. This Final source uses them only to clarify modal states, node-classes, dependency boundaries, visible arithmetic checks, argument-control boundaries, and cross-reference mapping. It does not import the full File_34 derivation or any File_35 material as local proof, does not pressure test either dependency file, and does not execute their full derivations inside `File_10`.
@@ -52,9 +60,6 @@ Final post-final pressure-tested `File_64` independently regenerates the schemat
 It gathers external and comparative validation streams from Smith and Rudd as LXX chronology source-control witnesses, BJ / Jubilees as broader repository context where explicitly opened, SKL/Sumerian chronology, Berossus, precessional arithmetic, manuscript-gap architecture, and the `1876 BC` convergence inventory.
 
 This file does not replace `File_02`, `File_16`, `File_17`, `File_34`, `File_35`, or `File_64`. It indexes their witness value and identifies how each external or comparative stream supports the larger chronology without collapsing traditions, node-classes, or operators. `File_64` enters here only as internal biblical corroboration of a Temple / Palace pair already present in File_10; it is not reclassified as an external witness.
-
-Publication-cleanup note:
-This public-clean source preserves the Final and post-final pressure-tested file status, including the later File_19 and File_34 dependency-caution labels. Detailed pass logs, pressure-test records, and bounded cross-file update ledgers are archived rather than repeated in the public body.
 
 Modal-state rule:
 A shared date-label, span, operator, witness, or harmonic value does not create identity unless state, node-class, tradition, and operator agree.
@@ -123,7 +128,7 @@ The following states are active in `File_10`. They are simultaneous, non-competi
 | 27366 BC | SKL Upper lower anchor / Exodus Lock field | File_34 / File_02 dependency state | 28086 BC upper anchor; 2856 BC biblical-scale SKL Long anchor |
 | 21606 BC | SKL Lower upper anchor | File_34 dependency state | 20886 BC lower anchor; 2906 BC biblical-scale SKL Short anchor |
 | 20886 BC | SKL Lower lower anchor / SKL Short beginning state | File_34 / File_02 dependency state | 21606 BC upper anchor; 2906 BC SKL Short anchor |
-| 6480 | Precessional Quarter / 90 days of precession | File_34 Precessional Envelope; SKL Short/Long gap component | generic 6480-year span without state; 6530 textual variance; 720 Cosmic Pixel |
+| 6480 | Precessional Quarter / 90 days of precession | File_34 Precessional Envelope; SKL Short/Long gap component | generic 6480-year span without state; 6530 years between the transmitted Long total and the Short sum of reigns; 720 Cosmic Pixel |
 | 6530 | SKL Short/Long duration difference | File_34 conjoining mechanism | 6480 alone; 50-year pivot alone |
 | 720 | Cosmic Pixel / scaled Shem anomaly | File_34 / File_02 dependency state | local `+2` rail; optional floating variable |
 | 25920 | ideal Great Year / precessional cycle | base precessional register | 25921 Jubilee-completion display |
@@ -173,6 +178,7 @@ The following states are active in `File_10`. They are simultaneous, non-competi
 23. Final File_66’s `185150 × 7 = 50 × 25921` and `25921 × (25/23)^2 = 175²` are downstream applications. They do not redefine the Precession Square, add an endpoint-generation operator, or make `185150` a File_10 anchor.
 23. The providential multi-tradition system state preserves the author’s theological claim that MT, SP, LXX, BJ / Jubilees, SKL, and Berossus participate in a shared mathematical grammar. This state does not make every alignment demonstrably scribal or literal. Where human awareness is uncertain, classify the claim as shared-tradition evidence, structural inference, or providential synchronization rather than probable authorial design.
 24. `File_64` is an internal biblical applied list-chronology witness, not another external manuscript or extra-biblical tradition. Its Judges-derived `1016/996 BC` result may corroborate the active Temple / Palace pair, but its duration rows must not be imported as File_10 external evidence, Berossus / SKL arithmetic, a Kings reign-sum, or a derivation of the `+50` operator.
+
 ### 0.2 File map
 
 | Section | Function | Active state / operator |
@@ -186,7 +192,6 @@ The following states are active in `File_10`. They are simultaneous, non-competi
 | §5 | Records the Tri-Manuscript Harmonic | MT / SP / LXX gaps; 24-variant grid; Elastic Gap Protocol; Priestly-year label |
 | §6 | Records the Statistical Singularity | `1876 BC`; `586 BC + 1290`; Bullseye Protocol; `13+` inventory; qualitative convergence state |
 | §7 | Records dependency and audit notes | dependency controls; arithmetic-control status; argument-control status |
-| Revision and archive note | Records public-clean archive routing and preservation controls | public-clean source |
 
 ### 0.3 Terminology controls
 
@@ -247,11 +252,6 @@ Slash-pairs and rails such as `2908/2906 BC`, `2938/2936 BC`, `2858/2856 BC`, `2
 
 Machine Guard [FILE_10 FILE_66 PRECESSION-SQUARE APPLICATION]:
 Final File_66 may apply File_10’s `25921 = 161² = (7 × 23)² = 23² × 49` state through `161 × 25/23 = 175`, `185150 × 7 = 50 × 25921`, and `25921 × (25/23)² = 175²`. File_10 remains the square-state controller. Do not import `185150`, the A7 Judah `50`, the modulus-`11` result, or the sister-city interpretation as File_10 Primary anchors or external witnesses.
-
-### 0.5 Machine-ingestion check
-
-Machine-ingestion check:
-The file has a compact header, H1 title, Related Repository Files table, file-function section, working state register, node-class register, File map, terminology controls, sparse Machine Guards, and dependency notes. It remains canonical Markdown and has not been reshaped into JSON, JSONL, a prompt-response pair, generic AI summary, or another derived AI format.
 
 ### 0.6 Modal-state control summary
 
@@ -493,7 +493,7 @@ The final post-final pressure-tested `File_34` context maps this material more p
 | `File_34`, §6 | Sanctuary Fractal, including `28086 BC → 486 BC = 27600` and the Key-of-23 expansion context. |
 | `File_34`, Appendix B.5 | SKL-to-Berossus `2370` corridor and `30 + 20 + 30` restoration corridor. |
 | `File_34`, Appendix B.6 | Nisan / Tishri phase-chain handling. |
-| `File_18`, §7.B by File_34 cross-reference | `6480`-year variant derivation. |
+| `File_18`, §§7.2 and 7.2.1 (earlier §7.B reference) | `6480`-year variant derivation. |
 
 Local summary:
 The `6480` value functions as a precessional key inside the SKL/Berossus bridge. In the File_34 context, `6480` is the Precessional Quarter, 90 days of precession, and part of the Short / Long conjoining mechanism. In the local `File_10` witness layer, the `6480` key connects three fields.
@@ -614,6 +614,8 @@ The visible Precession Square arithmetic checks:
 Arithmetic-status note:
 The arithmetic checks cleanly. The claim that `259200` lands on `2886 BC` and `259210` lands on `2876 BC` remains operator-controlled by author clarification and SKL / precessional dependency context. No endpoint-generation operator is added in this source.
 
+File_21 §25.1, Note A, gives the starting date and the operation. On the BC scale, 262086 − 259200 = 2886 and 262086 − 259210 = 2876. Both use Short Alulim, even though the first endpoint coincides with Long +30.
+
 Argument-control note:
 The Precession Square arithmetic is direct arithmetic where products are stated. Its endpoint landings and Conquest relation are structural inference and dependency-controlled operator claims unless a controlling file supplies the full target-generation rule.
 
@@ -699,6 +701,8 @@ The visible delta arithmetic checks:
 Dependency arithmetic note:
 The supplied Restart Capsule / File_02 context gives the Pre-Creation rail relation `453606 − 6 = 453600` and `453600 = 1260 × 360`. `File_10` may cite this as dependency arithmetic, but it does not locally derive the full Pre-Creation rail.
 
+File_21 Table 6.1 gives the +720 pair 453606 and 21606 BC. The first interval to the Flood is 432000 years and the remainder to 6 BC is 21600. Together they give the stated 453600.
+
 Dependency note:
 Full SKL/Sumerian derivation of `453600` remains controlled by `File_02`, `File_34`, and later SKL/Berossus technical dependencies.
 
@@ -717,6 +721,8 @@ MT / SP / LXX manuscript-gap comparison state.
 
 Node-class note:
 These are manuscript-gap comparison values. They should not be used as universal transforms unless a later section states the active node-class and operator.
+
+For example, use the Regular 430-year comparison with Terah +60 off and native second Cainan in the LXX alone. File_78 §§3.1 and 6 gives LXX 5494, SP 4414 and MT 4114 BC. The two gaps are 1080 and 300. Rebuilding the same rows at Mod50 gives 1150 and 250 in File_78 §7.2.
 
 Arithmetic-control result:
 
@@ -750,6 +756,8 @@ The grid is a combinatorial display state. It does not state that every variant 
 Dependency note:
 The four variants are not listed locally in the supplied source. They remain dependency-controlled until a future dependency or appendix supplies the exact variant set.
 
+For a Regular example, File_18 §§1.4 and 1.6.2 gives the four adjustments from the minimum as 0, 60, 215 and 275 years. The two choices concern Terah and the Sojourn. Second Cainan is a separate 130-year choice on the affected Regular rows. Removing him from the LXX is theoretical.
+
 ### 5.3 Elastic Gap Protocol
 
 | Gap state | Value | Expression | Handling | Modal handling |
@@ -766,7 +774,7 @@ The author-supplied display is preserved:
 
 ```markdown
 1500 × 336 = 504000 days
-504000 / 1380 = 365.2174 days
+504000 / 1380 ≈ 365.2174 days
 504000 / 360 = 1400 years
 ```
 
@@ -827,7 +835,7 @@ The listed mechanisms include:
 | Christological spans | Christological target field | Paired target states where File_16 opens AD brackets. |
 
 Cross-reference:
-Full inventory: `File_16`, §6A, Convergence Inventory.
+Full inventory: `File_16`, §6.5, Complete convergence inventory.
 
 Enumeration note:
 The `13+` label is retained as the inclusive inventory label. Active classification follows `File_16`, including the distinction between direct event-node witnesses and pattern-vector witnesses.
@@ -855,7 +863,7 @@ Node-class note:
 In this equation, `1876 BC` is the prophetic target / convergence year-label. It is not automatically Jacob’s Entry, Abraham’s Call, Famine Year 2, or Cainan death unless the active state is named.
 
 Claim-status note:
-The Bullseye Protocol is retained as qualitative convergence language. Under the author decision after Pass 0, this file does not assert a formal probability model. The controlled claim-status is structural inference and providential synchronization unless a later dependency supplies a defined statistical model.
+The Bullseye Protocol is retained as qualitative convergence language. This file does not assert a formal probability model. The controlled claim-status is structural inference and providential synchronization unless a later dependency supplies a defined statistical model.
 
 Conclusion retained with controlled force:
 With `13+` documented mechanisms targeting `1876 BC` from different textual traditions, chronological methods, and historical positions, the convergence functions as the Bullseye Protocol inside the repository framework. The arithmetic inventory carries the base layer. The claim that the convergence points to unified architectural design is retained as structural inference and providential synchronization, not as a formal statistical result.
@@ -899,13 +907,13 @@ The `453600` Sumerian Mirror span remains SKL/Sumerian dependency-controlled. Th
 ### 7.2 Audit notes retained in Final source
 
 Audit note:
-No author-decision blocker remains from the prior audit choices. The author accepted qualitative convergence handling for the probability model, dependency-controlled handling for SKL/Berossus, File_16-controlled `13+` handling, and local summary of the File_34 cross-reference.
+The author accepted qualitative convergence handling for the probability model, dependency-controlled handling for SKL/Berossus, File_16-controlled `13+` handling, and local summary of the File_34 cross-reference.
 
 Audit note:
 The current final File_34 source does not use the exact internal citation label “§7.B” for the local Berossus-SKL Unification section. It places SKL Short / Long conjoining in §4.2, the Precessional Envelope in §5, Cosmic Pixel in §5.5, Sanctuary Fractal in §6, the `2370` / `30 + 20 + 30` corridor in Appendix B.5, and Nisan / Tishri phase-chain handling in Appendix B.6, with File_18 §7.B retained as a related data-table dependency. Recommended handling: preserve the legacy `§7.B` reference as source history while using the current File_34 section map for new citations.
 
 Audit note:
-The “Priestly Expansion” wording has been structurally clarified as a Priestly-year label tied to the 336-day cycle. The displayed `504000` calculations check. No author-decision issue remains unless the label needs to be promoted into a formal operator.
+The “Priestly Expansion” wording has been structurally clarified as a Priestly-year label tied to the 336-day cycle. The displayed `504000` calculations check. Treat the label as descriptive unless a formal operator is specified.
 
 Audit note:
 Smith is now source-controlled and retained as an important LXX Genesis reconstruction witness. The final author clarification has been incorporated: Smith supports LXX reconstruction, while the repository’s providential multi-tradition interpretation remains the author’s own. Rudd remains citation-control pending and should not be quoted or made proof-bearing until verified. Rudd is retained as LXX / Septuagint source-control, not as a BJ / Jubilees witness.
@@ -916,12 +924,6 @@ Sumerian Mirror classification is resolved as Mirror corroboration / Mirror prov
 Audit note [FILE_10 FILE_66 RECIPROCAL POINTER]:
 The bounded File_66 reciprocal pointer is fulfilled. File_10 now records the downstream `161 → 175`, `185150 × 7 = 50 × 25921`, and two-axis `175²` applications while retaining complete control of the `25921` square state and importing none of File_66’s chronology or statistical proof.
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source retains the prior Final and pressure-tested baseline while applying the bounded July 26 2026 File_64 reciprocal pointer and the bounded August 4 2026 File_66 Precession-Square pointer. The File_64 update adds internal Temple / Palace corroboration; the File_66 update adds one downstream Precession-Square application state, one non-collapse Machine Guard, one arithmetic-control row, one reciprocal section, and dependency routing. Neither update alters the pre-existing external-witness, SKL / Berossus, Precession Square, Sumerian Mirror, manuscript-gap, or Bullseye proof fields.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No pre-existing arithmetic, Primary anchor, external-witness classification, SKL / Berossus state, Kings `+50` operator, sign convention, slash-pair, range, envelope, Mirror protocol, prior Machine Guard, claim-status label, theological claim, or dependency boundary is changed. The bounded File_66 update adds one downstream application state, one Machine Guard, one arithmetic-control row, one reciprocal section, and dependency routing.
-
-Final pressure-test status is preserved in the file header. The July 26 2026 File_64 pointer and August 4 2026 File_66 pointer received focused reciprocal-routing verification only; detailed verification records are archived rather than repeated in the public file body.
+In §2.3 moving all three dates by 50 preserves each equal division, so the two shifted displays are related. Section 5.1 can be reproduced with the matched Regular endpoints, independently of Smith’s or Rudd’s endorsement. Section 6.1 samples eleven examples from an inventory whose direct events and indirect comparisons have different evidential weight. The 13+ label is qualitative.

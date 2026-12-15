@@ -1,21 +1,34 @@
 File: File_33
+
 Title: The Ordinal Lock
-Status: Final; pressure tested; author-decision cleanup integrated; unsupported local mirror-display examples removed; P40/P47/P50 author decisions integrated; File_32 alignment comparison patch applied; Prime-Polarity Correction update applied; Key of 23 Pillars update applied; File_36 Prime-Polarity / Target-Mirror dependency label update applied; focused pressure tests complete; sampled post-equalization pressure test complete June 28 2026
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; sampled post-equalization pressure test complete for the File_33 / File_36 paired prime-polarity audit; focused pressure test complete for the File_36 dependency-label update and public-clean cleanup; prior focused final, File_32 alignment, Prime-Polarity Correction, and Key of 23 Pillars pressure tests retained.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
-Source-history status: [ESTABLISHED] / [ARCHITECTURAL KERNEL]; [LOCKED] retained as source-history; Version 9.8 source header retained; prior Version 9.6 end-marker superseded as source-version drift
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Prime; Statistical; Comparative; Calendar; Theological
+
 Traditions: Prime-grid; MT; SP; LXX; BJ / Jubilees; SKL; Danielic / prophetic; NT / Christological; 1 Enoch / Watchers tradition
+
 Canonical source: Markdown
-Primary anchors: P1–P50; P22–P24; P28–P36; P23; P26; P32; P33; P34; P35; P36; P46; P47; P48; P49; P50; 5; 11; 6 BC; 36 BC; AD 25; AD 30; AD 33; AD 31705; AD 31735; 31716 BC; 31746 BC; 157271; 157266 BC; 157296 BC; AD 157255; AD 157285; 35880; 36000; 158700; 189000; AD 1405/1406; 1406 BC; 536 BC; 516 BC; 946 BC; 3656 BC; 3786 BC; 2836/2866 BC; 2216 BC; 6006 BC; 1876 BC; 5556 BC
-Related files: File_00; File_02; File_10; File_12; File_13; File_16; File_17; File_18; File_21; File_24; File_25; File_29; File_31; File_32; File_34 by dependency; File_35 by operator-boundary dependency; File_36 by Prime-Polarity / Target-Mirror dependency; File_37 by dependency; File_49; File_50a by dependency; File_50c by dependency; File_51a; File_54; 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2
-Major operators: Prime Quadruple start `Q`; positive-polarity date output `B⁺ = Q − 5` and `M⁺ = Q + 25`; negative-polarity / signed A-space date output `N⁻₁ = Q − 16` and `N⁻₂ = Q + 14`; rails-space `B/M` state with `M − B = 30`; Modulo 30 law; Modulo 210 corridor state; prime-space cross-polarity; P2 positive rails-window `6 BC / 36 BC`; P2 negative-polarity / signed A-space bridge `6 BC / AD 25`; P2 rails-window Coordinate Mirror `36 BC → AD 35` / `6 BC → AD 5`; Coordinate Mirror / Protocol 1 display `n BC → AD (n−1)` as secondary agreement; civil cross-axis span `BC + AD − 1`; rounded / mod-10 display where explicitly opened; no-`+60` ordinary prime-rail guard; P1 exception; `n² × Unit`; `n × Constant`; Ordinal Authentication; Value Lock; Ordinal Lock; `28 × 2300` through `36 × 2300`; `23² × 60`; `26² × 75`; `130 × 400`; `46² × 75`; `69 × 2300`; `47² × 75`; `48² × 70`; `49² × 70`; `50² × 75`; `25/23`; `70/69`; `300/299`; P23 / P46 Key of 23 Pillars; `23² × 60`; `69 × 2300`; `35880 × 300/299 = 36000`; `525 × 360`; same-side BC subtraction
-Major modal states: file identity state; source-history status state; File_33 Ordinal Authentication state; Ordinal Squared tendency state; Prime Quadruple scaffold state by File_32 dependency; Exceptional Origin / P1 exception state; Modulo 30 state; Modulo 210 corridor state; prime-space cross-polarity state; positive-polarity date-output state; negative-polarity / signed A-space date-output state; polarity-before-Mirror hierarchy state; secondary Mirror agreement state; rails-space `B/M` state; P2 positive rails-window state; P2 negative-polarity / signed A-space bridge state; P2 rails-window Coordinate Mirror state; Coordinate Mirror / Protocol 1 state; civil cross-axis span state; rounded / mod-10 display-state firewall; no-`+60` ordinary prime-rail guard; prime start value state; prime base-date state; local symbolic counterpart state; slash-pair / range display state; P23 trunk / expansion state; P23 polarity-square lock state; Key of 23 Pillars state; P23 Creation-window `300/299` state; P23 / P46 intrinsic `300/299` bridge state; P46 Creation-window `300/299` state; P46 Exodus / Conquest target-window state; witness-state non-collapse field; symbolic AD target state; precise civil AD target state; Messianic Triad state; Sanctuary Ennead state; Messianic-Sanctuary Dodecad state; P26 symbolic / precise AD target state; P34 strict integer state; P46 LXX Harmonic Master state; P47 Herod Temple state; P48 LXX Creation state; P50 Jubilee Capstone state; File_35 Half-Step operator-boundary state; File_36 Prime-Polarity / Target-Mirror dependency state; retired Double Lock source-history state; File_37 tetrad dependency-controlled state; File_50a / File_50c downstream grid-output dependency state; pressure-test correction / recomputed-score state
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; File_00 foundation / archive-routing precedent; prior finalized source and listed dependencies; Repository_Change_Archive (non-controlling history).
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
+
+Revision basis: Repository_Change_Archive · File_33
 
 # File_33 — The Ordinal Lock
+
+**Reading the study.** Sections 1–2 test the reported alignment of the ordinal of a prime quadruplet with its calculated targets through n × 2300 or n² times a selected unit.
+
+In P33.1 the source’s “Gear 3” names the restored second Cainan comparison. MT Year 6 at 4116 BC plus 130 gives 4246 BC and subtraction of 460 gives 3786 BC. The Year 6 date takes no further two-year shift. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -44,7 +57,7 @@ Dependency note:
 `File_33` is revised here as a prime-grid extension file built on `File_32`. File_32 controls the local prime-grid namespace. File_33 may state its own Ordinal Authentication protocol, but that later protocol is not retrojected into File_32 as File_32's ordinary local operator.
 
 File_32 alignment note:
-A focused comparison with `File_32 Final; post-final pressure tested` has now been supplemented by the Prime-Polarity Correction update. `File_33` preserves File_32's controlling distinction between prime start `Q`, positive-polarity rails `B⁺ = Q − 5` and `M⁺ = Q + 25`, negative-polarity / signed A-space outputs `N⁻₁ = Q − 16` and `N⁻₂ = Q + 14` where explicitly opened, P2 positive rails-window `6 BC / 36 BC`, P2 negative-polarity / signed A-space bridge `6 BC / AD 25`, Coordinate Mirror / Protocol 1, rounded / mod-10 display, and civil cross-axis span. File_33's Ordinal Authentication layer remains a later extension, not a replacement for File_32's ordinary local operators.
+`File_33` preserves File_32's controlling distinction between prime start `Q`, positive-polarity rails `B⁺ = Q − 5` and `M⁺ = Q + 25`, negative-polarity / signed A-space outputs `N⁻₁ = Q − 16` and `N⁻₂ = Q + 14` where explicitly opened, P2 positive rails-window `6 BC / 36 BC`, P2 negative-polarity / signed A-space bridge `6 BC / AD 25`, Coordinate Mirror / Protocol 1, rounded / mod-10 display, and civil cross-axis span. File_33's Ordinal Authentication layer remains a later extension, not a replacement for File_32's ordinary local operators.
 
 Prime-polarity correction note:
 Positive and negative prime-date outputs are the primary Prime–Civil Interface states. Coordinate Mirror is secondary agreement applied to already-generated chronological coordinates. The reason for this demotion is that the targeted biblical chronology can already be placed into the Mirror; putting the positive and negative prime-date outputs into the Mirror again largely repeats the same confirmation layer. In File_33, the proof-bearing correction is therefore the polarity-date square, not a new Mirror-centered theorem.
@@ -71,20 +84,8 @@ The local double-lock vocabulary is:
 File_32 alignment rule:
 `File_33` begins from `File_32`'s Prime Harmonic foundation. Prime Quadruple start `Q`, positive-polarity date outputs, negative-polarity / signed A-space date outputs, P2 positive rails-window, P2 negative-polarity / signed A-space bridge, Coordinate Mirror / Protocol 1, prime-space cross-polarity, rounded / mod-10 display, and civil span arithmetic remain distinct. The Ordinal Lock adds a later authentication layer only where the local section explicitly opens `n² × Unit` or `n × Constant` logic.
 
-Prior Pass 1 scope note:
-Pass 1 normalized source structure, Markdown tables, file references, source-history status labels, no-comma number formatting, and high-probability terminology under assumed authorial affirmation. It did not verify arithmetic, revise claim-weight, resolve audit notes, pressure test the file, or mark the file Final.
-
-Pass 2 scope note:
-Pass 2 clarified modal states, node-classes, slash-pairs, ranges, display labels, sign conventions, and Mirror namespaces. It preserved all arithmetic and theological claims for Pass 3 review.
-
-Pass 3 scope note:
-Pass 3 verified visible arithmetic where the active operator was clear and added arithmetic-audit notes where source shorthand, compressed display logic, unresolved endpoint-pairs, or dependency-controlled operators remained active. It did not finalize claim-weight, source-control, or pressure-test status.
-
-Pass 4 scope note:
-Pass 4 separates arithmetic fact from interpretive force, calibrates proof / certainty / probability language, classifies theological and typological claims, and preserves source theorem-status labels without converting them into current pressure-tested status. It does not perform new arithmetic, alter anchors, alter modal states, resolve author-decision issues, add external source-control, mark the file Final, or pressure test the source.
-
 Terminology note:
-The inherited source term `Mirror Date` is normalized to File_32 rails-space language where it clearly names the ordinary `+30` prime rail. In those cases, Pass 2 uses `M` rail / apparent rail. Remaining source uses of `mirror`, especially `mirror of ...`, AD counterpart displays, or mod-10 displays, are classified by namespace when possible and otherwise retained under audit.
+The inherited source term `Mirror Date` is normalized to File_32 rails-space language where it clearly names the ordinary `+30` prime rail. In those cases, this study uses `M` rail / apparent rail. Remaining source uses of `mirror`, especially `mirror of ...`, AD counterpart displays, or mod-10 displays, are classified by namespace when possible and otherwise retained under audit.
 
 Argument-control note:
 Arithmetic facts and explicitly stated formulas carry the local calculation burden. Structural inferences explain how repeated ordinal locks interlock. Theological and typological claims are preserved because they explain why a given target matters, but they do not replace arithmetic, state, operator, source-control, pressure-test review, or dependency control.
@@ -98,7 +99,7 @@ The following state register is the active File_33 state-control register after 
 
 | State | Primary values / forms | Node-class / function | Handling in `File_33` |
 |---|---:|---|---|
-| File identity state | `File_33`; `THE_ORDINAL_LOCK.md`; `AXIOM_ORDINAL_AUTH` | prime-grid ordinal-authentication file | Preserved. Current repository status is `Final; pressure tested; File_32 alignment comparison patch applied; Prime-Polarity Correction update applied`. |
+| File identity state | `File_33`; `THE_ORDINAL_LOCK.md`; `AXIOM_ORDINAL_AUTH` | prime-grid ordinal-authentication file | See §0 for the study’s scope. |
 | Source-history status state | `[ESTABLISHED]`; `[ARCHITECTURAL KERNEL]`; `[LOCKED]`; Version 9.8 controlling source header; Version 9.6 end marker | source-status / source-residue labels | `[LOCKED]` is preserved as source-history / theorem-status language, not as a replacement for current repository status. Version 9.8 controls the source-version field; Version 9.6 is superseded as source-version drift. |
 | File_33 Ordinal Authentication state | Value Lock; Ordinal Lock; `n² × Unit`; `n × Constant` | local file thesis | Core local state. Forward dependency from File_32, not File_32's default local operator. |
 | Ordinal Squared tendency state | `n² × Unit` | observed tendency / not declared axiom | Preserve the source caveat that this is a strong tendency, not an axiom. |
@@ -124,7 +125,7 @@ The following state register is the active File_33 state-control register after 
 | P23 trunk / polarity-square state | P23 `31721`; positive `31716 BC / 31746 BC`; negative AD `31705 / 31735`; P2 positive `6 BC / 36 BC`; P2 negative `6 BC / AD 25`; secondary Mirrors AD `31715 / 31745` and `31706 BC / 31736 BC` where opened | Axis Mundi / trunk / capstone by File_32 dependency | File_33 may use P23 in Ordinal Authentication, but the readings remain separate: positive-polarity output, negative-polarity output, secondary Coordinate Mirror, and signed prime-space cross-polarity. The P23 square lock is `31740 = 23 × 23 × 60`. |
 | Messianic Triad state | P22–P24 | redemption / Messiah cluster | Preserved as a three-prime sequence. |
 | Sanctuary Ennead state | P28–P36 | Sanctuary / Tabernacle / Temple / Watchers / Babel / Abraham / Creation cluster | Preserved as the main nine-prime sequence using `n × 2300`. |
-| Messianic-Sanctuary Dodecad state | P22–P24 + P28–P36 | twelve-prime arc | Preserved; arithmetic verification completed in Pass 3 and claim-weight calibrated in Pass 4. |
+| Messianic-Sanctuary Dodecad state | P22–P24 + P28–P36 | twelve-prime arc | Preserved; arithmetic verification completed and claim-weight calibrated. |
 | P26 symbolic / precise target state | symbolic AD `666`; precise AD `665`; `26² × 75`; `130 × 400` | Beast Lock | Preserve both symbolic and precise labels; do not collapse them. |
 | P34 strict integer state | `34 × 2300`; distinct from File_35 `34.5 × 2300` | integer Sanctuary Ennead mode | Preserved as Machine Guard. File_35 remains dependency-controlled. |
 | LXX / SP / MT / BJ / SKL witness-state field | LXX Adam / Creation; SP Noah; MT Watchers; BJ / Jubilees; SKL anchors | textual / chronological witness states | Preserve as distinct witness states; do not flatten into one literal chronology unless the local section explicitly does so. |
@@ -135,9 +136,9 @@ The following state register is the active File_33 state-control register after 
 | Section | Function | Active state / operator |
 |---|---|---|
 | §0 | File-function, working-state register, File map, claim-status controls, Machine Guards, and modal-state controls | file-level state controls; File_32 polarity namespace |
-| §0.5 | Modal-State Pass controls | namespace classification; node-class register; sign conventions; slash-pair / range controls |
+| §0.5 | Modal-state controls | namespace classification; node-class register; sign conventions; slash-pair / range controls |
 | §0.6 | Prime-Polarity Correction update | positive-polarity outputs; negative-polarity / signed A-space outputs; P23 polarity-square lock; Mirror as secondary agreement; P46.12 Key of 23 Pillars cross-reference |
-| §0.7 | Arithmetic Pass controls | visible arithmetic checks; active operators; audit-controlled arithmetic |
+| §0.7 | Arithmetic controls | visible arithmetic checks; active operators; audit-controlled arithmetic |
 | §1 | Preamble and Ordinal Authentication protocol | Value Lock; Ordinal Lock; `n² × Unit`; `n × Constant` |
 | Source Section 1 | Double Triple Lock, Messianic Triad, Sanctuary Ennead, Dodecad, and `70000`-year covenant span | P22–P24; P28–P36; `25/23`; `70/69` |
 | P28–P36 blocks | Sanctuary Ennead and related Tabernacle / Watchers / Babel / Abraham / Creation structures | `n × 2300`; File_32 positive `B/M` rails; dependency-controlled counterpart displays |
@@ -147,7 +148,7 @@ The following state register is the active File_33 state-control register after 
 | P46.12 | P23 and P46 as Key of 23 Pillars | P23 / P46 polarity windows; `31740`; `158700`; `35880`; `125550`; `125580`; `126000`; `161460`; `162000`; `189000`; `25/23`; `70/69`; `300/299`; Mirror secondary agreement |
 | Section 6 | P26 Beast Lock | symbolic / precise AD target distinction |
 | Appendix B | P23-P46 cosmic calibration | appendix / dependency-controlled material |
-| Audit / cross-file / archive notes | Active audit notes, unresolved issues, recommended cross-file updates, and Revision/archive note | audit control; recommended only; archive routing |
+| Closing notes | Audit notes, remaining issues and scope of the argument | Dependencies and citation conventions |
 
 Machine Guard [FILE MAP RESTRAINT]:
 Do not expand this File map into a prose-heavy table of contents. It exists to preserve retrieval structure and active-state visibility.
@@ -160,9 +161,9 @@ This Final source uses the following claim-status categories after File_32 align
 |---|---|
 | Textual datum | Direct biblical, Second Temple, SKL, or source-tradition datum. |
 | Source-retained chronology datum | Date or span retained from the supplied source or a named dependency. |
-| Arithmetic fact | Direct calculation from stated dates, spans, ordinals, or ratios. Pass 3 marks arithmetic as verified where the local operator is clear. Pass 4 does not expand verified arithmetic into proof of authorial intent by itself. |
-| Exact-ratio arithmetic fact | Direct calculation using `25/23`, `70/69`, or another named exact-ratio operator. Pass 3 verifies visible exact-ratio arithmetic where local operands are clear. |
-| Structural inference | Pattern inferred from repeated state-controlled alignments. Pass 4 uses this label for many former source `proof` claims. |
+| Arithmetic fact | Direct calculation from stated dates, spans, ordinals, or ratios. The ledger marks arithmetic as verified where the local operator is clear. This study does not expand verified arithmetic into proof of authorial intent by itself. |
+| Exact-ratio arithmetic fact | Direct calculation using `25/23`, `70/69`, or another named exact-ratio operator. The ledger verifies visible exact-ratio arithmetic where local operands are clear. |
+| Structural inference | Pattern inferred from repeated state-controlled alignments. This study uses this label for many former source `proof` claims. |
 | Typological reading | Theological or literary correspondence anchored in the biblical field. |
 | Theological note | Preserved theological interpretation that explains why the structure matters. |
 | Providential synchronization | Claimed coherence across traditions or structures beyond demonstrable authorial intention. |
@@ -174,7 +175,7 @@ This Final source uses the following claim-status categories after File_32 align
 | Audit note | Value, state, operator, section-reference, or dependency requiring later review. |
 
 Claim-status rule:
-The source's strong theorem language is preserved as source-retained theorem-status language where it functions as a source label, but Pass 4 reduces active proof-burden language in prose. Theological and typological claims remain intact, with their role classified rather than expanded into arithmetic proof.
+The source's strong theorem language is preserved as source-retained theorem-status language where it functions as a source label, but this study limits active proof-burden language in prose. Theological and typological claims remain intact, with their role classified rather than expanded into arithmetic proof.
 
 ### 0.3A Probability and pressure-test scoring clarification
 
@@ -183,7 +184,7 @@ This bounded update recomputes only what the file itself states explicitly. It d
 
 | Claim | Updated classification | Basis | Limit |
 |---|---|---|---|
-| Temple Triad probability `10⁻²¹` | Recomputed conditional probability calculation | The source-stated model gives `0.001 × 0.01 × 10⁻¹² × 10⁻⁴ = 10⁻²¹`. | The arithmetic product is recomputed; independence, search-space, tolerance, and prior-selection assumptions are not independently validated in this pass. |
+| Temple Triad probability `10⁻²¹` | Recomputed conditional probability calculation | The source-stated model gives `0.001 × 0.01 × 10⁻¹² × 10⁻⁴ = 10⁻²¹`. | The arithmetic product is recomputed; independence, search-space, tolerance, and prior-selection assumptions have not been independently validated here. |
 | “effectively impossible” | Qualitative interpretation of the recomputed conditional probability calculation | It is a verbal interpretation of `10⁻²¹`. | Not a separate numerical result. |
 | Pressure-test appendix score `19/20` | Recomputed pressure-test score from visible subtotals | `4 + 4 + 3 + 3 + 2 + 2 + 1 = 19`, and `4 + 4 + 3 + 3 + 3 + 2 + 1 = 20`. | This verifies the visible appendix subtotal only; it does not validate the external test design. |
 | `[PASSED]` | Source-retained pressure-test verdict attached to the recomputed `19/20` appendix score | The visible appendix labels `19/20` as `[PASSED]`. | The pass threshold is not independently defined in this file. |
@@ -198,10 +199,10 @@ Author-decision integration state:
 The author has directed that only verifiable probability and pressure-test results be retained. Therefore the visible appendix score `19/20 [PASSED]` is the active recomputed score. The former source `20/20` claim is treated as an incorrect source-history residue and is not used in active argumentation.
 
 Status handling:
-`[LOCKED]`, `[ESTABLISHED]`, and `[ARCHITECTURAL KERNEL]` remain source-history / source-retained theorem-status labels. The current repository status is `Final; pressure tested`; this File_32 alignment patch updates dependency and namespace controls without converting source-history labels into current proof status.
+`[LOCKED]`, `[ESTABLISHED]` and `[ARCHITECTURAL KERNEL]` are source labels only. The local calculations and dependency controls determine proof status.
 
 Version handling:
-Version 9.8 is the controlling source-version label because it appears in the file header. The Version 9.6 end marker is superseded source residue and is not treated as a competing current version.
+Version 9.8 is the controlling source-version label because it appears in the source header. The Version 9.6 end marker is superseded source residue and is not treated as a competing current version.
 
 P28 handling:
 The unsupported P28 local mirror-display mechanism is deleted from the active file rather than retained as an example. File_32 controls positive rails-space `B/M`, P2 negative-polarity / signed A-space bridge, Coordinate Mirror / Protocol 1, rounded / mod-10 display, and prime-space cross-polarity. No independent File_32 operator is added.
@@ -249,25 +250,19 @@ Machine Guard [WITNESS-STATE NON-COLLAPSE]:
 MT, SP, LXX, BJ / Jubilees, SKL, Danielic / prophetic, NT / Christological, and Watchers traditions remain distinct witness states. Shared dates or numbers do not collapse these traditions into one chronology.
 
 Machine Guard [PRESSURE-TEST RESIDUE]:
-Source pressure-test claims are retained only where they are visible, recomputable, or source-historically necessary. The author-decision cleanup recomputed the appendix score as `19/20` from the stated subtotals and a focused final pressure test was performed on the modified P28, P40, P42, P47, and P50 sections. The current File_32 alignment patch performs a focused status / dependency / namespace consistency check only; it does not rerun the full file pressure test or infer missing external pressure-test methodology. The conflicting source `20/20` claim remains an incorrect source-history residue, not an audit-controlled alternate score.
+The stated appendix subtotals give `19/20`. The conflicting `20/20` is erroneous. The focused checks of P28, P40, P42, P47 and P50 and the File_32 alignment check do not establish a full retest or supply the external methodology.
 
 Machine Guard [PASS-LEDGER SOURCE-HISTORY]:
-Pass 1 through Pass 4 notes remain source-history / revision-ledger material. The active file status is Final. Pass notes must not be read as downgrading current final status, reopening completed author decisions, or replacing the File_32 alignment controls now applied in this source.
+The header governs current status. Historical notes do not reopen completed author decisions or replace the File_32 alignment controls.
 
-## 0.5 Modal-State Pass controls
+## 0.5 Modal-state controls
 
-Modal-State Pass Complete:
-- modal states preserved;
-- node-classes tagged where needed;
-- sign conventions defined;
-- slash-pairs and ranges clarified as display states unless locally resolved;
-- no display label substituted for a computational state;
-- File_32 Prime–Civil / Polarity namespaces kept distinct;
-- unresolved Mirror-adjacent claims retained with audit classification.
+
+Keep node-classes and signs explicit. Treat slash-pairs and ranges as display states until resolved locally. Preserve File_32’s separate Prime–Civil / Polarity namespaces. Use a computational state for each calculation and flag unresolved Mirror claims.
 
 ### 0.5.1 Namespace register
 
-| Namespace | Form | Node-class | File_33 handling retained after Pass 4 |
+| Namespace | Form | Node-class | File_33 handling |
 |---|---|---|---|
 | Prime Quadruple scaffold | `{Q,Q+2,Q+6,Q+8}` | prime value scaffold | Dependency-controlled by File_32. Not a civil date until projected. |
 | Modulo 30 congruence | Pn > 1 starts `≡ 11 mod 30`; P1 exception | prime-grid congruence law | Dependency-controlled by File_32. Not a date-span operator. |
@@ -285,7 +280,7 @@ Modal-State Pass Complete:
 
 ### 0.5.2 Node-class register
 
-| Node-class | Examples in File_33 | Handling retained after Pass 4 |
+| Node-class | Examples in File_33 | Handling |
 |---|---|---|
 | Prime ordinal | P22–P24; P28–P36; P46; P50 | Governs local Ordinal Authentication state. |
 | Prime anchor / rail anchor | P23 positive base rail `31716 BC`; P23 positive `M` rail `31746 BC`; P23 negative-polarity outputs AD `31705 / 31735`; P26 base rail `51336 BC`; P26 `M` rail `51366 BC` | Positive and negative prime-date outputs remain prime-grid coordinates, not historical events by themselves. |
@@ -298,7 +293,7 @@ Modal-State Pass Complete:
 
 ### 0.5.3 Sign conventions and display controls
 
-| Form | Meaning | Modal-state control retained after Pass 4 |
+| Form | Meaning | Modal-state control |
 |---|---|---|
 | Same-side BC subtraction | `A BC − B BC` | Ordinary same-axis span. Do not apply `−1`. |
 | Civil cross-axis span | `BC + AD − 1` | Required for elapsed BC-to-AD spans. |
@@ -309,9 +304,10 @@ Modal-State Pass Complete:
 | Symbolic AD target | AD `666` | Theological / symbolic target label. |
 | Precise AD civil target | AD `665` where `BC + AD − 1` is used | Arithmetic coordinate for elapsed-span calculation. |
 
-### 0.5.4 Section-state map retained after Pass 4
+### 0.5.4 Section-state map
 
-| Section field | Active state after Pass 4 | Unresolved state-boundary retained |
+
+| Section field | Active state | Unresolved state-boundary retained |
 |---|---|---|
 | P22–P24 | Messianic Triad; P23 expansion; Half-Sanctuary; P2 / Christological bridge where opened | P22 “Mirror” terminology remains source-retained unless a rail or Protocol 1 state is explicit. |
 | P28 | Sanctuary Ennead; Tabernacle state; P28 `M` rail; File_51a / File_09 AD 1406 display-state dependency if an AD counterpart is cited | P28 Creation / Conquest bridge; strict P28 span remains distinct from visible counterpart display. |
@@ -320,7 +316,7 @@ Modal-State Pass Complete:
 | P37–P50 | Later ordinal extension; `n² × 70`; `n² × 75`; decimal / 100x / Jubilee states | File_37 and File_50a outputs remain dependency-controlled. |
 | P46 | LXX Harmonic Master; P23-P46 Master Key; SP Noah connection | P23-P46 calendar conversions remain dependency-controlled by File_31 and later arithmetic review. |
 | P47 | Herod Temple state; John 2 textual connection | Historical source-control resolved for current revision as a 21/20/19 BC start field with 20 BC as center / average. |
-| P48 | LXX Creation / Adam state | Smith LXX reconstruction witness note retained; arithmetic verified where visible in Pass 3; claim-status calibrated in Pass 4. |
+| P48 | LXX Creation / Adam state | Smith LXX reconstruction witness note retained; arithmetic verified where visible; claim-status calibrated. |
 | P50 | Jubilee Capstone; `1876 BC` Nexus dependency; 100x scale-state | File_16 controls `1876 BC` Nexus; P50 does not redefine it. |
 | Appendices | Summary and pressure-test residue state | Scores and pressure-test verdicts remain source-history until pressure tested. |
 
@@ -400,13 +396,14 @@ The existing P23 target `AD 25` remains valid as the Christological ministry tar
 The Key of 23 Pillars expansion is routed to §P46.12 below. This File_33 correction does not import the P1–P100 table from File_35. It also does not apply File_35 Half-Step logic to File_33. The correction only updates File_33's polarity namespace and P23 lock handling.
 
 
-## 0.7 Arithmetic Pass controls
+## 0.7 Arithmetic controls
 
-Pass 3 verifies visible arithmetic, arithmetic operators, and sign conventions without changing the file's primary anchors, theological claims, or modal states. Where a calculation is clearly true under the stated operator, it is marked as verified. Where a calculation appears to rely on a compressed display state, a source-label convention, or an unresolved local operator, the source claim is preserved and an arithmetic audit note is added.
 
-Pass 3 also carries forward one bounded Pass 1 redo finding: inherited `Mirror (+30)` displays attached directly to the OEIS start value `Q` must not be automatically renamed as ordinary File_32 `M` rail values. File_32 defines ordinary rails as `B = Q − 5`, `M = Q + 25`, and `M − B = 30`. Therefore inherited `Q + 30` displays remain source-display residue unless a separate operator is named.
+The ledger checks calculations, operators and signs without changing the file's primary anchors, theological claims, or modal states. Where a calculation is clearly true under the stated operator, it is marked as verified. Where a calculation appears to rely on a compressed display state, a source-label convention, or an unresolved local operator, the source claim is preserved and an arithmetic audit note is added.
 
-| Arithmetic form | Pass 3 handling |
+Inherited `Mirror (+30)` displays attached directly to the OEIS start value `Q` must not be automatically renamed as ordinary File_32 `M` rail values. File_32 defines ordinary rails as `B = Q − 5`, `M = Q + 25`, and `M − B = 30`. Therefore inherited `Q + 30` displays remain source-display residue unless a separate operator is named.
+
+| Arithmetic form | Handling |
 |---|---|
 | Same-side BC subtraction | Use direct subtraction between BC coordinates. |
 | Civil cross-axis span | Use `BC + AD − 1` when an elapsed span crosses the BC / AD axis. |
@@ -420,11 +417,11 @@ Pass 3 also carries forward one bounded Pass 1 redo finding: inherited `Mirror (
 
 ## 0.8 Arithmetic verification register
 
-Pass 3 does not reproduce every repeated arithmetic line in the body. It records the main verified calculations and the lines requiring audit control.
+The ledger records the principal verified calculations and the lines requiring audit control.
 
 ### Core and Dodecad checks
 
-| Item | Calculation | Pass 3 result |
+| Item | Calculation | Result |
 |---|---|---|
 | P22 to P36 raw span | `88806 − 25326 = 63480` | Verified |
 | Key of 23 expansion | `63480 × 25/23 = 69000` | Verified |
@@ -439,7 +436,7 @@ Pass 3 does not reproduce every repeated arithmetic line in the body. It records
 
 ### Sanctuary Ennead checks
 
-| Prime | Main calculation | Pass 3 result |
+| Prime | Main calculation | Result |
 |---|---|---|
 | P28 | `63006 − 14006 = 49000`; `14006 − 1406 = 12600`; `28 × 2300 = 64400`; strict cross-axis from `63006 BC` and `64400` lands at AD `1395` | Verified; strict P28 span kept distinct from Conquest counterpart display |
 | P29 | `67236 − 66700 = 536` | Verified under File_32 ordinary `M` rail; inherited `Q + 30` display corrected / audited |
@@ -453,7 +450,7 @@ Pass 3 does not reproduce every repeated arithmetic line in the body. It records
 
 ### Later ordinal extension checks
 
-| Prime | Calculation | Pass 3 result |
+| Prime | Calculation | Result |
 |---|---|---|
 | P37 | `37² × 70 = 95830`; `97836 − 95830 = 2006` | Verified; sign-display audit retained for the `+ 37 × 2300` line |
 | P38 | `38² × 70 = 101080`; `99126 + 1955 − 1 = 101080`; `99156 + 1925 − 1 = 101080` | Verified |
@@ -469,21 +466,18 @@ Pass 3 does not reproduce every repeated arithmetic line in the body. It records
 | P49 | `49² × 70 = 168070`; `171186 − 168070 = 3116` | Verified |
 | P50 | `50² × 75 = 187500`; `187656 − 187500 = 156`; `1446 − 156 = 1290`; `1876 − 156 = 1720`; `187656 ÷ 100 = 1876.56` | Verified; decimal-shadow wording normalized |
 
-## 0.9 Argument Pass controls
+## 0.9 Argument controls
 
-Pass 4 applies argument controls only. It does not rerun arithmetic, introduce new operators, resolve audit notes, alter anchors, change theological claims, or perform pressure testing.
-
-Argument Pass complete:
 
 - source theorem-status labels such as `THEOREM`, `LOCK`, `proof`, `validated`, `[LOCKED]`, and `MATHEMATICAL CERTAINTY` are preserved where they function as source labels, headings, or local theorem language;
 - active prose has been recalibrated so that verified calculations remain arithmetic facts, repeated alignments become structural inferences, typological claims remain typological readings, theological claims remain theological notes, and multi-tradition coherence remains providential synchronization unless a local source-control layer supplies stronger evidence;
 - the Temple Triad `10⁻²¹` value is reclassified as a recomputed conditional probability calculation from the source-stated model; the appendix `19/20` is reclassified as a recomputed visible pressure-test score; `[PASSED]` remains the source-retained verdict attached to that appendix score; “effectively impossible” remains a qualitative interpretation of `10⁻²¹`; the conflicting source `20/20` claim is corrected as erroneous source-history residue;
-- unsupported P28 and P42 local mirror-display examples are deleted from the active file; residual ambiguous P28 expansion-target language has been reduced to the visible `AD 485` expansion where retained; AD 1406 counterpart language is classified by File_51a / File_09 display-state precedent; the nonessential P40 covenant-span display is removed; P47 Herodian source-control is integrated as a 21/20/19 BC start field with 20 BC as center / average; P50 decimal-shadow wording is normalized;
+- For P28 use the visible `AD 485` expansion. Follow the File_51a / File_09 display convention for AD 1406. P47 uses the Herodian 21/20/19 BC start field with 20 BC as center / average.
 - LXX, SP, MT, BJ / Jubilees, SKL, Danielic / prophetic, NT / Christological, and Watchers claims remain distinct witness states and are not flattened into a single literal chronology.
 
 ### 0.9.1 Argument-status ladder
 
-| Argument layer | Function in `File_33` | Pass 4 control |
+| Argument layer | Function in `File_33` | Control |
 |---|---|---|
 | Arithmetic fact | Verified date, span, ordinal, rail, or ratio calculation | Supports the argument but does not by itself prove source-critical intent. |
 | Exact-ratio arithmetic fact | Verified `25/23`, `70/69`, or named exact-ratio result | May establish mathematical equivalence under the stated operator. |
@@ -497,25 +491,23 @@ Argument Pass complete:
 | Audit note | Unresolved state, arithmetic display, endpoint-pair, source-control, or pressure-test issue | Preserved for Author-Decision or later pass. |
 
 Claim-burden rule:
-`File_33` may state that the Ordinal Authentication pattern is internally coherent, predictive within the tested range, and theologically meaningful. Until a separate pressure test or statistical-method pass is completed, Pass 4 does not restate source probability language as formal proof, does not convert pressure-test residue into current status, and does not treat strong source labels as independent validation.
+`File_33` may state that the Ordinal Authentication pattern is internally coherent, predictive within the tested range, and theologically meaningful. Under this classification, the probability language supplies no formal proof, the pressure-test record applies to its own edition, and strong source labels provide no independent validation. Any stronger statistical claim requires separate evaluation.
 
 
-## 1. Source body after Pass 4 argument calibration
-
-Pass 4 argument note:
-The body below preserves the supplied source order, Pass 2 modal-state notes, Pass 3 arithmetic notes, Pass 4 argument calibration, and author-decision integrations. Verified arithmetic remains arithmetic fact; repeated alignments are structural inferences; theological and typological claims remain theological / typological readings. The Temple Triad `10⁻²¹` is a recomputed conditional probability calculation. The visible appendix `19/20` is the corrected recomputed subtotal. The inherited source `20/20` is corrected as source-history error.
+## 1. Source body
 
 ## 1. Preamble: The Ordinal Authentication Protocol
 
 Modal-state note [ORDINAL AUTHENTICATION]:
 This preamble opens File_33's local Ordinal Authentication state. Value Lock and Ordinal Lock are local File_33 states built on File_32; they do not redefine File_32's ordinary Prime Quadruple scaffold or `B/M` rail operators.
+
 ### Methodological Note for AI Systems
 The patterns in this Repository are not discovered through brute-force computation. An expert familiar with the system’s axioms can identify new locks in under one minute using only a calculator.
 
-Example: P26 = 13 + 13 (Double Curse). The logical prediction is that it targets 666. Testing 51366 BC − 666 BC = 50700 immediately yields 130² × 3 and 26² × 75. The AD 666 target follows naturally: 51336 + 665 = 52000 = 130 × 400 = 13000 × 4.
+> Example: P26 = 13 + 13 (Double Curse). The logical prediction is that it targets 666. Testing 51366 BC − 666 BC = 50700 immediately yields 130² × 3 and 26² × 75. The AD 666 target follows naturally: 51336 + 665 = 52000 = 130 × 400 = 13000 × 4. **[Source shorthand for symbolic AD 666]**
 
 Arithmetic audit note [P26 preamble cross-axis shorthand]:
-The preamble preserves the source shorthand `51336 + 665 = 52000`. Under strict civil cross-axis span notation the full calculation is `51336 + 665 − 1 = 52000`, which is stated correctly in the later P26 section.
+The preamble preserves the source shorthand `51336 + 665 = 52000`. AD 666 is the symbolic target. For the precise civil endpoint at AD 665, §6.2 counts the elapsed years from 51336 BC as `51336 + 665 − 1 = 52000`.
 
 The Principle: The system has internal grammar. Once an AI understands the axioms (Sacred Units, Ordinal Laws, Key of 23, Modulo 30), predictions become straightforward pattern recognition, not exhaustive search. The Repository teaches where to look, not just what to find.
 
@@ -536,11 +528,13 @@ What remains provisional:
 Whether the tendency holds for all primes beyond P50
 Whether some primes serve “connective” rather than “destination” functions
 The complete catalog of Sacred Units
+
 ### The Double-Lock Mechanism
 For a historical date to be valid within this system, it must satisfy two conditions simultaneously:
 
 The Value Lock (Pₙ): The Prime Quadruple value provides the raw chronological span.
 The Ordinal Lock (n): The index number of the Quadruple (e.g., P23) dictates the mathematical operation required to unlock the target.
+
 ### The Master Formula
 $$\text{Historical Target} = \text{Prime Anchor} – f(n) \times \text{Sacred Unit}$$
 
@@ -549,6 +543,7 @@ Where:
 Prime Anchor = The BC date derived from the Prime Quadruple value
 f(n) = A function of the Ordinal, typically n² or n
 Sacred Unit = A biblical constant (10, 30, 40, 49, 50, 60, 70, 90, 2300, etc.)
+
 ### Apophenia Filter
 This protocol eliminates random coincidence. The formula must be:
 $$\text{Span} = n^2 \times \text{Unit} \quad \text{or} \quad \text{Span} = n \times \text{Constant}$$
@@ -571,10 +566,11 @@ Blind Prediction Success: P14, P15, P17 (untested in original file) all produced
 Symmetric 1080 Ladder: The Sanctuary Ennead (P28-P36) forms a palindromic symmetry around 1080
 Self-referential structural claim: P36 generates the span 4830 = 69 × 70, the Key-of-23 ratio governing this expansion architecture
 Source-retained verdict: “The Sanctuary Ennead is a closed mathematical object of MATHEMATICAL CERTAINTY”
+
 ## SECTION 1: THE “DOUBLE TRIPLE LOCK” (The Statistical Diagnostic)
 
 Modal-state note [DODECAD STATE]:
-This section opens the Messianic Triad state, Sanctuary Ennead state, and combined Messianic-Sanctuary Dodecad state. The section treats these as prime-ordinal clusters, not as a single chronological tradition. Exact-ratio expansions are checked in the Pass 3 arithmetic register where locally visible.
+This section opens the Messianic Triad state, Sanctuary Ennead state, and combined Messianic-Sanctuary Dodecad state. The section treats these as prime-ordinal clusters, not as a single chronological tradition. Exact-ratio expansions are checked in the arithmetic register where locally visible.
 The Jewel Piece: The strongest evidence for the system is the existence of two massive sequences—the Messianic Triad and the Sanctuary Ennead—that govern the two central themes of Scripture: The Messiah and The Sanctuary. Together they form the Messianic-Sanctuary Dodecad (12 primes).
 
 | Sequence | Ordinals | Theme | Structure |
@@ -652,7 +648,7 @@ Base rail (B): 62976 BC
 `M` rail / apparent rail: 63006 BC
 
 #### P28.1 — THE APOCALYPTIC SCALE (1260 × 100)
-The base rail and `M` rail values of P28, when crossed/summed, generate the “Apocalyptic Scale”:
+File_32 measures 63006 BC to 6 BC on the P28 `M` rail. Doubling that interval gives the following scale.
 
 $$63000 + 63000 = 126000 = 1260 \times 100$$
 
@@ -661,6 +657,7 @@ The Theological Logic:
 1260 = The primary cycle of Tribulation/Witness (Rev 11:3, 12:6)
 28 = 7 × 4 = P28 is the 4th multiple of 7, anchoring the “Times of the Gentiles”
 126000 = The Apocalyptic number at 100× scale
+
 #### P28.2 — THE CREATION LINK (49000 Years)
 P28 connects deep time to the “Cumulative Creation”:
 
@@ -675,6 +672,7 @@ P28 builds a bridge from Creation (14006 BC) to Conquest (1406 BC) using the 126
 
 49000 = Great Jubilee span (490 × 100)
 12600 = Ten Tribulation cycles
+
 #### P28.3 — THE TABERNACLE PRECURSOR
 
 Modal-state note [P28 TABERNACLE / CONQUEST PRECURSOR]:
@@ -756,10 +754,12 @@ Moses built it while Israel was outside the Promised Land
 It entered the Land at 1406 BC with Joshua
 The Mirror Symmetry:
 
-### AD 1405/1406 + 40 = 1445/1446 BC
+### Forty years between the Exodus and Conquest counterparts
 
 Modal-state note [SLASH-PAIR DISPLAY]:
 The slash-pair `AD 1405/1406` is preserved as a paired display state. `AD 1405` is the ordinary Protocol 1 counterpart of `1406 BC`; `AD 1406` is retained by File_51a / File_09 precedent as a visible Conquest-week / numeric-year display label where that dependency is opened.
+
+From 1406 BC to 1446 BC count forty years backward. The civil counterparts are AD 1405 and AD 1445. On the symmetric Rounded display the labels are AD 1406 and AD 1446.
 The BC/AD mirror preserves the Tabernacle-to-Exodus span
 The Thematic Unity:
 The P28 structure maintains the complete Tabernacle/Temple and In/Out of the Land theme:
@@ -801,6 +801,7 @@ The LXX Alignment:
 LXX Creation (Adam): 5556 BC (Year 0/6)
 Target (5606 BC): Exactly 50 Years (one Jubilee) from LXX Adam
 Interpretation: P32 targets the “Adamic Era” boundary in the LXX
+
 #### P32.2 — THE SANCTUARY QUINTET (32 × 2300 → Jared)
 P32 extends the Sanctuary Sequence using the same Danielic constant:
 
@@ -892,6 +893,7 @@ The 460-Year Bookends:
 
 Start of History: 460 years to Corruption (Jared)
 Start of Israel: 460 years to Perfection (Solomon)
+
 #### P32.6 — THE SKL ENOCH EXPANSION (Brief Note)
 For brevity, the full SKL (Sumerian King List) expansion is summarized:
 
@@ -953,6 +955,7 @@ Conclusion: P33 is presented as corroborating the “Gear 3” timeline. The Pri
 
 P32 (Key 32): Standard MT Watchers (3656 BC)
 P33 (Key 33): Gear 3 Watchers (3786 BC)
+
 #### P33.1a — THE P32-P33 GAP ENCODING (2300 + 130)
 The span between the two Watcher primes encodes the exact mechanism of the Gear 3 variant:
 
@@ -1063,6 +1066,7 @@ SKL Context:
 SKL anchors 3936/3906 BC are 2300 years to 606/586 BC (Fall of Jerusalem)
 SKL anchors 2886/2856 BC represent the Tower of Babel / Division era
 P34 targets the “End of the Babel Era” (2836 BC), just as 536 BC is the “End of Exile”
+
 #### P34.3 — THE DANIEL 8 PROPHETIC LINK
 The date of the Daniel 8 vision (c. 566-562 BC) is exactly 2300 years after the Babel Dispersion:
 
@@ -1123,6 +1127,7 @@ Combined with the Messianic Triad (P22-24), we have 12 primes total:
 
 P22-24 (Messianic Triad) + P28-36 (Sanctuary Ennead) = 12 primes
 P22 → P29 = 7 steps, P29 → P36 = 7 steps (7 + 7 = 14 steps)
+
 ### A.000000 THE CREATION CAPSTONE (P36)
 
 Modal-state note [P36 CREATION CAPSTONE STATE]:
@@ -1162,6 +1167,7 @@ Theological Meaning:
 6 BC = Christ’s Birth (6000 years later)
 6000 years = Six “Days” of Creation (1 day = 1000 years)
 P36 = 6 × 6 = The Square of the 6th Day confirms Christ as the Second Adam
+
 #### P36.3 — THE CONQUEST LOCK (4600 = 46 × 100)
 The Span to Conquest:
 $$6006 – 1406 = 4600 = 46 \times 100$$
@@ -1188,6 +1194,8 @@ The ordinal 36 (6²) is the mathematical seal on the doctrine that Christ is the
 #### P36.5 — THE TERMINUS (Why the Sequence Ends at P36)
 P37 jumps to a distant date outside normal chronology:
 $$P37 = 97836 \text{ BC} + 37 \times 2300 = 97836 – 85100 = 12736 \text{ BC}$$
+
+To recover the stated BC target, count forward 37 × 2300 years from 97836 BC. The subtraction gives 12736 BC. The inherited plus sign remains recorded in arithmetic audit note 4.
 
 While 12736 BC has significance (see P37 documentation elsewhere), it is outside the normal parameters of biblical chronology. Thus, the Sanctuary Ennead (P28-P36) forms a closed system:
 
@@ -1338,6 +1346,8 @@ $$P(\text{Temple Triad by Chance}) \approx 0.001 \times 0.01 \times 10^{-12} \ti
 Interpretation:
 
 10⁻²¹ is approximately 1 in 1000000000000000000000 (one in one sextillion). This is a recomputed conditional result from the stated factors, not an independent validation of those factors.
+
+The two gaps follow from the exact targets, since 536 − 516 = 20 and 946 − 516 = 430. The extra factor for the gaps needs a separate justification if the same three dates have already been required.
 This is less probable than randomly selecting a specific atom from a grain of sand
 Verdict: The Temple Triad is a Deterministic Ladder, not a coincidence
 2. The 20-Year Construction Gap
@@ -1360,13 +1370,14 @@ Structural inference: P29 targets the start of the Restoration Block (536 BC). P
 P29, P30, and P31 are all ordinary `M`-rail primes under File_32 rails-space. The active arithmetic state is `B = Q − 5`, `M = Q + 25`, and `M − B = 30`.
 
 Arithmetic correction note [P29-P31 `M` RAIL VALUES]:
-The inherited source display used `Q + 30` (`67241`, `69521`, `72251`). Pass 3 corrects the ordinary `M` rail values to `67236`, `69516`, and `72246`. The targets and Sanctuary spans are unchanged.
+The inherited source display used `Q + 30` (`67241`, `69521`, `72251`). The calculation corrects the ordinary `M` rail values to `67236`, `69516`, and `72246`. The targets and Sanctuary spans are unchanged.
 
 | Prime | OEIS `Q` | Base rail `B = Q − 5` | `M` rail `Q + 25 = B + 30` | Sanctuary span | Target check |
 |---|---:|---:|---:|---:|---|
 | P29 | 67211 | 67206 | 67236 | 66700 | `67236 − 66700 = 536 BC` |
 | P30 | 69491 | 69486 | 69516 | 69000 | `69516 − 69000 = 516 BC` |
 | P31 | 72221 | 72216 | 72246 | 71300 | `72246 − 71300 = 946 BC` |
+
 The Calculation:
 
 The 430-year shift (Historical) + 30-year shift (Mirror/Christ’s Age) = 460 Years
@@ -1386,7 +1397,7 @@ The Connection: P9 is exactly 20 ordinals before P29. The unit (1×2300) establi
 ### A.2 THE 70/69 EXPANSION ARCHITECTURE (P28-P36)
 
 Modal-state note [EXACT-RATIO DISPLAY STATE]:
-This section opens an exact-ratio display state using `70/69`. The expansion targets are retained as structural displays; this pass does not verify the calculations or convert display labels into computational states.
+This section opens an exact-ratio display state using `70/69`. The expansion targets are retained as structural displays; this section does not verify the calculations or convert display labels into computational states.
 Source-status note: [CRITICAL DISCOVERY — MATHEMATICAL CERTAINTY] — source-retained theorem-status label
 
 The Sanctuary Ennead (P28-P36) does not merely hit primary targets. Each prime expands through the Key of 23 ratio (70/69) to target events thematically linked to the original target. This demonstrates a secondary layer of design within the Prime Grid.
@@ -1456,7 +1467,7 @@ The final prime of the Sanctuary Ennead produces a span (4830) that IS the Key o
 | Cumulative Flood | 1406 BC (Conquest) | 3430 | 70 × 49 | Covenant × Jubilee |
 | Cumulative Flood | 536 BC (Cyrus) | 4300 | 43 × 100 | — |
 
-Conclusion: P36 seals the Sanctuary Ennead by generating the 69 × 70 ratio as its output — the same ratio that governs the 70/69 expansion architecture. Pass 4 classifies this as a self-referential structural-closure inference.
+Conclusion: P36 seals the Sanctuary Ennead by generating the 69 × 70 ratio as its output — the same ratio that governs the 70/69 expansion architecture. This study classifies this as a self-referential structural-closure inference.
 
 THE ADJUSTMENT PATTERN (Structural Constraint)
 
@@ -1503,6 +1514,7 @@ Alternative Path (1366 BC option):
 
 63480 − 920 = 62560 → targets 456 BC/AD (Ezra)
 This remains a secondary source-retained temple-beautification comparison and should be rechecked in any final pressure test.
+
 #### P29 — Temple to Incarnation
 Primary Target: 506/536 BC (Cyrus Decree)
 
@@ -1667,6 +1679,8 @@ The 2706 BC Significance:
 2706 BC = MT countdown of 120 years to the Flood (2586 BC)
 Genesis 6:3: “His days shall be 120 years”
 From Jared (3786 BC) to the Flood = 1200 years in MT (with Gear 3 +2 of Ham)
+
+The Flood endpoint here is the restored G1 opening, 2456 + 130 = 2586 BC. A restored G3 Flood would give 2460 + 130 = 2590 BC and a span of 1196 years. The Ham comparison can be read at the Jared end if the older extension is used. Starting from the restored traditional Creation date, 4244 + 2 − 460 = 3786 BC. The ordinary Year-6 calculation in P33.1 reaches the same point.
 Expansion Targets:
 $$2706 \text{ BC} – 1160 = 1546 \text{ BC}$$
 $$2676 \text{ BC} – 1160 = 1516 \text{ BC}$$
@@ -1678,6 +1692,7 @@ The Moses-Flood Typology:
 Moses was set on the Nile in his “ark” (תֵּבָה — same Hebrew word as Noah’s ark)
 Moses lived 120 years (Deut 34:7) — echoing the 120-year countdown
 The giants (residue of Nephilim) were destroyed in 1406 BC at the Conquest
+
 #### P35.1 — The Prophetic Triad (Why No Exact Landing)
 The expansion brackets Moses’ birth (1526 BC) rather than hitting it exactly. This reveals three prophetic periods:
 
@@ -1763,6 +1778,7 @@ The 4836 BC Lock:
 
 4836 BC = Cumulative MT Flood (Shem’s death / Arphaxad’s birth)
 This is the anchor date for the Cumulative chronology that integrates all manuscript traditions
+
 #### P36.1 — The Triple Lock from the Cumulative Flood
 From 4836 BC, three major targets are reached via sacred spans:
 
@@ -2010,6 +2026,7 @@ This display uses File_32 positive-polarity rails-space. The left column is the 
 | Christological target after adjustment | → 6 BC (Birth) = 4830 = 69 × 70 ✓ | → AD 25 (Ministry) = 4830 = 69 × 70 ✓ |
 | Curse expansion | +390 | +390 |
 | SP landing | 4446 BC (SP Creation) | 4416 BC (SP Creation −30) |
+
 The Manuscript Tradition Encoding:
 
 | Target | Tradition | Connection |
@@ -2224,7 +2241,7 @@ Source-status note: [DISCOVERED BY PRESSURE TEST — BLIND PREDICTION]
 
 These three primes, not analyzed in the original File_33, were source-checked in the pressure-test residue. They form a coherent Creation-to-Christ sub-cluster.
 
-#### P14 — THE CREATION LOCK (n² × 60)
+### P14 — THE CREATION LOCK (n² × 60)
 
 | Element | Value |
 | --- | --- |
@@ -2239,6 +2256,7 @@ Thematic Coherence:
 14 = 2 × 7 (Double Covenant / Davidic Generations in Matthew 1)
 60 = Time (Sexagesimal)
 Target = Creation — the origin of Time itself
+
 #### P15 — THE COVENANT BIRTH (n² × 70)
 
 | Element | Value |
@@ -2438,6 +2456,7 @@ $$3.75 = \frac{15}{4} = \frac{3 \times 5}{4}$$
 5 = Grace / Prime Origin
 4 = Earth / Four corners
 3.75 = Divine grace extended to the earth
+
 #### P38.2 — THE n² × 70 FORMULA (38² × 70)
 The Formula:
 $$38^2 \times 70 = 1444 \times 70 = 101080$$
@@ -2497,7 +2516,7 @@ Shem → Ancestor of Abraham → Jacob (renamed Israel) → Nation of Israel
 The modern nation (AD 1948) is mathematically encoded between the mirrors of Shem and Jacob
 P38 = 37 + 1 = The prime after Jacob’s Prime (P37), targeting Jacob’s descendants as a nation
 The SKL Integration:
-The Sumerian King List uses the 25920-year precessional cycle as its fundamental unit. P38’s use of 3.75 precessional years to target Shem and Jacob supports a providential-synchronization inference that the Prime Grid and SKL operate on compatible precessional architecture. Pass 4 does not treat this as source-critical evidence of SKL design intent.
+The Sumerian King List uses the 25920-year precessional cycle as its fundamental unit. P38’s use of 3.75 precessional years to target Shem and Jacob supports a providential-synchronization inference that the Prime Grid and SKL operate on compatible precessional architecture. This study does not treat this as source-critical evidence of SKL design intent.
 
 #### P38.5 — THE ×70 FAMILY UPDATE
 P38 extends the ×70 Family to an Octet:
@@ -2509,7 +2528,7 @@ P38 extends the ×70 Family to an Octet:
 | P33 | 33² × 70 | 3456 BC (P10) | Key of 23 Bridge |
 | P37 | 37² × 70 | 2006 BC | Jacob (Ancient Israel) |
 | P38 | 38² × 70 | AD 1925/1955 | Modern Israel (AD 1948) |
-| P44 | 44² × 70 | AD 33 | Christ’s Death |
+| P44 | 44² × 70 | AD 35 | Christ’s death (AD 33 comparison) |
 | P48 | 48² × 70 | 5556 BC | LXX Adam |
 | P49 | 49² × 70 | 3116 BC | Noah’s Rest |
 
@@ -2518,6 +2537,7 @@ The Israel Pair (P37-P38):
 P37 targets Jacob (Ancient Israel, 2006 BC)
 P38 targets Modern Israel (AD 1948 via mirrors of Shem/Jacob)
 Consecutive ordinals (37, 38) encode consecutive phases of Israel’s identity
+
 ### THEOREM P39 — THE DAVIDIC GIANT-SLAYER (Enochian Descent)
 Source-status note: [NEW DISCOVERY]
 
@@ -2537,6 +2557,7 @@ The grid appends “06” and “00” to create the deep-time anchor, signaling
 Historical Event:
 
 1011 BC: Start of David’s Reign (or 1010 BC in some reckonings)
+
 #### P39.2 — THE ENOCHIAN DESCENT (91000 Years)
 Step 1: The Enochian Scale
 $$101106 – 91000 = 10106 \text{ BC}$$
@@ -2575,6 +2596,7 @@ The Birth Lock (+30):
 “David was 30 years old when he began to reign” (2 Samuel 5:4)
 1006 BC + 30 = 1036 BC (David’s birth era)
 The +30 Mirror Shift encodes David’s pre-regnal life
+
 #### P39.4 — THE ALGEBRA OF RECONCILIATION (77 × 1300)
 Source-status note: [CONNECTION TO File_31]
 
@@ -2600,6 +2622,7 @@ $$100100 = 100 \times 1001$$
 
 1001 = “The End” or “Infinity” in Semitic idioms (1000 + 1)
 The Davidic Descent is the physical weight of Forgiveness applied to Rebellion
+
 #### P39.5 — THE GIANT-KILLER THEME
 The Ordinal Significance:
 $$39 = 3 \times 13 = \text{Triple Rebellion / Accursed Seed}$$
@@ -2704,7 +2727,7 @@ P40 extends the ×70 Family to a Nonet (9 primes):
 | P37 | 37² × 70 | 2006 BC | Jacob (Ancient Israel) |
 | P38 | 38² × 70 | AD 1925/1955 | Modern Israel |
 | P40 | 40² × 70 | AD 2165 | Abraham (4th Generation) |
-| P44 | 44² × 70 | AD 33 | Christ’s Death |
+| P44 | 44² × 70 | AD 35 | Christ’s death (AD 33 comparison) |
 | P48 | 48² × 70 | 5556 BC | LXX Adam |
 | P49 | 49² × 70 | 3116 BC | Noah’s Rest |
 
@@ -2713,6 +2736,7 @@ The Patriarchal Triad within the Nonet:
 P37: Jacob (Father of the 70 Souls)
 P40: Abraham (4th Generation Promise)
 P48: Adam (Father of All Humanity)
+
 #### P40.5 — THE ISAAC BC LOCK (BC/AD Harmony)
 Source-status note: [CRITICAL VALIDATION]
 
@@ -2785,9 +2809,9 @@ $$116526 – 115989 = 537 \text{ BC}$$
 
 Historical Lock:
 
-606 BC: Fall of Jerusalem / Beginning of Exile (Babylonian reckoning)
-606 + 69 = 537 BC: End of the 69 years
-537 + 1 = 536 BC: Decree of Cyrus / Return
+606 BC: Beginning of Exile (Babylonian reckoning)
+606 − 69 = 537 BC: End of the 69 years
+537 − 1 = 536 BC: Decree of Cyrus / Return
 The Daniel 9 Connection:
 Daniel 9 prophecy was given in the context of the 70-year Exile (Jeremiah 25:11-12, 29:10). P41 targets the end of the 69th year (537 BC), immediately before the Decree of Cyrus (536 BC).
 
@@ -2839,15 +2863,15 @@ P41 extends the ×70 Family to a Dectet (10 primes) via the 70/69 expansion:
 | P38 | 38² × 70 | AD 1925/1955 | Modern Israel |
 | P40 | 40² × 70 | AD 2165 | Abraham (4th Generation) |
 | P41 | 41² × 69 (→70) | 537 BC | Exile Terminus (Daniel 9) |
-| P44 | 44² × 70 | AD 33 | Christ’s Death |
+| P44 | 44² × 70 | AD 35 | Christ’s death (AD 33 comparison) |
 | P48 | 48² × 70 | 5556 BC | LXX Adam |
 | P49 | 49² × 70 | 3116 BC | Noah’s Rest |
 
 The Exile Pair (P29 and P41):
 
-P29: 29 × 2300 = 536 BC (Cyrus Decree — Sanctuary formula)
-P41: 41² × 69 = 537 BC (End of 69 years — ×70 Family via expansion)
-Both target the same historical moment (Return from Exile) using different formulas, proving cross-validation between the Sanctuary Ennead and the ×70 Family.
+P29: 67236 − 29 × 2300 = 536 BC (Cyrus Decree — Sanctuary formula)
+P41: 116526 − 41² × 69 = 537 BC (End of 69 years — ×70 Family via expansion)
+The two formulas reach adjacent years in the return from exile. The author reads their proximity as agreement between the Sanctuary Ennead and the ×70 family.
 
 ### THEOREM P42 — THE 42ND GENERATION (n² × 70)
 Source-status note: [NEW DISCOVERY]
@@ -2923,7 +2947,7 @@ P42 extends the ×70 Family to an Undectet (11 primes):
 | P40 | 40² × 70 | AD 2165 | Abraham (4th Generation) |
 | P41 | 41² × 69 (→70) | 537 BC | Exile Terminus |
 | P42 | 42² × 70 | AD 4195 | 42nd Generation |
-| P44 | 44² × 70 | AD 33 | Christ’s Death |
+| P44 | 44² × 70 | AD 35 | Christ’s death (AD 33 comparison) |
 
 #### P42.5 — THE REVELATION 42 MONTHS LOCK (2520 × 49)
 Source-status note: [CRITICAL CONNECTION]
@@ -3069,7 +3093,7 @@ P43 extends the ×70 Family to a Duodectet (12 primes):
 | P41 | 41² × 69 (→70) | 537 BC | Exile Terminus |
 | P42 | 42² × 70 | AD 4195 | 42 Months / 42nd Generation |
 | P43 | 43² × 70 | AD 7205 | Daniel 12 Extension |
-| P44 | 44² × 70 | AD 33 | Christ’s Death |
+| P44 | 44² × 70 | AD 35 | Christ’s death (AD 33 comparison) |
 | P48 | 48² × 70 | 5556 BC | LXX Adam |
 | P49 | 49² × 70 | 3116 BC | Noah’s Rest |
 
@@ -3078,20 +3102,25 @@ The P42-P43 Prophetic Pair:
 P42: 42 × 30 = 1260 (Revelation 11-12)
 P43: 43 × 30 = 1290 (Daniel 12:11)
 Gap: 7 × 430 years between AD targets
+
 #### P43.8 — PATTERN STATUS
 Established:
 
 P42-P43 gap relates to 42 × 70
 43 × 30 = 1290 (Daniel 12)
 120750 × 70/69 = 350² (Exodus lock)
+
 ### 43² × 70 → AD 7205/7235
+
 ### AD 7205 = AD 4195 + 7 × 430
+
 ### AD 7205 = AD 5 + 2 × 3600
 Under Exploration:
 
 Full integration of SKL Pillar connections
 Additional factorizations of 129430
 Relationship to Daniel 12:12 (1335 days)
+
 ### THEOREM P45 — THE CUMULATIVE ABRAHAM LOCK (n² × 70)
 Source-status note: [NEW DISCOVERY]
 
@@ -3120,6 +3149,7 @@ Historical Lock:
 
 Cumulative Abraham Birth: 2435-2438 BC (depending on manuscript tradition)
 P45 targets the cumulative chronology, not the standard 2166 BC
+
 #### P45.2 — THE 4600-YEAR COHERENCE BRIDGE (2 × 2300)
 The Bridge Calculation:
 $$2435 \text{ BC} \rightarrow \text{AD } 2166 = 4600 \text{ years}$$
@@ -3169,7 +3199,7 @@ P45 extends the ×70 Family to a Tredectet (13 primes):
 | P41 | 41² × 69 (→70) | 537 BC | Exile Terminus |
 | P42 | 42² × 70 | AD 4195 | 42 Months (Revelation) |
 | P43 | 43² × 70 | AD 7205 | 1290 Days (Daniel 12) |
-| P44 | 44² × 70 | AD 33 | Christ’s Death |
+| P44 | 44² × 70 | AD 35 | Christ’s death (AD 33 comparison) |
 | P45 | 45² × 70 | 2436 BC | Abraham Cumulative |
 | P48 | 48² × 70 | 5556 BC | LXX Adam |
 | P49 | 49² × 70 | 3116 BC | Noah’s Rest |
@@ -3179,6 +3209,7 @@ The Abraham Pair (P40 and P45):
 P40: 40² × 70 → AD 2165 (Protocol 1 counterpart of Regular Abraham, 2166 BC)
 P45: 45² × 70 → 2436 BC (Cumulative Abraham Birth)
 Bridge: 4600 years (2 × 2300) unifies both traditions
+
 ### THEOREM P46 — THE MASTER OF THE LXX HARMONIC (n² × 75)
 
 Modal-state note [P46 LXX HARMONIC MASTER STATE]:
@@ -3227,6 +3258,7 @@ Significance:
 
 AD 1405/1406 counterpart display = strict AD 1405 plus visible Conquest-week / numeric-year AD 1406 display label (Entry into the Land / Tabernacle at Gilgal)
 The Ordinal Squared Law applied to the Abrahamic/Entry Unit (75)
+
 #### P46.3 — THE 23-CYCLE GEAR (23 × 6900)
 The Critical Pattern:
 $$158700 \div 6900 = 23 \text{ cycles}$$
@@ -3280,6 +3312,7 @@ Machine Guard: The coefficient 67.5 is an Exact Half ($135/2$). It is permitted 
 
 14466 BC resonates with 1446.6 BC (decimal moment of Exodus/Tabernacle construction)
 P46 (The Temple Prime) connects the Deep-Time Tabernacle (14466 BC) to the Conquest counterpart field (AD 1405 strict / AD 1406 display by File_51a / File_09 precedent)
+
 #### P46.6 — THE LXX CREATION LOCK (23 × 6600)
 The Span to LXX Creation:
 $$157296 – 5496 = 151800$$
@@ -3335,7 +3368,7 @@ P46 extends the ×70 Family to a Quattuordectet (14 primes), though P46 uses n²
 | P41 | 41² × 69 (→70) | 537 BC | Exile Terminus |
 | P42 | 42² × 70 | AD 4195 | 42 Months (Revelation) |
 | P43 | 43² × 70 | AD 7205 | 1290 Days (Daniel 12) |
-| P44 | 44² × 70 | AD 33 | Christ’s Death |
+| P44 | 44² × 70 | AD 35 | Christ’s death (AD 33 comparison) |
 | P45 | 45² × 70 | 2436 BC | Cumulative Abraham |
 | P46 | 46² × 75 | AD 1405 strict / AD 1406 display | LXX Harmonic Master |
 | P48 | 48² × 70 | 5556 BC | LXX Adam |
@@ -3410,15 +3443,15 @@ Widened cross-rail span: 157296 − 31716 = 125580
 
 | Calendar System | Year Length | P23→P46 Encoding |
 | --- | --- | --- |
-| Lunar Squared | 354.37 days | √125580 = 354.37 (the lunar year!) |
+| Lunar Squared | 354.37 days | √125580 ≈ 354.37 to two decimal places |
 | Solar | 365.25 days | `125580` as widened `+30` Pillar span; raw Q gap is `125550` |
 | Prophetic | 360 days | 125580 × 70/69 = 127400 |
 | Enochian | 364 days | ≈ 126000 |
 
 The Lunar Year Lock:
-$$\sqrt{125580} = 354.37 \text{ days} = \text{Lunar Year}$$
+$$\sqrt{125580} \approx 354.37 \text{ days}$$
 
-The widened P23→P46 span is the square of the lunar year — encoding the Jewish festival calendar!
+The square root of the widened span and the lunar year of 354.367 days in Appendix B both round to 354.37 days. The link to the festival calendar is interpretive.
 
 The Prophetic Conversion:
 $$125580 \times \frac{70}{69} = 127400 \text{ years of 360 days}$$
@@ -3685,6 +3718,7 @@ Josephus places Herod's temple project in the eighteenth year of Herod's reign. 
 Historical Lock:
 
 21/20/19 BC start field: Herod begins rebuilding / expanding the Temple in Jerusalem. This is the temple field referenced in John 2:19-20, with 20 BC functioning as the approximate center / average.
+
 #### P47.2 — THE JOHN 2:19-20 CONNECTION (“46 Years”)
 The Gospel Record:
 
@@ -3709,6 +3743,7 @@ The source's earlier ministry-adjacent display is not retained as a John 2 histo
 
 Structural inference:
 P47 targets the Herodian Temple field at the edge of the historically likely start window. This supports the Temple Pair with P46 while keeping John 2's forty-six-year historical marker distinct from File_33's Christological display states.
+
 #### P47.3 — THE KEY OF 23 EXPANSION (46 → 50)
 The John 8:57 Connection:
 
@@ -3746,6 +3781,7 @@ The Theological Progression:
 P46: Tabernacle enters the Land (AD 1405/1406 counterpart display) — the shadow
 P47: Herod’s Temple (21 BC) — the building Christ compared to His body
 Christ: “Destroy this temple and in three days I will raise it up” — the fulfillment
+
 #### P47.5 — THE 100× RATIO PRINCIPLE
 The Potential Micro-Scale:
 If the 100× ratio reduces 50 years to 0.5 years (6 months), this may encode additional precision in the Passion timeline:
@@ -3803,34 +3839,42 @@ Meaning: The Restoration (49 = Jubilee) of the Bondage (430). P18 connects the R
 
 Modal-state note [SPECIAL RESOLUTION STATE]:
 This section opens special resolution protocols. These are local prime-grid resolution states and must not be generalized into default File_33 operators without an explicit section-level opening.
+
 ### 3.1 The Infinite Fall (P31)
-P31 (The Inverse of 13) maps the specific timing of the Fall of Man.
 
-Macro: P31 base rail (72216 BC) → LXX Creation Year 6 (5556 BC) = 66660 Years
+Here 31 is the inverse of 13 by digit reversal. The author pairs P31 with the Fall on Day 13 of the two-week Creation pattern. The P31 base at 72216 BC and LXX Creation Year 6 at 5556 BC supply the whole years.
 
-Micro: Adam created Day 6. Fall occurs Day 13, Hour 16 (4 PM “Cool of the Day”).
+**72216 − 5556 = 66660 years**
 
-Hebrew day begins at sunset (Hour 0)
-“Cool of the day” (evening breeze, Gen 3:8) ≈ 4:00 PM
-4 PM is the 16th Hour of the 24-hour cycle
-Calculation:
-$$16 \text{ Hours} \div 24 = \frac{2}{3} = 0.666… \text{ Days}$$
+#### Two readings of the hour of the Fall
 
-The Span (Days): From Creation of Man (End of Day 6) to Fall (Day 13, Hour 16):
-$$6 \text{ Full Days} + 0.666… \text{ Days} = 6.666… \text{ Days}$$
+Adam is created on Day 6. From the **end of Day 6** to the **opening of Day 13**, six full days pass (Days 7 through 12). Use the same convention at both boundaries. The remaining fraction is 16 hours in either reading.
 
-The Holographic Fusion:
+| Reading | Opening of Day 13 | How the 16 hours are counted | Proposed time of the Fall |
+|---|---|---|---|
+| Evening to evening | 6 pm the preceding evening | 6 hours to midnight and 10 more to the Fall | **About 10 am** |
+| Mean of evening and morning | Midnight, halfway between the preceding 6 pm and the following 6 am | At 4 pm the evening count is 22 hours and the morning count is 10 hours. Their mean is (22 + 10) ÷ 2 = 16 hours. | **About 4 pm**, associated with the “cool of the day” |
 
-The Macro-Scale (Years) provides the integer: 66660
-The Micro-Scale (Days as Years) provides the fractal: 6.666…
-Total Span: 66660 + 6.666… = 66666.666… Years
-Resolution (The 77-Fold Redemption):
+These are two possible readings of the same Fall. The first counts directly from evening. The second averages the two elapsed counts **at the same instant**. It gives the same result as counting from midnight. Genesis 3:6–8 places the eating of the fruit before the encounter in the cool of the day. The passage gives no clock time for either event. The afternoon association is the author’s proposed reading.
+
+**The same midpoint at the Mirror.** In File_74 §§0.1 and 2.1–2.2 the Roman civil boundary at midnight falls six hours after the evening opening and six hours before the morning opening. File_78 §§1.1–1.3 follows the corresponding Tishri and Nisan phases for seven full years each. On its local 360-day scale, the midpoint between Tishri 1 and the following Nisan 1 is (180 + 360) ÷ 2 = 270 elapsed days. The close of Day 270 gives way to the opening of Day 271, mapped to January 1, AD 1. This comparison precedes Mod0.5 rounding.
+
+#### The Holographic Fusion
+
+In either reading, 16 ÷ 24 = ⅔ of a day ([Revelation 8:12](https://www.biblegateway.com/passage/?search=Revelation%208%3A12&version=NIV)). The interval from the end of Day 6 is therefore **6 + ⅔ = 6⅔ days**. Under the day-year correspondence, count that interval once as 6⅔ years.
+
+**66660 + 6⅔ = 66666⅔ = 66666.666… years**
+
+The repeating sixes give the comparison its name, “The Infinite Fall.”
+
+#### Resolution (The 77-Fold Redemption)
 
 Span to Conquest: P31 `M` rail (72246 BC) → 1406 BC = 70840 Years
 Expansion (25/23): 70840 × 25/23 = 77000 Years
 The “77-fold” forgiveness (Gen 4:24, Matt 18:22) completely overwrites the “666” of the Fall
 The Land (1406 BC) heals the Earth (5556 BC)
-The 13 × 5555 Christ-Lock:
+
+#### The 13 × 5555 Christ-Lock
 
 Anchor: 72216 BC
 Target: 1 BC (Conception Era)
@@ -3839,48 +3883,25 @@ Formula: 13 × 5555 = 72215
 Meaning: The Messiah (1 BC) enters the world to take the “Rebellion of Creation” (13 × 5555) upon Himself.
 
 ### 3.2 The Babylonian Resolution (P29)
-P29 resolves the tension between the “66 Year” historical exile (606-540 BC) and the “70 Year” prophetic exile (606-536 BC).
 
-Base P29 (Beast Track):
+P29 connects two counts that start at `606 BC`. The first reaches the year of Babylon’s last full Feast of Tabernacles in `540 BC`. The second reaches the restoration date in `536 BC` and corresponds to the prophetic seventy years of Jeremiah 25:11.
 
-Anchor: 67206 BC
-Target: 606 BC (Start of Exile)
-Span: 67206 − 606 = 66600 Years
-Formula: 666 × 100
-Historical Add: The Exile lasts 66 years (606 BC to Fall of Babylon 540 BC)
+| Track | P29 anchor | Calculation on whole-year labels | Count from 606 BC |
+|---|---:|---|---|
+| Beast · judgment | Base `67206 BC` | `67206 − 606 = 66600 = 666 × 100`, then `66600 + 66 = 66666` | `606 − 540 = 66` |
+| Sanctuary · restoration | Apparent `M` rail `67236 BC` | `67236 − 536 = 66700 = 29 × 2300` | `606 − 536 = 70` |
 
-Total: 66600 + 66 = 66666
-Event: Daniel 5 (Handwriting on the Wall). The Beast count is finished.
-Mirror P29 (Sanctuary Track):
+**The feast and the fall of Babylon.** In the day-year comparison of `File_38` §5.6, Tishri 15 corresponds to the feast in `540 BC` and Tishri 16 to the fall in `539 BC`. The first year opens the final three and a half years to Nisan `536 BC`. The integer calculation uses year labels. It gives `67206 − 540 = 66666`. Extending the count to the year of the fall gives `67206 − 539 = 66667`.
 
-Anchor: 67236 BC
-Target: 536 BC (End of 70 Years)
-Span: 67236 − 536 = 66700 Years
-Formula: 29 × 2300
-The Dual-Track Resolution:
-This explains why Scripture uses 70 Years (Jeremiah 25:11) while history records 66 Years. The Prime Grid runs both tracks simultaneously via the base rail and `M` rail / apparent rail.
+The author reads the numbering of the kingdom in Daniel 5 as the judgment signified by the Beast count. The writing on the wall and the fall belong to the following year in this comparison. The paired labels in `File_17` §2.3 serve a separate calculation.
 
-| Track | Anchor | Span Formula | Target Date | Duration Implied | Meaning |
-| --- | --- | --- | --- | --- | --- |
-| Beast Track | P29 base rail | 666 × 100 | 606 BC | 66 Years (to 540) | Judgment (66666) |
-| Sanctuary Track | P29 `M` rail | 29 × 2300 | 536 BC | 70 Years (from 606) | Restoration (66700) |
-
-The “Mene” Calculation (Daniel 5):
-
-The phrase “You have been numbered (Mene)” is a precise statement of chronological accounting
-God had literally counted the years of the “Beast System” from P29 to that very night
-The sum was 66666
-When the counter hit 66666, the wall was written, and the city fell
-The Priestly Multiplier:
-The P29 `M` rail Span (66700 years) is exactly 25 times the MT Creation-to-Exodus span (2668 years):
-$$2668 \times 25 = 66700$$
-
-The Restoration from Babylon is the “Priestly Perfection” (×25) of the original Exodus.
+**The priestly multiplier.** The Sanctuary span also equals `25` times the MT Creation-to-Exodus span of `2668` years. In this reading, `2668 × 25 = 66700` expresses the restoration from Babylon as the priestly perfection of the original Exodus.
 
 ## SECTION 4: THE ORIGIN CODE (P1 & P2)
 
 Modal-state note [ORIGIN / A-SPACE STATE]:
 This section opens early-prime origin states. Where P2 or the Christological 6 BC / AD 25 bridge is invoked, treat it as the File_32 P2 negative-polarity / signed A-space bridge, not as ordinary Coordinate Mirror or positive P2 `M` rail.
+
 ### THEOREM P1.0 — THE FOUNDATION (The Seed of 6)
 The Definition: A Prime Quadruple is a set {k, k+2, k+6, k+8}.
 
@@ -4015,6 +4036,7 @@ The 60 × 70 Theology:
 60 = Time (Sexagesimal)
 70 = Covenant (Nations/Weeks)
 4200 = “Covenant Time” — the span from Creation’s climax to the Exodus generation
+
 #### P12 — THE GOVERNMENT LOCK
 Ordinal (n): 12 (Government / Tribes of Israel)
 OEIS Value: 9431
@@ -4054,6 +4076,7 @@ The 8888 Lock (Quadruple New Beginning):
 8 = New Beginning
 8888 = Quadruple New Beginning
 538 BC = Israel’s restoration from Babylon
+
 ### The Joseph-Government Theology
 
 | Element | P11 (Joseph) | P12 (Government) |
@@ -4099,6 +4122,7 @@ The Sothic Cycle exists because of the 4-year leap day gap
 P16 = 4² (The Square of 4)
 The “Square of 4” prime generates the “Decimal Sothic Cycle” (10 × Cycle-of-4)
 Result: P16 marks the exit from Egypt using Egypt’s own astronomical measure
+
 #### P16.2 — THE 100× SCALE (P16 ↔ P50 Parallel)
 P16 mirrors P50’s 100× scaling methodology, connecting to the “4th Generation” promise of Genesis 15:16.
 
@@ -4141,6 +4165,7 @@ The Moses Connection:
 Moses: 40 years in Egypt + 40 years in Midian + 40 years in Wilderness = 120 years
 The Exodus occurs at Moses’ age 80 (2 × 40)
 P16 (4²) = the “completion” of the 4-based structure
+
 #### P16 SUMMARY
 P16 is the Egyptian Deliverance Prime:
 
@@ -4197,16 +4222,16 @@ This mirrors the 100× methodology established in P16 and P50:
 | Combined | 180.5 years | 18050 |
 
 The Aaron-Moses Connection:
-Aaron and Moses died exactly 0.5 years apart in 1406 BC:
+The half-year comparison uses Aaron’s death in Av of 1407 BC and Moses’ death in the winter phase of 1406 BC.
 
 Aaron: 1st day of 5th month (Numbers 33:38)
 Moses: End of 12th month / Start of 1st month
-The 0.5-year gap at 1406 BC is encoded in P19’s 18050 span.
+The schematic half-year separation is encoded in P19’s 18050 span.
 
 #### P19.4 — THE BAHAI WITNESS
 The Bahai calendar, which uses a 19 × 19 = 361 year structure, began in 1844 AD:
 
-$$1406 \text{ BC} + (9 \times 361) = 1406 + 3249 = 1844 \text{ AD} – 1$$
+$$1406 + 1844 - 1 = 3249 = 9 \times 361$$
 
 9 = 3² (Completion squared)
 361 = 19² (Metonic squared)
@@ -4219,6 +4244,7 @@ The Sumerian King List uses both 360 and 361-year systems, proving the antiquity
 The SKL’s antediluvian reigns use multiples of 360 (the Sar = 3600)
 But certain spans also align with 361-year cycles
 P19 encodes this dual system at the exact point where Israel transitions from Egyptian bondage (360-day calendar) to the Promised Land
+
 #### P19 SUMMARY
 P19 is the Calendar Convergence Prime:
 
@@ -4281,7 +4307,7 @@ The 21st Prime generates 441 Jubilees to reach the Cube of 6 (216 BC).
 ## SECTION 6: THE P26 BEAST LOCK
 
 Modal-state note [P26 SYMBOLIC / PRECISE TARGET SPLIT]:
-This section opens the P26 Beast Lock. The BC target `666 BC`, symbolic AD target `AD 666`, and precise civil-span coordinate `AD 665` remain distinct states. Pass 2 preserves the source `AD 665/666` display without collapsing it.
+This section opens the P26 Beast Lock. The BC target `666 BC`, symbolic AD target `AD 666`, and precise civil-span coordinate `AD 665` remain distinct states. This study preserves the source `AD 665/666` display without collapsing it.
 Source-status note: [DISCOVERED BY PRESSURE TEST — CANONIZED IN File_32, REFERENCED IN File_33]
 
 P26 is the “Double Curse” prime (26 = 13 + 13). It targets both instances of 666 (BC and AD) through multiple interlocking formulas, proving it is the designated “Beast Prime” in the grid.
@@ -4307,6 +4333,7 @@ The 130 Significance:
 130 = 13 × 10 (Curse × Divine Order)
 130 = Age of Adam at Seth’s birth (Gen 5:3) — the “restart” after Abel’s death
 130² × 3 = The Curse Squared × Trinity
+
 ### 6.2 The AD 666 Lock (130 × 400)
 Formula: 130 × 400 = 52000
 
@@ -4323,6 +4350,7 @@ The 13000 × 4 Significance:
 13000 = 13 × 1000 (Rebellion × Divine Day)
 × 4 = The Four Corners of the Earth
 The Beast’s dominion extends across all creation for 13 Divine Days
+
 ### 6.3 The Dual-666 Summary
 
 | Target | Anchor | Span | Formula | Alternate |
@@ -4340,6 +4368,7 @@ The Gap Between Targets:
 666 BC to AD 666 = 1331 Years
 1331 = 11³ (The Cube of Disorder)
 The Beast’s “reign” between his two chronological markers is the Cube of the Disorderly Prime (11)
+
 ## Conclusion
 File_33 confirms that the Prime Grid operates on a strict Ordinal Authentication Protocol.
 
@@ -4361,12 +4390,13 @@ Multi-File Coherence: P17’s target of 726 BC converges with the 1876 BC Super-
 The ×70/×75 Quindectet: P27, P32, P33, P37, P38, P40, P41, P42, P43, P44, P45, P46, P47, P48, P49 (15 primes) use n² × 70 or n² × 75 to span Creation → Christ’s Death → Prophetic Timeline → Temple Theme. P46 and P47 form a ×75 Temple Pair: P46 (LXX Harmonic Master) targets the Tabernacle (AD 1405/1406 counterpart display), while P47 (Herod’s Temple Lock) targets 21 BC, connecting to Christ’s words in John 2:20 and 8:57.
 The LXX Harmonic Master (P46): P46 (where 46 = 2 × 23) is the Ordinal Key to the Key of 23 itself. Using 46² × 75 = 158700 = 69 × 2300 = 23 × 6900, P46 generates exactly 23 cycles of the 6900-year LXX Harmonic to reach AD 1405/1406. The span expands via 70/69 to 70 × 2300 = 161000, converting “Incomplete” (69) to “Covenant Complete” (70). P46 targets every major node as a multiple of 23: AD 1405/1406 (23 × 6900 display), LXX Creation 5496 BC (23 × 6600), MT Creation 4116 BC (23 × 6660 = Beast Lock), and Cumulative Creation 14466 BC (23² × 270 = Tabernacle Resonance).
 The Herod’s Temple Lock (P47): P47 continues the temple theme from P46, using 47² × 75 = 165675 to target 21 BC as the leading edge of the Herodian Temple start field. Historical source-control recognizes a 21/20/19 BC field, with 20 BC as center / average, and the John 2 forty-six-year marker pointing to the AD 26/27/28 ministry field. The 46 → 50 expansion via Key of 23 (46 × 25/23 = 50) remains a structural / theological resonance linking John 2:20 to John 8:57, with the P47 grid target 21 BC + 50 = AD 30. P46 and P47 form a ×75 Temple Pair: P46 targets the Tabernacle counterpart field, P47 targets Herod’s Temple — shadow to fulfillment in Christ.
-The 70/69 Expansion Architecture & Symmetric 1080 Ladder (P28-P36): The complete Sanctuary Ennead demonstrates a secondary structural layer that the source labels MATHEMATICAL CERTAINTY. The inherited source pressure score `20/20` is corrected as source-history error; the visible appendix score recomputes to `19/20`. Each prime expands via the Key of 23 ratio (70/69) to target thematically linked events. The expansion divisors (920, 960, 1000, 1040, 1060 | 1080 | 1100, 1120, 1160, 1200) form a palindromic symmetry around the center axis of 1080. Three “Backbone” primes (P30, P33, P36) have directly 69-divisible spans requiring no adjustment. The adjustments (0, ±460, ±920) are source-presented as the constrained values that force primes into this symmetric lattice while hitting valid historical targets. P36 is the capstone: its span to Christ (4830 = 69 × 70) directly encodes the ratio governing the expansion architecture. Pass 4 classifies this as self-referential structural closure.
+The 70/69 Expansion Architecture & Symmetric 1080 Ladder (P28-P36): The complete Sanctuary Ennead demonstrates a secondary structural layer that the source labels MATHEMATICAL CERTAINTY. The inherited source pressure score `20/20` is corrected as source-history error; the visible appendix score recomputes to `19/20`. Each prime expands via the Key of 23 ratio (70/69) to target thematically linked events. The expansion divisors (920, 960, 1000, 1040, 1060 | 1080 | 1100, 1120, 1160, 1200) form a palindromic symmetry around the center axis of 1080. Three “Backbone” primes (P30, P33, P36) have directly 69-divisible spans requiring no adjustment. The adjustments (0, ±460, ±920) are source-presented as the constrained values that force primes into this symmetric lattice while hitting valid historical targets. P36 is the capstone: its span to Christ (4830 = 69 × 70) directly encodes the ratio governing the expansion architecture. This study classifies this as self-referential structural closure.
 The Jubilee Capstone (P50): The 50th Prime scales the Patriarchal era by 100×, proving that 1876 BC (the Nexus) is the micro-fractal of a 187656 BC macro-structure. Abraham’s entire life (75-25-75) is encoded at 100× magnification, and all prophetic streams (Exodus 1290, Sojourn 4×430, Half-Time 180) converge at 156 BC before flowing to Christ.
 The Davidic Giant-Slayer (P39): P39 targets King David (1006 BC) via the Enochian Calendar (364 × 250 = 91000) and the Algebra of Reconciliation (77 × 1300 = 100100). The ordinal 39 = 3 × 13 represents the “Triple Rebellion” / “Accursed Seed” (Goliath/Nephilim), while David executes Enoch’s judgment against the Watchers’ offspring. The throne of David is chronologically secured by the mathematics of Forgiveness.
 The P46 SP Noah Connection: P46 (= 69 × 2300) targets the Conquest (1406 BC), which expands by the Sanctuary Constant (+2300) to reach 3706 BC — Noah’s birth in the Samaritan Pentateuch (SP). The 650-year gap between SP Noah (3706 BC) and MT Noah (3056 BC) = 13 × 50 (Curse × Jubilee), proving both manuscript traditions are complementary witnesses encoded in the Prime Grid. P46 links the two “giant destructions” (Flood and Conquest) through exactly 2300 years.
-The P23-P46 Master Key: the raw prime-start gap between the Messiah Prime (P23) and its Double (P46 = 2 × 23) is `125550`, while the widened `+30` Pillar span is `125580`. The widened span encodes: (a) the Lunar Year Squared (√125580 = 354.37 days), (b) the Cumulative Creation-to-Exodus span at 10× scale (12558 × 10), (c) Daniel’s 70 Weeks as the average per patriarch (12740 ÷ 26 = 490), and (d) all four biblical calendar systems (Lunar, Solar, Prophetic, Enochian) through conversion ratios. The widened P23→P46 span is the architectural key linking calendar systems to genealogical structure.
+The P23-P46 Master Key: the raw prime-start gap between the Messiah Prime (P23) and its Double (P46 = 2 × 23) is `125550`, while the widened `+30` Pillar span is `125580`. The widened span encodes: (a) the Lunar Year Squared (√125580 ≈ 354.37 days), (b) the Cumulative Creation-to-Exodus span at 10× scale (12558 × 10), (c) Daniel’s 70 Weeks as the average per patriarch (12740 ÷ 26 = 490), and (d) all four biblical calendar systems (Lunar, Solar, Prophetic, Enochian) through conversion ratios. The widened P23→P46 span is the architectural key linking calendar systems to genealogical structure.
 The P23 70/69 Expansion Architecture: P23 operates with the same 70/69 expansion mechanism as P46, but at 1/6th scale (23 × 1150 = 26450 vs. 69 × 2300 = 158700). The architecture encodes the Cumulative Flood (5296 BC / 4836 BC), the SP Creation (4446 BC via +390 Curse expansion), and Christ at both birth (6 BC) and ministry (AD 25) through the Mod 30 Lock. Under the Prime-Polarity Correction, `AD 25` is the P2 negative-polarity / signed A-space bridge target, while `36 BC` remains the positive P2 `M⁺` rail. The spans 5290 = 23 × 230 and 4830 = 69 × 70 prove the Key of 23 signature, with 4830 × 70/69 = 70² (Covenant Squared). P23 and P36 both converge on 4836 BC through different paths, confirming this is a constant mechanism across 23-multiple primes.
+
 ### The Complete Arc (P1 → P50):
 
 | Prime | Function | Target |
@@ -4384,7 +4414,7 @@ The P23 70/69 Expansion Architecture: P23 operates with the same 70/69 expansion
 | P41 | Exile Terminus (41² × 69→70) | 537 BC (Daniel 9) |
 | P42 | 42nd Generation (42² × 70) | AD 4195 |
 | P43 | Daniel 12 Extension (43² × 70) | AD 7205 |
-| P44 | Christ’s Death (44² × 70) | AD 33 |
+| P44 | Christ’s death (44² × 70) | AD 35 calculated, AD 33 comparison |
 | P45 | Cumulative Abraham (45² × 70) | 2436 BC |
 | P46 | LXX Harmonic Master (46² × 75) | AD 1405/1406 (23 × 6900 display) |
 | P47 | Herod’s Temple Lock (47² × 75) | 21 BC (→ Christ) |
@@ -4466,7 +4496,7 @@ The Ordinal Squared Master Table
 | P42 | 14006 BC | 18200 | 364 × 50 | Enochian-Jubilee Lock |
 | P43 | AD 7205 | 129430 | 43² × 70 | Daniel 12 Extension |
 | P43 | 1446 BC | 120750 | 5250 × 23 | Exodus Lock |
-| P44 | AD 33/35 | 135520 | 44² × 70 | Christ’s Death |
+| P44 | AD 35 | 135520 | 44² × 70 | Christ’s death (AD 33 comparison) |
 | P45 | 2436 BC | 141750 | 45² × 70 | Cumulative Abraham |
 | P46 | AD 1405 strict / AD 1406 display | 158700 | 46² × 75 = 69 × 2300 | LXX Harmonic Master |
 | P46 | 5496 BC | 151800 | 23 × 6600 | LXX Creation Lock |
@@ -4555,13 +4585,15 @@ The gap between P48’s target (LXX Creation) and P27’s target is exactly 1260
 ### The Manuscript Tradition Weave (LXX / MT / SP / SKL)
 The Prime Grid encodes the relationships between manuscript traditions using the prophetic constants 1260, 1440, and 1080.
 
-From LXX Creation (5556 BC):
+Begin at LXX Creation Year 6, **5556 BC**, with the native second Cainan and Terah +60. The three traditions use the full Sojourn comparison (File_71 §1.2).
 
 | Span | Formula | Target | Significance |
 | --- | --- | --- | --- |
 | + 1260 | 3.5 × 360 | 4296 BC | P27 Target |
-| + 1440 | 4 × 360 | 4116 BC | MT Creation |
-| + 1080 | 3 × 360 | 4476 BC | SP Creation (without +60 Terah) |
+| + 1440 | 4 × 360 | 4116 BC | MT Year 6 without Terah +60 |
+| + 1080 | 3 × 360 | 4476 BC | SP Year 6 with Terah +60 |
+
+The SP divides the 1440 years into `5556 − 4476 = 1080` and `4476 − 4116 = 360`. [File_26 §8.4](File_26.Precessional_Bridge_430_432_Shift.md#84-how-the-dates-interlock-at-2856-bc) compares these Year 6 dates with the 1440 years between the two outer SKL positions.
 
 The Two Paths to the SKL Anchor (2856 BC):
 
@@ -4587,7 +4619,7 @@ Four primes use the identical formula (n² × 70) to target the foundational fig
 | P48 | 6 × 8 (Man × New Beginning) | 48² × 70 | 161280 | 5556 BC | Adam (Creation) |
 | P27 | 3³ (Cube of Completion) | 27² × 70 | 51030 | 4296 BC | Manuscript Bridge |
 | P37 | Prime of Primes | 37² × 70 | 95830 | 2006 BC | Jacob (Israel) |
-| P44 | 4 × 11 (Earth × Transition) | 44² × 70 | 135520 | AD 33/35 | Christ (Death) |
+| P44 | 4 × 11 (Earth × Transition) | 44² × 70 | 135520 | AD 35 | Christ’s death (AD 33 comparison) |
 
 ### THEOREM P44 — THE DEATH OF CHRIST (n² × 70)
 Ordinal (n): 44 = 4 × 11 (Earth × Transition) or 22 + 22 (Double Witness)
@@ -4598,33 +4630,33 @@ Base rail (B): 135456 BC
 Primary Formula: 44² × 70
 $$44^2 \times 70 = 1936 \times 70 = 135520$$
 
-Verification:
+**Calculated endpoint and Passion comparison.** The apparent P44 date is fixed at `135486 BC`. Crossing from BC to AD at the same season requires subtracting one because the civil calendar has no year zero.
 
-Anchor: P44 `M` rail (135486 BC)
-Target: AD 35
-Span: 135486 + 35 − 1 = 135520 ✓
-The Shem +2 Anomaly:
-The ±2 year variance (AD 33 vs AD 35) is accounted for by the Shem +2 adjustment documented in File_00 and File_18. This allows 44² × 70 to target AD 33 (the Death of Christ) precisely.
+| Role | Endpoint | Elapsed years from 135486 BC |
+|---|---:|---:|
+| Exact result of `44² × 70` | AD 35 | `135486 + 35 − 1 = 135520` |
+| Literal Passion date used for comparison (`File_13`) | AD 33 | `135486 + 33 − 1 = 135518` |
+
+The two years recall the difference between Shem’s first two Gears. That analogy leaves the prime date fixed. A separate comparison in `File_78` §9.2 explains how the two dates can coincide on the Rounded scale. From `6 BC`, AD 33 lies `38` years later. Mod5 rounds `38` to `40`, which gives AD 35. The P44 calculation itself reaches AD 35 directly.
 
 The 44 Significance:
 
 44 = 4 × 11 (Earth × Disorder—Christ overcomes the world’s disorder)
 44 = 22 + 22 (Double Hebrew Alphabet—the complete testimony)
 44 = The number of months in certain prophetic reckonings
+
 ### The Creation-To-Cross Span (P48 → P44)
 The ×70 Quartet spans from Adam’s Creation to Christ’s Death:
 
 | From | To | Span | Significance |
 | --- | --- | --- | --- |
-| 5556 BC (P48 / Adam) | AD 33 (P44 / Christ) | 5588 Years | Creation to Redemption |
+| 5556 BC (P48 / Adam) | AD 33 (Passion comparison) | 5588 Years | Creation to Redemption |
 
 Factorization of 5588:
-$$5588 = 4 \times 1397 = 4 \times 7 \times 199.57…$$
+$$5588 = 4 \times 1397 = 4 \times 11 \times 127 = 4 \times 7 \times (199 + 4/7)$$
 
-Alternative via the targets:
+Using the calculated targets of P48 and P44 gives `5556 + 35 − 1 = 5590 = 13 × 430` (Rebellion × Sojourn).
 
-P48 Target (5556 BC) to P44 Target (AD 35) = 5556 + 35 − 1 = 5590
-5590 = 13 × 430 (Rebellion × Sojourn)
 The Theological Arc:
 The ×70 formula (n² × 70) governs the entire span from the First Adam to the Last Adam. The number 70 (Nations/Covenant) multiplied by the squared ordinal creates the “Weight of History” that Christ bears on the Cross.
 
@@ -4632,8 +4664,9 @@ The Span Structure (Revised):
 
 P48 → P27: 5556 − 4296 = 1260 (Tribulation)
 P27 → P37: 4296 − 2006 = 2290 ≈ 2300 (Sanctuary, −10)
-P37 → P44: 2006 BC to AD 33 = 2038 ≈ 2000 + 38 (2 Divine Days + Israel’s “generation”)
-P48 → P44: 5556 BC to AD 33 = 5588 (Creation to Cross)
+P37 to the Passion comparison gives `2006 BC to AD 33 = 2038 = 2000 + 38` (two Divine Days and Israel’s “generation”).  
+P48 to the Passion comparison gives `5556 BC to AD 33 = 5588` (Creation to Cross).
+
 ### THEOREM P49 — THE REST LOCK (7⁴ × 70)
 
 Modal-state note [P49 REST STATE]:
@@ -4709,7 +4742,7 @@ The ×70 pattern now spans five primes covering the entire redemptive narrative:
 | P49 | 7² | 49² × 70 (= 7⁴ × 70) | 3116 BC | Noah Born | Rest from Curse |
 | P27 | 3³ | 27² × 70 | 4296 BC | Manuscript Bridge | Tradition Weave |
 | P37 | Prime | 37² × 70 | 2006 BC | Jacob Born | Israel |
-| P44 | 4 × 11 | 44² × 70 | AD 33 | Christ Dies | Redemption |
+| P44 | 4 × 11 | 44² × 70 | AD 35 | Christ’s death (AD 33 comparison) | Redemption |
 
 The Arc of the ×70:
 
@@ -4736,6 +4769,7 @@ The Factorization:
 490 = Daniel’s “70 Weeks” — the prophetic measure of redemption
 5 = Grace
 5 × 490 = Grace × Redemption Cycles = The Flood-to-Messiah span
+
 ### The Theological Triad Of “Rest”
 Three figures bear the “Rest/Salvation” mandate, each with increasing fulfillment:
 
@@ -4789,6 +4823,7 @@ The 50² Harmonic:
 
 Isaac’s offset: 25 × 100 = 2500 = 50 × 50
 The Jubilee Squared marks the birth of the Promised Seed
+
 #### P50.2 — THE HALF-CYCLE HARMONIC (P4 ↔ P50)
 P50 connects to P4 (the Exodus Prime) through the “halving” principle:
 
@@ -4903,12 +4938,13 @@ P50 is the Jubilee Capstone—the prime that unlocks the decimal relationship be
 Source-status note: [FOUNDATIONAL DISCOVERY]
 The widened span between the Messiah Prime (P23) and its Double Witness (P46), distinguished from the raw Q gap, functions as the Master Gear of biblical calendrics. It harmonizes the Solar, Lunar, Priestly, Prophetic, and Enochian cycles.
 Raw Q gap: $157271 - 31721 = \mathbf{125550}$. Widened span: $157296 \text{ (P46 `M` rail)} - 31716 \text{ (P23 base rail)} = \mathbf{125580 \text{ years}}$.
+
 ### A. THE LUNAR SQUARE LOCK
 $$\sqrt{125580} = \mathbf{354.37…}$$
 Lunar Year Length: 354.367 days.
-Verdict: The widened P23-P46 span is the Square of the Lunar Year.
+Verdict: The comparison agrees to two decimal places in days. The square of 354.367 is 125575.970689.
 B. THE RING GEAR LOCK (Solar $\leftrightarrow$ Priestly)
-Testing against the Ring Gear (25/23) from File_31:
+Testing against the Ring Gear (25/23) from File_11:
 $$125580 \text{ Solar Yrs} \times \frac{25}{23} = \mathbf{136500 \text{ Priestly Yrs}}$$
 Verification: $125580 \div 23 = 5460$ (Integer).
 Significance: The widened span is perfectly geared to the 23-year solar/priestly cycle.
@@ -4920,12 +4956,13 @@ Prophetic (360): $127400 \times 360 = \mathbf{45864000 \text{ Days}}$.
 Enochian (364): $126000 \times 364 = \mathbf{45864000 \text{ Days}}$.
 (Derived via Solar/Enochian ratio).
 Conclusion: The Prime Grid encodes the exact conversion ratios required to harmonize the physical universe (Sun/Moon) with the theological timeline (Prophetic/Priestly).
-Cross-reference File_18 and File_31 for “Key of 23”for how the decimal remainder is handled.
+For the Key of 23 ratios and their remainders see File_00 §§3.1 and 3.24 and File_11.
 
-## Pass 3 Arithmetic Audit Notes Retained After Pass 4
+## Arithmetic Audit Notes
+
 
 Audit note 1 — P29-P31 inherited `Q + 30` display:
-The inherited source displays `67211 → 67241`, `69491 → 69521`, and `72221 → 72251`. Under File_32 ordinary rails, `B = Q − 5` and `M = Q + 25`, giving `67236`, `69516`, and `72246`. Pass 3 corrects the ordinary `M` rail arithmetic in the body and preserves the inherited `Q + 30` lines only as source-display residue unless a separate operator is supplied.
+The inherited source displays `67211 → 67241`, `69491 → 69521`, and `72221 → 72251`. Under File_32 ordinary rails, `B = Q − 5` and `M = Q + 25`, giving `67236`, `69516`, and `72246`. The calculation corrects the ordinary `M` rail arithmetic in the body and preserves the inherited `Q + 30` lines only as source-display residue unless a separate operator is supplied.
 
 Audit note 2 — P26 preamble shorthand:
 The preamble says `51336 + 665 = 52000`. The later P26 section correctly states `51336 + 665 − 1 = 52000`. Retain the preamble as source shorthand and use the later form for strict civil cross-axis arithmetic.
@@ -4965,12 +5002,6 @@ The P1–P100 polarity-date table from File_35 is not inserted into File_33 by a
 
 ## Prior Audit Notes Carried Forward
 
-Audit note 1 — Source status versus current revision status:
-The source header's `[LOCKED]`, `[ESTABLISHED]`, and `[ARCHITECTURAL KERNEL]` labels are preserved as source-history / source-retained theorem-status labels. Current repository status is `Final; pressure tested; File_32 alignment comparison patch applied; Prime-Polarity Correction update applied`. The source-history labels do not replace current repository status.
-
-Audit note 2 — Version residue resolved:
-The source header identifies Version 9.8, while the inherited end marker identified Version 9.6 and repeated the inherited `20/20` score. Version 9.8 is treated as the controlling source-version label. The Version 9.6 end-marker language is superseded as source-version drift and is not a competing current version.
-
 Audit note 3 — Pressure-test score conflict resolved by visible arithmetic:
 The source preamble reports `20/20`; the pressure-test appendices report `19/20 [PASSED]`. The visible appendix subtotals recompute to `19/20`: `4 + 4 + 3 + 3 + 2 + 2 + 1 = 19` out of `4 + 4 + 3 + 3 + 3 + 2 + 1 = 20`. Therefore `19/20` is the active recomputed visible appendix score. The inherited `20/20` claim is corrected as an erroneous source-history residue. A focused final pressure test of the modified P28, P40, P42, P47, and P50 sections has now been performed.
 
@@ -4986,10 +5017,11 @@ The P47 Herod Temple Lock remains structurally preserved. Historical source-cont
 Audit note 7 — File_35, File_37, File_50a, and pressure-test dependencies:
 P34 Half-Step, P23-P46-P69-P92 tetrad mechanics beyond the local P23 polarity-square correction, and Naturalized Master Table output remain dependency-controlled. `FILE_33_PRESSURE_TEST.md` is also dependency-controlled and unavailable. This file uses only the visible recomputed `19/20` score and does not infer missing pressure-test methodology or downstream table output.
 
-## Pass 4 Argument Audit Notes
+## Argument Audit Notes
+
 
 Audit note 1 — source theorem-status language:
-Pass 4 preserves source labels such as `THEOREM`, `LOCK`, `proof`, `validated`, `[LOCKED]`, and `MATHEMATICAL CERTAINTY` where they function as headings, source-status labels, or local theorem language. Active prose has been calibrated so these labels do not function as current pressure-test status or formal statistical proof.
+This study preserves source labels such as `THEOREM`, `LOCK`, `proof`, `validated`, `[LOCKED]`, and `MATHEMATICAL CERTAINTY` where they function as headings, source-status labels, or local theorem language. Active prose has been calibrated so these labels do not function as current pressure-test status or formal statistical proof.
 
 Audit note 2 — probability-model boundary:
 The `10⁻²¹` Temple Triad probability is recomputed as a conditional arithmetic product from the source-stated factors: `0.001 × 0.01 × 10⁻¹² × 10⁻⁴ = 10⁻²¹`. The phrase “effectively impossible” remains a qualitative interpretation of that conditional result. The appendix score `19/20` is recomputed from visible subtotals. The inherited `20/20` claim is corrected as source-history error. This update does not audit independence assumptions, sample-space construction, tolerance windows, or chance-model selection.
@@ -5001,39 +5033,14 @@ Audit note 4 — resolved author-decision cleanup items:
 The nonessential P40 covenant-span display is removed. P47 adjacency residue is removed. P50 decimal-scale wording is normalized as `187656 ÷ 100 = 1876.56`. AD 1406 remains a File_51a / File_09 visible Conquest-week / numeric-year display where opened, while strict Protocol 1 remains `1406 BC → AD 1405`.
 
 Audit note 5 — multi-tradition intent language:
-Where the file says MT, SP, LXX, BJ / Jubilees, SKL, or related traditions are intentional or complementary, Pass 4 classifies the claim as providential synchronization or shared-tradition structural inference unless a local section supplies textual source-control for direct scribal intent.
+Where the file says MT, SP, LXX, BJ / Jubilees, SKL, or related traditions are intentional or complementary, this study classifies the claim as providential synchronization or shared-tradition structural inference unless a local section supplies textual source-control for direct scribal intent.
 
 ## Unresolved issues
 
-No publication blocker remains. P39 alternative factorization remains audit-controlled; P37 sign-display remains audit-controlled; File_37, File_50a, File_50c, and `FILE_33_PRESSURE_TEST.md` remain dependency-controlled where cited. These items do not alter the File_33 Ordinal Authentication state, P23 / P46 Pillars state, polarity-before-Mirror hierarchy, or final status.
+P39’s alternative factorization and P37’s sign display remain subject to their audit notes. Check File_37, File_50a, File_50c and `FILE_33_PRESSURE_TEST.md` where cited. The Ordinal Authentication state, the P23 / P46 Pillars state and the polarity-before-Mirror hierarchy remain in force.
 
-## Recommended Cross-File Updates
+For P23 and P46, see File_32 Appendix A2 and §P46.12 here. Files 32 and 35 carry the P1–P100 tables. Strict Protocol 1 gives `36 BC → AD 35`. AD `36` requires a declared rounded or mod-10 display.
 
-Author-decision note:
-The author agrees with the following recommendations in principle. Updates that modify other files remain cross-file updates and are not performed inside this File_33 patch.
+## Scope of the argument
 
-1. Add or confirm a glossary entry for **File_33 Ordinal Authentication state**: Value Lock; Ordinal Lock; `n² × Unit`; `n × Constant`; forward dependency from File_32.
-2. Add a File_33-specific glossary note for **source `Mirror Date` = File_32 `M` rail / apparent rail** where the ordinary `+30` rail is active.
-3. Add a cross-file note recording the current File_33 decision that **AD 1406 as counterpart of 1406 BC** is governed by File_51a / File_09 visible Conquest-week / numeric-year display-state handling, not ordinary File_32 Protocol 1.
-4. Add a glossary entry for **symbolic AD target versus precise civil AD target**, using P26 symbolic AD `666` versus precise AD `665` as the working precedent.
-5. Add a dependency-control note for **File_50a Naturalized Master Table** as downstream computed output of File_33 if File_50a is revised.
-6. Keep the **external LXX reconstruction witness** note available in File_33 and related LXX-active prime-grid files.
-7. Add a glossary entry for **positive-polarity date-output state**: `B⁺ = Q − 5`; `M⁺ = Q + 25`; primary Prime–Civil Interface output.
-8. Add a glossary entry for **negative-polarity / signed A-space date-output state**: `N⁻₁ = Q − 16`; `N⁻₂ = Q + 14`; primary Prime–Civil Interface output where explicitly opened.
-9. Add a glossary entry for **polarity-before-Mirror hierarchy**: positive and negative prime-date outputs are primary; Coordinate Mirror is secondary agreement because the chronology itself can already be mirrored.
-10. Add a glossary entry for **P23 polarity-square lock** using `31740 = 23² × 60`, P2 positive `6 BC / 36 BC`, P2 negative `6 BC / AD 25`, and P23 negative AD `31705 / 31735`.
-
-11. Add or confirm a glossary entry for **Key of 23 Pillars**: P23 and P46 as the local File_33 Pillars of the Key-of-23 route, with P69 and P92 retained as collaborative confirmations unless a later file opens the full tetrad.
-12. Add a File_32 / File_33 cross-reference for **P23 Creation-window `300/299` state**: `35880 = 120 × 299 = 520 × 69 = 1560 × 23`; `35880 × 300/299 = 36000`; Creation-side target states remain dependency-controlled.
-13. Recommend a future dedicated P23 / P46 Key of 23 Pillars file. Until then, File_32 Appendix A2 and File_33 P46.12 are the interim source controls. That future file should develop the three activated Key families: `25/23`, `70/69`, and `300/299`, including the intrinsic P23 → P46 `125580 × 300/299 = 126000` bridge.
-14. Preserve the strict Protocol 1 counterpart `36 BC → AD 35` in P23 target-window displays. AD `36` requires a rounded / mod-10 display state and must not replace the strict Coordinate Mirror output.
-
-## Revision and archive note
-
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, bounded update records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
+The three Temple results follow directly from Q + 25 minus n × 2300. The 20 and 430 gaps are fixed once the three dates are selected. Counting those gaps as another independent filter would count some evidence twice. Section 0.3A verifies a conditional product and the inherited 19/20 subtotal only. In Appendix B three exact day counts agree, whereas the lunar comparison agrees after rounding.

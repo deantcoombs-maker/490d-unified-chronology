@@ -1,25 +1,34 @@
 File: File_48
+
 Title: Cumulative Prime Harmonic
-Legacy source title: CUMULATIVE_PRIME_HARMONIC.md
-Entity: Cumulative Prime Quadruple Architecture
-Subject: The Nodal Framework — How Accumulated Prime Gaps Generate Chronological Intersections
-Classification: Arithmetic fact (machine-verified); Recomputed conditional probability calculation; Exploratory note; Typological reading
-Source-retained labels: [ESTABLISHED] / [LOCKED]
-Status: Final; v5.0C condensed statistical-candor edition; finalized June 12 2026
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; publication-clean verification complete; v5.0C condensed statistical-candor edition retained with exact-enumeration and machine-verification claims preserved as source status.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Prime; Statistical; Regular; Cumulative; Comparative; Theological
+
 Traditions: MT; SP; LXX; SKL by dependency
+
 Canonical source: Markdown
-Primary anchors: 4206 BC; 4416 BC; 14006 BC; 1446 BC; 1406 BC; P1–P16 cumulative-prime table values
-Related files: `File_17`; `File_18`; `File_21`; `File_28` retired placeholder by source-history only; `File_32`; `File_34`; `File_37`; `File_49`; Restart Capsule v11.15; State Vocabulary Register v1.17; 490d Repository Style Guide v2.5; Project Procedures v3.2
-Major operators: cumulative prime-gap accumulation; regular projection `P1 − 5`; gap computation `P1 − 11`; three-node expansion; Q-shift null; rigid null; exact-enumeration rank; mod 30 rail structure; mod 210 start-residue projection; Key of 23 by dependency
-Major modal states: File_48 statistical-candor control cluster; File_48 membership-observation state; File_48 condensed-edition state; Formation Wobble dependency state controlled by File_32; recomputed conditional probability calculation; regular prime hub state; cumulative prime hub state; File_32 start-residue projection convergence note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; File_48 v5.0C condensed source; File_32 Formation Wobble control; Repository_Change_Archive (non-controlling history)
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
+
+Revision basis: Repository_Change_Archive · File_48
 
 # File_48 — Cumulative Prime Harmonic
+
+**Reading the study.** File_48 §§1–2 builds running totals from Q − 11 and tests the resulting alignment scores against the complete set of permitted translations.
+
+Appendix A measures the statistical rails from 6 BC. At P7 the cumulative date 4416 BC therefore supplies 4410 and its companion 4440. The negative rails are −4410 and −4440. These signed distances are separate from the four civil dates in File_32. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## 0. File-function
 
@@ -34,8 +43,7 @@ Biblical chronology employs two valid methodologies: Regular / Begetting chronol
 Methodological note:
 Section 2.0 governs every probability statement below. Externally anchored tests, especially §2.2 where the target is fixed from Matthew / Luke before scoring, are the most defensible results and remain conditional exploratory findings, not proof. Internal harmonic analyses are exploratory and carry no standalone evidential weight. Source theorem / corollary headers are retained as theorem-status labels denoting arithmetic identities and their readings, never statistical claims.
 
-Condensation note:
-This edition retains the file's full architecture in compressed form and only content that survived the June 12 2026 independent computational audit. Every statistic retained in the source was recomputed by exact enumeration, and every retained span identity was machine-verified. The v4.0 source, including analysis scripts, run log, and full typological prose, belongs in the Repository_Change_Archive as narrative and source-history detail.
+The independent computational audit used exact enumeration for the retained statistics and checked the span identities by machine.
 
 ### 0.1 Working state register
 
@@ -47,7 +55,6 @@ This edition retains the file's full architecture in compressed form and only co
 | Cumulative prime hub state | `4416 BC` | Cumulative counterpart to the regular hub; state-controlled by this file. |
 | Formation Wobble dependency state | File_32-controlled pairwise k-difference metric | `File_48` uses the Formation Wobble by dependency and does not redefine it. |
 | Membership-observation state | Structural observation about early-window membership | Treated as structural inference, not standalone probability proof. |
-| Condensed-edition state | v5.0C public source | Narrative detail, scripts, run logs, and removed verbatim content route to Repository_Change_Archive. |
 | File_32 start-residue projection convergence note | Start classes `11`, `101`, `191`; center corridors `15`, `105`, `195` | Resolved by File_32 compact clarification: `Center = Q + 4`; this is convergence with File_32, not a new File_48 corridor definition. |
 
 ### 0.2 File map
@@ -67,7 +74,9 @@ This edition retains the file's full architecture in compressed form and only co
 
 Two chronological systems: Regular (age at begetting; MT Creation 4114 BC; prime parallel: P1−5 as individual dates) and Cumulative (consecutive lifespans; MT Creation 14006 BC; prime parallel: running sum of gaps). Principle: if primes encode regular chronology, methodological consistency requires cumulative primes to encode cumulative chronology.
 
-Calculation: take P1 values of the prime quadruplets (OEIS A007530); subtract 5 (Origin value) to project onto the timeline; subtract 11 total to compute gaps; accumulate gaps from P2. P1 = 5 is excluded from accumulation (5 ≢ 11 mod 30); P2 = 11 is the structural base (File_32 §1.2, Modulo 30 Law).
+Calculation: take P1 values of the prime quadruplets (OEIS A007530); subtract 5 (Origin value) to project onto the timeline; subtract 11 total to compute gaps; accumulate gaps from P2. P1 = 5 is excluded from accumulation (5 ≢ 11 mod 30); P2 = 11 is the structural base (File_32 §2.2, Modulo 30 Law).
+
+In these column labels P1 means the first prime Q within each quadruple. Index 1 is excluded from the running sum. Its zero entries are numerical placeholders and the civil output at the origin is AD 1.
 
 | Index | P1 | P1−5 (BC) | Gap (P1−11) | Cumulative Sum (BC) |
 |---|---|---|---|---|
@@ -94,13 +103,13 @@ Why the early indices: the cumulative sums above are built from P1–P12 because
 
 ### 2.0 Methodology limits and selection effects (governs all of Section 2)
 
-1. Floor rule. Every probability k/n below is an exact-enumeration rank: the observed configuration scored at least as high as k of the n possible decadal translations, including itself. 1/n means unique global maximum — the resolution limit of the test, not a free-standing chance estimate.
+1. Floor rule. Every probability k/n below is an exact-enumeration rank: k of the n possible decadal translations scored at least as high as the observed configuration, including the observed translation and all ties. 1/n means unique global maximum — the resolution limit of the test, not a free-standing chance estimate.
 2. Conditionality. Every p is conditional on the stated targets, cycles, rail configuration, list range, hub, and null convention — all chosen with the data visible.
 3. Documented sensitivity (computed; same hub, same target 4200): published configuration rank 4 of 31500 ("1 in 7875"); appended-script cycle set rank 1033 of 441000 ("1 in 427"); Q=11 excluded rank 8 of 31500 ("1 in 3938"); rigid null rank 8 of 31500. The §2.3 cumulative result moves from rank 1 of 14490 (Q-shift) to rank 2 ("1 in 7245") under the rigid null. Order-of-magnitude swings from documented choices.
-4. Documented multiplicity (computed): across the 12 recorded §2.4 combinations, exact max-statistic correction moves the best nominal 1 in 2208 to 1 in 675. Outside that correction: list ranges P10–P20, begetting on/off, further cycle families tested (14400, 666, 777, 336), the second hub, the second null.
+4. Documented multiplicity (computed): across the 12 recorded §2.4 combinations, exact max-statistic correction moves the nominal 1 in 2208 for the largest standardized score to 1 in 675. Outside that correction: list ranges P10–P20, begetting on/off, further cycle families tested (14400, 666, 777, 336), the second hub, the second null.
 5. Target curation. Documented in-sample forks: Methuselah retained at both 10340 and 10350; Isaac excluded (180+180 vs 170+190 question); post hoc expansion of the cumulative list from 17 to 23 targets; begetting ages admitted only when divisible by 10; three Cainan junctures; Moses/Gershom/Joshua block with mirrors; the three-node expansion defined after the P13 observation. No translation test can price these in. Accordingly, no unconditional probability is claimed anywhere in this file.
 6. Null conventions. Q-shift null (positive rails translate +s, negative rails −s; Appendix-A script of v4.0, exact path) versus rigid null (all rails +s; v4.0 Appendix-B script). Each result names its null; the choice moves results roughly 2×.
-7. Upgrade path. Conversion of any result below into an unconditional probability requires one pre-registered confirmatory run: freeze targets (with derivation rules), cycles, configuration, list range, null, statistic, and threshold in writing before computation; run once; report the outcome — preferably on a held-out target family.
+7. Independent confirmation. Before examining a fresh target family, preregister one test in writing. Specify the targets and their derivation rules, cycles, hub, rail configuration, list range, null model, statistic and threshold. Run the test once on the held-out family and report the outcome. The resulting probability remains conditional on the chosen model and test design.
 
 Claim-status mapping (State Vocabulary Register labels): quadruplet data and verified spans — Arithmetic fact / Textual datum (OEIS A007530); §2.2–2.3 p-values — Recomputed conditional probability calculation; the cumulative-vs-regular contrast — Structural inference + Exploratory note; §2.4 best-of tables — Qualitative probability diagnostic; Section 3 identities — Arithmetic fact + Typological reading / Providential synchronization.
 
@@ -110,7 +119,7 @@ Claim-status mapping (State Vocabulary Register labels): quadruplet data and ver
 |---|---|---|
 | Hub Date | 4206 BC | 4416 BC |
 | Data Column | P1−5 | Cumulative Sum |
-| Exploratory test result | rank 4 of 31500 translations (§2.2) | rank 1 of 14490 in the §2.3 contrast |
+| Exploratory test result | rank 4 of 31500 translations (§2.2) | rank 1464 of 31500 at this hub (§2.2). Rank 1 of 14490 belongs to the full cumulative list (§2.3) |
 | Chronological Anchor | SP Creation Year 1 (215-variant) | SP Creation Year 6 (430-variant) |
 
 Offset identity: 4416 − 4206 = 210 = 30 × 7 = 21 × 10 = 215 (Egypt sojourn variant) − 5 (Creation Year 1→6 gap). SP Creation with 430-year sojourn gives Year 6 = 4416 BC; with the 215-year variant, Year 1 = 4206 BC. Both hubs encode SP Creation through different Egypt-sojourn variants; the offset is structural, not arbitrary (arithmetic fact + structural inference).
@@ -144,17 +153,18 @@ Regular MT targets (18): 430560 262080 14000 4830 4620 4200 3290 3100 2450 1870 
 
 Rigid-null check: cumulative rank 2 of 14490 ("1 in 7245"); regular remains null (rank 1910).
 
-Audit notes (2026-06-12): (a) 9 of the 17 cumulative targets are ≡ 10/20 mod 30 and cannot hit cycle 1260 at shift 0 — the 28 hits come from the 8 targets ≡ 0 mod 30; the list was not screened against this lattice constraint. (b) The two target lists share 4 dates (14000, 4830, 1440, 1400); the former claim of six shared (listing 1470, 600, 530) was wrong and is corrected.
+Of the 17 cumulative targets, 9 have residues 10 or 20 mod 30 and cannot hit cycle 1260 at shift 0. All 28 hits come from the 8 targets with residue 0 mod 30. The list was not screened against this constraint. The two target lists share four dates (14000, 4830, 1440, 1400).
 
 Jared residue fact (machine-verified): the lattice's residue histogram mod 1260 peaks at 8 hits @ residue 630 = 1260 ÷ 2, and 9450 — Jared, in whose days the Watchers fell (Enoch 6:6) — is ≡ 630. This is an arithmetic fact of the lattice; its Watcher reading is typological (§3.6). It is not independent statistical confirmation: the residue structure and the score above are functions of the same lattice.
 
-Recorded-input regular check from the expanded side (P16 53-node list × 18 regular targets × cycles 2520/2300/3430, rigid null, exact n = 1420020): base config Z +0.26 (p 0.40); best config Z +1.89 (p 0.044); noise throughout — replacing the former unreproducible P10–P20 claims, and confirming the contrast.
+Recorded-input regular check from the expanded side (P16 53-node list × 18 regular targets × cycles 2520/2300/3430, rigid null, exact n = 1420020): base config Z +0.26 (p 0.40); best config Z +1.89 (p 0.044); noise throughout.
 
-Recorded-input substitute for the removed 23-target rows: the same 17 cumulative targets vs cycles 2520/2300, n = 28980: observed 33 (2520: 16/6.2; 2300: 17/6.8); Q-shift rank 2 of 28980; rigid rank 1 of 28980 — unique maximum, floor 1/28980. Residue facts (verified): mod 2520 the histogram max (4) occurs at residues 630 and 1890, with Jared's 9450 ≡ 1890 in a maximal class; mod 2300 the max (2) occurs at 15 classes, and the cumulative targets in maximal classes are exactly 10350, 9450, 7150, 5430, 1470.
+Using the same 17 cumulative targets vs cycles 2520/2300, n = 28980: observed 33 (2520: 16/6.2; 2300: 17/6.8); Q-shift rank 2 of 28980; rigid rank 1 of 28980 — unique maximum, floor 1/28980. Residue facts (verified): mod 2520 the histogram max (4) occurs at residues 630 and 1890, with Jared's 9450 ≡ 1890 in a maximal class; mod 2300 the max (2) occurs at 15 classes, and the cumulative targets in maximal classes are exactly 10350, 9450, 7150, 5430, 1470.
 
 Conclusion: identical lattice, identical cycles, identical method — the cumulative family sits at the unique optimum of the translation space while the regular family is indistinguishable from noise. The contrast is reproducible, exact, and conditional (§2.0); it is the file's principal exploratory finding, not statistical proof, and it is not independent of §2.2 (the lattices share their generating quadruplets). The exploratory reading retained from the source: the running sum of prime gaps — not the individual gaps — is where the 1260/1150 prophetic encoding lives. Upgrade path: §2.0 item 7.
 
-### 2.4 Multi-list analysis (P16 × 64 targets) — corrected
+### 2.4 Multi-list analysis (P16 × 64 targets)
+
 
 Target assembly (curation forks documented in §2.0 item 5; full prose in archived v4.0 §2.7). Exact enumeration on the recorded inputs — P16 53-node list and 64-target list (Appendix A), rigid null, common grid n = 1420020:
 
@@ -173,9 +183,11 @@ Target assembly (curation forks documented in §2.0 item 5; full prose in archiv
 | 1260/1150 | B,−B,−M | 196 | 169.3 | +1.42 | 0.093 | 1 in 11 |
 | 1260/1150 | B,M,−B,−M | 266 | 225.7 | +1.68 | 0.053 | 1 in 19 |
 
-Multiplicity-corrected best across these 12 combinations: 1 in 675 — a ceiling on the documented dimensions only (§2.0 item 4). Configuration note: under exact recomputation, B,−B,−M (+3.38) and the full four-rail B,M,−B,−M (+3.36) perform comparably; the former claim that begetting targets establish four-rail dominance ("the mirror configuration shift") is therefore a hypothesis, retained only as a structural reading.
+**Which result is strongest?** The three-rail row B,−B,−M has the largest standardized score (+3.38). Its nominal tail includes 643 of 1420020 translations, about 1 in 2208. The four-rail row scores +3.36 and has the smallest nominal tail, 440 of 1420020, about 1 in 3227. The reported correction counts translations whose maximum standardized score across the twelve choices reaches the observed maximum. There are 2103 such translations (Register §D.8.1).
 
-Removed (Update Record R2): the Monte Carlo best-of tables, every "rarity ∞" cell (invalid estimator; the 3000-trial bound is ≈ 1 in 3000), the "+4.62σ" row (not derivable from any recorded input), all P10–P20 rows and the 28-target table (lists unrecorded), the "peak at P16" claim, and the "σ3–σ5 stability is the hallmark of a real signal" argument — the probes share one decadal/mod-30 lattice and are strongly correlated, so flat stability is expected whether the alignment is structure or selection artifact; it discriminates nothing.
+Multiplicity-corrected result for the maximum standardized score across these 12 combinations: 1 in 675 — a ceiling on the documented dimensions only (§2.0 item 4). Configuration note: under exact recomputation, B,−B,−M (+3.38) and the full four-rail B,M,−B,−M (+3.36) perform comparably; the claim that begetting targets establish four-rail dominance ("the mirror configuration shift") is therefore a hypothesis, retained only as a structural reading.
+
+The probes share a decadal/mod-30 lattice and are strongly correlated. Stability across them cannot distinguish structure from selection effects. With 3000 trials, the empirical bound is approximately 1 in 3000. An infinite rarity estimate is invalid. The recorded inputs support neither a `+4.62σ` result nor a peak at P16. The P10–P20 and 28-target comparisons lack recorded lists.
 
 ### 2.5 Priestly cycle note (3360)
 
@@ -190,7 +202,7 @@ Density caveat (computed, governs this entire section): under the moves this fil
 | Node | Date | Alignment |
 |---|---|---|
 | P2 cum | 6 BC | Birth of Christ (Origin Gap) |
-| P6 cum | 2556 BC | Shem's birth (MT regular) |
+| P6 cum | 2556 BC | Shem’s elected G1 birth (Regular MT, full 430) |
 | P7 cum | 4416 BC | SP Creation Year 6 — cumulative hub |
 | P8 cum | 6486 BC | Precession quarter + 6 (6480 = 25920 ÷ 4) |
 
@@ -231,7 +243,7 @@ The rail is thereby read as the 30-day leap-month mechanism, not arbitrary toler
 | P5 cum → P7 cum | 3330 = 666 × 5 | fallen creation, scaled by grace (5 = Origin Prime) |
 | P8 reg → P8 cum +30 | 4440 = 888 × 5 | Ἰησοῦς, new creation |
 | P8 cum +30 (6516) → 6 BC | 6510 = 7 × 930 | seven lifespans of Adam: First Adam → Second Adam |
-| P13 reg +30 → 6 BC | 13020 = 14 × 930 | Fall → Redemption doubled; midpoint check: P13 reg (12996) − P8 cum (6486) = 6510 = 7 × 930 — P8 cum is the exact halfway point |
+| P13 reg +30 → 6 BC | 13020 = 14 × 930 | Fall → Redemption doubled; midpoint check: P13 reg +30 (13026) − P8 cum +30 (6516) = 6510 = 7 × 930, and 6516 − 6 = 6510. The two bases also differ by 12996 − 6486 = 6510 |
 
 Covenant markers (P7/P8 regular): the Covenant of Pieces (2081 BC, Abraham 85) minus the 215-year variant = 1866 BC = P7 reg ✓. P7 reg → Conquest (1406 BC) = 460 = 23 × 20, bookending Adam → Jared = 460 (the Watchers' descent): one 460 marks corruption, the other restoration. P8 reg − P7 reg = 210, replicating the hub offset. P8 reg → P2 anchor = 2070; × 70/69 = 2100; P8 reg +30 = 2106 BC ≈ Noah's death (MT 2108, ±2 Shem variance). The arc runs Noah's death → Covenant → P8 → P7 (215-variant) → Conquest: old creation ended, new creation promised and fulfilled.
 
@@ -246,7 +258,7 @@ Cumulative = 3 × regular at ternary indices, and only there:
 | P9 → P9 | 3240 | 9720 | 3× (same-index) |
 | P12 → P12 | 9420 | 28260 | 3× (same-index; +30 rail required — base span 28230) |
 
-Specificity: no other index P1–P12 satisfies 3×; the selectivity shows the index is structurally meaningful. Termination: at P15 the ratio is 72570/15720 = 4.62× — the pattern is obliterated past P12 (audit note: a former table cell stated 2.19×; 4.62 is correct). P13 = 13001 = 13 × 1000 + 1 self-references the threshold number.
+Specificity: no other index P1–P12 satisfies 3×; the selectivity shows the index is structurally meaningful. Termination: at P15 the ratio is 72570/15720 = 4.62× — the pattern is obliterated past P12. P13 = 13001 = 13 × 1000 + 1 self-references the threshold number.
 
 The 300-unit lattice: per polarity 300 + 1200 + 1200 + 150 + 150 = 3000; both polarities total 6000 = 6 days of Creation (3 forming + 3 filling), with the P3 half-units (150 = P0(−30) → P3(+30)) overlapping at the mirror center. Spine identities: P3 +30 (126) → P12 (9426) = 9300 = 31 × 300 = 10 × 930 (ten Adams); P6 → P9 +30 = 1800 = 6 × 300; the −30 variant 300 + 1200 + 1170 = 2670 = 2 × 1335 (Daniel 12:12 doubled).
 
@@ -265,7 +277,7 @@ Internal spans (Interim − Minus) at every fourth index:
 | P12 | 16560 | 23 × 720 = 10 × 1656 | Key of 23 / Flood |
 | P16 | 20010 | 23 × 870 | Key of 23 |
 
-Cross-corner: P4↔P16 regular 15870 = 23² × 30; cumulative-max 89700 = 2300 × 39. P8↔P12 regular 7350 = 15 × 490; cumulative-max 24150 = 23 × 35 × 30, × 70/69 = 24500 = 50 × 490. Key connections (all verified): P12 max → P16 max = 58800 = 120 × 490; P16 interim (90606 BC) → AD 29395 Pillar = 120000; P16 interim → AD 115 = 90720 = 3.5 × 25920; P16 regular (16056 BC) → Exodus = 14610 = 40 × 365.25; P16 full mirror span 161250 = 1290 × 5³ (rail-valid: spans 90600 and 70590 each +30 → 90630 + 70620). Audit note: the former bullet "P4 min (AD 535) mirrors 536 BC" is removed — the P4 minus node projects to AD 529 under the file's date conventions, and the AD 535 reading is not derivable from recorded conventions.
+Cross-corner: P4↔P16 regular 15870 = 23² × 30; cumulative-max 89700 = 2300 × 39. P8↔P12 regular 7350 = 15 × 490; cumulative-max 24150 = 23 × 35 × 30, × 70/69 = 24500 = 50 × 490. Key connections (all verified): P12 max → P16 max = 58800 = 120 × 490; P16 interim (90606 BC) → AD 29395 Pillar = 120000; P16 interim → AD 115 = 90720 = 3.5 × 25920; P16 regular (16056 BC) → Exodus = 14610 = 40 × 365.25; P16 full mirror span 161250 = 1290 × 5³ (rail-valid: spans 90600 and 70590 each +30 → 90630 + 70620). The P4 minus node projects to AD 529. The recorded conventions do not give AD 535 for this node.
 
 ### 3.6 The P13 reversal and the redemption architecture
 
@@ -283,20 +295,39 @@ These equal the P12 Interim and Minus nodes exactly (§1) — the reversal is st
 | 31806 | hub 4206 BC | 27600 | 100 × 276 (P4 cum) |
 | 15246 | hub 4206 BC | 11040 | 40 × 276; + 460 (Adam → Jared) = 11500 = 5 × 2300 (Daniel 8 cleansing of both transgressions) |
 | 15246 | Exodus 1446 BC | 13800 | 50 × 276; × 70/69 = 14000 |
-| 31806 ↔ 15246 | — | 16560 | 10 × 1656 (Creation → Flood, ×10). Audit note: formerly misderived from the 15240/15270 spans; the identity belongs to the inter-node gap (= the P12 corner span, §3.5) |
-| 41226+30 ↔ 31806+30 | across mirror | 73050 | 200 × 365.25 — the 200 Watchers in Julian years (Enoch 6:6) |
-| 32276 (expanded) | Flood 4836 BC | 27440 | 8 × 3430 — eight souls aboard the ark; the 9th cycle (4836 → 1406) completes at Conquest: 9 × 3430 = 30870 |
-| 31836 (+30) | Flood 4836 BC | 27000 | 30³ — the modulus cubed |
+| 31806 ↔ 15246 | — | 16560 | 10 × 1656 (Creation → Flood, ×10). Distinguish the 15240/15270 spans from the inter-node gap (= the P12 corner span, §3.5) |
+| +41220 (P13 cumulative base) | −31830 (first reversed node, apparent) | 73050 | 200 × 365.25 — the 200 Watchers in Julian years (Enoch 6:6) |
+| 32276 BC (expanded, apparent) | Cumulative Flood 4836 BC | 27440 | 8 × 3430 — eight souls aboard the ark. The ninth cycle leads from the Flood to the Conquest in 1406 BC. |
+| 31836 BC (+30) | Cumulative Flood 4836 BC | 27000 | 30³ — the modulus cubed |
 
-Expansion rule: 30360 (31806 → 1446) × 70/69 = 30800; the 440-year expansion = 4 × 110 (Joshua's lifespan). Conquest symmetry: expanded node (32276 BC) → Conquest = 30870 = 630 × 49 = 90 × 7³, and Conquest → Boaz Pillar (AD 29465) = 30870 — the Conquest is the exact midpoint; total 61740 = 1260 × 49. Both reversed nodes converge on the regular hub via multiples of 276, in ratio 100:40 = 5:2 (grace : witness), and the hub → Exodus span 2760 = 12 × 230 repeats the P12-boundary value at 1/10 scale. Reading: P13 is Janus-faced — the prime that breaks the Creation pattern initiates the salvation pattern; curse and promise (Genesis 3:15) occupy one node.
+**The 200 Julian years.** Use the signed distances from 6 BC, as in §3.8. The cumulative date gives `41226 − 6 = 41220`. The first reversed node gives `31806 − 6 = 31800`. Only the second member takes the apparent `+30`, so its negative rail is `−(31800 + 30) = −31830`. The distance across the two polarities is `41220 − (−31830) = 73050 = 200 × 365.25`.
 
-### 3.7 The 500010 limit boundary (corrected)
+**The 440-year expansion.** The first reversed node and its apparent companion stand the same distance from the Exodus and Joshua’s birth respectively. Expand that distance by `70/69` while holding the later date in each row fixed.
 
-The system bounds itself: P12 limits the cumulative method; P102/P103 (Q = 490571, 495611 — where significance wanes) limit the regular. Rail-valid cross-polarity sums of the limits: 490590 + 9420 = 490560 + 9450 = 495600 + 4410 = 500010; the full cross-sum set is {499980, 500010, 500040, 500070}, bracketing the closest mod-30 approach to half a million. 500010 = 210 × 2381 — the hub offset divides the total span. The bridge between the two limits is 5040 = 7! (§3.2). Audit notes: the former identity "495630 + 4380 = 500010" used 4380, which is not a rail (P7 rails are 4410/4440), and is removed; the former LIMIT_500010 Machine Guard instructing AI systems not to recompute is removed — every sum here is an integer addition intended to be recomputed by any reader or machine.
+| Later date held fixed | Original span | Expanded span | Earlier date after expansion |
+|---|---:|---:|---:|
+| Exodus · 1446 BC | `31806 − 1446 = 30360` | `30360 × 70/69 = 30800` | `1446 + 30800 = 32246 BC` |
+| Joshua’s birth · 1476 BC | `31836 − 1476 = 30360` | `30360 × 70/69 = 30800` | `1476 + 30800 = 32276 BC` |
 
-### 3.8 Mirror polarity and the 364-year calendar (corrected)
+The second row starts and ends `30` years earlier than the first. Thus `32276 BC` is both the apparent companion of `32246 BC` and the result of holding Joshua’s birth fixed. The two calculations reach the same date. Count the `30` once. In each row the gain is `30800 − 30360 = 440 = 4 × 110`, four times Joshua’s lifespan.
 
-Rails per File_32: B, M = B+30, −B, −M = −(B+30) — on the negative polarity the magnitude grows by 30. P7 cum rails: +4410/+4440, −4410/−4440; P8 cum: +6480/+6510, −6480/−6510. Mirror span P7(+4410) → P8(−6510) = 10920 = 30 × 364 ✓; the regular-system counterpart yields 3960 = 11 × 360. The mirror thus distinguishes calendar (364) from prophetic (360) year-types, completing the triad with priestly 336 (§3.9). Audit notes: the former "−4410 + 30 = −4380" violated the −M convention and is removed (4380 is not a rail); the former "−6480 + 30 = −6510" display was arithmetically inconsistent though its result was convention-correct; the former unattributed "25480 = 70 × 364" row had no recorded derivation and is removed.
+**The Conquest as midpoint.** Use the upper boundary of the MT Cumulative Flood in `4836 BC` (File_18 §6A). From `32276 BC` the first eight cycles give `32276 − 4836 = 27440 = 8 × 3430`. A ninth cycle of `4836 − 1406 = 3430` brings the count to the Conquest. The same span continues to the Boaz Pillar, a projective boundary (File_21 §7.2).
+
+- `32276 − 1406 = 30870 = 9 × 3430 = 630 × 49 = 90 × 7³`.
+- `1406 BC → AD 29465` gives `1406 + 29465 − 1 = 30870`.
+- Together the two halves give `61740 = 1260 × 49`.
+
+Both reversed nodes converge on the Regular hub through multiples of `276` in the ratio `100 : 40 = 5 : 2` (grace to witness). The `2760 = 12 × 230` years from the hub to the Exodus repeat the P12 boundary value at one tenth the scale. The author reads P13 as Janus-faced. The prime that breaks the Creation pattern initiates the salvation pattern, joining curse and promise at one node (Genesis 3:15).
+
+### 3.7 The 500010 limit boundary
+
+
+The system bounds itself: P12 limits the cumulative method; P102/P103 (Q = 490571, 495611 — where significance wanes) limit the regular. Rail-valid cross-polarity sums of the limits: 490590 + 9420 = 490560 + 9450 = 495600 + 4410 = 500010; the full cross-sum set is {499980, 500010, 500040, 500070}, bracketing the closest mod-30 approach to half a million. 500010 = 210 × 2381 — the hub offset divides the total span. The bridge between the two limits is 5040 = 7! (§3.2). Recompute each sum with the P7 rails 4410/4440. The value 4380 lies outside those rails.
+
+### 3.8 Mirror polarity and the 364-year calendar
+
+
+Rails per File_32: B, M = B+30, −B, −M = −(B+30) — on the negative polarity the magnitude grows by 30. P7 cum rails: +4410/+4440, −4410/−4440; P8 cum: +6480/+6510, −6480/−6510. Mirror span P7(+4410) → P8(−6510) = 10920 = 30 × 364 ✓; the regular-system counterpart yields 3960 = 11 × 360. The mirror thus distinguishes calendar (364) from prophetic (360) year-types, completing the triad with priestly 336 (§3.9). On the negative rail subtract 30, giving −4410 − 30 = −4440 and −6480 − 30 = −6510. No recorded derivation supports a 25480 span here.
 
 ### 3.9 SKL, Pillars, and the millennial framework
 
@@ -317,15 +348,15 @@ Pillars (File_34; Jachin Pillar AD 29395–29515, 120 years; 1 cubit = 720 years
 
 What stands as arithmetic: the conversion ratios 70/69 and 25/23 generate the documented identities above (4140, 2100, 4900, 14000, 24500, 28000, 30000, 30800, 36400, 453600); 276 × 23 = 6348.
 
-The Formation Wobble (controlled by File_32). The repository's claim that Prime 23 is uniquely over-represented in early quadruplet spacing is defined and derived in File_32 §3, not here; File_48 is a dependent. The metric is pairwise k-difference enrichment: with quad starts at p = 30k + 11, over the first n quadruplets one tests all n(n−1)/2 pairwise differences of the k-values for divisibility by each prime q, against the constrained expectation 1/(q−4). Machine-verified this session against File_32's Direction Summary: P23 averages +50.669 percent over n = 10–30, peaks at +153.333 percent at n = 10, and returns to −5.674 percent by n = 48; every sextuplet-prime value (P7 +1.805, P11 −20.972, P13 −13.600, P17 −9.804, P19 −44.652, P23 +50.669, P29 −32.145, P31 −47.668) reproduces to three decimals.
+File_32 §3 defines the Formation Wobble. Write each ordinary start as p = 30k + 11. Take n starts from P2 through P(n + 1) and test all n(n−1)/2 pairwise differences of the k-values for divisibility by q against the constrained expectation 1/(q−4). Of the eight displayed divisors, only q = 23 is HIGH in the Direction Summary. The mean for 7 is positive and STABLE. The other six means are LOW. The averages over n = 10–30 reproduce to three decimals, in percent (7 +1.805, 11 −20.972, 13 −13.600, 17 −9.804, 19 −44.652, 23 +50.669, 29 −32.145, 31 −47.668). For q = 23 the peak within this window is +153.333 percent at n = 10. At n = 48 the deviation is −5.674 percent.
 
-The single claim this file makes is the early-window shape — the range where §1's cumulative sums are built (P1–P12). P23 enrichment is strongest among the earliest quadruplets (peak +163.9 percent at n = 9, carried by low-index pairs such as P3→P6 with k-difference 46 = 23 × 2, P5→P11 with 161 = 23 × 7, and P2→P8 with 69 = 23 × 3) and decays monotonically to baseline by n ≈ 48. No other sextuplet prime lifts off; each stays near or below baseline across the whole range, P7 included (it wobbles within roughly ±15 percent and settles to zero, so its enrichment in the cruder adjacent-gap count is permanent residue-class structure, not a formation-era feature). No persistence beyond the formation era is claimed, no special status attaches to any single quadruplet position, and no enrichment is claimed for any prime other than 23. (At the smallest windows the pairwise pool is tiny — 10 differences at n = 5 — so the precise n = 5 → 9 climb carries few-sample noise; the robust statement is sustained early enrichment peaking near P9–10, not a rise from a low P7 base. File_32 averages n = 10–30 to bound that noise.) This is a freshly recomputed statistical result under File_32's metric; its move to chronological significance is structural inference, not a probability model.
+Section 1 uses chronological positions P1–P12. The statistical sample starts at P2. With nine ordinary starts (P2–P10), five of 36 pairs qualify for divisor 23. With ten (P2–P11), six of 45 qualify. The first result falls outside the n = 10–30 average. Enrichment for divisor 23 is strongest among the earliest quadruplets (peak +163.9 percent at n = 9, carried by low-index pairs such as P3→P6 with k-difference 46 = 23 × 2, and P2→P8 with 69 = 23 × 3). P5→P11 with 161 = 23 × 7 enters at n = 10. Enrichment approaches baseline unevenly, rising from +44.762 percent at n = 15 to +58.333 percent at n = 16. The STABLE classification for 7 allows individual deviations of either sign. Its deviation is −40 percent at n = 5, +17.5 percent at n = 16 and +0.798 percent at n = 48. Its enrichment in the cruder adjacent-gap count reflects permanent residue-class structure. The HIGH classification concerns the stated average and carries no claim of persistence beyond the formation era or of special status for any single quadruplet position. (At the smallest windows the pairwise pool is tiny — 10 differences at n = 5 — so the precise n = 5 → 9 climb carries few-sample noise; the robust statement is sustained early enrichment high at sample sizes 9 and 10, not a rise from a low P7 base. File_32 averages n = 10–30 to bound that noise.) This is a freshly recomputed statistical result under File_32's metric; its move to chronological significance is structural inference, not a probability model.
 
-Membership observation (structural inference; not a date-span claim): the quadruplets the chronology projects into the Genesis-derived range (14466 BC down to 1406 BC) are the same low-ordinal set that sits in the 23-rich formation band — P2–P13 by the regular Q−5 projection, P2–P10 by the cumulative-sum projection. This is an observation about shared membership, not a claim that the date-spans between these quadruplets are divisible by 23 (they generally are not, e.g. 1866→12996 BC = 11130); it is verifiable by inspection of the §1 and Appendix B tables.
+Membership observation (structural inference; not a date-span claim): the quadruplets the chronology projects into the Genesis-derived range (14466 BC down to 1406 BC) are the same low-ordinal set that sits in the 23-rich formation band — P6–P13 by the regular Q−5 projection and P6–P10 by the cumulative-sum projection. Both sequences begin at P2, with P2–P5 outside the specified dates. This is an observation about shared membership, not a claim that the date-spans between these quadruplets are divisible by 23 (they generally are not, e.g. 1866→12996 BC = 11130); it is verifiable by inspection of the §1 and Appendix B tables.
 
-Source-residue note (dependency: File_32): an older Prime Wobble mini-table (P23 +28.9 percent at n = 23, P7 −3.5 percent) survives in source-residue blocks appended to File_30 and File_31. It is retained there as source history only and is not the current control. Current Formation Wobble values are governed by Final File_32 — P23 +50.669 percent over n = 10–30, peak +153.333 percent at n = 10 — which are the values reproduced above; cite Final File_32, not the residue table, for any wobble figure.
+Use File_32 for Formation Wobble. The P23 value is +50.669 percent over n = 10–30, peaking at +153.333 percent at n = 10.
 
-Wording correction (audit, 2026-06-12): the former §4.4.2 phrasing — that the quadruplet "gaps favor multiples of 23" — describes the wrong metric and is corrected to the pairwise k-difference enrichment above (dependency note: File_32 §3.1–3.4). The two are distinct measurements. Adjacent-gap divisibility by 23 sits at baseline (4.0 percent of successive quad-start differences; 5.9 percent of per-index gaps; baseline 1/23 ≈ 4.3 percent) — which is consistent with File_32, since the enrichment is explicitly a pairwise effect that adjacent gaps do not expose, not evidence against the Wobble. (An earlier draft of this revision proposed removing the Wobble on the strength of the adjacent-gap test; that proposal is withdrawn — the adjacent test does not bear on File_32's metric.) The former §4.4.2 "settling into mod-210 dominance after P103" remains imprecise: quadruplet starts occupy three residue classes mod 210 (11, 101, 191) across the whole range, so there is no post-P103 transition in start residues. This is now resolved as a File_32 start-residue projection note: File_32 states center corridors `15 / 105 / 195`, and the File_48 start residues `11 / 101 / 191` are their `Q`-start projections because `Center = Q + 4`. This is convergence, not a new File_48 corridor definition.
+The enrichment in File_32 §§3.1–3.4 concerns pairwise k-differences. Adjacent-gap divisibility by 23 remains near baseline (4.0 percent of successive quad-start differences and 5.9 percent of per-index gaps, against 1/23 ≈ 4.3 percent). This adjacent-gap test cannot measure the pairwise effect. Quadruplet starts occupy the three mod-210 residues 11, 101 and 191 throughout the range, with no transition after P103. See the File_32 projection below.
 
 The cycle-6348 "+6.55σ" figure is separate from the Wobble: it was the maximum of an uncorrected scan over thousands of candidate cycles and is retained solely as a selection-effect demonstration; File_32 does not validate it.
 
@@ -345,7 +376,7 @@ The cycle-6348 "+6.55σ" figure is separate from the Wobble: it was the maximum 
 | Key of 23 | conversion toolkit (70/69, 25/23) |
 | Pillars | 100× scale closure (336/360/364 triad) |
 
-Statistical summary (honest form): the regular lattice ranks 4 of 31500 decadal translations against the externally anchored 4206 BC hub (§2.2); the cumulative targets sit at the unique optimum of 14490 translations where the regular targets rank 1699 (§2.3); the expanded-list best-of reaches 1 in 2208 nominal, 1 in 675 corrected on documented dimensions only (§2.4). All results are exact, reproducible, and conditional (§2.0); the null results are stated as null; no result is independent proof; the Section 3 identities carry typological weight only (83 percent density caveat). The single strongest upgrade available is one pre-registered confirmatory run.
+Statistical summary (honest form): the regular lattice ranks 4 of 31500 decadal translations against the externally anchored 4206 BC hub (§2.2); the cumulative targets sit at the unique optimum of 14490 translations where the regular targets rank 1699 (§2.3); the largest standardized score in the expanded list gives 1 in 2208 nominal and 1 in 675 after correction over the twelve choices. The smallest nominal tail is a separate result of 1 in 3227 (§2.4). All results are exact, reproducible, and conditional (§2.0); the null results are stated as null; no result is independent proof; the Section 3 identities carry typological weight only (83 percent density caveat). The single strongest upgrade available is one pre-registered confirmatory run.
 
 The mathematics explains the "how"; the theological coherence — Creation, Fall, Redemption — is the file's "why."
 
@@ -358,10 +389,10 @@ Twelve primes. One structure. All of time.
 - 64-target list (§2.4): 14590 14460 14330 14130 14000 13870 13070 12250 12160 12070 11320 11250 11180 10350 10340 9450 8490 8120 7150 6880 6380 5880 5530 5430 5330 5290 4980 4860 4850 4830 4790 4720 4420 4390 4360 3960 3520 3490 3460 3250 3040 3010 2980 2780 2640 2710 2570 2530 2330 2250 2430 2070 1930 1790 1660 1590 1560 1520 1480 1470 1440 1400 600 530. (Duplicate chronological hits are intentionally preserved for weighting.)
 - 17 cumulative / 18 regular targets: listed in §2.3.
 - §2.2 prime list: the 101 quadruplet starts of OEIS A007530 (P3–P103, 101 through 495611) plus Q = 11 — 102 total; all quadruplet members machine-verified prime; all Q ≡ 11 mod 30.
-- Rails: B = Q−11; M = B+30; −B; −M = −(B+30). Equivalent in date form to File_32's canonical outputs; no cross-file conflict.
+- Rails: B = Q−11; M = B+30; −B; −M = −(B+30). Use these signed rails for this test. File_32 gives the civil outputs separately; no cross-file conflict.
 - Nulls: Q-shift (§2.2, §2.3) and rigid (§2.4); definitions §2.0 item 6.
 - Density library (§3 caveat): 336 343 360 364 430 460 490 525 666 888 930 1150 1260 1290 1335 1656 2300 2520 3430 3600 4900 7000; moves: ±30 slack, ×10, ÷10, ×70/69, ×69/70, ×25/23, ×23/25.
-- Verification harness: file48_stat_audit.py, file48_pass2_supplement.py, file48_wobble_check.py, wobble_reconcile.py; log file48_audit_results.txt. The v4.0 analysis scripts are archived with the source (paste-damaged in transmission; the Monte Carlo estimator there requires the (k+1)/(N+1) correction).
+- The older Monte Carlo scripts require the `(k+1)/(N+1)` estimator correction. The scripts were damaged in transmission. Use the recorded inputs for exact enumeration.
 
 ## Appendix B. Three-Node Table (P1–P16)
 
@@ -388,23 +419,14 @@ Twelve primes. One structure. All of time.
 
 ## Cross-references
 
-File_17 prophetic numbers (360, 1260, 1290, 2550) · File_18 manuscript traditions · File_21 SKL integration (incl. the "three months" residue treatment) · File_28 Enochian 364-day calendar (retired placeholder by source-history only) · File_32 Regular Prime Harmonic (hub 4206 BC) · File_34 Pillar Architecture · File_37 P23-P46-P69 Triad
+File_17 prophetic numbers (360, 1260, 1290, 2550) · File_18 manuscript traditions · File_21 SKL integration (incl. the "three months" residue treatment) · File_32 Regular Prime Harmonic (hub 4206 BC) · File_34 Pillar Architecture · File_37 P23-P46-P69 Triad
 
-## Resolved cross-file note
+## File_32 start-residue projection
 
-File_32 start-residue projection:
 File_48’s `11 / 101 / 191` mod-210 observation concerns prime-quadruple start residues used in cumulative-prime gap accumulation. File_32 states the same Modulo 210 corridor by quad centers `15 / 105 / 195`. Since `Center = Q + 4`, the two forms agree: `11 → 15`, `101 → 105`, and `191 → 195`.
 
 This is convergence with File_32’s Modulo 210 corridor state, not a new File_48 corridor definition and not a civil-date operator.
 
-No recommended cross-file update remains from this issue.
+## Scope of the argument
 
-## Revision and archive note
-
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-The File_32 mod-210 start-residue observation is resolved by the compact File_32 start-residue projection clarification. File_48’s `11 / 101 / 191` start-residue language is treated as convergence with File_32’s `15 / 105 / 195` center-corridor state by `Center = Q + 4`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
+Independent enumeration reproduced the §2.2 scores 82 and 36, the §2.3 upper-tail counts 1 and 1699, both rigid counts, all twelve §2.4 configurations and the corrected count 2103 of 1420020. These results are conditional on the selected inputs. In §3.4 only the four listed nonzero pairs through P12 satisfy the stated threefold comparison when the apparent cumulative rail is allowed. The §3.3 midpoint at 6516 BC requires both apparent dates, P13 Regular at 13026 BC and P8 Cumulative at 6516 BC. In the separate §3.6 comparison of 200 Julian years, only the second member takes the apparent +30.

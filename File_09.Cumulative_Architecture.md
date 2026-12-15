@@ -1,32 +1,34 @@
 File: File_09
+
 Title: Cumulative Architecture
-Legacy source title: CUMULATIVE_ARCHITECTURE.md
-Entity: CUMULATIVE TIMELINE
-Classification: The Master Structure
-UUID: SYS_CUMULATIVE
-Status: Final; bounded September 13 2026 cumulative-week ontology clarification applied without changing coordinates; author-invoked Finalization complete August 19 2026; Independent Pass 2 Verification and combined pressure test complete; bounded post-Final `+2+5+2 → +2+3+2` audit closure retained; coordinated Final File_09/File_69 reciprocal-source and control registration complete August 20 2026; no source-level publication blocker; archive, manifest, index, landing-page, deployment, and external-recapture work pending.
-Risk level: High-risk Final source; new foundational cumulative Creation–Cainan–Enoch substrate; protected inherited proof regions retained; no blocking arithmetic, state, dependency, structural, or publication-source defect identified.
-Finalization status: Complete August 19 2026 by explicit author instruction. Pass 0, Pass 1A, Pass 1B, Independent Pass 2 Verification, the combined pressure test, and focused finalization-diff verification are complete. Finalization changed only status, workflow framing, and revision records; no proof equation, coordinate table, operator, node-class, dependency boundary, or argument conclusion changed. The bounded post-Final audit closure corrects the discussion-record typo `+2+5+2` to the already controlled `+2+3+2` cumulative Creation envelope and removes the obsolete quarantine only; no proof-bearing arithmetic changes.
-Pass-0 baseline: `File_09.Cumulative_Architecture(4).md`; SHA-256 `4aa973fe3ecc68a22d2fff3e556e1d8246a07aa0f668adf6f54c931de429442a`.
-Protected-baseline status: Prior §§1–3 and Appendix A remain byte-identical to the Pass-0 baseline in this Final source; the inherited §0.6 arithmetic-control body and §5 proof body remain exact contiguous baseline regions.
-Publication-cleanup status: Public-clean Final canonical Markdown. Coordinated reciprocal-source and control-document closure is complete. Repository Change Archive, Publication Manifest, raw-source index, sitemap, landing pages, deployment, and external archival recapture remain separate subsequent work.
-Verification status: Complete. The primary suite verifies `473/473` arithmetic, coordinate, dependency, protected-region, non-collapse, source-equation, and structural checks; the independently constructed secondary suite verifies `380/380`, including the approved `215/215` arithmetic ledger, `53/53` additional pressure-arithmetic checks, `8/8` adversarial substitutions, and `127/127` simple numeric equalities. No proof-bearing arithmetic correction was required. Two bounded argument-control clarifications distinguish (1) generated relations from independently controlled shared endpoints and (2) scalar partition from coordinate execution; one blank table separator was repaired mechanically before Finalization. The post-Final audit closure was focused-verified as a terminology/audit correction: the obsolete quarantine guard and active unresolved-state language were removed, the controlled `+2+3+2` state was preserved, and no executable arithmetic row changed.
-Pressure-test status: Combined pre-Finalization pressure test complete August 19 2026. Two independently constructed verification harnesses re-executed the arithmetic, coordinate generation, protected regions, dependency boundaries, state firewalls, adversarial substitutions, and Markdown structure: primary semantic/structural suite `473/473 PASS`; secondary first-principles ledger suite `380/380 PASS`. Focused finalization-diff verification confirms that Finalization altered only permitted status and workflow framing. The bounded `+2+5+2 → +2+3+2` audit closure received focused diff, guard-inventory, arithmetic-ledger, and Markdown-structure verification; no new full post-final pressure test is claimed.
-Register Agreement status: Historical File_09 registration remains at State_Vocabulary_Register v1.43 Part D §D.34 / Restart Capsule v11.42; the September 13 cumulative-week ontology clarification is registered at current State Vocabulary Register v1.55 §D.44 / Restart Capsule v11.54 §10.31. All `27` active File_09 Machine Guards are centrally registered; the obsolete `+2+5+2` quarantine remains removed. The reciprocal File_18, File_22, and File_63 guards are active, and no generated coordinate is promoted to the repository Primary-anchor inventory.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Cumulative; Comparative; Prophetic; Calendar; Theological; Mirror by inherited proof; Genealogical interface by downstream dependency
+
 Traditions: MT cumulative; SP cumulative; BJ / Jubilees by hermeneutical dependency; Enochian; NT / Luke and Matthew only by downstream comparison
+
 Canonical source: Markdown
-Primary and dependency-controlled anchors: 4115t/4114n BC; AD 1406t/1407n; 1407t/1406n BC; 14041–14034 BC; 14011–14004 BC; 14471–14464 BC; 5296–5289 BC; 4836–4829 BC; 4858–4851 BC; 4398–4391 BC; 8132–8125 BC; 1859 BC; 1782 BC; 1486 BC; 1446 BC; 1406–1399 BC; 1296 BC
-Derived local coordinates: 14511 BC; 14501–14494 BC; 14487 BC; 14051–14044 BC; 14018–14011 BC; 13971 BC; 4796–4789 BC; 4358–4351 BC; 1479 BC; 1439 BC; 1453 BC; 8131–8124 BC; 8622–8615 BC; 8621–8614 BC; 1412–1405 BC
-Generated shared-endpoint relation: `4398/4391/4358/4351 − 2912 = 1486/1479/1446/1439 BC`; `1486 BC` and `1446 BC` retain their independently controlled parent node-classes.
-Related files: `File_00`; `File_02`; `File_04`; `File_05`; `File_06`; `File_07`; `File_12`; `File_14`; `File_16`; `File_17`; `File_18`; `File_20`; `File_22`; `File_29`; `File_53`; `File_54`; `File_61`; `File_62`; `File_63`; `File_68`; `File_69`; Restart Capsule v11.42; State Vocabulary Register v1.43; 490d Repository Style Guide v2.5; Project Procedures v3.5
-Major operators: Jubilee `49`; `110 × 110`; same-side BC subtraction; civil cross-axis span `BC + AD − 1`; phase-resolved Mirror coordinate-completion; cumulative restored 2nd Cainan `+460`; localized Adam/Apparent Age `+30`; whole-year Aaron/Moses `3`; phase-resolved Aaron/Moses `L = 3.5`; `2 + 3 + 2 = 7`; `25/23`; `70/69`; `300/299`; bilateral `23 → 25`; bilateral `483 → 490`; bilateral `460 → 500`; male `7 + 33 = 40`; female `14 + 66 = 80`; `460 + 30 − 7 = 483`; `460 + 30 = 490`; `6 × 483`; `7 × 490`; `20/21 × 483`; carrier-equivalent `26/27 × 483/490`; `12 × 490`; `20 × 336`; `5879/5880`; slot–rail exchange `110 − 70 = 40`
-Major modal states: cumulative master architecture; Aaron/Moses whole-year Creation envelope; Day-1/Day-4/Day-6/week-close comparison cell; base Apparent-Adam envelope; restored-Cainan Creation envelope; restored-Cainan/Apparent derived companion; bilateral Priestly, Prophetic, and Cainan-completion states; male/female birth-law cumulative realization; same-side reciprocal/palindromic orientation; Shelah terminal seam; six/seven carrier seam; `26/27` attribution-count and carrier-equivalent duration states; `12558/12600/12740` interface; actual/completed Enoch phase clutch; inherited phase-resolved Mirror states; File_68 `76` / File_69 `77` Lukan endpoint states; File_69 downstream handoff
-Major claim-status labels: source-retained chronology datum; author-clarified chronology datum; arithmetic fact; derived coordinate; generated companion envelope; carrier-equivalent duration; structural inference; same-side reciprocal geometry; shared-tradition evidence; ancient hermeneutical warrant by dependency; theological note; Mirror coordinate-completion; Mirror source-label; dependency-controlled; audit note
-Revision basis: 490d Repository Style Guide v2.5; Project Procedures v3.5; Restart Capsule v11.42; State_Vocabulary_Register v1.42; prior Final File_09 baseline; `File_09.Pass_0_Protected_Contradiction_Arithmetic_Dependency_Report.md`; `File_09.Combined_Independent_Pass_2_Pressure_Test_Report.md`; current File_18, File_22, File_63, File_68, and File_69 controls; File_14 and File_53 claim-hierarchy controls; author discussion through August 19 2026; author-invoked Finalization August 19 2026.
-Current finalization note: This Final source incorporates the verified cumulative Creation–Cainan–Enoch substrate without changing the inherited proof regions. The combined verification and pressure test remain the current trust basis. The bounded post-Final audit closure corrects the former discussion-record `+2+5+2` shorthand to `+2+3+2` and removes its quarantine without changing the proof. Final File_69 now carries the downstream cumulative-substrate interpretation; coordinated reciprocal-source and control registration is complete. The next stage is the joint publication/archive/deployment package.
+
+Revision basis: Repository_Change_Archive · File_09
 
 # File_09 — Cumulative Architecture
+
+**Reading the study.** File_09 sets the Cumulative epochs beside the SP square (§§1–2), then compares the Creation and Conquest seasons (§3 and Appendix A) and the restored Flood, Jacob and Levi endpoints (§4).
+
+In §3.1 the eastern allotments at 1407t BC total two and a half shares. The western crossing at 1406n BC concerns ten tribal names with nine and a half shares because Manasseh holds land on both banks. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -48,12 +50,11 @@ Current finalization note: This Final source incorporates the verified cumulativ
 | `File_61`; `File_62` | Downstream cumulative–regular and half/full-clutch applications. File_09 now supplies the Adam–Shelah substrate beneath their Mosaic male/female birth-law and dual-`490` work; no downstream coordinate becomes a File_09 raw row. |
 | `File_63` | Controls scale-neutral `480/483/490` carriers and the Day-1/Day-4/Day-6/week-close `3+2+2` cell. Its `27×483` Temple translation must not be collapsed with File_09's generated Exodus-directed `27×483` state. |
 | `File_54` | Controls the earlier Luke comparative lattice, Rounded/BJ claim restraint, and no-direct-dependence language. |
-| `File_68` | Controls the Enochic seven-week core, primary `70`, bounded `72`, corresponding-boundary Luke `76`, and the protected source-critical proof spine. It is not substantively reopened by this File_09 pass. |
+| `File_68` | Controls the Enochic seven-week core, primary `70`, bounded `72`, corresponding-boundary Luke `76`, and the protected source-critical proof spine. |
 | `File_69` | Downstream synthesis for the full-outer Luke `77`, `26/27/28`, `13/14`, `180/182`, `490/504`, and `600/614` systems. File_09 stops at the cumulative substrate and Enoch phase clutch. |
 | Restart Capsule v11.41 | Current repository-wide anchors, operators, modal states, and File_69 routing. |
-| State Vocabulary Register v1.42 | Current registered vocabulary and Machine Guards. New File_09 additions are Final-local and pending bounded central registration. |
+| State Vocabulary Register | §§D.33–D.34 record the File_09 vocabulary and Machine Guards. |
 | 490d Repository Style Guide v2.5 | Canonical Markdown, number formatting, heading hierarchy, terminology, modal-state auditing, calendar suffixes, slash-pair discipline, and claim-status standards. |
-| Project Procedures v3.5 | High-risk split workflow, protected-baseline discipline, completed Pass 1A/1B separation, Independent Pass 2 Verification, combined pressure test, and author-invoked Finalization. |
 
 File_69 covenant-Mirror reciprocal note:
 Final File_69 now applies the Jan 1, AD 1 covenant datum to the `6|7|8` Creation / circumcision sequence and to crossed Abrahamic Mirror fields `5670=81×70` and `5832=81×72`. The parent files retain all phase, Mirror, Christological, and civil-span controls.
@@ -71,8 +72,7 @@ The new proof burden is limited to the cumulative interaction of the seven-year 
 Joseph collateral-routing note:
 The direct File_09 cumulative trunk remains Jacob → Levi → Kohath → Amram → Moses. Corrected Final File_61 retains Joseph as a collateral double portion: one `110`-year rail is counted backward from cumulative Kohath and another forward from cumulative Levi. Because those portions are fixed `±110` functions of Levi and Kohath, they inherit the File_61/File_62 half-clutch `H7` and full-clutch `T14` translations mechanically when their source boundaries move. Final File_62 controls the detailed original / half / full Joseph rails, their comparison with Joseph’s regular biography, the male/female birth-law interface, and the fixed-Joshua `230 → 216` result. None of those downstream derivations inserts Joseph into the genealogical trunk, adds a File_09 table row, moves Joshua’s `1296 BC` endpoint, or changes any File_09 coordinate.
 
-Prior-Final baseline note:
-The prior Final source resolved the node-class of `5289 BC`, classified the `5520` Conquest harmonic as phase-resolved Mirror coordinate-completion, preserved `AD 1406` as a precise numeric-year Mirror node distinct from the Rounded / Protocol 1 target, stated the East-side / West-side Conquest phase distinction, stated the generic phase-resolved Mirror suffix-inversion rule for `.5` Tishri/Nisan dual dates, distinguished paired Mirror spans from single-date exact Mirror spans, and preserved the formal phase-consistency and Julian Jan-1 proofs. Those proof regions remain inherited controls. This Final source claims independent verification and combined pressure-tested status for the new cumulative substrate. The combined pressure test preceded Finalization; focused finalization-diff verification confirms that no proof-bearing content changed afterward. No new full post-final pressure test is claimed.
+**Phase controls.** Keep the node classification for 5289 BC. Read the 5520 Conquest harmonic as phase-resolved Mirror coordinate completion. AD 1406 is a precise numeric-year Mirror node distinct from the Rounded or Protocol 1 target. Preserve the eastern and western Conquest phases, the suffix inversion for half-year Tishri/Nisan pairs and the distinction between paired and single-date exact Mirror spans. Apply the phase-consistency and Julian January 1 proofs below.
 Modal-state rule:
 A shared date-label, number, span, suffix, slash-pair, target-state, or harmonic value does not create identity unless state, node-class, tradition, and operator agree.
 
@@ -88,7 +88,7 @@ The following states are active in `File_09`. They are simultaneous, non-competi
 
 | State | Primary values / forms | Node-class / function | Handling in `File_09` |
 |---|---:|---|---|
-| File identity state | `File_09`; `CUMULATIVE_ARCHITECTURE.md`; CUMULATIVE TIMELINE | cumulative master-structure file | Preserved. Current source is the August 19 2026 Final; the prior Final source remains baseline history. |
+| File identity state | `File_09`; `CUMULATIVE_ARCHITECTURE.md`; CUMULATIVE TIMELINE | cumulative master-structure file | See the current header. |
 | Cumulative master-architecture state | whole file | compressed architecture register | The file gathers cumulative MT, SP cumulative, Conquest / New Eden, Arphaxad-Jacob-Levi, and Danielic Cainan material. Do not force all sections into one chronology. |
 | Cumulative MT tripartite state | Creation → Shem; Flood → Abraham; Abraham → Conquest | cumulative epoch structure | Source-retained. Endpoints remain dependency-controlled by `File_18`, §6A and `File_22`. |
 | Creation → Shem state | 175 Jubilees | cumulative Creation-to-Shem span | Source-retained chronology datum. Shem is a cumulative endpoint / boundary node in this section. Do not substitute a regular Shem birth or death state unless a dependency opens it. |
@@ -96,7 +96,7 @@ The following states are active in `File_09`. They are simultaneous, non-competi
 | Abraham → Conquest / Jacobean Completion state | 21 Jubilees; `1029`; `7 × 147` | Abrahamic promise-to-Conquest completion | Source-retained chronology datum plus structural inference. The `147` value invokes Jacob’s lifespan as Jubilee standard by dependency through `File_04` and `File_22`. |
 | SP cumulative square state | `12100 = 110 × 110` | SP cumulative square | Arithmetic fact inside SP cumulative state. This is SP cumulative, not SP regular chronology and not cumulative MT unless a dependency explicitly links them. |
 | Creation endpoint phase-pair state | `4115t/4114n BC` | MT Standard-Normal Creation-week endpoint pair | Author-clarified by dependency: the seven years of Creation may be viewed Tishri-to-Tishri and/or Nisan-to-Nisan. The pair is not collapsed into unsuffixed `4114 BC`. |
-| Conquest phase-pair state | `1407t/1406n BC` | East-side / West-side Jordan Conquest pair | Author-clarified chronology datum. `1407t BC` marks the East side of Jordan Conquest start and occupation by the 2.5 tribes; `1406n BC` marks the later West side crossing and occupation by the other 10 tribes. |
+| Conquest phase-pair state | `1407t/1406n BC` | East-side / West-side Jordan Conquest pair | Author-clarified chronology datum. At `1407t BC` the eastern allotments account for 2.5 shares. At the western crossing in `1406n BC` ten tribal names account for 9.5 shares. |
 | Aaron/Moses terminal phase state | Aaron death shortly before `1407t BC`; Moses death shortly before `1406n BC`; each mourned 30 days | wilderness-terminal phase distinction | Author-clarified chronology datum. The approximately six-month gap is important to the East-side / West-side Conquest phase pair and must not be collapsed. |
 | Conquest / New Eden phase-resolved Mirror coordinate-completion state | `4115t/4114n BC → AD 1406t/1407n = 5520 years` | Eden-to-New-Eden Mirror coordinate-completion | Author decision applied. The compressed source line `4114 BC + AD 1406 = 5520` is now treated as shorthand for the phase-resolved component checks, not as an unsuffixed coordinate-sum proof. |
 | Generic phase-resolved Mirror suffix-inversion rule | `Yt/(Y−1)n BC → AD (Y−1)t/Y n` | phase-preserving Mirror display rule for `.5` Tishri/Nisan dual dates | Author decision applied. When a BC dual date is separated by a half-year from Tishri to Nisan, the AD Mirror display must preserve the half-year relation by suffix inversion. The AD display is therefore `t/n`, not `n/t`, unless a local file explicitly opens a different phase-state. |
@@ -165,7 +165,6 @@ The following states are active in `File_09`. They are simultaneous, non-competi
 | §6 | Routes source data, arithmetic controllers, birth-law witnesses, carrier controls, and downstream syntheses | dependency index |
 | §7 | Retains inherited audit notes and records the new non-collapse and unresolved-item controls | audit / dependency control |
 | Appendix A | Preserves phase-resolved Mirror mechanics | byte-identical inherited proof region |
-| Revision Log | Records the completed revision, verification, Finalization, and downstream status | Pass 0; Pass 1A; Pass 1B; Independent Pass 2; combined pressure test; author-invoked Finalization complete |
 
 ### 0.3 Node-class and display-state register
 
@@ -187,14 +186,14 @@ The following states are active in `File_09`. They are simultaneous, non-competi
 | 2812 | paired phase-resolved Mirror span | `1407t/1406n BC → AD 1406t/1407n`; average of `2813` and `2811` | single-date spans by themselves; arbitrary slash-pair averaging |
 | 2811 | single-date exact Mirror span | `1406n BC → AD 1406n`; unsuffixed `1406 BC → AD 1406` | paired span `2812`; Rounded / Protocol 1 `2810` |
 | 1447t/1446n BC → AD 1446t/1447n | plague-period phase-pair example | generic Mirror suffix-inversion example by dependency | `AD 1446n/1447t`; wilderness death pair; Conquest-side pair unless state is named |
-| 1407t BC | East side of Jordan Conquest start / occupation by 2.5 tribes | Conquest phase-pair state | West side crossing / occupation `1406n BC` |
-| 1406n BC | West side Jordan crossing and occupation by the other 10 tribes | Conquest phase-pair state | East-side start `1407t BC`; unsuffixed `1406 BC` when suffixes are not active |
+| 1407t BC | East side of Jordan Conquest start / allotment of 2.5 territorial shares | Conquest phase-pair state | West side crossing / occupation `1406n BC` |
+| 1406n BC | West side Jordan crossing and allotments to ten tribal names totaling 9.5 shares | Conquest phase-pair state | East-side start `1407t BC`; unsuffixed `1406 BC` when suffixes are not active |
 | 5520 | phase-resolved civil cross-axis harmonic value | local Mirror coordinate-completion | old unsuffixed coordinate sum; ordinary elapsed civil span from `4114 BC` to `AD 1406`, which would be `5519` |
 | 5519 | obsolete civil contrast for compressed unsuffixed pair | audit-history value only | active `5520` phase-resolved component checks |
 | 6000 | Priestly-converted display value | `25/23` conversion state; Theological note field | civil-year span or unconverted solar span |
 | 2811 | precise numeric-year Mirror span | `1406 BC → AD 1406` | Rounded / Protocol 1 comparison `2810` |
 | 2810 | Rounded / Protocol 1 comparison span | `1406 BC → AD 1405` comparison only | precise numeric-year Mirror span `2811` |
-| 5296–5289 BC | restored cumulative 2nd Cainan Flood Week | cumulative `+460` Flood Week state | base rounded cumulative Flood Week `4836–4829 BC`; regular Flood states |
+| 5296–5289 BC | restored cumulative 2nd Cainan Flood Week | cumulative `+460` Flood Week state | base Actual Cumulative Flood Week `4836–4829 BC` with 4831 BC on the Moses line and 4836 BC also used for the Rounded Moses date; regular Flood states |
 | 5289 BC | terminal member of restored cumulative 2nd Cainan Flood Week; Flood / Arphaxad-side boundary label | Arphaxad-Jacob arc | base cumulative Flood `4836 BC`; restored cumulative Flood Week opening `5296 BC`; ordinary Arphaxad begetting row unless dependency opens it |
 | 1859 BC | Jacob death | standard Jacob `+215` death-state by dependency | Jacob Entry; Jacob birth; LXX `−33` Jacob death; MT Minimum Jacob death |
 | 1782 BC | Levi death | `+215` Levi death state | Jacob death `1859 BC`; LXX `−33` Levi death; Conquest anchor |
@@ -245,9 +244,9 @@ The following states are active in `File_09`. They are simultaneous, non-competi
 5. `AD 1406t/1407n` is the phase-resolved Mirror coordinate-completion of the Conquest-side pair `1407t/1406n BC`. The display inverts across the Mirror.
 6. Generic phase-resolved Mirror rule: when a BC dual date is separated by a half-year as `Yt/(Y−1)n BC`, the AD Mirror display preserves the `.5` relation as `AD (Y−1)t/Y n`. It must not be written as `AD (Y−1)n/Yt`, because that changes the AD-side internal phase distance to about `1.5` years.
 7. Formal proof rule: for proof-only phase notation, set `n = 0` and `t = 0.5`. The whole-year civil skeleton remains `BC + AD − 1`; the phase-consistency check compares target phase `q` and source phase `p`. Valid paired suffix inversion makes `q − p = 0` on both components. The invalid same-order AD display makes one component `−0.5` and the other `+0.5`, proving that the same-order display cannot support exact month/day work.
-8. Unsuffixed `AD 1406` is also retained as the precise numeric-year Mirror node of unsuffixed `1406 BC`: `1406 + 1406 − 1 = 2811`. This must not be confused with the Rounded / Protocol 1 target `AD 1405`: `1406 + 1405 − 1 = 2810`.
+8. Unsuffixed `AD 1406` is also retained as the precise numeric-year Mirror node of unsuffixed `1406 BC`: `1406 + 1406 − 1 = 2811`. This must not be confused with the earlier civil rendering of the Protocol 1 target `AD 1405`: `1406 + 1405 − 1 = 2810`.
 9. Single-date exact Mirror nodes and phase-resolved paired Mirror states are distinct. A single date mirrors to its own numeric-year AD counterpart, while a `.5` paired slash-pair mirrors cross-component with suffix inversion. For the Conquest pair: `1407 + 1407 − 1 = 2813`; `1406 + 1406 − 1 = 2811`; but `1407 + 1406 − 1 = 2812` and `1406 + 1407 − 1 = 2812` when the pair is mirrored as `1407t/1406n BC → AD 1406t/1407n`. The relation `(2813 + 2811) ÷ 2 = 2812` is explanatory for this paired state; it is not a general averaging operator for slash-pairs.
-10. `1407t BC` and `1406n BC` are not invented replacement dates. They preserve the East-side / West-side Jordan Conquest phase distinction: East-side occupation by the 2.5 tribes, followed about six months later by the West-side crossing and occupation by the other 10 tribes.
+10. `1407t BC` and `1406n BC` are not invented replacement dates. They preserve the East-side / West-side Jordan Conquest phase distinction: 2.5 eastern shares followed about six months later by the western crossing and 9.5 shares among ten tribal names.
 11. Aaron’s death shortly before `1407t BC` and Moses’ death shortly before `1406n BC`, with each mourned 30 days, are retained as author-clarified terminal phase controls.
 12. The SP cumulative square, `12100 = 110 × 110`, remains a separate SP cumulative state. Its endpoints must not be inferred from MT cumulative architecture.
 13. `5289 BC` is resolved as the terminal member of the restored cumulative 2nd Cainan Flood Week, `5296–5289 BC`, and as the source’s Flood / Arphaxad-side boundary label.
@@ -531,9 +530,6 @@ The Sabbath-rest reading in §3 explains the theological meaning of the `6000`-y
 
 ### 0.6 Arithmetic-control summary
 
-Arithmetic-control scope:
-This Final source retains the completed arithmetic checks and integrates the author-clarified controls. It updates the active operators and node-classes for prior audit items. Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public body.
-
 | Arithmetic field | Calculation | Result | Claim-status / handling |
 |---|---|---:|---|
 | Creation → Shem | `175 × 49` | `8575` | Arithmetic fact; endpoints dependency-controlled. |
@@ -682,7 +678,7 @@ Author-decision integration retained from the prior Final source and completed i
 - same-rail `7+7=14` and cross-rail `6+7/7+6=13` are registered as overlapping phase states;
 - the File_09 proof ceiling is the cumulative substrate and Enoch clutch; the cross-schematic echo chamber is deferred to File_69;
 - the former discussion-record `+2+5+2` shorthand is closed as a transcriptional error for the already controlled `+2+3+2` cumulative Creation envelope; no independent `2+5+2` state is active;
-- the inherited decisions and integrated cumulative-substrate decisions remain active Final-local controls, independently verified and pending bounded central registration.
+- the inherited decisions and integrated cumulative-substrate decisions remain active controls. The independent verification preceded registration under §§D.33–D.34.
 
 ## 1. Tripartite epochs
 
@@ -727,6 +723,8 @@ The Jacobean Completion claim belongs to the Abraham → Conquest cumulative sta
 Dependency note:
 The endpoints for Creation → Shem, Flood → Abraham, and Abraham → Conquest remain dependency-controlled until `File_18`, §6A and `File_22` supply or confirm the cumulative table rows. This file does not infer missing endpoints.
 
+File_18 §6A and File_22 §§1.2–1.3 and 3.1 now give the members. Adam and Shem on the Moses line yield 14006 − 5431 = 8575. The Flood head and Abraham’s Moses member yield 4836 − 2435 = 2401, followed by 2435 − 1406 = 1029. Using the Flood’s Moses member would give 4831 − 2435 = 2396.
+
 ## 2. The SP cumulative square
 
 Active state:
@@ -740,10 +738,12 @@ The `12100` square is an SP cumulative structure. It is not an SP regular chrono
 | 12100 years | `110 × 110` | `110 × 110 = 12100` | Arithmetic fact; source-retained SP cumulative square; endpoints dependency-controlled. |
 
 Argument-control note:
-The square expression may support SP cumulative architecture once the endpoints are supplied. In this file, the square itself checks arithmetically, but the endpoint proof remains dependency-controlled.
+The factorization establishes the square. Identifying which SP Cumulative dates span those 12100 years requires the chronology table.
 
 Dependency note:
-The source does not state the SP cumulative square endpoints. Endpoint identification remains dependency-controlled by `File_18`, §6C or another SP cumulative table dependency.
+The original study gave the square without its endpoints. The present comparison uses the SP Cumulative dates in File_18 §6C.
+
+From the later boundary of Adam’s week (13403–13396 BC) to Joshua’s death, 13396 − 1296 = 12100. Starting at the Moses member of the same week instead gives 13398 − 1296 = 12102.
 
 ## 3. The 5520 Conquest harmonic: Eden to New Eden
 
@@ -772,7 +772,7 @@ Creation-side basis:
 The `4115t/4114n BC` pair exists because the seven years of Creation are viewed Tishri-to-Tishri and/or Nisan-to-Nisan. The pair is the phase-resolved form of the MT Standard-Normal Creation-week endpoint state.
 
 Conquest-side basis:
-The Conquest-side pair is `1407t/1406n BC`. `1407t BC` marks the East side of Jordan Conquest start and occupation by the 2.5 tribes. About six months later, `1406n BC` marks the crossing to the West side of Jordan and the beginning of occupation by the other 10 tribes.
+The Conquest-side pair is `1407t/1406n BC`. At `1407t BC` the eastern allotments represent two and a half shares. About six months later, the crossing at `1406n BC` brings ten tribal names into the western reckoning. Their nine and a half shares include the western half of Manasseh. Both halves together count once in the total of 2.5 + 9.5 = 12 shares (Register §D.34.3 and File_57 §4.3).
 
 Aaron/Moses phase note:
 Aaron died shortly before `1407t BC` and was mourned 30 days. Moses died shortly before `1406n BC` and was mourned 30 days. This six-month terminal phase is important throughout the repository and must not be collapsed into a single unsuffixed Conquest date.
@@ -832,7 +832,7 @@ If the AD-side display is not inverted, the components no longer match at exact 
 Therefore `AD 1406n/1407t` is not merely a different display choice. It breaks the exact paired state. The same logic applies to the plague-period example: `1447t/1446n BC → AD 1446t/1447n` preserves the `.5` relation, while `AD 1446n/1447t` expands the AD-side pair to about `1.5` years.
 
 Paired-versus-single note:
-Single exact Mirror dates and paired phase-resolved Mirror dates are distinct states. A single date mirrors to its own numeric-year AD counterpart:
+Single exact Mirror dates and paired phase-resolved Mirror dates are distinct states. The same-season comparison here retains the numeral. For a literal reflection of a single point about January 1, AD 1, 1406n BC reflects to AD 1406t and 1407t BC to AD 1407n. Reflect both boundaries and reverse their order to obtain AD 1406t/1407n. The following two calculations keep the original seasons:
 
 ```markdown
 1407t BC → AD 1407t = 2813 years
@@ -1651,6 +1651,8 @@ The Prophetic and Priestly display values both check as arithmetic facts. The so
 Dependency note:
 The source does not state the endpoints for the `15870` solar-year span. This file preserves the statement and leaves endpoint identification to a controlling cumulative / Danielic dependency.
 
+Two later comparisons reproduce 15870. In File_13 §0.11.10 the Nisan close at 14004n BC paired with AD 1407n gives 15410. Restoring Cainan gives 14464 + 1407 − 1 = 15870. In File_51a §16.7 the Rounded width from 14466 BC to AD 1406 is 14466 + 1406 − 2 = 15870. These calculations do not determine which endpoints the earlier wording assumed.
+
 Dependency note:
 The `+460` Cainan value is retained as the cumulative 2nd Cainan state. It must not be collapsed with the regular restored 2nd Cainan `+130` state.
 
@@ -1675,7 +1677,7 @@ The new §3A supplies the local Creation/Cainan geometry beneath this inherited 
 | Genealogical accordion | `File_69` | Controls full-outer Luke `77`, `13/14`, `26/27/28`, `180/182`, `490/504`, and `600/614`. |
 | Creation-week endpoint phase pair | `File_07` | Controls `4115t/4114n BC` and phase-resolved suffix handling. |
 | Conquest phase pair | `File_06` and author clarification | Controls Aaron/Moses terminal phases and `1407t/1406n BC`. |
-| Current workflow controls | Style Guide v2.5; Procedures v3.5; Capsule v11.41; Register v1.42 | Controls the completed High-risk workflow, state-safe Final Markdown, and pending bounded central registration. |
+| Workflow at the earlier review | Style Guide v2.5; Procedures v3.5; Capsule v11.41; Register v1.42 | The subsequent registration is recorded in §§D.33–D.34 and Capsule Appendix AA. |
 
 ## 7. Audit and dependency notes retained in the Final source
 
@@ -1736,7 +1738,7 @@ Audit note:
 The standalone single-date polarity-flip caution is now active in `File_09`. Standalone exact Tishri or Nisan Mirror nodes are valid, but they yield odd spans and half-span midpoints that flip phase polarity. This is not an inconsistency with the paired `t/n` Jan-1 average state. It is a distinct modal state, and fuller treatment belongs to a future Mirror-mechanics file.
 
 Audit note:
-`AD 1406` is retained as the precise numeric-year Mirror node of `1406 BC`, not the Rounded / Protocol 1 target `AD 1405`.
+`AD 1406` is retained as the precise numeric-year Mirror node of `1406 BC`, not the earlier civil rendering of the Protocol 1 target `AD 1405`.
 
 ```markdown
 1406 + 1406 − 1 = 2811
@@ -1762,13 +1764,13 @@ Dependency note:
 The `5289 BC` Flood / Arphaxad label is no longer unresolved as to its local node-class. It is the terminal member of the restored cumulative 2nd Cainan Flood Week, `5296–5289 BC`. Full cumulative-table proof remains controlled by `File_18`, §6B and related cumulative dependencies.
 
 Dependency note:
-The Lukan relation is endpoint-qualified: File_68 controls the corresponding-boundary `76` state and File_69 the full-outer `77` state. Both remain structural inference and shared-tradition evidence by dependency; neither is an unresolved author-decision blocker unless the author wants a stronger source-critical or direct-dependence claim.
+The Lukan relation is endpoint-qualified: File_68 controls the corresponding-boundary `76` state and File_69 the full-outer `77` state. Both remain structural inference and shared-tradition evidence by dependency. A stronger claim of direct dependence would need further source-critical evidence.
 
 Argument-control note:
 All interpretive claims in this file are tied to the appropriate claim-status layer: arithmetic fact, structural inference, theological note, Mirror coordinate-completion, Mirror source-label, shared-tradition evidence, or dependency-controlled proof.
 
 Audit note:
-The complete §3A arithmetic and argument were independently re-executed through Pass 2 and the combined pressure test. Author-invoked Finalization is complete. These are Final-local proof controls pending bounded central registration.
+Register §D.34 records the coordinated File_09 and File_69 controls.
 
 Audit note:
 The Aaron/Moses `2+3+2` whole-year envelope and File_63's `3+2+2` Day-1/Day-4/Day-6/week-close cell share endpoints but not internal nodes. The distinction is permanent.
@@ -1803,11 +1805,7 @@ The `8×364` Shelah translation is generated, but its `1486 BC` and `1446 BC` en
 Audit closure:
 The former discussion-record `+2+5+2` shorthand is corrected to `+2+3+2`, the already controlled cumulative Creation envelope. The obsolete quarantine is removed; no independent `2+5+2` state or unresolved proof item remains from this shorthand.
 
-Dependency note:
-The full Luke/Matthew/BJ/Enochic echo chamber is intentionally absent from File_09. It will be developed only when File_69 is reopened after File_09 completion.
-
-Dependency note:
-No reciprocal source, control document, manifest, index, sitemap, landing page, publication layer, or archive was changed during the File_09 revision and Finalization workflow. Those remain bounded downstream tasks.
+For the extended comparison of Luke, Matthew, BJ and Enoch consult File_69.
 
 ## Appendix A. Phase-resolved Mirror mechanics
 
@@ -2267,6 +2265,8 @@ Rounded / Protocol 1 contrast:
 Argument-control note:
 The precise `AD 1406` node must not be confused with Rounded mod-5 Mirror arithmetic. The rounded comparison is retained only as a contrast state.
 
+The preceding AD 1405 is the earlier civil rendering of +1405. In the symmetric Rounded display, −1405 and +1405 read 1406 BC and AD 1406. Their width is 2810. Elapsed civil time between those printed dates is 2811 (File_51b §1.1 and Capsule §1.20.3).
+
 Audit-history note:
 The old compressed-display contrast `4114 + 1406 − 1 = 5519` is retained only as an audit-history marker showing why the unsuffixed source display required expansion. It is not the active calculation after the author decision.
 
@@ -2334,25 +2334,6 @@ Therefore, the Jan-1 Mirror-axis claim in `File_09` applies to the paired `t/n` 
 Audit note:
 This polarity flip is not an inconsistency error. It is a modal-state distinction between standalone exact Mirror nodes and paired phase-resolved Mirror coordinate-completion. `File_09` records the caution because the distinction affects exact day/month work, but the broader reason should be handled in a future Mirror-control file.
 
-## Revision and archive note
+## Scope of the argument
 
-This Final source completes the Unified Revision Pass, Independent Verification, combined pressure test, author-invoked Finalization, and the coordinated Final File_09/File_69 reciprocal-source and control-document closure. No Repository Change Archive replacement, manifest row, index, sitemap, landing page, deployment, or external archival capture is changed in this bounded package.
-
-## Revision Log
-
-- File: `File_09 — Cumulative Architecture`
-- Revision date: August 20 2026 — coordinated reciprocal/control closure; author-invoked Finalization remains August 19 2026
-- Style Guide version: v2.5
-- Restart Capsule version: v11.42
-- State Vocabulary Register version: v1.43 current control; all `27` active File_09 Machine Guards registered at Part D §D.34
-- Workflow completed: Pass 0; Pass 1A — Structure, Terminology, and Modal-State; Pass 1B — Arithmetic and Argument; Independent Pass 2 Verification; combined pressure test; author-invoked Finalization; focused finalization-diff verification
-- Verification results: `473/473 PASS`; independently constructed secondary suite `380/380 PASS`
-- Finalization verification: metadata/workflow-only diff; no proof equation, coordinate table, operator, node-class, dependency boundary, or argument conclusion changed
-- Post-final pressure-test claim: none; the combined pre-Finalization pressure test plus focused finalization-diff verification remain the current trust basis
-- Protected baseline: five proof regions retained byte-identically: §§1–3 and Appendix A; prior §0.6 and §5 proof bodies remain exact contiguous regions; no proof equation changed
-- Audit closure: discussion-record `+2+5+2` corrected to the already controlled `+2+3+2` cumulative Creation envelope; obsolete quarantine removed; no independent `2+5+2` state opened
-- Author decisions integrated: four-state `2+3+2` matrix; bilateral Key states; Adam-to-Shelah birth-law propagation; same-side reciprocal terminology; six/seven carrier seam; `26/27` count/duration firewall; `12558/12600/12740` endpoint anatomy; actual/completed Enoch clutch; File_69 downstream boundary
-- Authorial-direction handling: proceeded under explicit approval of Independent Pass 2 plus pressure test and explicit author instruction to mark Final; the later bounded audit closure corrects the discussion-record `+2+5+2` typo to `+2+3+2` and removes the obsolete quarantine without altering proof arithmetic
-- Coordinated reciprocal/control closure: File_18, File_22, File_63, State Vocabulary Register v1.43, and Restart Capsule v11.42 updated; Files 14, 20, 53, 61, 62, and 68 reviewed and unchanged
-- Pass-2 bounded corrections: scalar/coordinate guard in §3A.6.3; shared-endpoint node-class clarification for `1486/1446 BC`; one blank table separator removed
-- Status: Final; author-invoked Finalization complete; combined pressure test retained as current trust basis; reciprocal/control package focused verified; no source-level publication blocker
+Section 1 uses a mixed comparison for 2401. The Actual Flood head 4836 BC to Abraham’s Moses member 2435 BC gives 2401, while matching both Moses dates gives 2396. In §3 the two like-season intervals each give 5520. The paired interval of 2812 in Appendix A measures corresponding boundaries once both ends have been reflected and reordered. Section 3A.6 correctly treats 5880 + 6720 as a partition of a number, since deriving 5880 moves the Enoch boundary by one year.

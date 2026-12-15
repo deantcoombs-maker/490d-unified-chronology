@@ -1,43 +1,34 @@
 File: File_68
+
 Title: The Enochic Seven-Week Core
-Subtitle: The Pre-Adam Bookend, Daniel’s Sabbath Promotion, the Dual `70/72` Carriers, the Christological `21/49/76` Translation Hierarchy, the `2|30|2` Christ Envelope, the MT-Contoured Corridor, the Generation-Resolved `360/364` Accordion, the Sanctuary/Kings `20|50` Closure, and the `AD 65` Terminus
-Status: Final; concluding full replacement complete August 15 2026 with bounded Luke-`76` correction; author-invoked August 13 Finalization refresh remains the inherited baseline; post-pressure-test `360/364` Generation-Resolved Accordion and Sanctuary/Kings-Closure amendment independently verified; initial Joshua–Jesus and subsequent Luke-`77` wording retained only as source history where explicitly marked; inherited verification baseline remains `1581/1581` arithmetic rows, `453/453` claim controls, and `66/66` Machine Guards; bounded Luke-`76` correction arithmetic `14/14` PASS, protected §§1–4 and Appendix C unchanged; no additional full Pressure Test performed or claimed; bounded Final File_69 reciprocal pointer applied August 17 2026; bounded Final File_69 August 18 thematic reciprocal extension applied and focused verified August 18 2026.
-Finalization status: The August 13 2026 author-invoked Finalization refresh remains controlling for the inherited source. The August 15 concluding replacement, as now bounded-corrected, separates Joshua `21`, Enoch `49`, and Luke `76`; executes the inverse terminal `−110` rail; and forwards the seven-year Creation envelope to the Christ endpoints. The Luke correction changes only the Lukan generation-count formulation and its corresponding explanatory text; it changes no fixed carrier rail, attribution table, protected source-critical proof, Christ envelope, or prior Finalization decision.
-Verification status: Renewed Independent Pass 2 remains the inherited verification basis — `1581/1581` arithmetic-manifest rows, `453/453` claim controls, and `66/66` Machine Guards verified for the August 13 Final. The pre-correction concluding August 15 package passed `62/62` arithmetic and `16/16` claim controls; its Enochic `49` and Christ-envelope results remain valid, while the Luke-`77` subset is superseded. The bounded Luke-`76` correction independently passes `14/14` arithmetic controls; protected §§1–4 and Appendix C are byte-identical, all `66` Machine Guards remain, all `99` Markdown table separators retain valid header pairing, and no unexpected active Luke-`77` theorem remains.
-Pressure-test status: The full August 12 Pressure Test remains historical certification only of the archived pre-amendment Final at SHA-256 `871e320c925c718aa0ad28ad8218d785ec13208ab6d44da5fe91a023b9642b2b`. No additional full Pressure Test is claimed for the August 13 amended Final, the August 15 concluding replacement, or the bounded Luke-`76` correction. Renewed Independent Pass 2 remains the inherited verification basis; the pre-correction concluding package retains its focused `62/62` arithmetic and `16/16` claim audit as source history, and the current Luke correction adds a focused `14/14` arithmetic verification; focused reciprocal-routing verification complete August 17 2026 for the bounded File_69 pointer; no new full pressure test claimed; focused reciprocal-routing verification complete August 18 2026 for the bounded File_69 August 18 extension; no new full pressure test claimed.
-Reciprocal-routing verification status: Bounded Final File_69 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 17 2026; no new full pressure test was performed for this pointer-only update; bounded Final File_69 August 18 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 18 2026; no new full pressure test.
-Pre-amendment pressure-tested Final: `File_68.Enochic_Seven_Week_Core_Final_Pre_360_364_Sanctuary_Kings_Closure.md`; SHA-256 `871e320c925c718aa0ad28ad8218d785ec13208ab6d44da5fe91a023b9642b2b`
-Current amendment controller: `File_68.Post_Pressure_Test_360_364_Sanctuary_Kings_Closure_Amendment_Ledger_Pass0A.md`; SHA-256 `c87fde47d2d58a2028660ff3633fc5bd5ff6d02119c1216e4410b1ab13d45b65`
-Initial bounded August 15 amendment controller: `File_68.Joshua_Jesus_Double_Generation_Bounded_Amendment_Ledger.md`; SHA-256 `b5b121ff19d4e3296645e9958a9a1789a005ce03147e6bb3f19ff64a5fa6ee49`; retained as source history
-Concluding August 15 source-history controller: `File_68.Enochic_49_Luke_77_Christ_Envelope_Amendment_Ledger.md`; SHA-256 `216912573e919a56cb0f6351b9a5b534113e43e3fc47d13c5a9e34be1f85757b`; Luke-count subset superseded by the bounded Luke-`76` correction
-Current bounded correction controller: `File_68.Luke_76_Bounded_Correction_Note.md`; SHA-256 `4ddd72104322417940d77e18c299c310b58f31c1d38770bcf20462c0ee6f8936`
-Frozen baseline status: August 10 2026 Final; full post-final pressure tested
-Frozen baseline SHA-256: `70ea0526b4335f7e0b4eb30b5d3b2b0140162a2505d68d612901d7c7af309362`
-Pre-second-amendment verified snapshot: `File_68.Enochic_Seven_Week_Core(10).md`
-Pre-second-amendment verified SHA-256: `1a8e5df77596eff3a8976f02d891449e5aa6a88b7dc418c3abe1247cf0d4749f`
-Verification correction note: The approved schematic-frame equality `62 − 42 = 20` was visible in the paired diagram and claim ledger but absent from the source equation and manifest. Renewed Pass 2 executed it explicitly as one additional arithmetic row. The correction completes an already approved evidence family; it does not add a new chronological premise.
-Risk level: High-risk Final source; critical post-pressure-test amendment completed through Renewed Independent Pass 2 and author-invoked Finalization refresh; concluding Christological amendment focused verified August 15 2026; bounded Luke-`76` correction focused verified `14/14`; no second full Pressure Test claimed; no blocking arithmetic, state, attribution, dependency, or theorem defect identified.
-Register Agreement status: State_Vocabulary_Register v1.40 Part D §D.32 and Restart Capsule v11.39 remain controlling for the inherited August 13 source, including all `66` registered Machine Guards and eight reciprocal guards. The concluding August 15 clarification introduces no new Primary anchor, ordinary carrier, ratio operator, attribution rule, or Machine Guard. Its inverse terminal `−110` execution is a bounded application of the existing rail translation; its `+7` closes use the existing seven-year envelope. Formal pointer/state registration may be refreshed after File_69 supplies the downstream Luke/Matthew transfer; File_69 reciprocal guard registered at State_Vocabulary_Register v1.41 Part D §D.33 and routed through Restart Capsule v11.40; no pre-existing proof-bearing state or Primary anchor changed; File_69 August 18 reciprocal guard registered at State_Vocabulary_Register v1.42 Part D §D.33 and routed through Restart Capsule v11.41; no pre-existing proof-bearing state or Primary anchor changed.
-Publication-cleanup status: Public-clean concluding full-replacement Markdown prepared with the Enochic `49`, corrected Luke `76`, inverse-rail Christ envelope, and forwarded seven-year endpoint clarification. Repository Change Archive, Publication Manifest, indexes, landing pages, derived publication layers, live deployment, external archival recapture, and later File_69 reciprocal cross-reference remain separate work; bounded File_69 reciprocal replacement incorporated into the Manifest v22 non-archive release package; no live deployment or external archival capture claimed; bounded File_69 August 18 reciprocal replacement incorporated into the Publication Manifest v23 release package; no live deployment or external archival capture claimed.
-Source-history status: August 10 Final, the pre-second-amendment verified snapshot, the August 12 pressure-tested Final, the August 13 Renewed-Pass-2 Final, and the initial August 15 Joshua–Jesus amendment remain preserved as historical trust states. The present replacement now carries the corrected generation-layer attribution: Joshua is `21`, Enoch is `49=7×7`, and Luke is `76` across corresponding double-generation boundaries. The earlier active Luke-`77` formulation is superseded; the reason the Lukan schematic resolves as `76` rather than `77` belongs to its backward chronological motion and is developed in Final File_69. The exact `2+30+2` Christ endpoint field remains unchanged.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Comparative; Prophetic; Cumulative; Calendar; Theological; Source-critical; Mirror by appendix
+
 Traditions: 1 Enoch; Aramaic Enoch / 4Q212; Ethiopic / Geʿez Enoch; Daniel; Jeremiah; Ezekiel; Matthew; Revelation; Luke; MT; LXX; BJ / Jubilees; SKL by comparison
+
 Canonical source: Markdown
-Classification: Source-Critical Chronological Synthesis / Enochic–Danielic Interface / Dual-Carrier Genealogical Lattice
-UUID: PROTOCOL_ENOCHIC_SEVEN_WEEK_CORE
-Primary textual corpus: 1 Enoch 91–93; Daniel 9–12; Jeremiah 25 and 29; 2 Chronicles 36; Ezekiel 36–37 by bounded comparison; Matthew 2 and 24; Revelation 20–22; Luke 3; Luke 10 by bounded textual-variant comparison; Genesis 10–11; Genesis 41 and 47 by bounded Joseph comparison; Exodus 24
-Primary dependency-controlled anchors: 4122t/4121n–4115t/4114n BC; 4236 BC; 3966–3959 BC; 3906–3899 BC; 3856–3849 BC; 2558/2556/1956 BC; 2458/2456 BC; 2417/2357 BC; 2296/2236/2166/2108/2106/2091/2031 BC; 2080/2066/2006 BC; 2006/1936/1929/1919/1918 BC; 1896/1880/1859/1826 BC; 1796 BC; 1878–1875 BC; 1529/1526 BC; 1486/1476 BC; 1448/1446 BC; 1407t/1406n–1400t/1399n BC; 1366 BC; 1296 BC; 1016/986/966 BC; 606–536 BC; 537t/536n–530t/529n BC; 5326/5256/5186 BC; 5436/5366/5296 BC; 2806 BC; 7t/6n BC; 701 BC; AD 64t/65n–AD 71t/72n; 2286–2279/2176/2168 BC; 1922–1915/1812–1805 BC; 1896/1876/1826–606/586/536 BC; 1866/1846/1796 BC; 1756/1736/1686 BC; 1496/1466/1446/1396 BC; 1036/1016/986/966 BC; 2936/2906/2886/2856 BC
-Local schematic / translated coordinates: 3546/3476 BC; 3436/3366/3296 BC; 3646/3574 BC; 3536/3464/3392 BC; 4306/4234/4206/4136 BC; 3568/3470/3457/3359 BC; 2986/2876 BC; 2782/2736/2706/2672/2666/2596 BC; 2496/2456/2386/2384 BC; 2278/2216/2168/2106 BC; 2206/2146/2096/2036 BC; 2076/2024/1966/1896 BC; 2006/1896 BC; 1990/1936/1880/1826 BC; 1918/1866/1808/1756 BC; 1796/1686 BC; 1726/1616 BC; 1592/1558/1546/1516 BC; 1520/1476/1448/1406/1376/1336 BC; 8/6 BC; 1 BC/AD 2; AD 25/27; AD 32/34; AD 65/135/137; generated retained same-rail centers 1761/1651/1810/1700 BC; generated retained paired-field centers 1706/1755 BC; generated expunged centers 1721/1772 BC; 1054/944 BC; 1026/916 BC; 550/440 BC; 536/426 BC; 47t/46n–40t/39n BC; generated full-resolution heads 8756/8854/8936/9036 BC; fully stretched Week-2 boundaries 6236/6306 BC; Enoch/Week-1 closure heads 2876/2960 BC; generated solar midpoint 1811 BC; mixed central triples 1866/1846/1796 and 1756/1736/1686 BC
-Major operators: same-side BC subtraction; same-side AD subtraction; civil cross-axis span `BC + AD − 1`; `7 × 70 = 490`; `7 × 72 = 504`; `70 × 7 = 490`; `420 + 70 = 490`; double-generation blocks `2 × 70 = 140` and `2 × 72 = 144`; Joshua corresponding-boundary translations `1470 = 3 × 490 = 21 × 70` and `1512 = 3 × 504 = 21 × 72`; Enochic corresponding-boundary translations `3430 = 49 × 70` and `3528 = 49 × 72`; Luke corresponding-boundary translation `5320 = 76 × 70` across `5326/5256/5186 BC → 6 BC/AD 65/AD 135`; terminal-side inverse rail `τ_{−110}` with `AD 135/137 → AD 25/27`; Christ envelope `2 + 30 + 2 = 34`; forward seven-year endpoint execution yielding `1 BC/AD 2` and `AD 32/34`; pre-generation `49 + 1 = 50`; exact rail translation `τ_110`; Cainan attribution shift `σ_C` on fixed rows; Year-6 point `Y6(h)=h−5`; seven-year close `Y7(h)=h−7` on same-side BC heads and ordinary forward seven-year execution across the era axis; ten-row corridor `10×70=700` and `10×72=720`; five-dyad corridor `5×140/144`; master rectangle `720−700=60−40=62−42=20`; paired weave `110 + 380 = 490`; companion interior interval `504−110=394`; forward diagonals `490+110=600` and `504+110=614`; seven-diagonal civil union `7D_c−6×110`; accordion expansion `7D_c−7W_c=770`; duplicated-overlap volume `6×110=660`; cross-phase completion `110+1=111`; six-workday and completed-week forms `666/777`; component-wise phase-envelope translation; Jacob–Levi ladder `23 × 70 = 1610`, `23 × 72 = 1656 = 24 × 69`, `1656 × 70/69 = 1680 = 24 × 70`, `1610 × 25/23 = 1750 = 25 × 70`; retained terminal reversal from `AD 65`; expunged endpoint reversal from `6/8 BC`; Prophetic expansion `70/69`; Priestly expansion `25/23`; regular restored Cainan `+130`; Terah variant `+60`; Decimal Invariance `10 × 483 + 10 × 7 = 10 × 490`; cumulative coefficient ladder `S_k = 49(215 + 10k)`; formal phase-resolved Mirror suffix inversion by dependency and appendix only; generation-resolved stretch `G*(g)=g+110`; fully stretched week `W*(g)=7(g+110)`; fully stretched field `F*(g)=49(g+110)`; full outer field `O*(g)=50(g+110)`; weekly gap `Gap(k)=98−14k`; uniform finite contraction `U30` followed by `τ_110`; sanctuary projection `−720` then `−430`; interval vector `20|50`; commuting identity `400+430=110+720=830`; Temple square `1016−480=966−430=536`
-Major modal states: inherited-article source-history state; received Geʿez order; earliest recoverable numerical-order state; terminal-oracle `91:8–10`; seven-week-core reconstruction; ten-week pre-4Q212 expanded edition; primary `70` carrier; bounded precessional `72` companion; symbolic pre-Adam generation; four coordinated carrier rails; common `AD 65` terminal; phase-resolved terminal envelope; Cainan-retained attribution; Cainan-expunged attribution; fixed Arphaxad boundary; bounded attribution cascade; Joshua I/Joshua II double-generation; companion `72` Joshua double-generation; Jesus double-generation around `AD 65`; Joshua `21`-generation translation; Enochic `49=7×7` double-generation translation; Luke-derived God/Adam `76`-generation corresponding-boundary translation; inverse terminal `−110` endpoint state; Christ `2|30|2` cross-rail envelope; forwarded seven-year Christ endpoint state; `21/49/76` non-collapse hierarchy; Final File_69 downstream-transfer boundary; Joseph–Joshua reversed-`110`; retained Adam–Second-Adam mortality/redemption axis; expunged preexistence–Incarnation axis; Paired `490/600` Generational Weave; accordion `660/770` state; dual `660/666–770/777` Creation-completion state; expanded Creation-overlay state; Mosaic–Joshua corridor-closure state; Jacob retained/expunged dual state; Jacob–Levi `23/24/25` carrier-ladder state; retained and expunged bilateral Kohath–Amram reversal; exact central-pair states; Levi representative-house state; MT-contoured Terah–Joshua succession corridor; Peleg Division Pivot; Arphaxad–Shem–Noah `1260/1290` ladder; LXX sixfold centenary-dilation analogy; schematic-to-historical remote locks; File_25 Decimal Invariance; appendix-only Mirror providential synchronization; secondary three-week overlap; optional antediluvian residual research hypothesis; generation-resolved primary/companion cell state; fully stretched `1260/1274` week state; three-resolution accordion state; full-resolution `8820/8918` rail state; full-resolution symbolic pre-head state; weekly gap-contraction state; local `720/728/730` calendar-triptych state; Jacob–Joseph `364+364` midpoint-envelope state; Enoch-to-center fractal state; ordinary `2456 BC` Flood-closure hinge; fully stretched `6236/6306 BC` Week-2 state; translated and File_68-position central `+50` states; mixed central `20|50` triple state; Kohath–Temple–Exile Sanctuary Carrier; finite `1290→1260→1150` contraction state; Week-6 Kings-closure state; translated Week-6 companion state; SKL `30×50` appendix corroboration state
-Major claim-status labels: textual datum; externally source-controlled fact; arithmetic fact; mechanical attribution fact; comparative structural analogy; strong structural inference; redactional hypothesis; historical hypothesis; typological reading; theological note; providential synchronization; dependency-controlled; appendix-only; excluded; audit note
-Related files: File_00; File_04; File_05; File_06; File_08; File_09; File_11; File_12; File_13; File_15; File_16; File_17; File_18; File_21; File_22; File_25; File_26; File_29; File_35; File_43; File_50c; File_51a; File_53; File_54; File_61; File_63; File_65; File_66; File_68 Post-Final Pass 0A Ledger; File_68 Post-Final Contradiction Manifest; File_68 Post-Pass-2 Cainan-Attribution and Accordion Amendment Ledger Pass 0A; File_68 Post-Pass-1B Coherence Reorganization Arithmetic Manifest; File_68 Post-Pass-1B Coherence Reorganization Claim-Execution Ledger; File_68 Renewed Pass 2 Arithmetic Manifest; File_68 Renewed Pass 2 Claim-Execution Ledger; File_68 Renewed Pass 2 Independent Verification Report; File_68 Finalization package; File_58; File_62; File_64; File_67; File_68 Post-Pressure-Test `360/364` Generation-Resolved Accordion and Sanctuary/Kings-Closure Amendment Ledger Pass 0A; File_68 Joshua–Jesus Double-Generation Bounded Amendment Ledger (source history); File_68 Enochic-49 / Luke-77 / Christ-Envelope Amendment Ledger (Luke-count subset superseded); File_68 Luke-76 Bounded Correction Note; Final File_69 downstream companion
-Revision basis: 490d Repository Style Guide v2.5; Project Procedures v3.5; Restart Capsule v11.38; State Vocabulary Register v1.39; frozen August 10 File_68; archived August 12 pressure-tested Final; pre-second-amendment independently verified File_68 snapshot; File_68 Post-Pressure-Test `360/364` Generation-Resolved Accordion and Sanctuary/Kings-Closure Amendment Ledger Pass 0A; Pass 1A Structure / Terminology / Modal-State; Pass 1B Arithmetic / Argument; Renewed Independent Pass 2 Verification; explicit author decision to finalize without a second full Pressure Test; author-invoked Finalization refresh August 13 2026; State Vocabulary Register v1.40; Restart Capsule v11.39; bounded reciprocal-source replacements for Files 08, 12, 17, 58, 62, 64, 65, and 67; initial Joshua–Jesus Double-Generation Bounded Amendment Ledger; concluding Enochic `49` / Luke `77` / Christ `2|30|2` Amendment Ledger and focused verification August 15 2026, with its Luke-count subset superseded by `File_68.Luke_76_Bounded_Correction_Note.md`; Final File_69 downstream transfer cited by dependency without proof import; Final File_69; State Vocabulary Register v1.41; Restart Capsule v11.40; Publication Manifest v22 non-archive release package; Final File_69 August 18 thematic reopening; State Vocabulary Register v1.42; Restart Capsule v11.41; Repository Change Archive v1.51; Publication Manifest v23.
-Current refresh note:Bounded File_69 August 18 reciprocal routing applied; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary.
-Date: August 15 2026
-Edition: Final — Concluding File_68 full replacement; Enochic `49`, corrected Luke `76`, Christ `2|30|2`, and forwarded `+7` endpoint clarification; inherited Renewed Independent Pass 2 baseline plus bounded August 15 2026 Luke-count correction
+
+Revision basis: Repository_Change_Archive · File_68
 
 # File_68 — The Enochic Seven-Week Core
+
+**Reading the study.** Sections 1–4 ask whether an older seven-week account can be discerned within the ten-week Apocalypse of Weeks. Sections 5–11 then test a proposed chronology of seven weeks of seven generations.
+
+In §§1.3–1.7 the Aramaic order puts the passage corresponding to 1 Enoch 91:11 after 93:10. The hypothesis of an earlier seven-week account comes from reading the two endings together. The proposed 490-year measure belongs to the chronological model. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 *The Pre-Adam Bookend, Daniel’s Sabbath Promotion, the Dual `70/72` Carriers, the Christological `21/49/76` Translation Hierarchy, the `2|30|2` Christ Envelope, the MT-Contoured Corridor, the Generation-Resolved `360/364` Accordion, the Sanctuary/Kings `20|50` Closure, and the `AD 65` Terminus*
 
@@ -54,7 +45,7 @@ Edition: Final — Concluding File_68 full replacement; Enochic `49`, corrected 
 | `File_12`; `File_17`; `File_21`; `File_26` | Control `360/364`, precessional `72`, Great-Year grammar, `1260/1274/1290/1335`, the `400/430` distinction, and the non-collapse of calendrical and generational states. |
 | `File_13`; `File_43`; `File_54` | Control the Incarnation Week, Luke's figurative God/Adam bookend, the `70`-year lattice, the display-ledger `AD 65–135` row, LukeSpan `5320=76×70`, the double-generational knot, Passion-date restraint, the `AD 25/27` Christological comparison field, and the `AD 65–72` terminal envelope. File_68 remains controlling for the Enochic `49` translation. |
 | `File_15` | Controls the authorized Jacobean `70`, Mosaic `40`, and Abrahamic `100` generational standards. |
-| `File_16` | Controls the regular restored-Cainan and Terah `+60` fields and the Famine Window. The completed residual audit corrected the famine-year interval grammar in replacement-ready reciprocal sources. |
+| `File_16` | Controls the regular restored-Cainan and Terah `+60` fields and the Famine Window. |
 | `File_22`; `File_51a`; `File_63` | Control cumulative and Rounded Creation node-classes, `4136 BC`, Shem/Flood, `3430/1470/4900`, and scale-neutral carrier precedents. |
 | `File_25` | Controls the Law of Decimal Invariance and the exact `5366 → 536 = 4830 = 10 × 483` restoration display. |
 | `File_29` | Controls `7/13`, `69/70`, `6900`, and the theological grammar used for bounded `666/777` comparison. |
@@ -68,12 +59,6 @@ Edition: Final — Concluding File_68 full replacement; Enochic `49`, corrected 
 | `File_65` | Supplies evidence-accounting precedent. Its local appendix-only `72` state does not control File_68. |
 | `File_66` | Controls the `701 BC` center and center/midpoint terminology. |
 | inherited web article | Source-history witness to the `+110` translated lattice. Its old row labels and `AD 67` presentation remain non-controlling. |
-| Post-Final Pass 0A Ledger / Contradiction Manifest | Control the first amendment's scope, protected baseline, and contradiction removals. |
-| Post-Pass-2 Cainan-Attribution and Accordion Amendment Ledger Pass 0A | Controls the second-amendment state inventory, placement map, Machine Guards, claim ceiling, and amendment boundary. |
-| Post-Pressure-Test `360/364` Generation-Resolved Accordion and Sanctuary/Kings-Closure Amendment Ledger Pass 0A | Controls the present post-pressure-test state inventory, placement architecture, `20\|50` closure, Week-6 Kings terminus, Machine Guards, and renewed workflow boundary. |
-| Joshua–Jesus Double-Generation Bounded Amendment Ledger | Retained as source history for the initial August 15 addition; its arithmetic remains valid, but its generation-layer attribution is completed by the concluding ledger. |
-| Enochic `49` / Luke `77` / Christ-Envelope Amendment Ledger | Retained as source history for the concluding August 15 replacement; its Enochic `49` and Christ-envelope arithmetic remain valid, while its Luke-`77` count subset is superseded by the bounded Luke-`76` correction. |
-| Luke `76` Bounded Correction Note | Controls the present correction of the Lukan generation count to the corresponding-boundary translation `5326/5256/5186 BC → 6 BC/AD 65/AD 135 = 5320 = 76×70`; the explanation of why the backward Lukan schematic yields `76` rather than `77` is developed in Final File_69. |
 | `File_69` | Final downstream transfer of the Enochic schematic principles to Luke and Matthew. It is an active dependency but imports no generated File_69 coordinate as File_68 proof. |
 
 File_69 downstream accordion reciprocal note:
@@ -82,27 +67,9 @@ Final File_69 supplies the reserved Luke/Matthew transfer, including the endpoin
 Machine Guard [FILE_68 FILE_69 DOWNSTREAM ACCORDION ROUTING]:
 Final File_69 is the downstream explanation of File_68's reserved Lukan `76/77` distinction and extends File_68's fixed `70/72`, `110`, `180/182`, and `600/614` mechanism through Luke and Matthew. It does not revise File_68's source-critical §§1–4 proof, seven-week core, `AD 65` terminal, Cainan attribution, Joshua corridor, or fixed boundary functions. File_69's local use of `3366/2876/2386/1406 BC` and `3464/2960/2456/1448 BC` adds schematic occupant functions only; no File_69 generated coordinate becomes a File_68 Primary anchor.
 
-## Source-history and verification note
+## Translation boundaries and downstream use
 
-The August 10 Final, the pre-second-amendment independently verified snapshot, and the August 12 fully pressure-tested Final remain preserved as separate historical trust states.
-
-The immediate frozen parent for this amendment is:
-
-```text
-File_68.Enochic_Seven_Week_Core_Final_Pre_360_364_Sanctuary_Kings_Closure.md
-SHA-256: 871e320c925c718aa0ad28ad8218d785ec13208ab6d44da5fe91a023b9642b2b
-```
-
-That source passed Renewed Independent Pass 2, author-invoked Finalization, a full post-final Pressure Test, and the residual canonical cross-file audit. Those certifications apply only to the exact frozen hash.
-
-The August 13 Final completed **Renewed Independent Pass 2** for the author-approved generation-resolved accordion and Sanctuary/Kings-closure amendment. The complete `1581`-row arithmetic manifest, `453`-control claim ledger, fixed four-rail tables, phase boundaries, attribution overlay, dependencies, Machine Guards, protected sections, and Appendix J were independently audited. The earlier Pressure Test remains historical certification of the archived parent hash only.
-
-The initial August 15 Joshua–Jesus amendment is retained as source history at SHA-256 `b5b121ff19d4e3296645e9958a9a1789a005ce03147e6bb3f19ff64a5fa6ee49`. The concluding Enochic-`49` / Christ-envelope replacement remains source history under `File_68.Enochic_49_Luke_77_Christ_Envelope_Amendment_Ledger.md` at SHA-256 `216912573e919a56cb0f6351b9a5b534113e43e3fc47d13c5a9e34be1f85757b`; its Enochic `49`, inverse-rail, and forwarded-`+7` arithmetic remains valid, while its active Luke-`77` count subset is superseded. The present bounded correction separates Joshua `21`, Enoch `49`, and Luke `76`; defines the Luke comparison boundary-for-boundary as `5326/5256/5186 BC → 6 BC/AD 65/AD 135 = 5320 = 76×70`; preserves `AD 135/137 − 110 = AD 25/27`; and leaves the seven-year envelope at `1 BC/AD 2` and `AD 32/34`. The reason the backward Lukan schematic yields `76` rather than `77` is developed in Final File_69. No new full Pressure Test is performed or claimed.
-
-The fixed four carrier rails, Appendix C coordinates, retained/expunged attribution overlay, all `66` inherited Machine Guards, and protected §§1–4 remain unchanged.
-
-File_69 August 18 downstream-synthesis reciprocal note:
-Final File_69 now names Matthew's `14|13|14` microcosm, the dual `81=3×27` covenant-Mirror fields, and the slot–rail Mosaic center theorem as downstream consequences of File_68's fixed accordion. No File_68 carrier, terminal, attribution, boundary, or Joshua state changes.
+Keep Joshua `21`, Enoch `49=7×7` and Luke `76` distinct. Compare corresponding Lukan boundaries, `5326/5256/5186 BC → 6 BC/AD 65/AD 135 = 5320 = 76×70`. File_69 explains the count of `76` rather than `77`. The inverse rail gives `AD 135/137 − 110 = AD 25/27`. The Christ endpoint field is `8 BC→6 BC→AD 25→AD 27 = 2+30+2=34`, with forwarded closes at `1 BC/AD 2` and `AD 32/34`.
 
 Machine Guard [FILE_68 FILE_69 MATTHEAN-COVENANT-CENTER ROUTING]:
 Final File_69 extends File_68 downstream by identifying Matthew's `14|13|14` local microcosm, the covenant-Mirror fields `81=3×27` under both carriers, and the `1406/1446/1448/1486 BC` Mosaic center theorem. File_68 retains control of the source-critical seven-week proof, fixed `70/72` carriers, exact `110` rail, common `AD 65` terminal, Cainan attribution, translated boundary functions, and Joshua corridor. No August 18 File_69 generated coordinate becomes a File_68 Primary anchor or reassigns a File_68 occupant.
@@ -135,12 +102,8 @@ The file does not adjudicate denominational eschatological systems. It also does
 
 | State | Primary form | Node-class / function | Handling |
 |---|---|---|---|
-| Frozen August 10 baseline | prior Final source and reports | historical trust state | Preserved outside the current Final canonical source. |
-| Pre-second-amendment verified snapshot | SHA-256 `1a8e5d…749f` | historical independent-verification state | The prior `1124/1124` and `1567/1567` results apply only to this snapshot. |
-| Frozen pre-amendment pressure-tested Final | SHA-256 `871e32…2b2b` | historical Final / Pressure-Test trust state | Preserved unchanged; prior certification does not transfer to the amended source. |
-| Current post-pressure-test Final state | `360/364` generation-resolved accordion and Sanctuary/Kings closure | current Final source state | Structure, terminology, modal states, arithmetic, argument, manifest, claim ledger, Renewed Independent Pass 2, and author-invoked Finalization refresh complete; no second full Pressure Test by author decision. |
 | Seven-week core | Weeks 1–7 | redactional reconstruction | Protected; not an extant manuscript form. |
-| Ten-week early edition | Weeks 1–10 | earliest recoverable expanded form | Protected; numerical order attested before 4Q212. |
+| Ten-week early edition | Weeks 1–10 | earliest recoverable expanded form | Protected; numerical order witnessed in 4Q212. |
 | Primary `70` carrier | `70` years; week `490` | Jeremiah–Daniel / genealogical carrier | Primary chronological proof state. |
 | Companion `72` carrier | `72` years; week `504` | bounded precessional companion | Active; does not replace Daniel's `490`. |
 | Symbolic pre-Adam generation | one carrier span before Adam | outer bookend | Outside Weeks 1–7; supplies the fiftieth carrier span. |
@@ -184,7 +147,7 @@ The file does not adjudicate denominational eschatological systems. It also does
 | Full-resolution pre-heads | `8936/9036 BC` | symbolic fiftieth fully stretched cells | Symbolic only; no literal divine chronology. |
 | Weekly gap-contraction state | `Gap(k)=98−14k` | dual-carrier convergence theorem | Ends at zero at the ordinary common terminal `AD 65`; not a new shift operator. |
 | Local calendar triptych | `720/728/730` | double `360/364/365` coordinate signature | Rounded-solar `365` remains distinct from true-solar `365.2422`. |
-| Jacob–Joseph midpoint envelope | `1922–1915→1812–1805 BC` | `364+364` midpoint and `110` transport | Dependency-controlled by File_62; arithmetic and argument executed in Pass 1B. |
+| Jacob–Joseph midpoint envelope | `1922–1915→1812–1805 BC` | `364+364` midpoint and `110` transport | Dependency-controlled by File_62. |
 | Enoch-to-center fractal | `4136→2876→1616`; `4234→2960→1686` | repeated `1260/1274` route | Week-1 closure heads, not literal Enoch-ascent dates; mixed-carrier landing explicit. |
 | Ordinary Flood-closure hinge | `2528→2456→2386` | `72+70` cross-carrier Week-2 junction | Distinct from Arphaxad's Flood/post-Flood event head. |
 | Fully stretched Week-2 boundary | `6236/6306 BC` | generated `4830/4900` landing to Conquest | Not a historical Flood date and not the ordinary Week-2 boundary. |
@@ -330,7 +293,7 @@ The file does not adjudicate denominational eschatological systems. It also does
 | **remote lock** | exact thematic span between a schematic row and a historical node elsewhere | Does not make the schematic row locally historical. |
 | **terminal oracle** | judgment–awakening–wisdom complex in `91:8–10` | Does not assert original physical placement after `93:10`. |
 | **seven-week core** | proposed first compositional form ending with Week 7 | Redactional hypothesis, not manuscript datum. |
-| **ten-week edition** | expanded Apocalypse attested before 4Q212 | Early attestation does not prove first-composition unity. |
+| **ten-week edition** | expanded Apocalypse attested in 4Q212 | Early attestation does not prove first-composition unity. |
 | **phase-resolved envelope** | seven-year Tishri/Nisan state carried component-wise | Distinct from a `70/72`-year generation duration. |
 | **providential synchronization** | later convergence beyond demonstrable ancient awareness | Must not replace textual or same-side proof. |
 
@@ -664,13 +627,13 @@ No Cainan-attribution, accordion, Joshua, patriarchal, LXX, or Christological ar
 
 ### 0.9 Thesis
 
-The earliest recoverable Apocalypse of Weeks was already a ten-week composition arranged in numerical order before 4Q212, but that early attestation does not settle its prior compositional history. File_68 retains as its leading reconstruction that the expanded edition may preserve a complete seven-week apocalypse whose older ending-tradition survives most clearly in `1 Enoch 91:8–10`.
+The ten-week form in numerical order is recoverable by the time of 4Q212. Its history before that witness remains a matter of reconstruction. File_68 retains as its leading reconstruction that the expanded edition may preserve a complete seven-week apocalypse whose older ending-tradition survives most clearly in `1 Enoch 91:8–10`.
 
 Jeremiah's seventy-year land-rest field and Daniel's seventy sevens remain the canonical chronological control. Under the primary ordinary `70` carrier, the final macro-day of Week 6 is promoted into the seventh `490`-year week. The symbolic pre-Adam generation remains outside the seven weeks, the ordinary `72`-year precessional carrier remains bounded, and both translated ordinary rails retain the sole common terminal `AD 65`.
 
 The fixed-grid and Cainan-attribution architecture remains unchanged. The MT-contoured Noah–Abraham / Terah–Joshua corridor continues to provide the primary extended historical occupation; Jacob authorizes the leading `70`, Kohath–Amram form the hidden center, and Joshua supplies the Exodus–Conquest closure.
 
-The post-pressure-test amendment unfolds the exact `+110` translation at a third, generation-resolved scale. It executes bounded `180/182` calendar-half cells, fully stretched `1260/1274` weeks, full generated rails, and weekly gap contraction without replacing the ordinary `70/72` generations, ordinary `490/504` weeks, or `AD 65` terminal. The local `720/728/730` signature, Jacob–Joseph midpoint envelope, Enoch-to-center repetition, and ordinary/full-stretch Flood states are now arithmetically and argumentatively executed with explicit claim ceilings.
+Appendix J unfolds the exact `+110` translation at a third, generation-resolved scale. It executes bounded `180/182` calendar-half cells, fully stretched `1260/1274` weeks, full generated rails, and weekly gap contraction without replacing the ordinary `70/72` generations, ordinary `490/504` weeks, or `AD 65` terminal. The local `720/728/730` signature, Jacob–Joseph midpoint envelope, Enoch-to-center repetition, and ordinary/full-stretch Flood states are now arithmetically and argumentatively executed with explicit claim ceilings.
 
 The Sanctuary/Kings layer now has one structural destination: the final Week-6 primary day `606→586→536 BC`. The Kohath/Amram central `20|50` heads, Temple/Kings `+50`, finite upper Jacob/Kings field, and translated companions are organized as a bounded `1290→1260→1150` contraction ending at that Week-6 kings/destruction/restoration closure. This is a structural correspondence with dependency-controlled Kings chronology; File_68 does not claim that 1 Enoch explicitly names the Kings of Judah ledger.
 
@@ -678,7 +641,7 @@ LXX/Luke, Jubilees, cumulative Shem, SKL/Berossus, Mirror, and Near-Solar materi
 
 ### 0.10 Source-critical bibliography vector
 
-The August 10 source-critical bibliography remains controlling for the textual history of 1 Enoch 91–93 and is reproduced below without changing the redactional proof burden.
+The bibliography below governs the textual history of 1 Enoch 91–93. The redactional reconstruction requires separate support.
 
 | Source | Function for `File_68` |
 |---|---|
@@ -700,6 +663,7 @@ Post-final source-control completion:
 The Luke 10 `70/72` variant is controlled by the SBLGNT apparatus and Nathan C. Johnson, “When Seventy Equals Seventy-Two,” *Journal of Theological Studies* 70 (2019): 633–651. Johnson notes the divided early papyrus evidence, with P45 supporting `70` and P75 supporting `72`. Appendix G opens File_35 only for the bounded Near-Solar `17/17.5` arithmetic; File_35's prime-grid proof burden is not imported.
 
 ---
+
 ## 1. The textual riddle: composition, incorporation, and transposition
 
 ### 1.1 Three different questions
@@ -780,7 +744,7 @@ The displaced block does not begin neatly with Week 8. It begins with `91:11`, t
 
 ### 1.4 What 4Q212 establishes
 
-The Aramaic manuscript 4QEnᵍ / 4Q212 is damaged but decisive for order. The Vorlagen corresponding to `93:10` and `91:11` occur on consecutive lines. The expanded Apocalypse therefore circulated in numerical order before the later Geʿez transposition.
+The Aramaic manuscript 4QEnᵍ / 4Q212 is damaged but decisive for order. The surviving Aramaic passages corresponding to `93:10` and `91:11` occur on consecutive lines. The expanded Apocalypse therefore circulated in numerical order before the later Geʿez transposition.
 
 The evidence establishes the following:
 
@@ -869,7 +833,7 @@ Evidence favouring unity or sophisticated redaction includes:
 - Weeks 2 and 9 correlate the rise and disappearance of violence/deceit;
 - the Temple of Week 5, its destruction in Week 6, and the future house in Week 8 form an integrated sanctuary arc;
 - Weeks 8–10 presuppose the sinners, righteous community, failed order, and judgment developed in the earlier weeks;
-- the expanded form is already ancient by the time of 4Q212.
+- the expanded form is attested by the time of 4Q212.
 
 These observations prevent a crude “foreign appendix” theory. If Weeks 8–10 are secondary, the expansion was early and compositionally intelligent. The added material may derive from the same school, a later edition by the same circle, or a redactor who understood the earlier structure closely.
 
@@ -1509,6 +1473,7 @@ This is the first-decree or initial-restoration execution of Daniel’s `490` wi
 > The sixth Enochic week is a `490`-year macro-week whose ideal constitution is `420 + 70`: seventy septennial cycles contain `420` work years and `70` Sabbath years. Under the initial restoration state, Week 6 runs from `1026 BC` to `536 BC`, and its final seventy-year macro-day runs from `606 BC` to `536 BC`, containing Jerusalem’s destruction in `586 BC`. Daniel first contemplates Jeremiah’s seventy years and then receives Gabriel’s seventy sevens. The scale is promoted from one Enochic day to one Enochic week: `70 × 7 = 490`. Since six Enochic weeks have elapsed, this announced `490` is naturally the seventh week. The same Sabbath proportion therefore operates as `420 + 70 = 490` and `2940 + 490 = 3430`.
 
 ---
+
 ## 5. The primary phase-resolved `70`-year File_68 rail
 
 The chronological head is not an isolated `3476 BC` point. It is a Creation-style seven-year envelope carrying both Tishri and Nisan phase labels:
@@ -1637,7 +1602,7 @@ The arithmetic of the rail is exact once the local schematic head and the `490` 
 
 ### 5.6 Executed post-final bridge
 
-The August 10 `70`-year rail remains the primary File_68-position chronology. The post-final amendment adds one symbolic pre-generation before Adam and places the rail beside three exact companions:
+The `70`-year rail is the primary File_68-position chronology. The comparison adds one symbolic pre-generation before Adam and places the rail beside three exact companions:
 
 ```text
 70-year File_68 position:      3546 → 3476 → 46 BC
@@ -2255,6 +2220,7 @@ The two measures are therefore related but not interchangeable:
 | six duplicated internal overlaps | `660 = 6 × 110` | volume counted twice when the seven diagonals are summed separately |
 
 > **Accordion Union Theorem.** The paired weave expands each of its seven carrier weeks by one `110`-year translation unit, producing `770` under either carrier. When the seven enlarged diagonals are treated as one continuous chronological union, six internal `110` joints are duplicated; subtracting `660` restores the exact civil fields `3540/3638`. The accordion therefore changes the mode of measurement, not the fixed carrier coordinates.
+
 ### 8.6 Six-workday and completed-week Creation states
 
 The accordion expansion is carried through the separate Creation-style seven-year envelope. Under the primary `70` carrier, the existing `4136 BC` Rounded/Apparent-Age comparison node functions locally as the accordion Year-1 comparison head.
@@ -2426,6 +2392,7 @@ The secondary civil outputs are retained without promotion:
 `4207` presently has no independent node-class. `AD 71/72` remain members of the terminal envelope, not alternate carrier termini.
 
 > **Creation-Completion Accordion Theorem.** The six internal overlap units and the seven total expansion units receive the carried Creation envelope as `660+6=666` and `770+7=777`. The same forms recur under both carriers, proving that the mechanism is carrier-neutral. The theological six-workday and Sabbath-rest readings are strong typological interpretations of exact arithmetic; they do not create new historical Creation dates or redefine `τ_110`.
+
 ### 8.7 Expanded Creation-overlay node classes and claim ceiling
 
 The accordion applies one rigid `+770` displacement to the complete translated pre-head/Adam-head matrix:
@@ -5990,6 +5957,7 @@ The compact theological decompositions are exact:
 ```
 
 The first may compare the LXX sixfold `600`, Terah's `60`, and the six Creation workdays. The second is File_68's Sabbath completion; the LXX does not textually supply a seventh `+100`. These are interpretive decompositions within the existing `666/777` evidence families, not additional independent witnesses.
+
 ### 10.2 Abraham's `75` absorbs the outer interval
 
 The new pre-head reaches Abraham's birth by:
@@ -6123,6 +6091,8 @@ The cumulative Shem envelope carries Shem's textual `600` component-wise into th
 4837t/4836n–4830t/4829n BC.
 ```
 
+The Nisan heads give 5436 − 4836 = 600. The corresponding Moses members give 5431 − 4831 = 600. The five years between head and Moses member occur on both sides.
+
 The regular MT Shem field preserves the same `600/602` issue:
 
 ```text
@@ -6133,7 +6103,7 @@ The regular MT Shem field preserves the same `600/602` issue:
 = 600.
 ```
 
-Shem's textual lifespan remains `600`. The `602` is the cross-state measure from the upper birth member to the lower death member and reflects the localized question of whether Shem stands `100` or `98` years before the Flood.
+Shem's textual lifespan remains `600`. The `602` counts from the G2 birth reference at 2558 BC to the G1 death position at 1956 BC and reflects the localized question of whether Shem stands `100` or `98` years before the Flood.
 
 The same pair reappears from the cumulative Flood head:
 
@@ -6530,6 +6500,7 @@ The local proof remains corridor-centred. The surrounding network supplies bound
 These are supporting families around the MT-contoured ten-row corridor. Further subdivisions are internal anatomy of the same finite network and are not counted as unlimited independent witnesses.
 
 ---
+
 ## 11. Luke, Matthew, Joshua, Shem, and the common `AD 65` closure
 
 `AD 65` is the sole translated generational terminal for both carriers. The `70`-year final generation is `6 BC → AD 65`; the `72`-year final generation is `8 BC → AD 65`. The phase-resolved `AD 64t/65n–AD 71t/72n` envelope remains a separate seven-year state.
@@ -6620,6 +6591,7 @@ The companion `72` state preserves its own exact final head:
 The historical `6 BC` Incarnation lies two years inside that final generation. The `70` carrier therefore leads the exact preexistence–Incarnation pairing, while the `72` carrier remains the bounded precessional companion.
 
 The retained and expunged readings are complementary endpoint states of one lattice. The retained state emphasizes sin, death, and redemptive reversal; the expunged state emphasizes preexistence and Incarnation. Neither revises the source-critical proof or creates a literal divine chronology.
+
 ### 11.2 Luke's `76`-generation count state
 
 Luke's opening double-generation sequence is:
@@ -6996,6 +6968,7 @@ The node classes remain distinct:
 `AD 65` remains the sole translated carrier terminus. `AD 71/72` remain envelope members, and no `AD 67` state is revived.
 
 > **Expanded Creation–Christ Closure Theorem.** The `70` accordion produces equal `4200` arms from `4206 BC` to the Incarnation and from `4136 BC` to the completed Christ generation. The companion carrier produces equal `4298` arms through its exact `8 BC` head, while the historical `6 BC` hinge yields `4300`. The full `4306 BC→AD65` span is `4370=23×(130+60)`. These exact closures are state-controlled corroboration, not replacements for the primary carrier or source-critical proof.
+
 ### 11.8 The terminal `110` and Joshua's reversed form
 
 ```text
@@ -7203,6 +7176,7 @@ Equivalently:
 ### 11.14 Terminal-closure theorem
 
 > **Common-Terminal, Cainan-Endpoint, and Accordion Closure Theorem.** The translated `70`- and `72`-year lattices terminate together at `AD 65`, while their File_68-position companions terminate at `46 BC`. The final generations begin at `6/8 BC`. Cainan retention joins Adam to the completed Second-Adam generation; Cainan expunction joins the symbolic preexistent-Son bookend to the Incarnation under the leading `70` carrier and preserves the corresponding `8 BC` head under `72`. The terminal `110` is occupied by Joshua's lifespan and by the reversed `70+40 / 40+70` structures. At accordion scale, the same fixed lattice opens equal `4200` and `4298` endpoint arms, a historical-Incarnation `4300` companion, and the full `4370=23×190` volume, without altering `AD 65` or promoting `AD 71/72` beyond the terminal envelope. At cumulative scale, the same terminal bridge completes Shem's `600` as `490+110` and closes two equal `4900`-year rails.
+
 ## 12. What remains of Weeks 8–10
 
 The source-critical argument does not require the later three weeks to be meaningless. It requires their role to be defined more carefully.
@@ -7323,6 +7297,7 @@ Arithmetic may show that the redactor understood or inherited the right grammar.
 > The later three weeks are ancient, mathematically coherent, and theologically useful. Under the leading File_68 reconstruction, however, they are secondary to a complete seven-week core. Their strongest role is to dilate, recapitulate, or overlap the messianic consummation. They do not require three ordinary mortal ages after the resurrection and everlasting judgment announced at the original Week-7 close.
 
 ---
+
 ## 13. Conclusion
 
 The source-critical heart of File_68 remains unchanged. The earliest recoverable Apocalypse remains a ten-week edition; the proposed seven-week core remains a redactional reconstruction supported by literary closure, `91:8–10`, the duplicated-eschaton problem, and the protected Jeremiah–Daniel Sabbath-Promotion proof.
@@ -7378,8 +7353,6 @@ The final primary day of Week 6 is therefore not an isolated `606–536 BC` span
 The principal extended historical correspondence remains the MT-contoured Noah–Abraham handover and Terah–Joshua corridor. LXX/Luke supplies second Cainan and an independent dilation analogy; Jubilees supplies the retained/expunged-Cainan precedent; the `72` rail remains a bounded precessional companion. Cumulative Shem, Decimal Invariance, and SKL/Berossus remain bounded corroboration. Mirror remains appendix-only. File_68 is substantively concluded at this stage. Final File_69 transfers these principles to Luke and Matthew; later File_68 change should normally be limited to bounded reciprocal maintenance unless a genuine contradiction emerges.
 
 The later three weeks remain ancient and mathematically compatible. Under the leading reconstruction, however, they retain only bounded force as dilation, recapitulation, or overlapping messianic-interim structure—not as three compulsory mortal ages after the resurrection ending of the original Week 7.
-
-The August 13 Final retains renewed independent certification over `1581` arithmetic rows and `453` claim controls. The concluding August 15 amendment is separately focused verified through `62/62` arithmetic controls and `16/16` claim controls. The author-invoked Finalization refresh remains controlling for the inherited source; no new full Pressure Test is claimed for the concluding replacement.
 
 ## Appendix A. Textual-order and redactional source matrix
 
@@ -7509,9 +7482,8 @@ The discussion noted a possible secondary envelope:
 This is not the primary Week-6 / Week-7 engine. At most it displays a gracious or Jubilee extension through the first seventy-year day after the original seven-week terminus. The File_68 proof remains `420 + 70 = 490` and `2940 + 490 = 3430`.
 
 ---
-## Appendix C. Four-rail generation and phase execution
 
-The four date rails were machine-generated and independently reproduced in the prior first-amendment Pass 2. Renewed Pass 2 regenerated them again for the present source, together with the corrected Joshua labels and the complete Cainan-expunged attribution overlay; all coordinates and labels agree.
+## Appendix C. Four-rail generation and phase execution
 
 ### C.1 Governing formulas
 
@@ -7664,11 +7636,11 @@ The dates below are the fixed heads of the existing four rails. Only the genealo
 | W4D7 | 22 | Joshua I | Joshua II | `1586 BC` | `1476 BC` | `1630 BC` | `1520 BC` |
 | W5D1 | 21 | Joshua II | unassigned after bounded cascade | `1516 BC` | `1406 BC` | `1558 BC` | `1448 BC` |
 
-This overlay is a mechanical attribution table, not a second chronology. Renewed Pass 2 regenerated it independently from the retained order and the declared cascade rule; all `18` rows and all four fixed head columns agree with the source.
+The overlay assigns occupants to a fixed chronology. Apply the declared cascade rule to the retained order across all `18` rows and four fixed head columns.
 
 ### C.12 Attribution and row-control conclusion
 
-The unchanged date grid retains the pre-second-amendment arithmetic properties:
+The fixed date grid has these arithmetic properties.
 
 - every `70` row has civil duration `70`;
 - every `72` row has civil duration `72`;
@@ -7681,9 +7653,10 @@ The unchanged date grid retains the pre-second-amendment arithmetic properties:
 - both translated tables terminate at `AD 65`;
 - no active `AD 67` state occurs.
 
-Renewed Pass 2 regenerated all `49` generation rows, all `196` carrier-date cells, all revised Joshua labels, and the complete expunged overlay. No date-cell, duration, generation number, day label, or attribution discrepancy remains.
+The grid has `49` generation rows and `196` carrier-date cells. Applying the expunged overlay changes attributions only.
 
 ---
+
 ## Appendix D. First-day and secondary extension comparisons
 
 ### D.1 First day of the eighth cycle
@@ -7762,6 +7735,7 @@ The `AD 445` landing is a providential counterpart to the `445 BC` Nehemiah decr
 These rows are of unequal historical status and remain appendix-only.
 
 ---
+
 ## Appendix E. Year-6 pincer and finite geometry
 
 ### E.1 Descending chronological node register
@@ -7955,6 +7929,7 @@ The `2786 BC` head is also an independently generated rounded cumulative Nahor l
 The shared year-label is corroborative. The rounded cumulative Nahor node and the File_68 generated midpoint node remain distinct node-classes unless the active state and operator are explicitly declared.
 
 ---
+
 ## Appendix F. Cumulative-Creation coefficient ladder
 
 This appendix remains a primary-`70`-carrier audit. The bounded `72`-year companion does not replace the formula `S_k = 49(215 + 10k)` derived from the `490`-year rail.
@@ -8034,6 +8009,7 @@ If the later three weeks are continued mechanically, their coefficients are:
 That continuation shows mathematical compatibility only. It does not establish compositional originality.
 
 ---
+
 ## Appendix G. Expanded Mirror and calendrical corroboration
 
 Same-side chronology, textual structure, the paired tables, and the Mosaic/Peleg calibration carry the File_68 proof. This appendix records only phase-resolved Mirror and calendrical providential corroboration.
@@ -8406,6 +8382,7 @@ Their differences preserve the source shifts:
 The Mirror, calendar-triad, and Near-Solar results are providential corroboration. They do not derive the seven-week core, establish ancient authorial knowledge of the BC/AD axis, or replace the same-side carrier tables.
 
 ---
+
 ## Appendix H. Corrected inherited chart and source-history disposition
 
 The inherited web article is substantially the same lattice in the exact `+110` translated position. Its principal defect was the omission of the outer pre-Adam generation, which caused every person and epoch to be assigned one row too late. The old `72` column also used an `AD 67` terminal, creating an additional two-year displacement.
@@ -8510,27 +8487,10 @@ The first operation corrects an erroneous chart. The second compares two valid g
 The old web chart supplied dates or row attributions to several downstream sources. The separately authorized exact-token and semantic audit is complete; Appendix I records its disposition and preserves only bounded future research questions.
 
 ---
-## Appendix I. Completed residual cross-file audit and bounded future research
 
-The residual canonical cross-file audit has been completed. Nine bounded replacement-ready canonical sources and a legacy-page correction packet were prepared without changing the pressure-tested File_68 source. The audit used the following inherited-chart search vector:
+## Appendix I. Famine-year intervals and research limits
 
-```text
-3296 BC
-3390 BC
-3462 BC
-3534 BC
-AD 67
-6 BC–AD 67
-72-YEAR NON-INVESTIGATION
-72-year generation not investigated
-Enoch begins Week 2
-Shelah begins Week 3
-Abraham begins Week 4
-1406–1335 BC
-1466–1374 BC.
-```
-
-The completed famine-year audit established the following interval grammar and routed it into replacement-ready reciprocal sources:
+Read each famine year as an interval.
 
 ```text
 Famine Year 1: 1878–1877 BC
@@ -8544,10 +8504,10 @@ Year-2 close / Year-3 head / Jacob Entry field
 Year-3 close / Joseph age 40.
 ```
 
-An antediluvian residual ledger remains optional future research, not unfinished File_68 work or a publication blocker. If opened later, it must compute, name by name, the difference between declared MT begetting intervals and the schematic carrier intervals before any claim that the textual residuals sum to `770`.
+An antediluvian residual ledger remains optional future research. If opened later, it must compute, name by name, the difference between declared MT begetting intervals and the schematic carrier intervals before any claim that the textual residuals sum to `770`.
 
 
-A historical-directionality audit remains optional future research, not unfinished File_68 work or a publication blocker. If opened later, it may compare operator economy, seam concentration, and transformation uniformity under four models: Enochic-type → MT naturalization; MT-like biography → Enochic abstraction; development from a common chronographic ancestor; and providential convergence. No direct-dependence claim may be promoted before that audit.
+A historical-directionality audit remains optional future research. If opened later, it may compare operator economy, seam concentration, and transformation uniformity under four models: Enochic-type → MT naturalization; MT-like biography → Enochic abstraction; development from a common chronographic ancestor; and providential convergence. No direct-dependence claim may be promoted before that audit.
 
 The cumulative branch remains bounded to Shem's `600/602` relay and the already established closure square. Do not develop the less transparent `9800/9805` apparent-age branches inside File_68 unless the author explicitly reopens them.
 
@@ -8555,9 +8515,10 @@ Each cross-file hit must be classified before correction as inherited-table depe
 
 
 ---
+
 ## Appendix J. Generation-Resolved Accordion and Sanctuary-Closure Technical Execution
 
-Appendix J supplies the complete arithmetic and evidence-family execution for the post-pressure-test amendment. It changes no ordinary carrier coordinate or attribution row.
+The calculations below leave the ordinary carrier coordinates and attributions unchanged.
 
 ### J.1 Three-resolution formulas
 
@@ -8692,11 +8653,9 @@ The common `536 BC` result is `1016−480=966−430`.
 | finite contraction | `1290→1260→1150` | arithmetic fact / synthesis | `30`, `110`, `720`, and `430` components may not be counted separately as independent proofs |
 | SKL/Berossus rectangle | external `30×50` | appendix-only corroboration | no operator collapse or direct-dependence claim |
 
-The full arithmetic inventory is maintained in the Final arithmetic manifest. Appendix J is a human-readable execution layer; the complete verification basis remains the Renewed Independent Pass 2 package.
+The arithmetic manifest contains the full inventory behind Appendix J.
 
 ## Appendix K. Christological Double-Generation and `21/49/76` Translation Hierarchy
-
-Appendix K is the human-readable execution layer for the concluding August 15 clarification. The prior `62/62` arithmetic and `16/16` claim-control audit remains source history for the Enochic `49` and Christ-envelope portions; its Luke-`77` subset is superseded by the present bounded Luke-`76` correction.
 
 ### K.1 Double-generation blocks
 
@@ -8865,58 +8824,15 @@ The `21`, `49`, and `77` counts are nested comparative depths. They are not inte
 - The inverse `−110` endpoint projection is not a fifth rail or a global chronology correction.
 - Final File_69 executes the full Luke/Matthew transfer. File_68 imports no generated File_69 coordinate as proof and should require only bounded reciprocal maintenance unless a substantive contradiction emerges.
 
-## Revision Log
-
-| Date | Stage | Result |
-|---|---|---|
-| August 10 2026 | Frozen baseline Finalization and post-final Pressure Test | Preserved the first complete File_68 edition as historical baseline at SHA-256 `70ea0526b4335f7e0b4eb30b5d3b2b0140162a2505d68d612901d7c7af309362`. |
-| August 11–12 2026 | First post-final dual-carrier amendment | Added the symbolic pre-generation, four coordinated `70/72` rails, common `AD 65` terminal, paired `490/600` weave, Jacob authorization, bilateral Kohath–Amram center, and bounded `72` companion; the pre-second-amendment snapshot passed `1124/1124` arithmetic rows and `1567/1567` total controls. |
-| August 12 2026 | Cainan-Attribution and Accordion Pass 0A / Pass 1A / Pass 1B | Added the retained/expunged attribution states, Joshua I/Joshua II correction, patriarchal succession fields, accordion `660/666–770/777`, LXX sixfold-dilation analogy, and expanded Christological closure; arithmetic inventory extended to `1338` rows. |
-| August 12 2026 | Bounded coherence reorganization | Reframed the correlations as the MT-contoured Noah–Abraham handover and Terah–Joshua ten-row corridor, with five succession modules, exact midpoint/funnel, boundary-inheritance grammar, tradition-role controls, directionality ceiling, and bounded cumulative-Shem `600/602` corroboration. |
-| August 12 2026 | Renewed Independent Pass 2 | Independently recomputed `1378/1378` arithmetic rows, regenerated all four rails, nine phase boundaries, `49` generation rows, `196` carrier-date cells, and the `18`-row attribution overlay; audited `395` claim controls; added the mechanically omitted approved equality `62−42=20`; no blocking author decision remained. |
-| August 12 2026 | Author-invoked Finalization | Set `Status: Final`; normalized temporary working/pass language; retained necessary verification and dependency notes; added the Final Revision Log, unresolved issues, and required cross-file update queue; changed no proof-bearing arithmetic, anchor, carrier, operator, node-class, source-critical claim, or theological conclusion. |
-| August 12 2026 | Full post-final Pressure Test | Independently re-executed `1378/1378` manifest rows, `568/568` additional parseable body-arithmetic displays, and `58/58` formal invariants; regenerated the four rails, generation/phase/overlay tables, audited `395` claim controls, `46` Machine Guards, `80` Markdown tables, dependencies, cross-references, source-state firewalls, and publication cleanliness; normalized one bounded `§9` reference to `§§9A–9H`; no proof-bearing correction or publication blocker. |
-| August 13 2026 | Residual canonical cross-file audit | Corrected famine-year interval terminology and legacy File_68 residues in nine replacement-ready canonical sources; staged legacy-page corrections; pressure-tested File_68 remained unchanged. |
-| August 13 2026 | Post-Pressure-Test `360/364` / Sanctuary-Kings Pass 0A, Pass 1A, and Pass 1B | Registered and executed the generation-resolved accordion, three resolutions, calendar triptych, Enoch/Flood fractal landings, central `20\|50` Sanctuary matrix, finite `1290→1260→1150` contraction, Week-6 Kings closure, twenty new Machine Guards, `203` new arithmetic rows, `58` new claim controls, and complete Appendix J technical execution. |
-| August 13 2026 | Post-Pressure-Test `360/364` / Sanctuary-Kings Renewed Independent Pass 2 | Independently recomputed `1581/1581` arithmetic rows; regenerated the four rails, `49` generation rows, `9` phase boundaries, and `18` attribution-overlay rows; audited `453` claim controls and `66` Machine Guards; preserved protected §§1–4 and Appendix C; normalized fifteen inherited Jacob controls into a valid Markdown table and replaced a stale package checksum without changing proof-bearing content; no blocking author decision. |
-| August 13 2026 | Author-invoked Finalization refresh | Promoted the Renewed-Pass-2-verified `360/364` Generation-Resolved Accordion and Sanctuary/Kings-Closure amendment to Final; normalized working-state and pending-stage language; preserved all proof-bearing arithmetic, fixed rails, attribution rows, protected source-critical sections, claim ceilings, and Machine Guards; by explicit author decision no second full Pressure Test was performed or claimed. |
-| August 13 2026 | Control registration and reciprocal-source routing | Registered current Final File_68 at State Vocabulary Register v1.40 §D.32 and Restart Capsule v11.39; prepared bounded reciprocal replacements for Files 08, 12, 17, 58, 62, 64, 65, and 67 plus pointer-only Style Guide / Project Procedures maintenance; changed no proof-bearing arithmetic, carrier, attribution, node-class, or conclusion. |
-| August 15 2026 | Initial Joshua–Jesus Double-Generation bounded amendment | Added the exact Jesus and Joshua double-generation blocks and the first paired Luke-derived `77` bookend execution; focused verified `27/27` grouped arithmetic controls and `10/10` claim controls. Retained as source history and superseded as the current amendment controller by the concluding replacement. |
-| August 15 2026 | Concluding File_68 full replacement | Corrected the generation-layer attribution to Joshua `21`, Enoch `49=7×7`, and Luke `77`; added the Enochic `3430/3528` boundary translations, terminal-side `AD 135/137−110=AD 25/27`, the `2+30+2=34` Christ envelope, and forwarded `+7` endpoints `1 BC/AD 2` and `AD 32/34`; reserved the full Luke/Matthew transfer for File_69; focused verified `62/62` arithmetic and `16/16` claim controls. Fixed rails, §§1–4, Appendix C, and all `66` inherited Machine Guards remain unchanged; no new full Pressure Test claimed. |
-| August 15 2026 | Bounded Luke `76` correction | Superseded the active Luke-`77` count formulation. Recast the Lukan comparison as the three-boundary translation `5326/5256/5186 BC → 6 BC/AD 65/AD 135`, with all three spans exactly `5320=76×70`; preserved Joshua `21`, Enoch `49`, the inverse `−110` Christ envelope, forwarded `+7` endpoints, fixed rails, §§1–4, Appendix C, and all `66` inherited Machine Guards. The backward Lukan `76/77` endpoint distinction is developed in Final File_69. |
-
-| August 17 2026 | Final File_69 reciprocal routing and non-archive release preparation | Replaced planned/deferred File_69 language with an active downstream dependency; registered the exact reciprocal guard; changed no File_68 arithmetic, carrier, terminal, source-critical proof, coordinate grid, or Primary anchor. Manifest v22, index, sitemap, and File_69 landing/publication layers were prepared; Archive and live/external operations remain pending. |
-
-## Non-blocking research questions and deferred repository work
+## Research limits
 
 - Historical priority between the `70` and `72` carriers remains unresolved. The `70` carrier continues to lead the Jeremiah–Daniel and MT-contoured corridor argument; `72` remains the bounded precessional companion.
 - Direction of historical development remains open among Enochic-type → MT naturalization, MT-like biography → Enochic abstraction, common chronographic ancestry, and providential convergence. Direct dependence of Genesis on the extant Apocalypse of Weeks is not claimed.
 - A name-by-name antediluvian residual ledger is optional future research, not a File_68 completion requirement; no claim that textual residuals sum to `770` is promoted.
 - The cumulative layer remains bounded to Shem's `600/602` relay and the established closure square; the less transparent `9800/9805` branches remain outside File_68's local proof.
-- The prior full post-final Pressure Test and residual cross-file audit remain complete for the archived pre-amendment Final. The August 13 amendment remains Final after Renewed Independent Pass 2 and author-invoked Finalization refresh. The August 15 concluding replacement is focused verified but has no new full Pressure Test. File_68 is substantively concluded; Final File_69 executes the Luke/Matthew transfer; File_68 now requires only the present reciprocal cross-reference unless a substantive contradiction emerges. Manifest v22, index, sitemap, and File_69 landing/publication work are prepared; Repository Change Archive, live deployment, and external recapture remain separate later stages.
+- Do not reintroduce `AD 67`, year-head terminology, or a `77` count for either the Enochic generations or the Lukan boundary translation.
+- Keep later changes limited to reciprocal references unless File_69 identifies a genuine arithmetic, textual or modal-state contradiction.
 
-## Required later-stage updates after the present amendment
+## Scope of the argument
 
-1. The inherited August 13 Final retains its completed `1581` arithmetic rows, `453` claim controls, fixed tables, dependencies, `66` Machine Guards, protected sections, and Appendix J. The concluding August 15 clarification passed `62/62` arithmetic controls and `16/16` claim controls before the Luke-count correction; those results remain source history for the unaffected Enochic `49` and Christ-envelope material. The bounded Luke-`76` correction is verified separately and supersedes the Luke-`77` subset.
-2. The explicit no-second-Pressure-Test decision remains the workflow boundary. The August 15 concluding replacement has received focused verification only; no new full Pressure Test has been performed or certified. The August 12 Pressure Test remains historical certification only of the archived pre-amendment source.
-3. Reciprocal pointers in Files 08, 12, 17, 58, 62, 64, 65, and 67, State Vocabulary Register v1.40, Restart Capsule v11.39, and pointer-only Style Guide / Project Procedures maintenance remain complete for the August 13 source. The corrected `21/49/76`, inverse-rail, and forwarded-`+7` clarification now has its bounded Final File_69 reciprocal route registered through State Vocabulary Register v1.41 and Restart Capsule v11.40.
-4. Final File_69 now transfers the Enochic schematic principles to Luke and Matthew. File_68 is otherwise closed; later amendment should be limited to reciprocal cross-reference unless File_69 identifies a genuine arithmetic, textual, or modal-state contradiction.
-5. Preserve the completed famine-year and legacy-chart audit package as historical closure; do not reintroduce retired `AD 67`, year-head terminology, a `77`-generation Enochic count, or the superseded active Luke-`77` formulation.
-6. No live publication, cache purge, GitHub release, or external archival recapture is claimed by this concluding replacement.
-
-## Current Final status
-
-- Final source: `File_68.Enochic_Seven_Week_Core_Final_Full_Replacement.md`
-- Immediate parent source: `File_68.Enochic_Seven_Week_Core_Joshua_Jesus_Double_Generation_Amended.md`; SHA-256 `026fbc9d9eaae45b989bd5bd7e60b9e974133c5bb8950b5938bb332e4b485a9b`
-- Concluding source-history ledger: `File_68.Enochic_49_Luke_77_Christ_Envelope_Amendment_Ledger.md`; SHA-256 `216912573e919a56cb0f6351b9a5b534113e43e3fc47d13c5a9e34be1f85757b`; Luke-count subset superseded by bounded Luke-`76` correction
-- Current bounded correction controller: `File_68.Luke_76_Bounded_Correction_Note.md`; SHA-256 `4ddd72104322417940d77e18c299c310b58f31c1d38770bcf20462c0ee6f8936`
-- Archived pre-amendment pressure-tested Final: `File_68.Enochic_Seven_Week_Core_Final_Pre_360_364_Sanctuary_Kings_Closure.md`; SHA-256 `871e320c925c718aa0ad28ad8218d785ec13208ab6d44da5fe91a023b9642b2b`
-- Renewed Independent Pass 2 inherited baseline: complete — `1581/1581` arithmetic rows, `453/453` controls, and `4324/4324` atomic verification controls PASS
-- Concluding amendment focused verification: complete August 15 2026 — `62/62` arithmetic controls and `16/16` claim controls PASS for the pre-correction concluding package; unaffected Enochic `49` and Christ-envelope results retained; Luke-count subset superseded and separately rechecked
-- Finalization refresh: complete August 13 2026 by explicit author authorization; concluding full replacement applied August 15 2026
-- Additional full Pressure Test for the concluding replacement: not performed; no new full-pressure-test certification claimed
-- Fixed four carrier tables, §§1–4, Appendix C attribution overlay, and `66` inherited Machine Guards changed by the concluding replacement: none
-- Active translation hierarchy: Joshua `21`; Enoch `49=7×7`; Luke corresponding-boundary translation `76`
-- Christ endpoint field: `8 BC→6 BC→AD 25→AD 27 = 2+30+2=34`; forwarded closes `1 BC/AD 2` and `AD 32/34`
-- Next substantive file completed: Final File_69 on Luke and Matthew; later File_68 work limited to bounded reciprocal maintenance unless substantive contradiction emerges
-- Manifest v22, indexes, sitemap, and File_69 landing/publication layers are prepared. Repository Change Archive, live deployment, and external preservation remain separate operations.
+Section 2.5 places the action of the elect after their election, which explains the sequence even under a unified reading. The repeated ending supports the proposed growth of the work without identifying its author or proving a lost edition. Backward generation from 46 BC and translation by 110 reproduce all 196 intervals in Appendix C. The 18 rows in the attribution table leave the dates fixed. All eight paired boundaries in Appendix J.2 follow from the common AD 65 endpoint, so their convergence is built into the construction.

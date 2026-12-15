@@ -1,29 +1,38 @@
 File: File_52b
+
 Title: Technical Tables for Inverse-Number Architecture and Structural Notes
-Status: Final; post-final pressure tested June 26 2026; sampled post-equalization pressure test complete
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; sampled post-equalization pressure test complete; publication-clean verification complete; post-final pressure test of June 26 2026 retained.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Rounded; Inverse; Regular; Cumulative; Mirror; Comparative; SKL; Berossus; Theological
+
 Traditions: MT; LXX; SP by comparison; BJ / Jubilees by dependency; SKL; Berossus; NT / Christological comparison; Enochic / Watchers by dependency
+
 Canonical source: Markdown
-Primary anchors: 4106 BC; 14006 BC; 1406 BC; 1446 BC; 12026 BC; 13016 BC; 3656 BC; 2414 BC; 6176 BC; 14526 BC; 2006 BC; 2496 BC; 2596 BC; 8836 BC; 9436 BC; 6486 BC; 2906 BC; 2306 BC; 6 BC; AD 35; AD 29515
-Related files: File_00; File_13; File_16; File_17; File_18; File_21; File_34; File_51a; File_51b; File_52a; File_52c; File_52d; File_52e; File_54; Restart Capsule v11.15; State Vocabulary Register v1.17; 490d Repository Style Guide v2.5; Project Procedures v3.2; `File_52f`
-Major operators: base-10 digit reversal; Rounded inverse axiom; placeholder force; no-placeholder compression; reverse-jubilee inversion; same-side BC span; civil cross-axis span `BC + AD − 1`; A-space rounded Mirror display; Key of 23 `25/23`; Prophetic expansion `70/69`; `+30` Apparent Age; regular 2nd Cainan `+310` inverse-begetting overlay; cumulative 2nd Cainan `640` inverse-lifespan insertion; Aaronic `+5` secondary cumulative overlay; SKL `360:1` dependency; Pillar inverse display by dependency
-Major modal states: File_52b technical-supplement state; File_52a architecture dependency state; File_52c second-order closure boundary; regular inverse trunk state; cumulative inverse trunk state; constrained regular inverse begetting chain; constrained cumulative inverse lifespan chain; inverse death-date structural-notation layer; reverse-jubilee register; no-placeholder secondary confirmation register; Cainan overlay non-replacement state; SKL interoperability note; Pillar appendix-only / dependency-controlled state; Mirror compatibility boundary state; apparent-age propagation state
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; `File_00` foundation / archive-routing precedent; `File_51a`; `File_52a`; `File_54`; prior `File_52b` Final and post-final pressure-tested source; Repository_Change_Archive (non-controlling history).
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
 
-Rounded-coordinate clarification: Author-directed September 25 2026; signed mod-5 calculations and symmetric BC/AD display labels are distinguished from literal civil counts; amendment examples and bounded diffs verified; no new full-file pressure test or central-register update claimed.
-Rounded whole-span anchor clarification: Author-directed September 25 2026; 6/1406 BC for Rounded birth/event sources ending in 6 and 1/1401 BC for those ending in 1; segmented chains retain their stated rules; bounded amendment verification only, with no new full-file pressure test or central-register update claimed.
-
-October 7 2026 bounded File_52f integration: Added File_52f as the whole-span study companion while preserving the existing technical chains and File_52c square-gate dependency. Inherited Final and pressure-test status applies to the prior source; this amendment receives focused verification only, with no new full-file pressure test or deployment claimed.
+Revision basis: Repository_Change_Archive · File_52b
 
 # File_52b — Technical Tables for Inverse-Number Architecture and Structural Notes
 
+**Reading the study.** Sections 1–8 supply the calculations behind File_52a, from the choice of anchor through reversal of individual ages and the comparison with the same chains after dropping placeholders.
+
+The Regular line in §4 counts back from Jacob at 2006 BC to Adam at 6176 BC. The Cumulative line in §8 counts from the death of Moses at 1406 BC to Adam at 14526 BC. [Section 14.1](#141-structural-notation-terminal-digit-concentration-on-the-inverse-rails) compares the final digits of the 22 Regular and 26 Cumulative dates. The two-part divisions in §2 reach 12026 BC by a different calculation. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
+
 ## Author clarification — Rounded coordinates and civil spans (20260925)
 
-Author clarification: Dean, September 25 2026. Scope: the pure Rounded coordinate and display convention in Files 51a, 51b, 52a, and 52b. The choice to use a civil count as an input to a particular mixed inverse/expansion construction remains explicit and provisional.
+This clarification applies to the pure Rounded coordinate and display convention in Files 51a, 51b, 52a, and 52b. The choice to use a civil count as an input to a particular mixed inverse/expansion construction remains explicit and provisional.
 
 The Rounded calculation takes place on signed multiples of five. Write its coordinate as $q$:
 
@@ -100,12 +109,8 @@ File_52a §2.1 defines the operation; File_52b §1.1 supplies the six regular da
 | `File_52d`; `File_52e` | Downstream subordinate inverse applications for the BJ trunk and LXX inverse. `File_52b` does not replace them. |
 | `File_54` | Later-file exemplar for claim-status restraint, Mirror classification, inverse-number appendix-only handling, and comparative synthesis style. |
 
-Source-history publication references:
-
-| Source label | Preserved source reference |
+| Comparative source | Reference |
 |---|---|
-| File_51a public article | `https://490d.com/file-51-the-rounded-scaffold-mod-5-architecture-underlying-biblical-chronology/` |
-| File_52a public article | `https://490d.com/file_52a-inverse-number-architecture-of-the-rounded-chronology/` |
 | File_52c public article | `https://490d.com/file_52c-the-inverse-of-the-inverse-second-order-closure-of-the-main-trunk/` |
 | File_52e public article | `https://490d.com/file_52e-the-subordinate-lxx-inverse/` |
 | File_52d source label | `File_52d: The Inverse of the 2450-Year BJ Trunk — Adam, Jared, and the Double 3430` |
@@ -120,9 +125,6 @@ File_52f's 32-source whole-span manifest, two-construction backbone extension, a
 This file is table-forward. Its purpose is preservation and auditability rather than rhetorical development. The tables and dense notes are retained because they preserve the technical basis by which future readers and AI systems can test the inverse-number architecture stated in `File_52a`.
 
 This file does not replace `File_52a`, `File_52c`, `File_51a`, `File_51b`, `File_21`, `File_34`, or `File_54`. It supplies technical support and dependency-controlled expansions.
-
-Publication-cleanup note:
-This public-clean source preserves the Final and post-final pressure-tested status in the header. The technical tables, constrained chains, no-placeholder and reverse-jubilee corroborations, Cainan overlays, Mirror notes, SKL / Pillar interoperability notes, appendices, Machine Guards, and dependency boundaries remain active. Detailed pass logs, arithmetic-verification ledgers, machine-diff records, finalization records, pressure-test repetition, and replacement-workflow notes are archived rather than repeated in the public body.
 
 Argument-control rule:
 Arithmetic tables and source-retained chronological data carry the base layer of this file. Structural inferences explain how the tables interlock. Theological and typological claims explain why a structure matters, but they do not replace arithmetic, operator, modal-state, or dependency control.
@@ -226,9 +228,6 @@ Do not silently correct uncertain arithmetic or operator conflicts. Use `Audit n
 
 Claim-status note:
 Most tables in `File_52b` are source-retained technical data or arithmetic displays. Structural conclusions should be read as structural inference unless a local section explicitly marks a claim as textual datum, arithmetic fact, dependency-controlled, typological reading, theological note, or audit note.
-
-Verification-status note:
-Final and post-final pressure-tested status is preserved in the header. Detailed verification ledgers and pressure-test records are archived rather than repeated in the public body.
 
 ## 1. Operational rules
 
@@ -531,7 +530,7 @@ In the terminal patriarchal cluster of the regular inverse begetting line, only 
 | 6206 → 4136 | 2070 | Adam apparent age carried over |
 | 4106 → 2496 | 1610 | 23×70 |
 
-Adam-to-Jacob as a 4200 backbone in the regular inverse begetting line. The 22 patriarchal nodes of the regular inverse begetting chronology, from Adam apparent age 6206 BC to Jacob 2006 BC, span an exact 4200 years = 600×7 = 700×6. This is fitting, since the line terminates at Jacob, who is repeatedly associated with the cycles of 7 and 70. The structure divides evenly into 2100 + 2100: 6206 BC → 4106 BC = 2100, and 4106 BC → 2006 BC = 2100, so that inverse Adam apparent age stands symmetrically above real Rounded Creation just as real Rounded Creation stands above Jacob. The same pattern may also be read through the Key-of-23 rail: 6206 BC → 4136 BC = 2070, and 4136 BC → 2066 BC = 2070, so that the doubled 2070 + 2070 fills the line from inverse Adam apparent age to Isaac, while the 70/69 ratio converts each 2070 into 2100, thereby generating both the 30-year apparent-age difference at the beginning (4136 → 4106) and the 60-year Isaac-to-Jacob difference at the end (2066 → 2006). Moreover, within the second 2100, the real Rounded birth of Noah at 3056 BC stands exactly at the midpoint between 4106 BC and 2006 BC. Thus the regular inverse begetting chain is internally ordered not only by local spans, but by a larger 4200 = 2100 + 2100 = 2070 + 2070 backbone.
+**The 4200 years to Jacob.** Section 4 numbers 22 patriarchs from Adam (6176 BC) to Jacob (2006 BC). Row 0 places Adam’s Apparent Age 30 years earlier, at 6206 BC. Counting from that marker gives `6206 − 2006 = 4200 = 600 × 7 = 700 × 6` years. This is fitting, since the line terminates at Jacob, who is repeatedly associated with the cycles of 7 and 70. The structure divides evenly into 2100 + 2100: 6206 BC → 4106 BC = 2100, and 4106 BC → 2006 BC = 2100, so that inverse Adam apparent age stands symmetrically above real Rounded Creation just as real Rounded Creation stands above Jacob. The same pattern may also be read through the Key-of-23 rail: 6206 BC → 4136 BC = 2070, and 4136 BC → 2066 BC = 2070, so that the doubled 2070 + 2070 fills the line from inverse Adam apparent age to Isaac, while the 70/69 ratio converts each 2070 into 2100, thereby generating both the 30-year apparent-age difference at the beginning (4136 → 4106) and the 60-year Isaac-to-Jacob difference at the end (2066 → 2006). Moreover, within the second 2100, the real Rounded birth of Noah at 3056 BC stands exactly at the midpoint between 4106 BC and 2006 BC. Thus the regular inverse begetting chain is internally ordered not only by local spans, but by a larger 4200 = 2100 + 2100 backbone. The two unexpanded arms reach Isaac at 2070 + 2070 = 4140. Multiplying by 70/69 gives 4200 to Jacob.
 
 ### 5.2 Structural notation: inverse death-dates from rounded lifespans
 
@@ -582,7 +581,7 @@ A brief but important transitional confirmation appears in the case of Peleg, wh
 
 The same node also opens a wider 70-string. From Peleg’s inverse death at 1936 BC to 536 BC = 1400 = 20×70 = 700 + 700, since in the present chronology 1936 BC → 606 BC = 1330 = 19×70, followed by the 70 years of captivity. Thematically this is fitting: Babel is the scattering and dividing of the nations, whereas Sinai marks Israel’s separation from among those nations as Yahweh’s holy people; later, the exile becomes Israel’s own scattering among the nations; and at Pentecost the many tongues reappear not to perpetuate Babel’s division but to gather a people for God from “every nation under heaven.” In this way Peleg links Babel, Exodus/Sinai, and the later exile-restoration horizon.
 
-Even Peleg’s immediate line reinforces the same field. Reu, born 30 years before Peleg, also has rounded lifespan 240, and so like Peleg he inverts to 420; from inverse birth 2326 BC, this yields inverse death at 1906 BC, exactly 460 years before the Exodus. Shelah likewise dies in that same year, since inverse Shelah 2441 BC plus inverse lifespan 535 also yields 1906 BC. Eber, the ancestor traditionally linked with the name “Hebrew,” dies at 1846 BC, because inverse Eber 2411 BC plus inverse lifespan 565 yields a date exactly 400 years before 1446 BC. Thus the line Reu / Peleg / Shelah / Eber does not merely decorate the inverse chronology: it gathers the same 460 / 490 / 400 field around the Babel-divider and the father of the Hebrews, while Peleg remains the last stable post-Flood birth-date before the inverse shifts become active. Gen 11:14–21.
+Even Peleg’s immediate line reinforces the same field. Reu, born 30 years after Peleg, also has rounded lifespan 240, and so like Peleg he inverts to 420; from inverse birth 2326 BC, this yields inverse death at 1906 BC, exactly 460 years before the Exodus. Shelah likewise dies in that same year, since inverse Shelah 2441 BC plus inverse lifespan 535 also yields 1906 BC. Eber, the ancestor traditionally linked with the name “Hebrew,” dies at 1846 BC, because inverse Eber 2411 BC plus inverse lifespan 565 yields a date exactly 400 years before 1446 BC. Thus the line Reu / Peleg / Shelah / Eber does not merely decorate the inverse chronology: it gathers the same 460 / 490 / 400 field around the Babel-divider and the father of the Hebrews, while Peleg remains the last stable post-Flood birth-date before the inverse shifts become active. Gen 11:14–21.
 
 #### 5.2.5 Lamech as 2300 / 3900 hinge
 
@@ -642,7 +641,7 @@ The Key-of-23 ratios likewise remain operative. The no-placeholder Creation-to-F
 
 The same 500-year span operates from the Conquest direction as well. 1406 + 500 = 1906 BC, which stands 460 years above the Exodus at 1446 BC. This node already appears in the full placeholder system as the inverse death-date of Shelah and Reu (§5.2.4), so the no-placeholder chain from the Conquest converges on a node independently established by the primary inverse architecture.
 
-Nahor’s bidirectional 490 produces a complementary 430-cycle structure. From Creation, 4106 − 490 = 3616 BC; from Conquest, 1406 + 490 = 1896 BC. The gap between the two nodes is 1720 = 430×4, so that the full span decomposes as 490 + 1720 + 490 = 2700. The center of this 2700 falls at 2756 BC, and all three nodes resolve into 430-cycles reaching the fall of Jerusalem in 606 BC: 3616 → 606 = 3010 = 7×430, 2756 → 606 = 2150 = 5×430, and 1896 → 606 = 1290 = 3×430. The descending odd-multiple sequence 7, 5, 3 links the 430-year Egypt sojourn to the 70-year Exile through the same cycle family, with the Daniel 12:11 value of 1290 emerging at the Conquest-side node.
+Nahor’s bidirectional 490 produces a complementary 430-cycle structure. From Creation, 4106 − 490 = 3616 BC; from Conquest, 1406 + 490 = 1896 BC. The gap between the two nodes is 1720 = 430×4, so that the full span decomposes as 490 + 1720 + 490 = 2700. The center of this 2700 falls at 2756 BC, and all three nodes resolve into 430-cycles reaching the beginning of the 606–536 BC exile comparison: 3616 → 606 = 3010 = 7×430, 2756 → 606 = 2150 = 5×430, and 1896 → 606 = 1290 = 3×430. The descending odd-multiple sequence 7, 5, 3 links the 430-year Egypt sojourn to the 70-year Exile through the same cycle family, with the Daniel 12:11 value of 1290 emerging at the Conquest-side node.
 
 #### 5.3.3 The cumulative no-placeholder chain and the mirror test
 
@@ -683,13 +682,13 @@ Cumulative no-placeholder inverse lifespan chain from Rounded Cumulative Creatio
 | 26 | Moses | 120 | 210 | 21 | 10852 | 3154 |
 | — | Moses death | — | — | — | 10831 | 3175 |
 
-The aptness of 24840 as the Creation-to-Conquest mirror span may be appreciated further through its Key-of-23 expansions. Under the 70/69 ratio, 24840 expands by 360 to 25200; under the 25/23 ratio, 25200 expands by a further 1800 = 5×360 to 27000. The stepped increase is therefore 1+5 prophetic years (or 5+1 in the mirror direction), so that the Key-of-23 itself encodes the sixth day: the first 360 is the fullness of Day/Year 6, and the remaining 5×360 completes the structure. The expanded totals, 25200 = 70×360 = 10×(7×360) and 27000 = 75×360 = 10×(7.5×360), are tenfold forms of the two Creation-to-Conquest spans already established in the primary system — the same 6+1 pattern that structures both Creation week and the seven-year Conquest.
+The aptness of 24840 as the Creation-to-Conquest mirror span may be appreciated further through its Key-of-23 expansions. Under the 70/69 ratio, 24840 expands by 360 to 25200; applying 25/23 to the same 24840 gives 27000, a further 1800 = 5×360 above the first result. The stepped increase is therefore 1+5 prophetic years (or 5+1 in the mirror direction), so that the Key-of-23 itself encodes the sixth day: the first 360 is the fullness of Day/Year 6, and the remaining 5×360 completes the structure. The expanded totals, 25200 = 70×360 = 10×(7×360) and 27000 = 75×360 = 10×(7.5×360), are tenfold forms of the two Creation-to-Conquest spans already established in the primary system — the same 6+1 pattern that structures both Creation week and the seven-year Conquest.
 
 A further refinement arises from the sixth day of Creation, the day on which man was made. Since the no-placeholder system is not bound to mod-5, year boundaries need not be rounded. If the span is reckoned from 14005 BC, the completed sixth day, then 14005 BC + 24840 = AD 10836 exactly, which is the direct numeric mirror of 10836 BC without any rounding adjustment. The same holds for 14010 BC on the Aaronic rail. Thus the full sixth day is specified by the precise year-boundary arithmetic as well as by the stepped expansion.
 
 A further mirror confirmation belongs here. From 14005 BC, the completed sixth day, the no-placeholder cumulative total of 3175 yields 10830 BC; alongside it, from 14006 BC, the rounded Creation boundary, the same total yields 10831 BC. From the Conquest side, the same no-placeholder total gives 1406 BC + 3175 = 4581 BC. The important point is that these termini preserve the fixed mirror span of the two anchors themselves, for 1406 BC → AD 14005 = 15410 = 23×670. Hence 4581 BC → AD 10830 = 15410 as well. The same holds on the alternate boundary: 14010 BC − 3175 = 10835 BC, while 1401 BC + 3175 = 4576 BC, and again 4576 BC → AD 10835 = 15410 = 23×670. Thus, the Year-6 no-placeholder total is confirmed not only by exact boundary arithmetic, but also by a paired mirror span governed by the Key-of-23.
 
-The raw no-placeholder total likewise points to the sixth day. From 14005 BC (completed Year 6) to 10831 BC = 3174 = 6×23² = 69×46. The squared Key-of-23, multiplied by 6, is doubly suggestive: 6 indexes both the six days of Creation and the specific day on which man was made. Meanwhile the mod-5 total of 3175, reckoned from 14006 BC, preserves the rounded lattice. The two readings therefore do not compete: the mod-5 total confirms that the no-placeholder chain still answers to the rounded scaffold, while the Year-6 total introduces the Key-of-23 in squared form, indexed to the very day that is textually set apart as the origin of humanity.
+Holding the 10831 BC endpoint fixed and moving the starting boundary one year gives a sixth-day comparison. The sum of the shortened lifespans remains 3175. From 14005 BC (completed Year 6) to 10831 BC = 3174 = 6×23² = 69×46. The squared Key-of-23, multiplied by 6, is doubly suggestive: 6 indexes both the six days of Creation and the specific day on which man was made. Meanwhile the mod-5 total of 3175, reckoned from 14006 BC, preserves the rounded lattice. The two readings therefore do not compete: the mod-5 total confirms that the no-placeholder chain still answers to the rounded scaffold, while the Year-6 total introduces the Key-of-23 in squared form, indexed to the very day that is textually set apart as the origin of humanity.
 
 A confirming result appears when the no-placeholder chain is reckoned from the Conquest rather than from Creation. The Rounded Conquest spans 1406–1401 BC, paralleling the five-year frame of Rounded Cumulative Creation at 14011–14006 BC. Adding the cumulative no-placeholder total of 3175 years yields 4581/4576 BC. These terminus dates remain well integrated into the primary system: 4576 BC → 1876 BC = 2700, the same trunk span as Rounded Creation to Conquest, while 14006 BC → 4576 BC = 9430 = 23×410 and 14011 BC → 4581 BC = 9430 = 23×410. Thus the Key-of-23 remains active from this direction as well, confirming that the no-placeholder cumulative terminus belongs to the same family of 230-year cycles that governs the primary rounded architecture.
 
@@ -698,7 +697,7 @@ The governing value 410 in the 9430 = 23×410 span is not arbitrary. It decompos
 #### 5.3.4 Jared and the 666/777 intersection
 
 
-In the regular no-placeholder chain from Creation, Jared stands at 3999 BC Nisan, that is, 4000 BC Tishri. This yields 4000 BC Tishri → 1447 BC Tishri = 2553 = 23×111, reaching the call of Moses at the Burning Bush on Mount Sinai half a year before the Exodus, when God promised, “When you have brought the people out of Egypt, you will worship God on this mountain” (Exod 3:12). The same value reappears in the cumulative no-placeholder chain, where Jared at 13872 BC yields 13872 BC → AD 1447 = 15318 = 23×666, and 13872 BC → AD 3999 (mirror of 4000 BC Tishri) = 17871 = 23×777. The difference between the two cumulative spans is itself 2553 = 23×111, confirming internal consistency across rails.
+In the Regular no-placeholder chain from Creation, Jared stands at 3999n BC. Take the preceding Tishri phase, 4000t BC. The span 4000t BC → 1447t BC = 2553 = 23×111 reaches the call of Moses at the Burning Bush on Mount Sinai half a year before the Exodus, when God promised, “When you have brought the people out of Egypt, you will worship God on this mountain” (Exod 3:12). Under File_51b §1.1a, each Tishri boundary reflects to Nisan with the same numeral. From Jared in the Cumulative no-placeholder chain, the civil spans are 13872n BC → AD 1447n (reflection of 1447t BC) = 15318 = 23×666 and 13872n BC → AD 4000n (reflection of 4000t BC) = 17871 = 23×777. Subtract one year in each BC-to-AD sum because there is no year zero. The two spans differ by 17871 − 15318 = 2553 = 23×111, the same interval as in the Regular chain.
 
 The pairing is further confirmed by the Key-of-23 ratios. Under the 25/23 ratio, 2553 = 23×111 expands by 222 to 2775; under the 70/69 ratio, 15318 = 23×666 likewise expands by 222 to 15540. The identical expansion of 222 = 2×111 under different ratio arms marks the two spans as a natural pair, paralleling the established pattern in which Key-of-23 expansions of related spans converge on the same absolute increase.
 
@@ -978,7 +977,7 @@ Footnote. Apparent Age of Adam: A secondary confirmation appears in the apparent
 
 ## 7. 2nd Cainan overlay on the regular inverse begetting line
 
-If 2nd Cainan is reinserted into the MT line with begetting age 130, then 130 → 310 on the inverse rail. The effect is to add +310 to the inverse dates prior to Arphaxad. The resulting overlay is unexpectedly robust.
+If 2nd Cainan is reinserted into the MT line with begetting age 130, then 130 → 310 on the inverse rail. The effect is to add +310 to the inverse dates from Arphaxad back through Adam. The resulting overlay is unexpectedly robust.
 
 ### 7.1 Key overlay nodes
 
@@ -1076,9 +1075,11 @@ Totals:
 
 Structural notation: Aaron’s +5 secondary cumulative overlay. The rounded cumulative line may be computed either through Moses’ 120 years or through Aaron’s 123 = 125 rounded years. This creates a uniform secondary displacement of +5 years on the cumulative rail. The evidence suggests that this +5 is best treated not as a competing primary line, but as a secondary overlay, analogous to Adam’s +30 apparent-age extension. Thus the primary cumulative inverse dates remain those computed through Moses, but any cumulative inverse node may also be expressed in an Aaronic form by adding 5 years. For example, inverse cumulative Adam is 14526 BC through Moses and 14531 BC through Aaron, just as rounded cumulative Adam is 14006 BC through Moses and 14011 BC through Aaron. Likewise, inverse cumulative Lamech is 10601 BC through Moses and 10606 BC through Aaron. This is structurally useful because 10606/10601 BC to Rounded Conquest 1406/1401 BC both yield 9200 years = 2300×4, while subtracting Lamech’s inverse rounded lifespan 575 = 23×25 gives inverse Noah at 10031/10026 BC. The Aaronic +5 should therefore be understood as a uniform secondary cumulative notation that preserves the same structural spans while accounting for the Aaron/Moses bifurcation without leaving the Aaronic rail unresolved.
 
+The +5 here is applied after inversion. Reversing the rounded Aaronic age 125 separately would give 521, normalized to 520, in place of the 210 derived from 120. That operation would change the chain by 310.
+
 ## 9. Key spans from the cumulative inverse lifespan line
 
-#### 9.1.1 Flood and Shem rail
+### 9.1.1 Flood and Shem rail
 
 | Relation | Span | Reading |
 | --- | --- | --- |
@@ -1244,19 +1245,24 @@ A brief thematic seal may be added here. Since 65 is half of 130, the Isaiah 65-
 
 ## 14. Methodological conclusion
 
-The significance of the inverse system does not rest on a few selected macro-nodes such as Creation, Flood, Abraham, Entry, Conquest, and Christ. When the same inverse rules are applied under the stricter constraints of:
-
-the rounded begetting ages themselves, and
-the rounded lifespan chain of all 26 patriarchs,
-the resulting chronologies display patterns of equal order.
-
-The consequence is methodological. The earlier trunk-and-branch architecture is not an isolated or manipulated success. It is corroborated by the fine-grained genealogical chain in both the regular and cumulative rails.
+The same inverse rules that connect Creation, the Flood, Abraham, Entry, Conquest and Christ also apply to the individual ages within the genealogies. The Regular calculation uses 21 rounded begetting ages from Adam through Isaac, with Jacob as the last son. The Cumulative calculation uses the rounded lifespans of all 26 patriarchs from Adam through Moses. The author reads the patterns in these two detailed sequences as corroboration of the larger chronology.
 
 ### 14.1 Structural notation: terminal-digit concentration on the inverse rails
 
-Structural notation: terminal-digit concentration on the mod-5 lattice. Another feature that helps explain the ease with which the inverse patterns align is the strong concentration of terminal digits. In the cumulative inverse lifespan line, 23 of the 26 patriarchal dates end in digit 6, and the remaining three—Peleg, Lamech, and Methuselah—end in digit 1. Since the Rounded scaffold operates on a mod-5 lattice, only terminal digits 1 and 6 can occur in these BC positions; but the asymmetry is itself notable, for it means that almost the entire cumulative inverse line is decadal to itself. If 1446 BC and 1406 BC are added, then 25 of 28 dates end in digit 6. The same phenomenon appears in the regular inverse line. There 22 of 26 dates end in digit 6, while Eber, Shelah, Enoch, and Jared end in digit 1; and if 1446 BC and 1406 BC are included, then 24 of 28 dates end in digit 6. Thus, in both the regular and cumulative inverse rails, the great majority of nodes lie on a single decadal register. This lopsided concentration helps explain why so many spans align cleanly: the inverse system is not merely mod-5 compliant, but overwhelmingly polarized onto the 6-ending rail, with the 1-ending nodes functioning as the minority counterpoints.
+The Regular and Cumulative inverse dates cluster on the same final digit. On the mod-5 grid used here, BC dates can end in 1 or 6. In both tables, most end in **6**. Any two dates ending in 6 are a whole number of decades apart.
 
-Shelah as half-2070 node. Although inverse regular Shelah = 2441 BC ends in digit 1 rather than 6, this appears structurally apt rather than anomalous, since 2441 BC → 1406 BC = 1035 = 23×45, exactly half of 2070. The shift onto the 1-ending rail may therefore mark not a weakening of the inverse structure, but a half-step expression of one of its major Key-of-23 values.
+| Dates ending in 6 | Regular inverse (§4) | Cumulative inverse (§8) |
+|---|---:|---:|
+| Numbered patriarchs | **18 of 22** | **23 of 26** |
+| With Exodus 1446 BC and Conquest 1406 BC | **20 of 24** | **25 of 28** |
+
+**Regular.** The 21 begetting ages in §§3–4 connect 22 patriarchs, from Adam at 6176 BC to Jacob at 2006 BC. Four dates end in 1. They belong to Jared (5151 BC), Enoch (4541 BC), Shelah (2441 BC) and Eber (2411 BC). Section 3 lists Joseph’s 90 years separately. The ages at which Levi, Kohath and Amram became fathers are unknown (File_51a §15.1).
+
+**Cumulative.** Section 8 uses lifespans, so it can continue from Jacob through Levi, Kohath, Amram and Moses. For the same 22 patriarchs through Jacob, 19 dates end in 6. The four additional dates (3206, 2676, 2146 and 1616 BC) all end in 6, bringing the count to 23 of 26. Only Methuselah (11391 BC), Lamech (10601 BC) and Eber (7861 BC) end in 1.
+
+Count each patriarch once. Adam’s Apparent Age is a separate marker, and the Flood shares Arphaxad’s date. The second row adds two events to each count. The 1406 BC anchor for Moses’ death in §8 enters that row once, as the Conquest date.
+
+**Shelah and half of 2070.** The less frequent ending can also carry meaning. From Regular inverse Shelah at 2441 BC to the Conquest at 1406 BC, the span is `2441 − 1406 = 1035 = 23 × 45` years. This is exactly half of `2070 = 23 × 90`. The author reads Shelah’s position as a half-step in the Key of 23 pattern.
 
 ## 15. Apparent-age propagation across the twelve anchor nodes
 
@@ -1331,8 +1337,6 @@ The present results are also methodologically significant in a second way: the f
 
 ## 16. Cross-reference map to File_52a
 
-Source-history note: This section was formerly §14 in an earlier draft.
-
 
 | File_52a section | Expansion in File_52b |
 | --- | --- |
@@ -1356,6 +1360,8 @@ The operative test is simple. For a mirrored target-set running by decades, the 
 
 Inner mirror pair: 4105 / 1405
 Across the mirrored decadal range corresponding to this pair, 244 of 271 comparisons fall into the dominant 990 classes. This is the principal narrow test of the lower mirror pair and establishes that the regular-side triadic poles are strongly favorable to the decimal family 99 / 990 / 9900 when read across polarity.
+
+The inner count consists of 163 differences of 2970 and 81 of 1980. The two zero differences are excluded. The targets run from −4105 through −1405 by tens. The upper pair likewise uses negative targets, and the outer pair uses positive targets.
 Upper mirror pair: 14005 / 4105
 Across the mirrored decadal range corresponding to this pair, 805 of 991 comparisons are nonzero multiples of 990. This is the principal broad test of the upper mirror pair and shows that the cumulative/regular upper field remains highly productive on the same register.
 Outer positive span: 14005 / 1405
@@ -1498,13 +1504,13 @@ so that:
 17006
 −
 11006
-=
+`=`
 6000
 ,
 23006
 −
 17006
-=
+`=`
 6000.
 
 Accordingly, the four-triad field yields not merely one central value, but a lower mean-field, a grand hinge, and an upper mean-field. The larger architectural significance of this arrangement is treated in File_52c, where the twelve dates are read not simply as a list but as a square gate-field whose side-means and axial means generate these same values in a more explicit geometry. These raw averages are recorded here for auditability, but their proper architectural reading belongs to the square gate-field of File_52c §12, where the same values reappear as the East–West, North–South, and grand-center means of the four-triad arrangement.
@@ -1633,7 +1639,7 @@ Mirrored across the 6 BC hinge, the six nodes become 12 outer positions, with 6 
 
 Diagram C.13. Symbolic hexagram of the Babylonian six-node field centered on the 6 BC super-anchor, here set as 0. The six values shown are the signed distances of the principal Babylonian nodes to the 6 BC Mirror: 298080, 2880, 262080, 8820, 802620, and −33120. Their opposite polarities are omitted from the figure for clarity, but are implicitly present, so that the six nodes may be read symbolically as 12 Babylonian gates around one central Christic hinge. The grouped means are likewise shown: the four-node outer frame yields 132480 on both sides, while the remaining two 6-BC-tied nodes yield 405720 below. Under the Priestly Key these grouped means resolve to 144000, 144000, and 441000. Under the Prophetic Key, the six signed node-distances average 223560, which expands to 226800; doubled across the Mirror this becomes 453600 = 1260 × 360. Accordingly, the per-side Prophetic mean is 226800, corresponding to 226806 BC, which stands 225400 = 490 × 460 years before 1406 BC and, under the Priestly Key, converts to 245000 = 50 × 4900. The same full average under the Priestly Key becomes 243000, corresponding to 243006 BC, which stands 240100 = 490 × 490 years before the actual SKL Babel date 2906 BC in the standard 262086 BC line. Thus the Babylonian hexagram resolves at once into the Jerusalem-like figures 144000 and 441000, the Revelation-Babylon total 1260 × 360, and the double-490 field tied to the actual SKL Babel horizon. The figure therefore functions as the natural symbolic analogue for the Babylonian field, just as the square served earlier for the Jerusalem gate-field.
 
-A further compression appears between 262086 BC and the Priestly mean 226806 BC, since the span is 35280 = 72 × 490 = 98 × 360. Thus the same interval may be read both as 490 precessional days and as a doubled heptadic total on the 360 register, giving the mean-field a strong Danielic resonance. Nor is the Berossian third variant excluded from the pattern. On the Berossus table, Alorus appears at 466566 BC. Measured from that date, the Babylonian full-average span 223560 lands exactly at 243006 BC, the same Priestly mean-field already derived from the six-node hexagram. Thus Berossus reproduces the same figure from the Creation side, confirming that the average is not a local SKL artifact but a shared Babylonian result. Berossus’ Xisouthros/Noah at 99366 BC stands 124200 years before 223566 BC, and 124200 × 70/69 = 126000; moreover, the Berossus Flood anchor 34566 BC stands 189000 = 150 × 1260 years before 223566 BC. Since 99366 BC is itself 99360 = 23 × 360 × 12 to 6 BC, the Berossian field proves compatible with the same inverse and Prophetic grammar, and not merely with the SKL alone.
+A further compression appears between 262086 BC and the Prophetic mean 226806 BC, since the span is 35280 = 72 × 490 = 98 × 360. Thus the same interval may be read both as 490 precessional days and as a doubled heptadic total on the 360 register, giving the mean-field a strong Danielic resonance. Nor is the Berossian third variant excluded from the pattern. On the Berossus table, Alorus appears at 466566 BC. Measured from that date, the Babylonian full-average span 223560 lands exactly at 243006 BC, the same Priestly mean-field already derived from the six-node hexagram. Thus Berossus reproduces the same figure from the Creation side, confirming that the average is not a local SKL artifact but a shared Babylonian result. Berossus’ Xisouthros/Noah at 99366 BC stands 124200 years after 223566 BC, and 124200 × 70/69 = 126000; moreover, the Berossus Flood anchor 34566 BC stands 189000 = 150 × 1260 years after 223566 BC. Since 99366 BC is itself 99360 = 23 × 360 × 12 to 6 BC, the Berossian field proves compatible with the same inverse and Prophetic grammar, and not merely with the SKL alone.
 
 A final note guards against the impression that the Berossian agreements are merely coincidental mergers with the SKL averages. Berossus and the SKL are working from the same deeper grammar oriented to 6 BC. Berossus’ Creation date 466566 BC stands 466560 = 25920 × 18 years before 6 BC, and 464400 = 25800 × 18 years before 2166 BC. Thus the same Berossian pole answers both Christ and Abraham through the two precessional forms, 25920 and 25800, each on the same factor 18. Since 18 = 6 + 6 + 6 and 466560 = 60 × 6⁵, the figure is already sexagesimal in composition. The convergence with the SKL averages is therefore not accidental, but reflects a shared precessional-sexagesimal grammar already keyed to the same Christward and patriarchal horizons.
 
@@ -1661,16 +1667,6 @@ A final note guards against the impression that the Berossian agreements are mer
 
 Endnote. A fair objection is that the standard SKL Creation date 262086 BC has been selected preferentially over the +6480-year variant 268566 BC. The answer is that this preference is not arbitrary. When the standard SKL Creation is inverted from the Babel anchor 2886 BC, it yields 298086 BC. The span from that inverse Creation to the +6480 variant is 29520 years, since 298086 − 268566 = 29520. This is significant because 29520 is the digit-inverse of 25920, the standard precessional year. Thus the +6480 variant is not excluded as foreign to the system, but is reabsorbed fractally into the same inverse-precessional grammar. The choice of 262086 BC as principal is therefore methodological rather than arbitrary: it functions as the governing SKL form, while the variant remains internally legible within the same architecture.
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-## Revision note — October 7 2026 File_52f integration
-
-Whole-span application pointer and technical boundary guard; Appendix B File_52c section references retained verbatim. The newly registered whole-span report is File_52f; the existing File_52c second-order study retains its identity. This bounded source amendment is verified by the integration diff and routing checks and does not claim a new full-file pressure test.
+All twelve whole-span routes in §1.1 return to their inputs at the same anchor. Checked every step of the 21 Regular begettings and 26 Cumulative lifespans, including the shortened forms in §§5.3.2–3. Section 14.1 counts the numbered patriarchs in each table separately, then adds Exodus and Conquest once each. The Appendix A totals are reproducible as counts, with no inference here about chance or authorial intent.

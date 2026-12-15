@@ -1,23 +1,34 @@
 File: File_54
-Title: Luke’s 70-Year Genealogical Lattice, the Rounded Scaffold, and the Book of Jubilees
-Status: Final; File_59 Luke four-point center / bilateral half-week pointer applied and focused checked July 16 2026; File_62 BJ explicit-hermeneutic / claim-status reciprocal pointer applied July 2026; bounded Final File_69 reciprocal pointer applied August 17 2026; bounded Final File_69 August 18 thematic reciprocal extension applied and focused verified August 18 2026.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive; bounded File_69 reciprocal replacement incorporated into the Manifest v22 non-archive release package; no live deployment or external archival capture claimed; bounded File_69 August 18 reciprocal replacement incorporated into the Publication Manifest v23 release package; no live deployment or external archival capture claimed.
-Pressure-test status: Current; publication-clean verification complete; prior controlled sequence through Finalization and Pressure Test retained; focused checks complete for the bounded File_59 `36 BC / 6 BC / AD 5 / AD 35` and bilateral half-week pointer and the File_62 reciprocal-routing addition; no publication blocker; no new full pressure test is claimed for the pointer-only update; focused reciprocal-routing verification complete August 17 2026 for the bounded File_69 pointer; no new full pressure test claimed; focused reciprocal-routing verification complete August 18 2026 for the bounded File_69 August 18 extension; no new full pressure test claimed.
-Reciprocal-routing verification status: Bounded Final File_69 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 17 2026; no new full pressure test was performed for this pointer-only update; bounded Final File_69 August 18 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 18 2026; no new full pressure test.
-Register Agreement status: Checked against State_Vocabulary_Register v1.31 and Restart Capsule v11.30; bounded File_59 and File_62 reciprocal-routing pointers only; no pre-existing arithmetic, Primary anchor, modal-state logic, node-class, operator, sign convention, slash-pair, range, envelope, Mirror protocol, prior Machine Guard, claim-status label, theological claim, or dependency boundary changed; File_69 reciprocal guard registered at State_Vocabulary_Register v1.41 Part D §D.33 and routed through Restart Capsule v11.40; no pre-existing proof-bearing state or Primary anchor changed; File_69 August 18 reciprocal guard registered at State_Vocabulary_Register v1.42 Part D §D.33 and routed through Restart Capsule v11.41; no pre-existing proof-bearing state or Primary anchor changed.
-Primary domain: Comparative; Rounded; Regular; Cumulative; Calendar; Theological; Mirror
-Traditions: MT; LXX; BJ
-Canonical source: Markdown
-Primary anchors: 5326 BC; 5256 BC; 4906 BC; 4836 BC; 4106 BC; 4136 BC; 5486 BC; 3856 BC; 3396 BC; 1406 BC; 6 BC; AD 65; AD 35
-Related files: `File_43`; `File_51a`; `File_51c`; `File_52a`; `File_52d`; `File_53`; `File_59`; `File_61`; `File_62`; Restart Capsule v11.30; 490d Repository Style Guide v2.5; Project Procedures v3.5; State Vocabulary Register v1.31; File_69; `File_52f`
-Major operators: 70-year generational carrier; Key of 23; 25/23; 70/69; Protocol 1 Mirror; +30 Apparent Age; +60 Terah; restored 2nd Cainan; inverse-number reversal; BJ explicit birth-law chronology `7 + 33 = 40` / `14 + 66 = 80` by File_53 dependency; reconstructed BJ spine `100 + 60 + 130` by File_53 / File_62 dependency
-Major modal states: Luke 6 BC hinge; Luke 36 BC rail; Rounded Scaffold; +30 Apparent Age; LXX rounded state; cumulative MT; regular restored 2nd Cainan; cumulative restored 2nd Cainan; BJ macro-50 register; BJ 49-register; BJ endpoint +30; BJ Friday-specific Adam +30; BJ explicit birth-law hermeneutic state by File_53 dependency; BJ reconstructed-spine / surface-ledger divergence method state by File_53 / File_62 dependency; File_62 male/female year-scale comparison state; Protocol 1 Mirror; appendix-only inverse state; AD 65 terminal; AD 35 contraction; AD 33 Passion refinement; File_59 Luke four-point center / bilateral half-week comparison state
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.30; State Vocabulary Register v1.31; Project Procedures v3.5; `File_00`; `File_51a`; current `File_53`; corrected Final `File_61`; Final post-final pressure-tested `File_62`; `File_54` pressure-test report; Repository_Change_Archive (non-controlling history); July 16 2026 bounded File_59 Luke-center / bilateral-half-week reciprocal pointer; July 2026 bounded File_62 BJ-hermeneutic / claim-status reciprocal pointer; Final File_69; State Vocabulary Register v1.41; Restart Capsule v11.40; Publication Manifest v22 non-archive release package; Final File_69 August 18 thematic reopening; State Vocabulary Register v1.42; Restart Capsule v11.41; Repository Change Archive v1.51; Publication Manifest v23.
-Current refresh note: Bounded reciprocal routing aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.30, State_Vocabulary_Register v1.31, and Project Procedures v3.5. The File_62 addition supplies only BJ explicit-hermeneutical and claim-status routing through current File_53; it imports no File_61/File_62 coordinate as File_54 proof and changes no pre-existing arithmetic, Primary anchor, Luke rail, BJ macro-register, modal-state logic, node-class, operator, sign convention, slash-pair, range, envelope, Mirror protocol, prior Machine Guard, claim-status hierarchy, theological claim, or dependency boundary. Detailed pass logs, pressure-test records, pointer-refresh history, and replacement-workflow notes remain in Repository_Change_Archive; Bounded File_69 reciprocal routing applied August 17 2026; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary; Bounded File_69 August 18 reciprocal routing applied; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary.
 
-October 7 2026 bounded File_52f integration: Added a File_52f comparison pointer while preserving the older File_52c identity, the Luke/BJ proof spine, and appendix-only inverse classification. Inherited Final and pressure-test status applies to the prior source; this amendment receives focused verification only, with no new full-file pressure test or deployment claimed.
+Title: Luke’s 70-Year Genealogical Lattice, the Rounded Scaffold, and the Book of Jubilees
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
+Primary domain: Comparative; Rounded; Regular; Cumulative; Calendar; Theological; Mirror
+
+Traditions: MT; LXX; BJ
+
+Canonical source: Markdown
+
+Revision basis: Repository_Change_Archive · File_54
 
 # Luke’s 70-Year Genealogical Lattice, the Rounded Scaffold, and the Book of Jubilees
+
+**Reading the study.** Sections 2–7 locate Luke’s Adam and Jared on the two 70-year projections. Sections 8–10 compare the result with BJ and the Conquest, while §§11–12 test the diagonal Mirror spans.
+
+In §7 the Luke boundary at 4836 BC coincides with the opening of the Actual Cumulative MT Flood week and with the Rounded Moses position, while the Actual Moses position is 4831 BC. Section 7.3 uses Rounded Cumulative Jared and second Cainan, while §12 restores the Regular interval of 130. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 - Part 1: 490d Unified Chronology Knowledge Graph Repository
@@ -32,14 +43,14 @@ October 7 2026 bounded File_52f integration: Added a File_52f comparison pointer
 - `File_52a`: Inverse-Number Architecture of the Rounded Chronology
 - `File_52b`: Technical Tables for Inverse-Number Architecture
 - `File_52c`: The Inverse of the Inverse
-- [File_52f — Rounded Whole-Span Inverse Detailed Study](https://490d.com/source/490d-unified-chronology/File_52f.Rounded_Whole_Span_Inverse_Detailed_Study.md): separate whole-span study and LXX/SP comparative appendix; the original tentative File_52c draft name is retained only as provenance.
+- [File_52f — Rounded Whole-Span Inverse Detailed Study](https://490d.com/source/490d-unified-chronology/File_52f.Rounded_Whole_Span_Inverse_Detailed_Study.md): separate whole-span study and LXX/SP comparative appendix. File_52c covers the separate second-order comparison.
 - `File_52e`: The Subordinate LXX Inverse
 - `File_53`: The Book of Jubilees as a 22-Fold Creation-Genealogy Witness; controller of the explicit Jubilees 3 birth-law hermeneutic and the spine-first / divergence-second BJ reconstruction method.
 - `File_59`: downstream Numbers census / Revelation matrix using File_54’s Luke `36 BC` rail, `6 BC` hinge, and `AD 35` secondary terminal in an appendix-only civil Cross-Mirror comparison.
 - `File_61`: controller of the cumulative `H7/T14` half/full-clutch rails and the derived male `7+33=40` / female `14+66=80` chronological structures.
 - `File_62`: downstream half-clutch synthesis using current File_53 as the explicit BJ hermeneutical warrant; File_54 supplies comparative claim-status restraint only.
-- Restart Capsule v11.30: repository-wide anchors, operators, modal states, and civil-span convention.
-- State Vocabulary Register v1.31: current per-file modal-state vocabulary, convention entries, and Machine Guards.
+- Restart Capsule: repository-wide anchors, operators, modal states, and civil-span convention.
+- State Vocabulary Register: current per-file modal-state vocabulary, convention entries, and Machine Guards.
 - 490d Repository Style Guide v2.5; Project Procedures v3.5: canonical Markdown, claim-status control, public-clean source discipline, and workflow controls.
 
 
@@ -180,7 +191,7 @@ Cross-axis spans use the repository-standard civil formula:
 
 $$\text{BC}+\text{AD}-1=\text{Total}.$$
 
-Restart Capsule v11.15 preserves this counting convention and civil-span identity.
+Restart Capsule preserves this counting convention and civil-span identity.
 
 ### 1.4 Modal-state guard
 Modal-state rule: the following states are simultaneous, non-competing comparison states unless a local section explicitly narrows the working state. A shared date-label or shared number does not create identity unless state, node-class, and operator agree.
@@ -393,6 +404,8 @@ Active state: secondary Gear-3 / Year-6 comparison state.
 
 Node-class note: 3656 BC is a Gear-3 / Year-6 Jared rail in this local comparison. It is not labeled as Actual MT Jared and does not replace MT rounded Jared at 3646 BC.
 
+This is the conditional extension of G3 to Jared. Ordinary Jared at 3654 BC gives 4906 − 3654 = 1252. The two-year comparison gives 3656 BC and 1250 here. Ordinary Year 6 at 4116 BC already opens two years before the traditional 4114 BC.
+
 | Node | Date |
 | --- | --- |
 | Luke Jared boundary | 4906 BC |
@@ -507,6 +520,8 @@ Active state: cumulative MT compared with Luke’s Jared/Enoch boundary.
 
 Node-class note: 4836 BC is shared by two distinct node-classes: Luke’s Jared/Enoch boundary and the cumulative MT Flood. The shared year-label supports comparison but does not collapse Luke’s 70-year lattice into cumulative MT.
 
+In the Actual Cumulative week 4836–4829 BC, 4836 BC is the opening and 4831 BC the Moses position. In the Rounded Cumulative table the Moses position is 4836 BC. The 9200 in §7.2 uses 14036 and 4836 BC.
+
 | System | Node | Date |
 | --- | --- | --- |
 | Luke | Jared death / Enoch birth | 4836 BC |
@@ -578,7 +593,7 @@ Claim-status note:
 This section uses the restored 2nd Cainan cumulative state. It must not overwrite the base cumulative state.
 
 Dependency note:
-The `9916 BC` and `4856 BC` node labels are controlled by `File_51a` §16.5, where the rounded cumulative table lists Jared as `9916 BC` and 2nd Cainan as `4856 BC` with 2nd Cainan enabled. Restart Capsule v11.15 §6.2 also lists `9916` and `4856` under the `File_54` cumulative MT comparison layer. If a future revision changes `File_51a` §16.5, this section should be updated before the calculation is treated as executable.
+The `9916 BC` and `4856 BC` node labels are controlled by `File_51a` §16.5, where the rounded cumulative table lists Jared as `9916 BC` and 2nd Cainan as `4856 BC` with 2nd Cainan enabled. Restart Capsule §6.2 also lists `9916` and `4856` under the `File_54` cumulative MT comparison layer. If a future revision changes `File_51a` §16.5, this section should be updated before the calculation is treated as executable.
 
 ## 8. Luke and BJ: Conquest as the second Nephilim horizon
 
@@ -877,7 +892,7 @@ Active state: Protocol 1 Mirror; rounded/+30 Apparent Age diagonal pairing.
 
 Node-class note: AD 4835 is the Protocol 1 mirror of 4836 BC, and AD 4865 is the Protocol 1 mirror of 4866 BC. The pairings are diagonal comparisons with 4106/4136 BC, not same-node identities.
 
-`File_51a` defines Protocol 1 as the pure rounded A-space integer mirror in which a BC node mirrors as AD $(n-1)$.
+Sections 11–12 and Appendices B–C use the earlier civil rendering of Protocol 1 in `File_51a` and `File_51b` §1.1. For example, the reflection of 4836 BC is +4835, written here as civil AD 4835. Its symmetric Mod5 label is AD 4836.
 
 | Creation node | Enoch/Jared mirror | Span |
 | --- | --- | --- |
@@ -1006,6 +1021,7 @@ The central structural result is the Luke–BJ–Conquest–Christ chiasm:
 As an arithmetic fact, BJ’s 50-jubilee trunk sits inside Luke’s 77-generation lattice in this comparison. As a structural inference, this supports the file’s controlled Luke/BJ synthesis.
 
 ### 13.3 Final claim-status
+
 | Claim | Classification |
 | --- | --- |
 | Luke aligns with Rounded MT/LXX through 230/1150 | Structural inference; high internal control |
@@ -1098,7 +1114,7 @@ Active state: Luke 36 BC rail with outer Protocol 1 Mirror comparison.
 
 Node-class note: 5356 BC is the outer Luke rail boundary. AD 5355 is its strict Protocol 1 mirror target. The later AD 5286–5356 display block is a same-label eschatological display block, not the strict mirror target used for computation.
 
-The outer Luke rail boundary is 5356 BC. Its strict rounded Mirror target is AD 5355. The cross-axis span is:
+The outer Luke rail boundary is 5356 BC. The reflected coordinate is +5355, written here as civil AD 5355. The cross-axis span is:
 
 $$5356+5355-1=10710.$$
 
@@ -1146,7 +1162,7 @@ Claim-status note:
 This is a typological reading, not the arithmetic basis of Appendix B.2. The arithmetic basis remains the outer Luke rail span, the overlapped middle generation, and the resulting 10780 = 22 × 490. The BJ 22-fold structure is inherited from `File_53`; the alphabetic and canonical associations are reception-history parallels. They support the symbolic fit but do not prove direct authorial dependence.
 
 Protocol note:
-The AD 5286–5356 display block is a same-label eschatological display block, not the strict Protocol 1 mirror of 5356 BC. The strict Protocol 1 mirror target of 5356 BC remains AD 5355, used above for the cross-axis span calculation.
+The theological display uses AD 5286–5356. The civil calculation above uses AD 5355 for the reflected coordinate +5355. Its symmetric Mod5 label would be AD 5356. On that grid the width is 5355 − (−5355) = 10710.
 
 Johannine note:
 The 153 + 1 generational form may also be noted in relation to John 21:11, where the final miraculous catch contains 153 large fish. In the outer Luke rail, the strict cross-axis span from 5356 BC to AD 5355 is:
@@ -1196,6 +1212,7 @@ Claim-status note:
 The Mirror completes or corroborates the same thematic field but does not prove authorial intent.
 
 ## Appendix D. Source map
+
 | `File_54` topic | Source file |
 | --- | --- |
 | 70-year carrier; LukeSpan; LukeIntervals; 36 BC rail; Luke display table | `File_43` |
@@ -1205,14 +1222,16 @@ The Mirror completes or corroborates the same thematic field but does not prove 
 | BJ inverse trunk; BJ Jared; double 3430; AD 35 | `File_52d` |
 | Cainan expunction; Watcher-lore; claim hierarchy; 22-fold Creation-genealogy; explicit birth-law hermeneutic; BJ reconstruction method | `File_53` |
 | Half/full clutch year applications and detailed BJ comparison | `File_61`; `File_62` |
-| 2nd Cainan +130/+460; civil-span identity; fixed anchors; current File_61/File_62 routing | Restart Capsule v11.30 |
-| Markdown-source discipline; File map; claim-status; Mirror policy | 490d Repository Style Guide v2.5; Project Procedures v3.5; State Vocabulary Register v1.31 |
+| 2nd Cainan +130/+460; civil-span identity; fixed anchors; current File_61/File_62 routing | Restart Capsule |
+| Markdown-source discipline, file map, claim status and Mirror policy | 490d Repository Style Guide, Project Procedures and State Vocabulary Register |
 
 ## Appendix E. Inverse-note: Luke, BJ, and the 5836 BC landing
 Active state: appendix-only inverse-number corroboration using the 6 BC hinge and the base-10 inverse-number operator.
 
 Dependency note:
 The inverse arrows in this appendix are operator-dependent. The Arithmetic Pass checks the ordinary spans that feed the inverse operation and the reapplication from the 6 BC hinge, but it does not replace `File_52a` inverse-number procedure with ordinary digit reversal.
+
+The Luke comparison measures to 1406 BC, reverses the significant digits of the duration while retaining the final zero, then explicitly applies that duration from 6 BC. The BJ comparison already measures from 6 BC. Rebuilding the Luke spans from their original 1406 BC anchor under File_52a would give 7236 and 10236 BC. The 5836 and 8836 BC results here require the stated second step from 6 BC.
 
 Claim-status note:
 This appendix is secondary. It records an inverse-number corroboration only. The main `File_54` argument does not depend on inverse procedure.
@@ -1320,18 +1339,6 @@ The following rows were moved out of the main synthesis table to preserve the lo
 | Inverse Luke/BJ landing | 5256 and 3856 both inverse-land at 5836 BC | Appendix-only inverse corroboration |
 | +30 inverse landing | 5286 and 3886 both inverse-land at 8836 BC | Appendix-only inverse corroboration |
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-Final pressure-test status is preserved in the file header. Detailed pass ledgers and revision-log records are archived rather than repeated in the public file body.
-
-Bounded File_62 reciprocal routing adds only dependency, explicit-BJ-warrant, reconstruction-method, and claim-status notes. It changes no pre-existing File_54 arithmetic, Primary anchor, Luke/BJ node, Mirror result, inverse result, or local proof burden; no new full pressure test is claimed for this pointer-only update.
-
-## Revision note — October 7 2026 File_52f integration
-
-Comparison pointer only; Luke/BJ dates, Mirror roles, inverse appendix status, and old File_52c identity unchanged. The newly registered whole-span report is File_52f; the existing File_52c second-order study retains its identity. This bounded source amendment is verified by the integration diff and routing checks and does not claim a new full-file pressure test.
+All 43 input and result rows in Appendix A reproduce. The 230 and 1150 partition follows when both limits and the inner point move by the same amount. The 30 + 50 + 30 jubilees in §8.6 also equal 21 + 35 + 21 generations. The repeated partitions show compatibility. They do not independently establish literary dependence. The 9100 in §§11–12 is reached by expansion or insertion, each once.

@@ -1,22 +1,36 @@
 File: File_36
+
 Title: The Prime-Polarity / Target-Mirror Lattice, Rare Clusters, and the Sextuplet Prophetic Scaffold
-Legacy source title: retained in §4 source-history note
-Status: Final; post-final pressure tested; P1 local Mirror author addendum applied and pressure tested; sampled post-equalization pressure test complete June 28 2026
-Pressure-test status: Current; sampled post-equalization pressure test complete for the File_33 / File_36 paired prime-polarity audit; publication-clean verification complete; post-final pressure test and P1 local Mirror refinement pressure test retained; no publication blockers.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Prime; Statistical; Calendar; Prophetic; Theological; SKL / Berossus by dependency
+
 Traditions: Prime-grid; MT / Exodus by dependency; BJ / Jubilees by comparison; SKL / Berossus by File_34 dependency; Danielic / prophetic; Priestly / calendrical
+
 Canonical source: Markdown
-Primary anchors: 5; 7; 11; 23; 25; 30; 46; 6 BC; 1 BC; AD 1; 12 BC; AD 12; 19 BC; 20 BC; 30 BC; AD 25; AD 27; AD 28; AD 30; AD 35; 36 BC; 3 BC; 1399 BC; 1400 BC; 1380; 1426; 1472; P3 101; P6 1481; P7 1871; P16 16061; P19 19421; P25 43781; 1476 BC; 1506 BC; AD 1465; AD 1495; 1866 BC; 1896 BC; AD 1855; AD 1885; 1876 BC; AD 1875; 1886 BC; 1846 BC; 16056 BC; 16086 BC; AD 16045; AD 16075; 19416 BC; 19446 BC; AD 19405; AD 19435; 43776 BC; 43806 BC; AD 43765; AD 43795; 3360; 43680; 63210; 1290; 490; 49; 1446 BC; 1406 BC; 486 BC
-Related files: File_00; File_05; File_06; File_07; File_08; File_12; File_13; File_16; File_17; File_18; File_21; File_24; File_32; File_33; File_34; File_35; File_51a; File_54; 490d Repository Style Guide v2.5; Restart Capsule v11.15; State_Vocabulary_Register v1.17; Project Procedures v3.2
-Major operators: positive-polarity output `Q − 5 / Q + 25`; negative-polarity / signed A-space output `Q − 16 / Q + 14`; bounded P1 local covenant numeric-year Mirror display; P1 / P2 Christological six-year boundary; P1 age-12 and age-30 civil-span displays; Herodian Temple `46`-year field; target-Mirror where actual chronology opens Mirror; civil cross-axis span `BC + AD − 1`; same-side BC span; Modulo 30; Modulo 210; Key of 23 `25/23`; Danielic `483`, `490`, `1290`; Priestly `336`; `3360`; `43680 = 130 × 336 = 120 × 364`; `63210 = 1290 × 49 = 129 × 490 = 430 × 147`; actual Kings / SKL / Berossus `+50` where dependency-controlled
-Major modal states: File identity state; Final post-pressure source state; post-final pressure-tested state; P1 local Mirror author addendum state; Prime-Polarity / Target-Mirror Reconciliation state; P1 Exceptional Origin state; P1 local covenant numeric-year Mirror display state; P2 foundational sextuplet state; P1 / P2 Christological six-year boundary state; P3 mod210 sextuplet state; positive-polarity output state; negative-polarity / signed A-space rendering state; target-Mirror state; civil cross-axis measurement state; retired source mechanism state; actual `+50` dependency state; midpoint / centricity diagnostic state; rare-cluster structural inference state; SKL / Berossus File_34 dependency state; theological note state
-Major claim-status labels: arithmetic fact; exact-ratio arithmetic fact; structural inference; theological note; providential synchronization; reception-history note; exploratory note; source-history label; dependency-controlled; audit note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State_Vocabulary_Register v1.17; Project Procedures v3.2; File_32 Final with Prime-Polarity Correction; File_33 Final with Prime-Polarity Correction; File_35 Final with P1–P100 polarity-date table; File_34 Final for SKL / Berossus dependency control; File_00 foundation / archive-routing precedent; prior finalized File_36 source; Repository_Change_Archive (non-controlling history).
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
+
+Revision basis: Repository_Change_Archive · File_36
 
 # File_36 — The Prime-Polarity / Target-Mirror Lattice, Rare Clusters, and the Sextuplet Prophetic Scaffold
+
+## File map
+
+File_36 §§2–3 and 5–13 tests how actual targets relate to dates generated from the prime quadruple nested inside each selected cluster.
+
+In §10.1 the sextuplet starts at 19417 and the enclosed P19 quadruple starts at 19421. Use the latter for the polarity dates and apply the target Mirror only when the chronology calls for it. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -45,7 +59,7 @@ Current refresh note: Public-clean trust-status equalization aligns active contr
 
 `File_36` registers the rare-prime cluster architecture downstream of `File_32`, `File_33`, and `File_35`. Its active final function is to show how P6, P7, P16, P19, and P25 operate as rare-cluster scaffold nodes that target actual chronological states through corrected positive and negative prime-polarity outputs.
 
-The inherited source mechanism corrected during this revision is documented once in §4. It does not carry proof burden elsewhere in the file.
+Section 4 identifies the retired mechanism. It has no role in the argument.
 
 Argument-control rule:
 Arithmetic facts and dependency-controlled chronology carry the base layer. Rare-cluster patterns may support structural inference. Theological readings explain meaning but do not replace arithmetic, source control, or modal-state discipline.
@@ -53,25 +67,14 @@ Arithmetic facts and dependency-controlled chronology carry the base layer. Rare
 Modal-state rule:
 A shared number, date-label, cluster member, prime start, `Q` value, Mirror label, or `+50` does not create identity unless state, node-class, operator, and dependency agree.
 
-## 0.1 Finalization and post-final pressure-test scope
+## 0.1 Prime polarity and Target Mirror
 
-This source is Final and has received the post-final pressure test.
-
-The pressure test:
-
-- confirms `File_36` remains Final;
-- preserves the author-approved Prime-Polarity / Target-Mirror correction;
-- keeps the retired inherited mechanism as one brief audit-controlled main-body note;
-- verifies retained executable arithmetic after the P1 local Mirror refinement;
-- preserves the Pass 4 claim-status calibration;
-- pressure-tests the P1 / P2 Christological six-year boundary and the P1 local covenant numeric-year Mirror refinement;
-- does not otherwise reopen arithmetic, modal-state logic, title choice, or dependency routing.
+See §4 for the operative distinction between the P1 and P2 states and the limit on using the retired mechanism.
 
 ## 0.2 Working state register
 
 | State | Primary value or form | Node-class / function | Handling in `File_36` |
 |---|---:|---|---|
-| Final source state | `File_36`; Final; post-final pressure tested | file identity | Current file status. |
 | Prime-Polarity / Target-Mirror Reconciliation state | author-approved control | controlling correction | Governs all active sections. |
 | Positive-polarity output state | `Q − 5 / Q + 25` | primary Prime–Civil scaffold | Retained as active operator. |
 | Negative-polarity / signed A-space state | `Q − 16 / Q + 14` | native opposite-polarity Prime–Civil output | Retained as active operator. |
@@ -505,7 +508,7 @@ P3 is the first full ordinary mod210 expression of the sextuplet scaffold after 
 
 ## 3. General corrected Prime–Civil field
 
-For an active prime-quad value `Q`:
+For active starts from P3 onward, both negative outputs below have AD labels. Use the P1 and P2 rows in §2 for the exceptions.
 
 ```markdown
 Positive polarity:
@@ -547,9 +550,8 @@ Q + 5
 
 may appear as a midpoint / centricity diagnostic, but it is not an executable prime-output operator.
 
-## 4. Brief source-history note
+## 4. Retired P1/P2 mechanism
 
-Legacy source title: **The Prime Double Lock, Rare Clusters, and the Sextuplet Prophetic Lattice**.
 
 Audit note:
 The inherited source derived an inner confirmation protocol from a P1/P2 Foundation Mirror and executed `Q − 25 / Q + 5` as an active prime-generation layer, producing a `20 + 10 + 20 = 50` spread. Current author-approved control retires that mechanism from executable status. The arithmetic may remain source-history where needed for traceability, but it carries no active proof burden in this Final file.
@@ -925,6 +927,8 @@ Factorization:
 This is not a Mirror bridge and not an external chronological overlay. The positive and negative coordinates are native Prime–Civil outputs; the civil cross-axis formula measures the span once the coordinates exist.
 
 Claim-status: arithmetic fact for the four `63210` cross-axis spans and factorization; structural inference for the Danielic opposite-polarity bridge.
+
+Each of the four spans reduces to 19421 + 43781 + 8 = 63210. In one pairing the offsets give 25 − 16 − 1 = 8. In the other they give −5 + 14 − 1 = 8. Reversing the two starts preserves both sums.
 
 ### 10.6 Deep Time links
 
@@ -1378,7 +1382,7 @@ Theological and providential claims are retained as theological note or providen
 
 ### Audit note 8: P1 / P2 Christological foundation and bounded P1 local Mirror display
 
-The P1 / P2 Christological addendum is retained as a bounded author addition checked in the post-final pressure test. It does not reopen the retired inherited source mechanism and does not alter the corrected positive / negative polarity operators.
+The P1 / P2 Christological addendum leaves the §4 mechanism retired and the positive and negative polarity operators unchanged.
 
 P1 may be displayed through the local covenant numeric-year Mirror because P1 is the Exceptional Origin and because the P1 row is being used as a Christological target-state matrix. This is not a default Mirror of prime outputs.
 
@@ -1411,12 +1415,6 @@ The exact arithmetic retained is:
 
 The AD `1` / `1 BC` hinge, the age-12 and age-30 displays, the AD `35` generation completion, the `20/19 BC` Herodian Temple field, and the `3 BC` midpoint are Christological target-state, reception-history, dependency-controlled, or exploratory theological displays. They are not new prime-generation operators.
 
-## 19. Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, the completed post-final pressure-test report, the completed revision log, and the historical cross-file recommendation ledger.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
+The P6 and P7 quintuplets in §7.2 give five reverse-order sums of 3360. In §§10.5 and 13.4 all four civil spans equal 63210 because each reduces to the same two starts plus 8. Their agreement checks the projection. It supplies one numerical relation with four displays. The Danielic association is interpretive.

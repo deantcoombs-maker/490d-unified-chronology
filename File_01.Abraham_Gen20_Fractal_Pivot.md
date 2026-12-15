@@ -1,20 +1,34 @@
 File: File_01
+
 Title: Abraham — Patriarch Generation 20 and the Fractal Pivot
-Status: Final; bounded September 13 2026 Terah-inclusive `−33` dependency pointer applied; post-final pressure test complete; 1876 Cainan macro-vector cross-file update applied; SOR register-extension / Benjamin label bounded update applied (July 2026); bounded File_66 reciprocal pointer applied August 8 2026
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; publication-clean verification complete; detailed pressure-test record archived rather than repeated in the public file body. Focused check complete for the SOR register-extension / Benjamin label bounded update.
-Register Agreement status: Checked against State_Vocabulary_Register v1.18 and active companion controls; bounded SOR register-extension and Benjamin birth-label addition (§0.1 row; §2 register row and notes) only; no pre-existing arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed. Current bounded reciprocal routing is aligned to State_Vocabulary_Register v1.38 / Restart Capsule v11.37; no pre-existing proof-bearing arithmetic or Primary anchor is changed.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Regular; Cumulative; Comparative; Theological; Prophetic
+
 Traditions: MT; SP; LXX; BJ; SOR
+
 Canonical source: Markdown
-Primary anchors: 1446 BC; 1876 BC; 2166 BC; 2091 BC; 1991 BC; 1951 BC; 1776 BC; 2435 BC; 2260 BC; 2438 BC; 2263 BC; 1981 BC; 1906 BC; 1806 BC; 1946 BC; 1846 BC; 1406 BC; 1231 BC; AD 60; 6 BC; AD 25/26; 3901–3894 BC; 3896 BC; 3894 BC; 3926 BC; 2238 BC; 1936 BC; 1656 BC; 2066 BC; 2006 BC
-Related files: `File_00`; `File_05`; `File_16`; `File_18`; `File_60`; `File_51a`; `File_51c`; `File_53`; `File_54`; `File_20`; Restart Capsule v11.17; File_66
-Major operators: +60 Terah; SP-215 / Sojourn 215; same-side BC span; civil cross-axis span; Cainan macro-vector B6 by dependency; regular-Cainan `460` same-side symmetry by dependency; +3.5 Aaron/Moses offset; 720 × 360 scaling; 40 × 49 Jubilee harmonic; 6 × 360 prophetic scaling; +30 Ministry Shift; `160 = 4 × 40`
-Major modal states: MT Regular Abraham biography; bounded Terah-inclusive `−33` dependency state; MT Adjusted / SP-215 Abraham biography; SP Regular Abraham biography; LXX Regular death-tumbler witness; 1876 BC convergence year-label; Cainan macro-vector Abraham / 1876 dependency state; 1991/1776 BC death slash-pair; MT Cumulative Moses register; MT Cumulative Aaron register; BJ / Jubilees register; SOR / Seder Olam low-bound register; subordinate Ramesside Exodus state; Sarah harmonic state; cross-modal 390 harmonic; Messianic Week state; AD 25/26 ministry slash-pair / display-state; SOR MT-sub-variant classification by File_20 dependency; Benjamin 1906 birth-label state
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.17; State Vocabulary Register v1.18; Project Procedures v3.3; `File_00`; `File_16`; `File_18`; `File_51a`; `File_54`; prior finalized source; Repository_Change_Archive (non-controlling history)
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.17, State_Vocabulary_Register v1.18, and Project Procedures v3.3. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive. Bounded SOR register-extension and Benjamin birth-label addition registered from the Regular-page publication discussion record.
+
+Revision basis: Repository_Change_Archive · File_01
 
 # Abraham — Patriarch Generation 20 and the Fractal Pivot
+
+**Reading the study.** File_01 §§1–2 distinguishes Abraham’s two death dates from the multiple events assigned to 1876 BC and uses those distinctions to test the spans in §§3–5.
+
+At 1876 BC §1.1 places Jacob’s Entry in the long Egyptian stay and Abraham’s Call in the adjusted biography. The parallel lives in §2.1 each last 175 years, with the second set of dates 215 years later. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 
 File_66 reciprocal SP-215 note:
@@ -45,7 +59,7 @@ The following states are active in `File_01`. They are simultaneous, non-competi
 | MT Cumulative Moses register | 2435 BC; 2260 BC; 1406 BC | cumulative Abraham node; lifespan-close / successor node; Moses death endpoint | Pair arithmetic checks locally; `12600` remains dependency-controlled by `File_51a` and Restart Capsule v11.15. |
 | MT Cumulative Aaron register | 2438 BC; 2263 BC; +3.5 | cumulative priestly display labels; Aaron/Moses offset | Integer display labels retained; exact `+3.5` offset preserved as underlying modal operator. |
 | BJ / Jubilees register | 1981 BC; 1906 BC; 1806 BC; 1406 BC | BJ Birth; Call; Death; Conquest target | Expanded in Final source because dependency evidence supplies the Abrahamic 500/400 conquestal frame. |
-| SOR / Seder Olam low-bound register | 1946 BC; 1846 BC; 1446 BC; extension labels 3901–3894 BC; 3896 BC; 3894 BC; 3926 BC; 2238 BC; 1936 BC; 1656 BC | Abraham node; Isaac / 400-year node; Exodus target; Creation-to-Entry extension labels | Retained as low-bound comparative register, not forced into a full Abraham biography row. Extended July 2026 with the File_20 §7A landing-lattice labels; the SOR is classified there as an MT sub-variant (`−220 = −(215 + 5)`), not a −215 sub-variant. `File_20` controls the protocol. |
+| SOR / Seder Olam low-bound register | 1946 BC; 1846 BC; 1446 BC; extension labels 3901–3894 BC; 3896 BC; 3894 BC; 3926 BC; 2238 BC; 1936 BC; 1656 BC | Abraham node; Isaac / 400-year node; Exodus target; Creation-to-Entry extension labels | Retained as low-bound comparative register, not forced into a full Abraham biography row. File_20 §7A supplies the landing-lattice labels and classifies the SOR as an MT sub-variant (`−220 = −(215 + 5)`), not a −215 sub-variant. `File_20` controls the protocol. |
 | subordinate Ramesside Exodus state | 1231 BC; AD 60 | subordinate Exodus anchor; Rome Harmonic target | Dependency-controlled by `File_05`; Danielic register controlled by `File_16`, §7. |
 | Sarah harmonic state | 4116 BC; 2156 BC; 1960 | Adam Year-6 state; Sarah MT Regular birth; Jubilee harmonic | Active Adam state is resolved as `4116 BC`; Sarah’s MT Regular birth is `2156 BC`. |
 | cross-modal 390 harmonic | 2166 BC; 1776 BC | MT Regular Birth combined with adjusted / SP / LXX Death | Preserved as cross-modal harmonic, not as Abraham’s single-state lifespan. |
@@ -74,13 +88,6 @@ The `+3.5` operator must not erase the legitimate three-year branch, and the thr
 | §5 | Preserves the Messianic Week and `AD 25/26` ministry slash-pair. | same-side BC span; `+30` Ministry Shift |
 | §6 | Identifies the active cross-file dependencies. | `File_00`; `File_05`; `File_16` |
 | §7 | Records final dependency boundaries for future revision. | dependency tracking |
-| Revision and archive note | Records public-clean archive routing and preservation controls. | publication cleanup |
-
-### 0.3 Publication-cleanup control
-
-This public-clean source preserves the Final and post-final pressure-tested file status. Detailed finalization, pressure-test, file-map refresh, and 1876 Cainan macro-vector update records are archived rather than repeated in the public body.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, theological claims, or dependency boundaries are changed in this cleanup.
 
 ### 0.4 Claim-status register for `File_01`
 
@@ -244,7 +251,7 @@ The regular and adjusted Abraham rows are biography states. The cumulative, BJ, 
 | Tradition / state | Birth node | Call at 75 node | Death at 175 node | Logic / variant | Arithmetic check | Argument role |
 |---|---:|---:|---:|---|---|---|
 | MT Regular | 2166 BC | 2091 BC | 1991 BC | Standard MT: Terah 70 state; Egypt = 430. | `2166 − 2091 = 75`; `2166 − 1991 = 175`; `1876 − 1446 = 430`. | Primary regular biography state; base for 720, 390 cross-modal comparison, and 2160 Messianic Week. |
-| MT Adjusted | 1951 BC | 1876 BC | 1776 BC | SP-215 / Sojourn 215 axiom: aligns Call with Jacob’s Entry. | `1951 − 1876 = 75`; `1951 − 1776 = 175`; `2166 − 215 = 1951`; `2091 − 215 = 1876`; `1991 − 215 = 1776`. | Adjusted biography state; supports Node A and Node B without replacing MT Regular. |
+| MT Adjusted | 1951 BC | 1876 BC | 1776 BC | SP-215 / Sojourn 215 axiom: the adjusted Call shares the date of Jacob’s MT Regular Entry. | `1951 − 1876 = 75`; `1951 − 1776 = 175`; `2166 − 215 = 1951`; `2091 − 215 = 1876`; `1991 − 215 = 1776`. | Adjusted biography state; supports Node A and Node B without replacing MT Regular. |
 | SP Regular | 1951 BC | 1876 BC | 1776 BC | Standard SP: Terah lives 145 years. | `1951 − 1876 = 75`; `1951 − 1776 = 175`. | Comparative SP witness. |
 | LXX Regular death-tumbler witness | 1951 BC | 1876 BC | 1776 BC | LXX / Acts-associated death-tumbler witness. | `1951 − 1876 = 75`; `1951 − 1776 = 175`. | Comparative LXX witness to the `1776 BC` death-state. |
 
@@ -266,13 +273,15 @@ The following rows are separated from the ordinary Abraham biography table becau
 | MT Cumulative, Moses register | 2435 BC | 2260 BC | 1406 BC | Abraham cumulative node to lifespan-close / successor node; cumulative trunk ends at Moses’ death. | `2435 − 2260 = 175`. | Local pair checks; `12600` remains dependency-controlled by `File_51a` and Restart Capsule v11.15. |
 | MT Cumulative, Aaron register | 2438 BC | 2263 BC | +3.5 | Aaron / priestly cumulative display labels. | `2438 − 2263 = 175`; integer labels differ from Moses row by 3. | Exact underlying Aaron/Moses offset remains `+3.5`; display-state note active. |
 | BJ / Jubilees | 1981 BC | 1906 BC | 1806 BC; 1406 BC | Abraham Birth, Call, Death, and Conquest target in the Abrahamic 500/400 conquestal frame. | `1981 − 1906 = 75`; `1981 − 1806 = 175`; `1906 − 1406 = 500`; `1806 − 1406 = 400`. | Expanded because dependency evidence supplies all three Abrahamic biography cells. |
-| SOR / Seder Olam | 1946 BC | 1846 BC | 1446 BC | SOR low-bound register: Abraham node to Isaac / 400-year node to Exodus. | `1946 − 100 = 1846`; `1846 − 1446 = 400`. | Retained as comparative low-bound register; Abraham Call and Death are not inserted. Extension labels (July 2026, `File_20` §7A): Creation week `3901–3894 BC`; Year 6 `3896` (`2450 = 49 × 50`); endpoint `3894` (`2448`); apparent head `3926` (`2520`); Flood `2238`; Sarah `1936` (`490`); Entry `1656 BC` (`210` in Egypt). MT-sub-variant classification per `File_20`. |
+| SOR / Seder Olam | 1946 BC | 1846 BC | 1446 BC | SOR low-bound register: Abraham node to Isaac / 400-year node to Exodus. | `1946 − 100 = 1846`; `1846 − 1446 = 400`. | Retained as comparative low-bound register; Abraham Call and Death are not inserted. Extension labels (`File_20` §7A): Creation week `3901–3894 BC`; Year 6 `3896` (`2450 = 49 × 50`); endpoint `3894` (`2448`); apparent head `3926` (`2520`); Flood `2238`; Sarah `1936` (`490`); Entry `1656 BC` (`210` in Egypt). MT-sub-variant classification per `File_20`. |
 
 Dependency note:
 The cumulative `12600` statement is not re-proved inside `File_01`. This file preserves the Abraham-local pair and points the cumulative trunk to `File_51a` and Restart Capsule v11.15.
 
 Display-state note:
 The Aaron row preserves `+3.5` as the source’s Priestly Offset. The printed integer date labels `2438 BC` and `2263 BC` remain display labels; they do not reduce the exact underlying offset to `+3` or `+4`.
+
+File_18 §6A gives the exact Aaron pair as 2438.5 and 2263.5 BC. Each lies 3.5 years earlier than its Moses counterpart, and both pairs span 175 years.
 
 Claim-status note:
 The BJ row is expanded because its 500/400 conquestal frame is structurally active. The SOR row remains a low-bound comparative register because the source supplies Abraham and Isaac/Exodus frame logic but does not require a full Abraham Birth / Call / Death biography row.
@@ -411,7 +420,7 @@ Arithmetic fact:
 ```
 
 Theological note:
-This span encapsulates the Ezekiel 4:5 “Iniquity of Israel” span within the Patriarch’s life.
+The author hears an echo of the 390 years of Ezekiel 4:5 in the span between the MT birth and the adjusted death.
 
 Arithmetic status:
 The subtraction checks. The state remains cross-modal because it combines `2166 BC` from the MT Regular Abraham Birth state with `1776 BC` from the adjusted / SP / LXX death state.
@@ -527,10 +536,6 @@ The Cross-Reference Index functions as dependency control. It does not add new l
 
 ## 7. Final dependency-boundary notes
 
-No author-decision issue remains open in this Final source.
-
-The following notes remain active for future cross-file revision discipline:
-
 | Item | Final handling |
 |---|---|
 | Node B legacy wording | Resolved by source-history note; `1776 BC` is treated as the adjusted / SP / LXX death-state. |
@@ -543,12 +548,6 @@ The following notes remain active for future cross-file revision discipline:
 | `AD 25/26` | Slash-pair / display-state retained; `AD 25` exact civil +30 landing; `AD 26` display member. |
 | `Creation Mirror` | Source-retained Creation-pattern language; not File_00 Mirror protocol. |
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
+The 720 years to the Exodus and 2160 to 6 BC start at the MT birth in 2166 BC. The 390 years in §4 instead connect that birth to the death in a different biography. The Ezekiel comparison is typological. In §5.2 the traditional AD 25/26 pair retains its two functions because only AD 25 lies 30 elapsed years after 6 BC.

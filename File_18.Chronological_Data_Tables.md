@@ -1,36 +1,51 @@
 File: File_18
+
 Title: Chronological Data Tables
-Status: Inherited Final baseline retained; bounded September 18 2026 author-authorized SP Flood / Noah–Shem correction and cross-tradition Flood-Gear clarification applied; bounded September 13 2026 source-table / phase clarification applied (LXX Peleg/Reu/Serug copy-error correction; Aaron-before-Moses phase wording); September 8 2026 Lamech settlement clarified by author direction: attested LXX lifespan `753`, restored begetting `182`, calculated remainder `571`; the combined `182/753` biography is component-wise reconstructed. LXX `777` remains an MT-derived appendix overlay. The **September 8 Lamech wording clarification** changed no numerical table; the September 13 LXX triplet correction changes only the three author-confirmed §4.2 copy-error cells and their death labels. Focused verification only; no new full-file pressure test or separate re-Finalization; October 6 2026 bounded 2 Esdras supportive-literature integration applied to this source; inherited Final baseline retained; focused verification only, no new full-file pressure test.
-Pressure-test status: Prior full and focused certifications remain historical to their source editions. The September 8 Lamech and September 18 SP/Flood amendments receive focused arithmetic, source-diff, guard, protected-region, and dependency verification only; no new full pressure test is claimed.
-Focused correction verification status: Complete July 24 2026 — included in the File_63 Finalization package-level `176/176` verification PASS; no new full pressure test claimed
-Reciprocal-routing verification status: Prior File_61/File_62 and File_69 routes remain retained. The August 20 2026 coordinated File_09/File_69 package adds one derived restored-Cainan/Apparent-Adam companion row and one reciprocal guard; focused package verification is complete; no pre-existing raw table row or Primary anchor is changed.
-Register Agreement status: Lamech source hierarchy remains at State Vocabulary Register v1.54 §D.43 / current v1.55 inherited §D.43 and Restart Capsule v11.53 §10.30; September 13 corrections are registered at State Vocabulary Register v1.55 §D.44 and Restart Capsule v11.54 §10.31; the v1.53 / v11.52 numerical settlement is unchanged. Earlier Lamech-specific D.18/D.42 instructions remain superseded in scope. The September 18 SP/Flood correction is author-authorized in this file and the revised Report V / companion register; corresponding central-control reconciliation at Register v1.58 §D.50 / Restart Capsule v11.57 §10.37 was served byte-exact at 2026-10-07T23:18:14.536489Z and independently verified at 2026-10-07T23:22:25.401217+00:00; this scoped central-registration debt is complete; the status-only recording step is described by the dated preparation note below. Unrelated inherited controls, nested Gears, Sothic amendments, and Primary anchors remain unchanged.
-Publication-cleanup status: Public-clean Final Markdown; bounded reciprocal replacement included in the coordinated Final File_09/File_69 source/control package. Repository Change Archive, Publication Manifest, indexes, landing pages, deployment, and external archival recapture remain separate subsequent work.
-Source-history status: Essential companion to all inquiries; Version 5.0
-Entity: RAW CHRONOLOGICAL DATA
-Classification: Foundational Tables / Lookup Reference
-UUID: DATA_TABLES_CORE
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Regular; Cumulative; Comparative; SKL; Calendar; Theological
+
 Traditions: MT; SP; LXX; BJ / Jubilees; SKL; Berossus by dependency
+
 Canonical source: Markdown
-Primary anchors: 3899 BC; 4199 BC; 5279 BC; 1661 BC; 1876 BC; 1885–1878 BC; 1670/1663/1656 BC; AD 1656/1663/1670; 1936 BC; 1816 BC; 1846 BC; 1446 BC; 1406 BC; literal/precise United Monarchy `1050t/n→1010t/n→970t/n→930t/n BC`; Rounded United Monarchy `1051n→1011n→971n→931n BC`; 967/966 BC; 1016 BC; 586 BC; AD 29395; AD 29465; AD 29515; 14006 BC; 14466 BC; 4831 BC; 5291 BC; 5296–5289 BC; 4858–4851 BC; 4856 BC; 4398–4391 BC; 4396 BC; 4278–4271 BC; 4825–4818 BC; 3136 BC; 3921 BC; 3011 BC; 2551 BC; 2336 BC; 2091 BC; 6306 BC; 13398 BC; 14896 BC; 3856 BC; 2906 BC; 2856 BC; 20886 BC; 27366 BC; 452886 BC; 459366 BC
-Related files: File_00; File_01; File_02; File_04; File_05; File_06; File_07; File_08; File_09; File_10; File_11; File_12; File_14; File_16; File_17; File_20; File_21; File_22; File_34; File_46; File_50c; File_51a; File_54; File_56; File_61; File_62; File_63; Restart Capsule v11.55; 490d Repository Style Guide v2.5; Project Procedures v3.5; State Vocabulary Register v1.56; File_69
-Major operators: `+60 Terah`; `+215 Sojourn`; `+275`; `60 + 155 + 60`; `±215`; File_11 absolute Three-Gear `+0/+2/+4`; Shem-centered local `−2/0/+2`; SKL dilation `−720/0/+720`; nested local-on-macro subrails; regular restored 2nd Cainan `+130`; cumulative restored 2nd Cainan `+460`; 137 checksum `7 + 130`; proportional unit `1656 ÷ 12 = 138`; missing-four extension `4 × 138 = 552`; completed extension `16 × 138 = 2208`; Cainan-to-Moses lock `3450 = 138 × 25`; Kenan / Cainan reinforcement `1370 = 10 × 137`; Cainan lifespan-sum `910 + 460 = 1370`; Cainan macro-vector `2300`; Cainan / Famine envelope projection `2520`; cross-tradition Shelah `60`-multiple comparison `2400` / `2940`; `60 × 42`; `60 × 40`; `60 × 49`; `60 × 59`; `60 × 99`; `60 × 101`; `60 × 108`; `6 × 490`; `3540`; `5940`; `6060`; `6480`; inclusive companion `2307`; Enochian lower-bound vector `2730 = 7.5 × 364`; Daniel 12 sandwich `1260 → 1290 → 1260`; 360:1 SKL scale; `+6480`; selected macro `+720` member; `+30 Apparent Mode`; selected local `+2` member; bounded adjacent-macro `690/720/750`; File_21 SKL rounded mod-10 Mirror display `BC + AD − 2`; File_21 SKL Short / Long relation `6530 − 50 = 6480`; File_34 SKL-to-Berossus `2370` corridor by dependency; File_34 `30 + 20 + 30` restoration corridor by dependency; paired slash-display arithmetic by dependency; phase-chain arithmetic by dependency; `25/23`; `70/69`; `300/299`; `430`; `480`; `+50` Jubilee Offset; same-side BC subtraction; civil cross-axis span `BC + AD − 1` if opened; Lamech non-operative transmitted-`188` comparison; hypothesis-level gain-transfer; appendix triad deltas `+6 / −30 / −24`; `454 − 24 = 430`; LXX Exodus lock `299 × 45` by File_56 dependency; Flood Gears `3240 / 3238 / 3236` (`+215` frame) by File_11 dependency; downstream full clutch `T14(C) = C − 14`, half-clutch midpoint `H7(C) = C − 7`, and fixed-offset Joseph translation by corrected File_61 / Final File_62 dependency only
-Major modal states: raw data source state; minimum baseline table state; Regular chronology; Cumulative chronology; MT Minimum-Regular; MT Standard-Normal; Abraham two-state / Terah four-state variant field; 2nd Cainan variant-boundary state; 12–8–4–2–0 generational variant-count ladder; multi-tradition Pentateuchal Funnel all-even structural harmony; restored/native 2nd Cainan 27-generation completion state; tebah / ark typological bridge state; 137 boundary checksum state; Shem dual-100 state; 16 × 8 expectation / cumulative-Cainan extension state; Kenan / Cainan tenfold reinforcement state; Cainan macro-vector state; Cainan / Famine envelope-to-envelope state; cross-tradition 60-multiple Shelah / Plenty-Famine alignment state; Mirror 60-spine / Terah-Cainan death-rail state; regular-Cainan 460-year cross-modal symmetry state; Cainan triple-target matrix state; Cainan-to-Exile Daniel 12 sandwich state; Cainan-sector branch-restraint state; SP Normal / G2; SP-local Noah/Shem primary–companion field; cross-tradition Flood Gear / start–close field; SP Ideal / Exclusive comparison; LXX Regular-Minimum; LXX Terah / Abraham `2 × 2` variant field; regular-localized Shem `±2`; cumulative-propagated Shem `±2`; absolute Three-Gear state; selected local `+2` member state; SKL centered `±720` dilation; nested local-on-macro subrail state; regular restored 2nd Cainan; cumulative restored 2nd Cainan; literal/precise United Monarchy state; Rounded Scaffold United Monarchy state; shared-`966` state; Kings dual-ledger state; Sumerian A / SKL Short; Sumerian B / SKL Long; SKL `+30 Apparent Mode`; selected SKL local `+2` member; selected SKL macro `+720` member; full nested `±2 / ±720` Three-Gear control; File_21 SKL Unified Protocol dependency state; File_34 post-final dependency state; File_34 SKL-to-Berossus `2370` corridor dependency state; File_34 `30 + 20 + 30` restoration corridor dependency state; SKL rounded mod-10 Mirror display-state; Jachin / Boaz Temple-Time Pillar coordinate state; providential multi-tradition system state; LXX component-wise `182/753` main-chain state; non-operative transmitted-`188` comparison state; Key-of-23 crossover hypothesis; appendix-only LXX `777` overlay state; `430`-alignment justification state; Flood-marker convention set; Kohath / Amram silence state; corrected File_61 / Final File_62 downstream half-/full-clutch table-routing state; File_62 Joseph inherited-translation and fixed-Joshua `216` comparison state by dependency
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.46; State Vocabulary Register v1.47 Part D §D.38; Project Procedures v3.5; prior finalized File_18 source; Files 11, 21, 34, and 50c; retained monarchy, File_63, File_61/File_62, File_09/File_69, and File_69 routes; August 25 2026 bounded nested Three-Gear control correction; Repository_Change_Archive and Publication Manifest retained as non-controlling prior publication records.
-Current refresh note: Prior monarchy, File_63, File_61/File_62, and File_09/File_69 table-source boundaries remain unchanged. The August 25 2026 bounded correction clarifies only the SKL rail ontology: the printed `+2` and `+720` rows are selected members of the complete centered `−2/0/+2` and `−720/0/+720` wheels, with optional local subteeth nested inside admitted macro members. The `+30 Apparent Mode` remains orthogonal, and no new raw date row or proof-bearing equation is introduced.
 
-September 8 2026 Lamech correction: the former regular-`777` / cumulative-`753` split is superseded by `182/753` in both main reconstructions. Regular Lamech death changes from `3028` to `3052 BC` in the minimum frame; the birth chain and all cumulative chain values remain fixed. `188` remains non-operative but may be examined as a qualified Key-of-23 transmission hypothesis; LXX `777` examples move to Appendix B.
+Revision basis: Repository_Change_Archive · File_18
 
-Current pressure-test note: The June 28 2026 File_18 pressure test verified current control alignment, table-source boundaries, Machine Guards, dependency routing, no-comma Markdown formatting, and visible arithmetic / table arithmetic. The pass changed only stale trust-status and dependency-status wording; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries were changed.
-
-Bounded monarchy-correction note: The July 24 2026 amendment is independently focused-verified but is not a new full pressure test. The prior June 28 2026 full-pressure-test baseline remains historical control for all unaffected material.
-
-September 18 2026 SP/Flood correction: in the native SP frame, G2 Lamech is `3545→2893`, `653` inclusive; Noah primary/companion is `3493/3492`; Flood start→close is `2893→2892`; fixed Arphaxad remains `2891`. Add `215` for the reports’ equalized SP frame: `3760→3108`, Noah `3708/3707`, Flood `3108→3107`, Arphaxad `3106`. Ordinary Flood Gears and each Gear’s one-year event span apply to MT, LXX, and SP; the adjacent `−1` person-station rail applies only to SP Noah/Shem. The native-LXX comparison remains Cainan ON: G2 Creation `5494`, Flood `3238→3237`, Arphaxad `3236`. §§0, 2.2.1, and 3, Appendix A, and clarification note 10 carry the bounded correction; cumulative and SKL data are unchanged.
-
-Current integration controls (October 6 2026): State_Vocabulary_Register v1.56 §D.45; Restart Capsule v11.55 §10.32; Style Guide v2.5; Project Procedures v3.5; Repository_Change_Archive v1.58; Publication Manifest v30.
-Revision / Register Agreement note (October 6 2026): the bounded additions and reciprocal routes were checked for exact payload fidelity, declared-state arithmetic, verbatim guard agreement, heading placement, and preservation of inherited proof bodies and primary table coordinates. Earlier revision bases and certifications remain historical to their source editions. Local release candidate prepared; public deployment has not been verified.
 # File_18 — Chronological Data Tables
+
+Use these tables to identify a date before applying a rule from another file. A reference to “Adam”, “the Flood” or “the Temple” needs a tradition, a method and an event boundary. In BC a larger numeral is earlier. **Nisan is the default in all chronologies unless stated otherwise.** Preserve the season or finer date when one is given.
+
+**Where to look**
+
+- For a Regular birth or death, begin with MT §2, SP §3 or LXX §4. Check the variants in §1. The three Flood comparisons are together in §3.1.4.
+- For a Cumulative life, use the same position throughout the chosen column of §6. For a Sumerian ruler, choose the list and position in §7.
+- Use §0.1 for states and operators, §0.2 for the file map and §8 for checks. The dependency index is in §9. Appendix A distinguishes website settings. Appendix B preserves the LXX comparison.
+- Distinguish conditional and derived examples from Primary anchors. The Restart Capsule governs Primary standing.
+
+## Noah and Shem · Three-Gear reading key
+
+**Regular.** Apply the three Gears to **Noah and Shem alone**, with their matched Flood openings and closes. G1 Japheth, G2 Shem and G3 Ham are +0, +2 and +4 from G1, or −2, 0 and +2 from G2. Hold Arphaxad and the following generations fixed under Gear when the other variants are held fixed. See File_11 §§1.1–1.6.
+
+**Earlier generations.** Dean considers a backward extension likely intended. Keep Adam through Lamech on their ordinary dates for routine work. §§1.3.7 and 3.1.3–4 explicitly examine what the extension would imply. This limit leaves the Sojourn, Terah and Cainan choices intact.
+
+**Regular MT.** With 430 years in Egypt, Terah +60 off and second Cainan off, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. In the following comparison only Shem’s binding changes.
+
+**Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.
+
+**Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).
+
+**Cumulative.** Carry the chosen position through linked lifetimes once. With the Aaron–Moses gap the ordinary width is 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.
+
+**Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Keep any nested local ±2 and optional +30 separate. Choose the source positions before rounding (Files 78–79).
+
+**Resolution.** First establish what year a day represents. A separate question is which seasonal boundary a dated event reaches at Mod0.5. See File_78 for the examples of John and Jesus. A full day represents 1, 10, 100 or 1000 years at the successive resolutions.
+
+**Genealogical inputs.** Use the original ages separately for Mod5 and Mod50. For the Regular full-430 MT comparison at Mod50, preserve the 600 years from Jacob’s birth to the Conquest. Project each Mod50 event independently to the Mod500 grid based at 6 BC. Preserve the sign and resolve an exact distance tie toward zero. File_78 governs the biblical genealogies. For an independently dated event using the Nativity ruler, calculate the signed distance from 6 BC (6 − B for B BC, D + 5 for AD D) before rounding the magnitude. File_79 governs the SKL and Berossus source positions and projections. The tables below retain their named resolutions.
+
+**Earlier references.** File names point to research sources. “Final” in a historical citation describes the edition cited. The header gives the current status.
 
 ## Related Repository Files
 
@@ -63,26 +78,29 @@ File_69 Cainan-count reciprocal note:
 Final File_69 uses File_18's restored/native second-Cainan `27`-generation Adam-to-Moses inventory as the internal reverse fingerprint of its external `14+13` schematic spacing. File_18 remains the raw-table and count controller.
 
 Machine Guard [FILE_18 FILE_25 FILE_69 CAINAN-FINGERPRINT ROUTING]:
+
 Final File_69 may use File_18's restored/native-second-Cainan `27`-generation Adam-to-Moses inventory and File_25 / File_29's same-name Kenan–Cainan `70+840=910` corroboration to state the external `14+13` / internal `13+14` reverse fingerprint. File_18 remains the raw table and count controller; File_25 remains the Decimal Invariance / `910` reference controller. In LXX, do not add another `+130` to native Cainan. The `26/27/28` states alter attribution or the figurative bookend only and do not move the fixed date grid.
 
 File_69 Jeconiah–Cainan reciprocal note:
 Final File_69 now compares Jeconiah's forwarded `70+840=910` row with first Kenan and compares Jeconiah's `41↔42` slot operation with second Cainan's `26↔27` retention/expunction. This is a bounded analogy, not an identity of persons, texts, curses, or chronologies.
 
 Machine Guard [FILE_18 FILE_25 FILE_29 FILE_53 FILE_69 JECONIAH–CAINAN ROUTING]:
+
 Final File_69 may compare Jeconiah's six-year-forwarded row with first Kenan's `70+840=910` anatomy and may compare Jeconiah's `41↔42` overlap with second Cainan's `26↔27` retention/expunction as analogous one-position count-clutches. File_18 retains the raw table and Adam-to-Moses count states; File_25 retains Decimal Invariance and the `910` reference field; File_29 retains the `7/13` theological grammar; File_53 retains Cainan-expunction and BJ claim-status control. Analogy does not create identity, and native LXX Cainan receives no additional `+130`.
 
-### Final File_09/File_69 cumulative-substrate reciprocal note
+### File_09 and File_69 · Cumulative comparison
 
 Final File_09 derives the restored-Cainan/Apparent-Adam companion by applying the already controlled `+460` cumulative Cainan translation to the base Apparent-Adam row, equivalently by applying localized `+30` Apparent Age to the restored-Cainan Creation row. Final File_69 uses that companion only by dependency inside its cumulative-substrate synthesis. File_18 records the row as **derived companion data**, not as an independently transmitted chronology row.
 
 Machine Guard [FILE_18 FILE_09 FILE_69 RESTORED-CAINAN / APPARENT-ADAM ROUTING]:
+
 `14501–14494 BC`, Moses-side center `14496 BC`, Aaron whole-year node `14499 BC`, and Aaron phase-resolved node `14499.5 BC` are derived companion values generated from File_18 source rows under `+460` and localized `+30`. They are not inherited raw data, do not revise the base Apparent-Adam or restored-Cainan Creation rows, and are not repository Primary anchors. Final File_09 controls their cumulative derivation; Final File_69 controls only the downstream genealogical interpretation.
 
 ## 0. File-function
 
 `File_18` contains the raw chronological data required to verify calculations and apply axioms defined in `File_00` through `File_17`. It is the repository's number source paired with the rule source supplied by the axiom and entity files.
 
-Three data systems are always required for any inquiry:
+Check which of the following three systems supplies the date. A cross-system comparison needs the role of each endpoint.
 
 | Data system | Legacy term | Function |
 |---|---|---|
@@ -90,8 +108,8 @@ Three data systems are always required for any inquiry:
 | Cumulative chronologies | Long chronologies | Theological / schematic lifespan-added timeline. |
 | Sumerian Integration | Cosmic timeline | SKL / Sumerian 360:1 day-year scale. |
 
-Design principle:
-Tables present minimum baseline dates. All variants are derived by applying the documented mechanisms, especially `+60 Terah`, `+215 Sojourn`, or both.
+**Starting dates.** The main Regular tables use the minimum settings of §§2–4. Choose the appropriate tradition before opening `+60 Terah`, `+215 Sojourn` or both. Cumulative and SKL entries have their own origins.
+
 
 Modal-state rule:
 A shared date-label, number, span, or tradition does not create identity unless state, node-class, tradition, and operator agree.
@@ -99,15 +117,9 @@ A shared date-label, number, span, or tradition does not create identity unless 
 Source-control note:
 LXX chronology is materially active in this file. Henry B. Smith Jr.'s reconstruction of the LXX Genesis 5 and 11 chronology is therefore an important external source-reconstruction witness for the LXX layer. Smith is not the source of this file's harmonic interpretation, SKL / Berossus integration, providential synthesis, or theological reading.
 
-Publication-cleanup note:
-This public-clean source preserves the Final, post-final pressure-tested, focused-amendment, later cross-file-update, and current post-equalization full pressure-test status in the header. Detailed pass logs, pressure-test records, bounded update ledgers, pointer-refresh history, and replacement-workflow notes are archived rather than repeated in the public body.
-
-Nested Three-Gear correction note:
-The August 25 2026 update is a state/guard correction only. It changes no table datum and adds no chronology row.
-
 ### 0.1 Working state register
 
-The following states are active in `File_18`. They are simultaneous, non-competing states unless a local section explicitly narrows the working state.
+Several states can coexist. Use the stated witness, event, method and settings for the particular row. Read the Gears within the opening key even where an older control uses broader terms.
 
 | State | Primary values / forms | Node-class / function | Handling in `File_18` |
 |---|---:|---|---|
@@ -118,23 +130,23 @@ The following states are active in `File_18`. They are simultaneous, non-competi
 | Restored-Cainan/Apparent-Adam derived companion state | `14501–14494 BC`; Moses `14496 BC`; Aaron whole-year `14499 BC`; Aaron exact `14499.5 BC` | derived companion row / cumulative interface | Generated by `+460` from the base Apparent-Adam row, equivalently `+30` from restored-Cainan Creation. It is not an inherited raw chronology row or Primary anchor. |
 | Literal Creation-week state | 7 days | literal Genesis 1 week | Converges with the figurative week at the displayed Creation endpoint. |
 | Figurative Creation-week state | 7 years | day-year Creation-week | Converges with the literal week at the displayed endpoint. The Year-6 / Adam state remains distinct from the endpoint. |
-| Creation endpoint state | `3899 BC`; `4114 BC`; `4174 BC`; `5279 BC`; related endpoints | Day 7 / Year 7 complete | Do not collapse Creation endpoint states with Year-6 / Adam states such as `3900 BC` or cumulative `14006 BC`. |
+| Creation endpoint state | `3899 BC`; `4114 BC`; `4174 BC`; `5279 BC`; related endpoints | Day 7 / Year 7 complete | Do not collapse Creation endpoint states with Year-6 / Adam states such as the close of Year 6 at `3900 BC` or cumulative `14006 BC`. |
 | MT Minimum-Regular state | `3899 BC`; `2243 BC`; `1661 BC` | forward-most MT regular baseline | Active in §2. No `+60 Terah` or `+215 Sojourn` is applied unless the section names it. |
 | MT Standard-Normal / `+215 Sojourn` state | `4114 BC`; `2458 BC` by dependency | full-430 Egypt / normative MT state | Distinct from MT Minimum-Regular. `4114 BC` is not a correction of `3899 BC`; it is `3899 + 215`. |
 | MT `+60 Terah` state | `3959 BC` from `3899 + 60` | Terah-only variant | Applies to Adam → Terah field where opened. Does not alter fixed Aaron-forward rows. |
 | MT maximum / `+275` state | `4174 BC` from `3899 + 275` | combined `+60 Terah` and `+215 Sojourn` | Preserve the source's combined position while also preserving sequential `60 + 155 + 60` anatomy. |
 | Epoch-boundary state | Adam → Terah; Abraham → Levi / Joseph; Aaron onward | variant-scope boundary | Abraham through Levi / Joseph admits two positions through the `±215` Sojourn fork. Terah opens the `+60 Terah` fork and doubles the field to four positions from Terah back to Adam in the normal no-2nd-Cainan table state. If restored 2nd Cainan is explicitly inserted, Terah through 2nd Cainan remains four-position, while Arphaxad / Flood through Adam becomes eight-position. Aaron onward is fixed. |
 | Abraham → Levi / Joseph `±215` field | Abraham `1951/2166 BC`; Entry `1661/1876 BC`; Jacob / Joseph / Levi rows | Sojourn-position fork | Events from Levi / Joseph back to Abraham have two possible dates because of the `215`-year Sojourn variant. Do not apply `+60 Terah` until the Terah boundary. |
-| Terah four-position field | Terah births `2021/2081/2236/2296 BC`; Terah deaths `1816/1876/2031/2091 BC`; Abraham births `1951/2166 BC` | `±215 × +60 Terah` hinge | Author-clarified. Abraham has two birth states, `1951 BC` and `2166 BC`. Terah has four birth/death states because `+60 Terah` doubles the Abraham field. Restored 2nd Cainan does not make 2nd Cainan itself eight-position; 2nd Cainan remains in the four-position Terah-to-Shelah field. The eight-position field begins with Arphaxad / Flood and propagates back to Adam only when restored 2nd Cainan is explicitly opened. |
-| 2nd Cainan variant-boundary state | Shelah births `2481/2421 BC` and `2266/2206 BC`; 2nd Cainan births `2611/2551 BC` and `2396/2336 BC`; 2nd Cainan deaths `2151/2091 BC` and `1936/1876 BC` | restored regular 2nd Cainan boundary | Author-clarified. 2nd Cainan has four possible date states, like Terah. His father Arphaxad, whose birth is synonymous with the Flood / Ark-exit conception boundary, is the first row to absorb the additional restored-Cainan hinge and therefore becomes eight-position, with that eight-position state propagating back to Adam. |
-| Multi-tradition Pentateuchal Funnel all-even structural harmony | Generation-count ladder `12 → 8 → 4 → 2`; possible-date ladder `8 → 4 → 2 → 0` when the Cainan hinge is active, whether restored in MT / SP or native / explicitly toggled in LXX | structural inference / Pentateuchal macro-architecture across MT, SP, and LXX | Author-clarified. The variant-boundary pattern is not merely a list of boundary lines and is not local to MT. MT, SP, and LXX encounter the same structural fork sequence at the same genealogical locations: the Sojourn / Egypt-position `+215` fork, the `+60 Terah` fork, and the 2nd Cainan `+130` boundary. The tradition-specific status differs: MT / SP restore Cainan when that state is opened; LXX already contains Cainan in the baseline and uses removal / expunction only as a theoretical state. The pattern maps onto Creation → Flood; Flood → Abraham; Abraham → Entry into Egypt; Egypt → Conquest / death of Moses. The `+215` fork is held open by the Kohath / Amram silence: no begetting ages are given for Kohath or Amram, so no strict chain caps the Egypt span (Kohath / Amram silence state; the associated seven-multiple minimum / maximum locks remain an explicitly deferred author item). Claim-status: structural inference, with theological / providential significance available where the local argument opens it. |
+| Terah four-position field in MT / LXX | Terah births `2021/2081/2236/2296 BC`; Terah deaths `1816/1876/2031/2091 BC`; Abraham births `1951/2166 BC` | `±215 × +60 Terah` hinge | Author-clarified. Abraham has two birth states, `1951 BC` and `2166 BC`. Terah has four birth/death states because `+60 Terah` doubles the Abraham field. Restored 2nd Cainan does not make 2nd Cainan itself eight-position; 2nd Cainan remains in the four-position Terah-to-Shelah field. The eight-position field begins with Arphaxad / Flood and propagates back to Adam only when restored 2nd Cainan is explicitly opened. |
+| 2nd Cainan variant-boundary state, MT example | Shelah births `2481/2421 BC` and `2266/2206 BC`; 2nd Cainan births `2611/2551 BC` and `2396/2336 BC`; 2nd Cainan deaths `2151/2091 BC` and `1936/1876 BC` | restored regular 2nd Cainan boundary | Author-clarified. 2nd Cainan has four possible date states, like Terah. His father Arphaxad, whose birth is associated with the Flood / Ark-exit conception boundary while retaining its own date, is the first row to absorb the additional restored-Cainan hinge and therefore becomes eight-position, with that eight-position state propagating back to Adam. |
+| Multi-tradition Pentateuchal Funnel all-even structural harmony | Generation-count ladder `12 → 8 → 4 → 2`; possible-date ladder `8 → 4 → 2 → 0` when the Cainan hinge is active, whether restored in MT / SP or native / explicitly toggled in LXX | structural inference / Pentateuchal macro-architecture across MT, SP, and LXX | Author-clarified. The variant-boundary pattern is not merely a list of boundary lines and is not local to MT. MT, SP, and LXX encounter the same structural fork sequence at the same genealogical locations: the Sojourn / Egypt-position `+215` fork, the `+60 Terah` fork, and the 2nd Cainan `+130` boundary. The tradition-specific status differs: MT / SP restore Cainan when that state is opened; LXX already contains Cainan in the baseline and uses removal / expunction only as a theoretical state. The pattern maps onto Creation → Flood; Flood → Abraham; Abraham → Entry into Egypt; Egypt → Conquest / death of Moses. The `+215` fork remains open because the text gives no ages at fatherhood for Kohath or Amram. Section 1.3.2 distinguishes their lifespans from the missing ages. Claim-status: structural inference, with theological / providential significance available where the local argument opens it. |
 | Restored/native 2nd Cainan 27-generation completion state | `12 + 8 + 4 + 2 + 1 = 27 = 3 × 3 × 3` | secondary generation-count completion / structural keystone | Author-clarified and pressure-tested. With restored 2nd Cainan opened in MT / SP, or native 2nd Cainan retained in LXX, the Pentateuchal generation count from Adam to Moses completes at `27`. This state is secondary to the primary `12–8–4–2–0` variant-count ladder and must not obscure the main 8-date / 4-date / 2-date / 0-date block logic. Without restored/native 2nd Cainan, the count drops to `26`, the 2nd Cainan → Terah block becomes `7` rather than `8`, and the all-even funnel no longer has the same structure. Claim-status: arithmetic fact for the count; structural inference for its architectural role. |
 | Tebah / ark typological bridge state | Noah's ark; Moses' ark/basket; `8` souls; Moses as final deliverer | typological note / theological bridge | The Hebrew `tebah` ark motif links the Flood boundary and Moses narrative by typological correspondence. The `8`-generation post-Flood block and the `8` souls saved through Noah's ark provide a theological / typological explanation of the numeric structure, but do not carry the arithmetic burden. |
 | `137 = 7 + 130` boundary checksum state | Adam → Seth; Flood / Arphaxad; Abraham / Sarah; Levi / Amram; Aaron terminal imprint where opened | boundary checksum / theological note | The value `137` may be read as `7 + 130`, joining the completion / Sabbath register to the mortal-line / curse-register. Treat the meaning as typological / theological support, not as a chronological operator. |
 | Shem dual-`100` state | Noah-bound `100`; Arphaxad-bound `100` | Shem `±2` modal state | Shem is `100` at the Flood when bound to Noah's `500 → 600` chronology, and `100` at Arphaxad's birth when bound to Genesis 11:10. Both states are retained, analogous to Terah's `70/130` begetting-state display. |
 | `16 × 8` expectation / cumulative-Cainan extension state | expected `16 × 8`; actual `12 × 8`; `4 × 138 = 552`; `4854/4856/4858 BC` | structural diagnostic / cumulative comparison | The visible funnel remains `12 × 8`; the idealized `16 × 8` expectation is a diagnostic only. The missing-four extension lands on the MT Cumulative + 2nd Cainan Cainan field when the restored regular Flood Gear rails are extended by `2208 = 16 × 138`. |
-| Kenan / Cainan tenfold reinforcement state | 1Kenan `3921 BC`; son `3851 BC`; 2nd Cainan `2551 BC`; `1370 = 10 × 137`; Cainan lifespan-sum `910 + 460 = 1370`; `910 + 460 + 460 = 1830` | Cainan-sector support note | This state reinforces the `137` checksum at 10x scale. It supports the bounded File_18 amendment but does not open the full Cainan-sector branch. |
-| Cainan macro-vector state | `4858–4851 BC`; `4398–4391 BC`; `2300`; `2520`; `2730`; `2307`; `1260 → 1290 → 1260` | File_16 dependency / Funnel support state | `File_18` supplies the table-source values and state controls. `File_16` controls the Nexus argument, Category B classification, and Bullseye Protocol use. |
+| Kenan / Cainan tenfold reinforcement state | 1Kenan `3921 BC`; son `3851 BC`; 2nd Cainan `2551 BC`; `1370 = 10 × 137`; Cainan lifespan-sum `910 + 460 = 1370`; `910 + 460 + 460 = 1830` | conditional backward extension, §1.3.7 | This state reinforces the `137` checksum at 10x scale. It supports the bounded File_18 amendment but does not open the full Cainan-sector branch. |
+| Cainan macro-vector state | `4858–4851 BC`; `4398–4391 BC`; `2300`; `2520`; `2730`; `2307` (exploratory); `1260 → 1290 → 1260` | File_16 dependency / Funnel support state | `File_18` supplies the table-source values and state controls. `File_16` controls the Nexus argument, Category B classification, and Bullseye Protocol use. |
 | Cainan / Famine envelope-to-envelope state | `4398–4391 BC → 1878–1871 BC`; selected core `4396 BC → 1876 BC` | cumulative-to-historical envelope projection | Uses `2520 = 7 × 360` as a macro-prophetic projection by `File_16` dependency. This does not change the MT `430` Egypt state or make the cumulative Cainan death itself a regular-history event. |
 | Cross-tradition 60-multiple Shelah / Plenty-Famine alignment state | MT `4398–4391 BC → 1878–1871 BC` by `60 × 42`; SP `4278–4271 BC → 1878–1871 BC` by `60 × 40`; LXX `4825–4818 BC → 1885–1878 BC` by `60 × 49` | table-source support / structural inference | `File_18` preserves the comparative source coordinates. `File_16` controls the Nexus interpretation. The common `60` factor is not a table-generation operator and does not collapse the Plenty window with the Famine window. |
 | Mirror 60-spine / Terah-Cainan death-rail state | `1885n/1878n/1871n BC`; `1670n/1663n/1656n BC`; AD-side reversed mirror labels `AD 1656n/1663n/1670n`; `3540 = 60 × 59`; `1936n BC → 1876n BC → 1816n BC` | table-source support / Mirror corroboration | `File_18` preserves the date labels and arithmetic controls only. `File_16` controls the Nexus interpretation. The constant `3540` requires civil cross-axis arithmetic and reversed endpoint order on the AD side; it is not a table-generation operator. |
@@ -156,13 +168,13 @@ The following states are active in `File_18`. They are simultaneous, non-competi
 | SP Arphaxad-bound post-Flood state | Shem `2991 BC`; Arphaxad `2891 BC`; subsequent rows | fixed-Gear suffix / ordinary begetting intervals | At held Sojourn, Terah, and Cainan settings, Arphaxad onward does not move with ordinary Gear or inherit the SP Noah/Shem companion rail. |
 | SP Noah/Shem adjacent field / Shem Superposition | G2 Noah `3493/3492`; G2 Shem `2993/2992`; G1 Shem `2991/2990` | primary / lower companion, with binding named | Only Noah/Shem receive the SP `−1` companion. Ordinal `599+` and conventional cardinal `600` are interval-specific readings. No backward propagation to Adam and no forward propagation into the fixed Arphaxad suffix. See §3.2.1 for paired deaths. |
 | Flood Gear / event-year state | MT `2460/2458/2456`; native LXX `3240/3238/3236`; SP `3110/3108/3106`, full-430 frame | G3/G2/G1 starts; every close = start−1 | Ordinary three-Gear transport in all three traditions; each start→close is an event span. No Flood companion rail is generated by SP Noah/Shem. See §3.1.4. |
-| SP Terah dual-lock state | `145`; `205`; `2021 BC`; `1876 BC`; `1951 BC` | textual lifespan / architectural lifespan pair | Author-clarified. SP text gives Terah's official lifespan as `145`, landing death at Abram's call; the architectural `205` mirrors MT/LXX and shows that the same Terah problem remains as a swapped lifespan / begetting-age issue. In SP cumulative tables, `145` remains the official span. |
+| SP Terah dual-lock state | `145`; `205` with the +60 birth shift (§3.2.2); `2021 BC`; `1876 BC`; `1951 BC` | textual lifespan / architectural lifespan pair | Author-clarified. SP text gives Terah's official lifespan as `145`, landing death at Abram's call; the architectural `205` mirrors MT/LXX and shows that the same Terah problem remains as a swapped lifespan / begetting-age issue. In SP cumulative tables, `145` remains the official span. |
 | BJ / Jubilees comparison state | `3856 BC`; `343`; 7 Jubilees | external comparative witness | Used as SP / BJ alignment witness. Do not turn BJ into the SP table itself. |
 | LXX Regular-Minimum state | `5279 BC`; `3023 BC`; native 2nd Cainan | LXX regular comparison state | Active in §4. Smith is an external LXX reconstruction witness, not the source of the repository interpretation. |
 | LXX component-wise Lamech reconstruction | `182` restored begetting; `753` attested LXX lifespan; `571` calculated remainder; minimum `3805–3052 BC` | main Regular/Cumulative source selection | `753` is retained as the author-preferred original LXX lifespan; that judgment is distinct from its textual attestation. Only the combined `182/753` biography lacks identified joint attestation. `188` is non-operative; LXX `777` is an MT-derived Appendix B overlay. See §4A. |
-| LXX Terah / Abraham `2 × 2` variant field | Abraham `1951/2166 BC`; Terah `2021/2081/2236/2296 BC` | independent `+215 Sojourn` and `+60 Terah` variant field | Author-clarified. Abraham has two birth labels because the `+215 Sojourn` state applies from Levi / Joseph back to Abraham. Terah has four birth labels because `+60 Terah` activates at Terah and doubles that two-date field. If restored 2nd Cainan is inserted, 2nd Cainan remains four-position; the eight-position effect begins at Arphaxad / Flood and propagates backward to Adam. |
+| LXX Terah / Abraham `2 × 2` variant field | Abraham `1951/2166 BC`; Terah `2021/2081/2236/2296 BC` | independent `+215 Sojourn` and `+60 Terah` variant field | Author-clarified. Abraham has two birth labels because the `+215 Sojourn` state applies from Levi / Joseph back to Abraham. Terah has four birth labels because `+60 Terah` activates at Terah and doubles that two-date field. In a theoretical LXX removal / reinsertion comparison only, 2nd Cainan remains four-position; the eight-position effect begins at Arphaxad / Flood and propagates backward to Adam. |
 | LXX cumulative source-table state | `14896 BC`; `5745 BC`; Cainan `5280 BC`; Peleg `3856 BC`; Lamech `753`; Nahor `208` | cumulative LXX table state | Lamech shares the main `753` lifespan selection with Regular execution; cumulative values remain unchanged. The row-local `777` overlay is preserved only in Appendix B.2 and must not propagate. |
-| Regular-localized Shem `±2` state | Noah / Shem binding and qualified cross-Gear comparisons | local regular anomaly | Distinct from coherent Gear transport of other admitted biographies and the Flood. Arphaxad remains fixed under Gear at held variant settings; see §3.1.4. |
+| Regular-localized Shem `±2` state | Noah / Shem binding and qualified cross-Gear comparisons | local Regular anomaly | Matched Flood rows remain available. Keep earlier biographies on ordinary dates outside a named side comparison. Arphaxad stays fixed under Gear at held variant settings (§3.1.4). |
 | Cumulative-propagated Shem `±2` state | `2 + 3 + 2`; 7-year margin | chain-wide cumulative anomaly | Generates cumulative envelopes; do not reduce to the regular-localized anomaly. |
 | Regular restored 2nd Cainan state | `+130` | begetting-age insertion | Applies to regular MT/SP restoration only. LXX already includes Cainan. |
 | Cumulative restored 2nd Cainan state | `+460` | lifespan insertion | Applies to cumulative MT/SP restoration only. Do not substitute `+130`. |
@@ -172,9 +184,9 @@ The following states are active in `File_18`. They are simultaneous, non-competi
 | MT cumulative Aaron / Tishri trunk | `+3.5`; `.5` labels | secondary cumulative trunk | Tishri / Fall line. Preserve exact `.5` labels as display-state values. |
 | Cumulative apparent birth / Year-6 +30 state | `14036 BC`; `14039.5 BC`; span `14041–14034 BC` | apparent-age cumulative overlay | Overlay only; does not replace the Adam Year-6 row. |
 | Restored cumulative 2nd Cainan Flood Week | `5296–5289 BC`; `5291 BC` | restored cumulative Flood envelope | Controlled by §6B and `File_09` / `File_02` dependencies. |
-| SP cumulative square state | `13398 BC`; `12100 = 110 × 110`; Joshua death `1296 BC` | SP cumulative square / Joshua target | Distinct from SP regular chronology and from MT cumulative trunk. |
+| SP cumulative square state | `13398 BC` Moses member, square measured from the lower boundary (§6C); `12100 = 110 × 110`; Joshua death `1296 BC` | SP cumulative square / Joshua target | Distinct from SP regular chronology and from MT cumulative trunk. |
 | LXX cumulative / BJ Peleg state | `3856 BC` | LXX cumulative Peleg / BJ Creation correspondence | Comparative witness state; does not make BJ the LXX table. |
-| MT cumulative Peleg phase-resolved Mirror state | `3501n–3494n BC`; parallel `3502t–3495t BC`; Mirror AD `1399t/1400n–1406t/1407n` | cumulative Peleg / Conquest Mirror coordinate-completion | Author-clarified. The Peleg envelope mirrors the Conquest / land-rest envelope by File_09 phase-resolved suffix inversion. Component spans equal `4900 = 70 × 70 = 100` Jubilees. |
+| MT cumulative Peleg phase-resolved Mirror state | `3501n–3494n BC`; parallel `3502t–3495t BC`; Mirror AD `1399t/1400n–1406t/1407n` | cumulative Peleg / Conquest Mirror coordinate-completion | Author-clarified. The Peleg envelope mirrors the Conquest / land-rest envelope by File_09 phase-resolved suffix inversion. Component spans equal `4900 = 70 × 70 = 100 × 49` years, or 100 Jubilees. |
 | Sumerian A / SKL Short state | `2906 BC`; `20886 BC`; `452886 BC`; `17980` | primary SKL Short whole-year state | Preserve as Sumerian A / SKL Short. |
 | Sumerian B / SKL Long state | `2856 BC`; `27366 BC`; `459366 BC`; `24510`; `+6480` | alternate SKL Long whole-year state | Preserve as Sumerian B / SKL Long. |
 | SKL appended month/day datum state | `3 months and 3.5 days` | SKL textual-datum / dependency-controlled calendar detail | Retained as source datum. Whole-year local arithmetic remains separate unless `File_34` / `File_12` opens granular execution. |
@@ -184,19 +196,19 @@ The following states are active in `File_18`. They are simultaneous, non-competi
 | SKL nested local-on-macro subrail state | for admitted macro member `M`, coordinate field `M−2/M/M+2` | small teeth within large teeth | Open only under declared phase, Mirror, or rail-closure work. It does not add source rows or evidence. |
 | Precessional envelope / Berossus state | `6480`; `12960`; Berossus by `File_34` dependency | SKL / Berossus unification field | Preserved as dependency-controlled; §7 does not fully rederive it. |
 | File_34 post-final dependency state | `2370`; `30 + 20 + 30`; `568/566 BC`; `538/536 BC`; `518/516 BC`; `488/486 BC` | post-final SKL / Berossus citation-control state | `File_18` may register these as File_34-controlled dependency labels. It does not rederive the corridor or change local SKL table rows. |
-| Same-side BC span state | higher BC minus lower BC | same-axis chronology span | Main arithmetic display in §8. Arithmetic verification is recorded in §0.8 and §8. |
+| Same-side BC span state | higher BC minus lower BC | same-axis chronology span | Main arithmetic display in §8. Arithmetic verification is recorded in §§8–8.2. |
 | Civil cross-axis span state | `BC + AD − 1` | BC/AD span | Active where AD targets are opened, including the author-clarified MT cumulative Peleg / Conquest Mirror component checks. |
 | Residue / conceptual residual-display state | `300/299`; legacy `299/300`; `365.24`; `365.2422`; `7.5 days`; physical `299/40 = 7.475 days` | Enochian ratio / residue-control field | Author-clarified. File_17 controls the exact `300/299` operator, File_12 controls legacy `299/300` wording and true-solar display, and File_11 controls physical-residue versus conceptual residual-display language. |
 | Providential multi-tradition system state | MT; SP; LXX; BJ / Jubilees; SKL; Berossus | interpretive synthesis state | Preserve distinct textual / chronological witness states. Do not overstate demonstrable scribal intent. |
-| Formal Mirror state | not active in main `File_18` table source | inactive protocol | Mirror / inverse material remains dependency-controlled unless explicitly opened by a later pass or file. |
+| Formal Mirror state | limited comparisons in §§1.3.8 and 6A | source rows and selected counterparts | Use the named comparison only. No general Mirror or inverse operator generates the baseline rows. |
 
 ### 0.1a Node-class and display-state register
 
 | Date / value / display | Node-class | Active state | Do not collapse with |
 |---|---|---|---|
-| `3899 BC` | Creation endpoint / Adam table baseline | MT Minimum-Regular | MT Standard-Normal `4114 BC`; Year-6 `3900 BC`; cumulative Adam `14006 BC` |
+| `3899 BC` | Creation endpoint / Adam table baseline | MT Minimum-Regular | MT Standard-Normal `4114 BC`; Year-6 close `3900 BC`; cumulative Adam `14006 BC` |
 | `3906–3899 BC` | figurative Creation-week wrapper | MT Minimum-Regular | literal seven-day Creation week by itself |
-| `3900 BC` | figurative Year-6 / Adam-as-year display | MT Minimum-Regular | endpoint `3899 BC` |
+| `3900 BC` | figurative Year-6 close / Adam-as-year display | MT Minimum-Regular | endpoint `3899 BC` |
 | `4114 BC` | Creation endpoint under `+215 Sojourn` | MT Standard-Normal | `3899 BC`; Year-6 anchors in `File_07`; rounded MT `4106 BC` |
 | `3959 BC` | Terah-only Creation endpoint | MT `+60 Terah` | `3899 BC`; `4114 BC`; `4174 BC` |
 | `4174 BC` | maximum Creation endpoint | MT `+275` | Year-6 `4176 BC`; LXX Maximum node-labels in `File_14` |
@@ -233,7 +245,7 @@ The following states are active in `File_18`. They are simultaneous, non-competi
 | `4391 BC` | lower member of the extended Cainan / Shelah convergence envelope | cumulative restored 2nd Cainan; Daniel 8 / Enochian lower-bound comparison by dependency | regular death at `2091 BC`; minimum Entry `1661 BC`; do not collapse without active vector operator |
 | `2551–2091 BC` | regular restored 2nd Cainan lifespan member | regular restored 2nd Cainan; `2300` Cainan vector | cumulative Cainan envelope `4858–4851 BC`; the `2336–1876 BC` minimum-span member |
 | `2336–1876 BC` | regular restored 2nd Cainan minimum lifespan member | regular-Cainan `460` cross-modal symmetry state | MT Entry node-class at `1876 BC`; cumulative `+460` operator; Cainan death-window state |
-| `3921 BC`; `3011 BC`; `2551 BC` | 1Kenan birth, 1Kenan death, and restored 2nd Cainan birth by dependency | Kenan / Cainan tenfold reinforcement state | ordinary MT Minimum-Regular Kenan row unless Gear 3 / restored Cainan is active |
+| `3921 BC`; `3011 BC`; `2551 BC` | 1Kenan birth, 1Kenan death, and restored 2nd Cainan birth by dependency | conditional Kenan / Cainan tenfold reinforcement state | ordinary MT Minimum-Regular Kenan row unless Gear 3 / restored Cainan is active |
 | `6306 BC` | LXX missing-four extension coordinate | LXX Maximum node-label comparison state | LXX Regular-Minimum Creation `5279 BC`; LXX cumulative Adam `14896 BC` |
 | `14466 BC` | MT cumulative Adam with restored Cainan | cumulative `+460` | regular restored Cainan `4029 BC`; `1446 BC` Exodus label resemblance |
 | `13398 BC` | SP cumulative Adam | SP cumulative square state | SP regular Creation `4199 BC` |
@@ -276,11 +288,11 @@ The following states are active in `File_18`. They are simultaneous, non-competi
 | Inclusive companion `2307` | `4858 − 2551 = 2307`; `4398 − 2091 = 2307` | sanctuary / Hanukkah-style inclusive companion where later dependency opens it | Retained as exploratory / audit companion. It is not promoted to a File_18 operator. |
 | Enochian lower-bound `2730` vector | `4391 − 1661 = 2730`; `2730 = 7.5 × 364` | cumulative envelope to minimum Entry lower-bound where EnvSpread / Enochian state is active | Dependency-controlled by File_12 / File_17 / File_16. The solar companion remains audit-controlled. |
 | Daniel 12 sandwich | `1260 → 1290 → 1260`; total `3810` | Cainan-to-Exile macro-prophetic witness by File_16 dependency | Same-side BC subtraction; Category B macro-prophetic witness, not a table-generation operator. |
-| Kenan / Cainan tenfold relation | `1370 = 10 × 137`; `1370 − 460 = 910`; `910 + 460 = 1370` | Cainan-sector support note | Dependency-controlled by Gear 3 / restored-Cainan state. |
+| Kenan / Cainan tenfold relation | `1370 = 10 × 137`; `1370 − 460 = 910`; `910 + 460 = 1370` | Cainan-sector support note | Dependency-controlled by the conditional backward Gear 3 / restored-Cainan comparison in §1.3.7. |
 | Aaron/Moses phase offset | `+3.5` | cumulative Aaron / Tishri line | Exact display state; not rounded to `3` or `4`. |
 | Apparent age overlay | `+30` | cumulative and SKL apparent modes | Overlay only unless a local section says it propagates. |
 | SKL scale | `360:1` | Sumerian Integration | Scale-state; do not use as ordinary biblical-year chronology. |
-| SKL `+6480` | variant tier separation | SKL Short / Long and Berossus relation | Full derivation controlled by `File_34`. |
+| SKL `+6480` | once from Pre-Creation through the Flood inclusive, at matched positions | SKL Short / Long and Berossus relation | Full derivation controlled by `File_34`. |
 | SKL `+720` | `2 × 360` | scaled Shem `±2` state | Distinct from local `+2`. |
 | SKL local `+2` | literal-year local rail | SKL Tower / anchor fine-tuning | Distinct from scaled `+720`. |
 | `25/23`; `70/69`; `300/299` | exact-rational operators by dependency | Key-of-23, prophetic, Enochian contexts | Do not decimalize or invert without naming the active state. |
@@ -324,13 +336,13 @@ The following states are active in `File_18`. They are simultaneous, non-competi
 8. The restored/native 2nd Cainan 27-generation completion state extends the Pentateuchal Funnel to Moses: `12 + 8 + 4 + 2 + 1 = 27 = 3 × 3 × 3`. This is a secondary generation-count / typological layer. Do not let it overshadow the primary `12–8–4–2–0` variant-count ladder or the operative 8-date / 4-date / 2-date / 0-date block logic. Do not use this theological / structural state to add dates to Kohath, Amram, Aaron, or Moses, and do not erase the ordinary fixed-anchor rule from Aaron / Moses onward.
 9. The fixed epoch from Aaron onward uses fixed anchors unless a dependency explicitly opens another state.
 10. SP Noah/Shem alone receive the adjacent `−1` companion rail. Flood start→close is an independent event-year span within ordinary three-Gear transport in MT, LXX, and SP. SP cap counts are inclusive to Flood start. With other variant settings held, Arphaxad onward remains fixed under Gear and the SP companion mechanism.
-11. The September 8 2026 ruling uses Lamech `182/753` in the main LXX Regular and Cumulative reconstructions. `571` is calculated only; `188` is non-operative transmitted data; LXX `777` and its dependent comparisons are appendix-only. See §4A and Appendix B.
+11. Use Lamech `182/753` in the main LXX Regular and Cumulative reconstructions. `571` is calculated only; `188` is non-operative transmitted data; LXX `777` and its dependent comparisons are appendix-only. See §4A and Appendix B.
 12. Regular restored 2nd Cainan uses `+130`; cumulative restored 2nd Cainan uses `+460`; LXX native Cainan requires no restoration.
 13. Cumulative `.5` labels belong to the Aaron / Tishri trunk and must not be silently rounded.
 14. Cumulative 7-year spans are envelopes. A stated upper, lower, or internal member must be preserved as a member-label. The MT cumulative Peleg row has a Nisan envelope `3501n–3494n BC` and a parallel Tishri envelope `3502t–3495t BC`; its Mirror relation to the Conquest / land-rest envelope must be evaluated component-wise.
 15. Sumerian A / SKL Short, Sumerian B / SKL Long, `+30 Apparent Mode`, the selected local `+2` member, the full local `−2/0/+2` wheel, the selected macro `+720` member, the full SKL `−720/0/+720` dilation, and `+6480` variant-tier logic must remain distinct by unit and state.
 16. The SKL appended `3 months and 3.5 days` datum is preserved as a textual / dependency-controlled state, not as a local whole-year operator.
-17. The Cainan macro-vector state is a File_16 dependency layer, not a new File_18 table-generation operator. `2300`, `2307`, `2520`, `2730`, and `1260 → 1290 → 1260` may be cited from File_18 table values only when the active vector state and target node-class are named.
+17. The Cainan macro-vector state is a File_16 dependency layer, not a new File_18 table-generation operator. `2300`, `2520`, `2730`, and `1260 → 1290 → 1260` may be cited from File_18 table values only when the active vector state and target node-class are named. The `2307` companion stays exploratory (§1.3.8).
 18. No broad Mirror protocol or inverse-number operator is active in the main body of `File_18`. The author-clarified MT cumulative Peleg row opens a bounded File_09-style phase-resolved Mirror coordinate-completion state only for that Peleg / Conquest relation. Mirror, civil cross-axis span, `10x` scaling, and inverse-number reversal must still be named separately.
 19. The 299 / 300 residue line is now author-clarified as a dependency-controlled residue / conceptual residual-display state. The active Enochian ratio is `300/299`; legacy `299/300` wording is source-history / inverse-caption language; physical residue and conceptual residual-display must remain distinct.
 20. The literal/precise United Monarchy is `1050t/n→1010t/n→970t/n→930t/n BC`. The Rounded Scaffold United Monarchy is `1051n→1011n→971n→931n BC`. The old mixed `1011→971/970→931 BC` row must not be restored as Actual / Historical.
@@ -340,9 +352,9 @@ The following states are active in `File_18`. They are simultaneous, non-competi
 
 | Section | Function | Active state / operator |
 |---|---|---|
-| §0 | File-function, audited modal-state register, current amendment hierarchy, node-class / display-state register, operator register, File map, terminology controls, Machine Guards, source-control notes, and argument controls | file-level controls; non-collapse guards; claim-status controls |
+| §0 | Retrieve a date, select its state and identify its operator | registers, map and Machine Guards |
 | §0A | Fractal Self-Constraint Principle | vertical scale-state / multi-witness framework |
-| §1 | Variant mechanism, Pentateuchal Funnel, `137` checksum, bounded cumulative-Cainan extension, and Cainan macro-vector controls | `+60 Terah`; `+215 Sojourn`; `+275`; Shem `±2`; Cainan `+130` / `+460`; `137 = 7 + 130`; `16 × 8` diagnostic; `4 × 138 = 552`; `2300`; `2520`; `2730`; Pentateuchal Funnel state; File_16 dependency |
+| §1 | Select the variant and its genealogical limits | Sojourn, Terah, Cainan, Shem, Funnel, diagnostics and File_16 vectors |
 | §2 | MT Regular baseline | MT Minimum-Regular; Kings dual-ledger dependency |
 | §3 | SP Regular baseline | SP Normal / G2; ordinal/completed local paths; inclusive cap; universal Flood Gears; Noah/Shem companion field and named bindings |
 | §4 | LXX Regular baseline | LXX Regular-Minimum; Smith source-reconstruction witness; native 2nd Cainan; Abraham / Terah `2 × 2` variant field |
@@ -360,7 +372,7 @@ The following states are active in `File_18`. They are simultaneous, non-competi
 
 ### 0.2A Current amendment hierarchy
 
-This table states the current hierarchy for the post-final Cainan / Funnel material. It governs how §§1.3.1–1.3.7 should be read.
+This table states the current hierarchy for the post-final Cainan / Funnel material. It governs how §§1.3.1–1.3.8 should be read.
 
 | Layer | Material | Claim-status / state | Handling |
 |---|---|---|---|
@@ -370,11 +382,11 @@ This table states the current hierarchy for the post-final Cainan / Funnel mater
 | Typological bridge | Noah / Moses `tebah`; `8` souls; Moses as final deliverer | Typological / theological note | Explains meaning but does not create a chronological operator. |
 | Diagnostic checksum layer | `137 = 7 + 130`; Shem dual-`100`; `16 × 8`; `4 × 138 = 552`; `16 × 138 = 2208` | Structural diagnostic / providential synchronization where invoked | Does not alter the genealogy, does not add four patriarchs, and does not replace the visible `12 × 8` pattern. |
 | Cainan-sector reinforcement | 1Kenan / 2nd Cainan `1370 = 10 × 137`; `910 + 460 = 1370` | Structural reinforcement | Supports the bounded File_18 amendment only; deeper Cainan-sector branches remain dependency-controlled. |
-| Cainan macro-vector layer | `2300`; `2520`; `2730`; `2307`; `1260 → 1290 → 1260` from the cumulative Cainan / Shelah field | Category B macro-prophetic witness by File_16 dependency | Supports the Pentateuchal Funnel / 1876 BC Nexus relation. It does not alter table rows, variant-count mechanics, or Cainan `+130` / `+460` operators. |
+| Cainan macro-vector layer | `2300`; `2520`; `2730`; `2307` (exploratory); `1260 → 1290 → 1260` from the cumulative Cainan / Shelah field | Category B macro-prophetic witness by File_16 dependency | Supports the Pentateuchal Funnel / 1876 BC Nexus relation. It does not alter table rows, variant-count mechanics, or Cainan `+130` / `+460` operators. |
 
 ### 0.3 Terminology controls
 
-| Source form | Public-clean handling |
+| Source form | Current handling |
 |---|---|
 | `FILE_18`; `FILE_00`; etc. | Normalized to `File_18`, `File_00`, etc. |
 | `MT Minimum`; `MT min` | Normalized where needed to `MT Minimum-Regular`; source-history wording retained where the source explicitly explains legacy usage. |
@@ -401,6 +413,8 @@ Machine Guard [FILE_18 REGULAR / CUMULATIVE CAINAN]:
 
 Regular restored 2nd Cainan uses `+130`. Cumulative restored 2nd Cainan uses `+460`. LXX already includes 2nd Cainan in the relevant baseline. Do not feed the regular `+130` insertion into cumulative lifespan arithmetic.
 
+**Scope of the inherited Shem guard.** “Other admitted pre-Flood biographies” applies only to the expressly conditional backward extension. For ordinary Regular dates use Noah and Shem with their matched Flood rows. The G2 SP paths use one Lamech birth. See §§1.3.7 and 3.1.3–4.
+
 Machine Guard [FILE_18 SHEM ±2]:
 
 In Regular chronology, the localized Shem `±2` anomaly governs Noah/Shem bindings and qualified endpoint comparisons. Ordinary coherent Gear transport also applies to the Flood and other admitted pre-Flood biographies; see §3.1.4. At held variant settings, Arphaxad onward remains fixed under regular Gear. In Cumulative chronology, the anomaly propagates through the cumulative chain and creates the 7-year margin. Keep these mechanisms and domains distinct.
@@ -418,11 +432,16 @@ Machine Guard [FILE_18 966 SHARED-LABEL]:
 `966n BC` may function as the literal cardinal Temple foundation and as the Rounded `1526n→966n=560` landing. Shared year label does not create identity of source state, origin, or operator.
 
 Machine Guard [FILE_18 SKL NESTED THREE-GEAR RAILS]:
+
 File_11's ordinary Three-Gear field is `+0/+2/+4` in absolute notation and `−2/0/+2` when centered on Gear 2 / Shem. Under the SKL `360:1` scalar, the centered field is `−720/0/+720`. Sumerian A / SKL Short, Sumerian B / SKL Long, `+30 Apparent Mode`, the local and macro wheels, and `+6480` remain distinct states and units. Existing `+2` and `+720` table rows are selected-member displays, not the complete topology; each admitted macro member may carry a nested local `−2/0/+2` subrail only when explicitly opened. No nested subrail creates a new raw table row, source witness, or Primary anchor.
+
+**Boundary key.** In the following guard, 3900 BC closes Year 6. Its opening is 3901 BC. The corresponding longer MT year opens in 4116 BC (§2.1.1).
 
 Machine Guard [FILE_18 CREATION ENDPOINT / YEAR-6]:
 
 Creation endpoint rows mark Day 7 / Year 7 completion. Year-6 / Adam states are related but distinct node-classes. Do not use `3899 BC`, `4114 BC`, `4174 BC`, or `5279 BC` as if they were the same node-class as Year-6 / Adam states such as `3900 BC`, `4116 BC`, or cumulative `14006 BC`.
+
+**Witness key.** The four Terah lives below use the MT and LXX lifespan of 205. The SP textual track uses 145. Its architectural track moves Terah’s birth and keeps his death at Abram’s call (§3.2.2).
 
 Machine Guard [FILE_18 TERAH FOUR-POSITION FIELD]:
 
@@ -518,6 +537,8 @@ The `720`-year span from Days 6–7 at the Creation-week level is treated by the
 | Ultra-cosmic scale | 259200 years = `720 × 360` |
 | Fine-tuning layer | `±2` at every scale, e.g. `2886/2888 BC`, `3606/3608 BC` |
 
+These examples compare units across scales. The personal Regular Gears remain confined to Noah and Shem. The two pairs in the last row are SKL examples, each showing a selected local +2.
+
 ### 0A.3 Test of authenticity
 
 Claim-status:
@@ -537,10 +558,10 @@ The source uses this principle to propose candidate values before verification. 
 
 ### 1.1 The `60 + 155 + 60` pattern
 
-Active state:
+**Active state**  
 Regular chronology; four-position variant matrix.
 
-All three manuscript traditions share this fork structure from Adam to Terah's death.
+All three manuscript traditions encounter the same forks. The following four positions refer to the MT Creation endpoint. For Terah’s lifespan and death select the witness first (§§1.3.1 and 3.2.2).
 
 | Position | Applied variants | Gap from previous | Example, MT Adam |
 |---|---|---:|---:|
@@ -550,27 +571,29 @@ All three manuscript traditions share this fork structure from Adam to Terah's d
 | Maximum | Both `+60 Terah` and `+215 Sojourn` | +60 | 4174 BC |
 
 Note:
-The `+155` gap occurs because `215 − 60 = 155` when variants are applied sequentially.
+The table is ordered by BC numeral. The second and third rows are alternative selections, +60 alone and +215 alone. Their separation is `215 − 60 = 155`. The final position uses both, `60 + 215 = 275`. The separation of 155 is a gap between results.
 
 ### 1.2 Inter-tradition gaps
 
-Active state:
+**Active state**  
 Literal versus harmonic gap comparison.
 
-The shift of the SP baseline to `4200 BC` creates literal integer gaps, `301` and `1079`, that differ from the harmonic ideals, `300` and `1080`, by exactly 1 year. These are resolved through Gear 2 and reckoning mechanisms.
+For this comparison only, use the SP Ideal / Exclusive endpoint `4200 BC`. The literal gaps `301` and `1079` differ by one from the harmonic targets `300` and `1080`. The preferred genealogy begins at `4199 BC` (§3). Its direct gaps appear in §8.
 
 | Gap vector | Literal gap | Harmonic goal | Resolution mechanism |
 |---|---:|---:|---|
-| MT → SP | 301 years | 300 years | Spider Gear `299 → 300`: the gap between SP `4200 BC` and MT Gear 2 `3901 BC` is 299 years. This converts to 300 Enochian years through the Key of 23. |
+| MT → SP | 301 years | 300 years | Spider Gear `299 → 300`: the gap between SP `4200 BC` and the ordinary MT Year-6 opening `3901 BC` (normal G2 in this comparison) is 299 years. This converts to 300 Enochian years through the Key of 23. |
 | SP → LXX | 1079 years | 1080 years | Reckoning differential: `1079` exclusive → `1080` inclusive. This matches the `3 × 360` prophetic cycle. |
 | MT → LXX | 1380 years | 1380 years | Invariant total: `301 + 1079 = 1380 = 3 × 460`. |
 
+**Read the two comparisons separately.** From the preferred SP head, `4199 − 3899 = 300` directly. Holding SP at 4200 instead gives `4200 − 3899 = 301`, then `4200 − 3901 = 299` at the opening of MT Year 6. The Enochian conversion is `299 × 300/299 = 300`. The SP inclusive count in the next comparison is `5279 − 4200 + 1 = 1080`. None of these operations uses the Samaritan personal companion.
+
 #### 1.2.1 The 7.5-day Creation residue
 
-Active state:
-Residue / Enochian comparison after Arithmetic Pass; audit-controlled.
+**Active state**  
+Residue / Enochian comparison; audit-controlled.
 
-The 299-year solar interval, derived from the 301-year literal gap through Gear 2, generates a specific residue when converted to the 300-year harmonic.
+The 299-year comparison changes the MT endpoint from the end of the week to the opening of Year 6. It can also be read conditionally as G3 carried back to the traditional date. These readings select one position. Apply the two years once (Capsule §§1.3a and 1.16).
 
 Source-retained math:
 
@@ -585,12 +608,14 @@ The source interprets the gap as generating the Full Creation Week, `7` days plu
 Arithmetic note:
 Arithmetic-control checking verified that the displayed source expression does not produce `7.5` days by ordinary arithmetic: `(299 × 365.24) − (300 × 364) = 6.76` days. Using the true-solar reference named by `File_12`, `(299 × 365.2422) − (300 × 364) = 7.4178` days. Current source-state control classifies the source's `≈ 7.5 days` as conceptual residual-display / calibration language rather than ordinary arithmetic from the abbreviated `365.24` display. Current dependency controls identify `File_17` for the exact `300/299` ratio, `File_12` for legacy `299/300` wording and true-solar display, and `File_11` for physical-residue versus conceptual residual-display distinctions. The supplied source also cites `File_28`, Section 1, which remains a legacy dependency not needed to proceed with the current File_18 revision.
 
+**Residue check.** With the calibrated year `336023/920` days, the physical remainder is `299/40 = 7.475` days. Applying the Enochian ratio to that remainder gives the conceptual display `(299/40) × (300/299) = 7.5` days. The three solar-year inputs have different precision and functions. The displayed week does not adjust a birth date. See File_11 and Style Guide §§31.20–22.
+
 Cross-reference:
 Gear logic: `File_11`, §3. Exact ratio: `File_17`; legacy 299/300 wording and true-solar display: `File_12`; physical-residue / conceptual residual-display distinction: `File_11`, Appendix B; legacy source also cites `File_28`, §1.
 
 ### 1.3 Epoch structure and Cainan / Funnel control module
 
-Active state:
+**Active state**  
 Variant-application epochs; restored/native 2nd Cainan state where named.
 
 This section contains the primary variant-count architecture and its bounded secondary diagnostics.
@@ -611,7 +636,7 @@ Primary epoch map:
 
 | Epoch | Date range | Variants | Mechanism |
 |---|---|---:|---|
-| Adam → Terah's death | Creation to approximately 1816 BC | 4 in the no-2nd-Cainan table state; 8 upstream from Arphaxad / Flood where restored/native 2nd Cainan is active | Full `60 + 155 + 60` matrix; Cainan hinge where named. |
+| Adam → Terah's death | Creation to approximately 1816 BC | 4 in the no-2nd-Cainan table state; 8 upstream from Arphaxad / Flood where restored/native 2nd Cainan is active | Full `60 + 155 + 60` matrix for births. Apply witness-specific lifespans to deaths, especially SP Terah (§3.2.2). Cainan hinge where named. |
 | Abraham → Levi / Joseph | 1951–1567 BC, minimum | 2 | `±215` only. |
 | Aaron's birth onward | 1529 BC → | 1 | Fixed; no variants. |
 
@@ -625,13 +650,13 @@ This multiplication is not MT-local. MT, SP, and LXX encounter the fork sequence
 
 | Epoch / boundary | Active variants | Possible explicit date states | Handling |
 |---|---|---:|---|
-| Adam → Arphaxad / Flood | `±215 Sojourn × +60 Terah × restored 2nd Cainan` where opened | eight states | Active only if restored 2nd Cainan is explicitly inserted. Arphaxad is synonymous with the Flood / Ark-exit conception boundary and is the first upstream row to absorb the Cainan hinge. |
+| Adam → Arphaxad / Flood | `±215 Sojourn × +60 Terah × restored 2nd Cainan` where opened | eight states | Active only if restored 2nd Cainan is explicitly inserted. Arphaxad marks the upstream hinge associated with the Flood / Ark-exit conception boundary. His birth keeps its own event identity and is the first upstream row to absorb the Cainan hinge. |
 | 2nd Cainan → Terah | `±215 Sojourn × +60 Terah` | four states | 2nd Cainan, Shelah, Eber, Peleg, Reu, Serug, Nahor, and Terah remain four-position. |
 | Abraham → Joseph / Levi | `±215 Sojourn` only | two states | Abraham birth `1951/2166 BC`. |
 | Kohath → Amram | no direct regular-date anchor | zero explicit pivot states | These generations float inside the Sojourn envelope because the repository uses the global `430/215` spans rather than daisy-chaining overlapping lifespans. |
 | Aaron / Moses onward | none in this table | fixed anchors | Fixed anchors such as `1446 BC` and `1406 BC`; Aaron / Moses are unaffected by the regular Abraham / Terah / 2nd Cainan variant multiplication. |
 
-Restored 2nd Cainan dates under the four-position downstream field:
+MT restored 2nd Cainan dates under the four-position downstream field:
 
 | Shelah birth state | 2nd Cainan birth | 2nd Cainan death | Active variant-state |
 |---:|---:|---:|---|
@@ -640,7 +665,7 @@ Restored 2nd Cainan dates under the four-position downstream field:
 | 2266 BC | 2396 BC | 1936 BC | `+60 Terah` active; minimum Sojourn state |
 | 2206 BC | 2336 BC | 1876 BC | minimum; no `+60 Terah`; no `+215 Sojourn` |
 
-Terah begetting-age display:
+**Terah in MT and LXX.** Read the begetting age with the whole biography. For SP see §3.2.2.
 
 | Terah state | Birth / death | Begetting state | Abraham birth produced |
 |---|---|---:|---:|
@@ -648,6 +673,8 @@ Terah begetting-age display:
 | `+60 Terah`, no `+215` | `2081–1876 BC` | 130 | 1951 BC |
 | `+215 Sojourn`, no `+60` | `2236–2031 BC` | 70 | 2166 BC |
 | `+275`, both variants | `2296–2091 BC` | 130 | 2166 BC |
+
+The table uses the 205-year lifespan. With the same dates of birth in SP, the two deaths with +60 off follow the textual 145-year life (§3.2.2). Second Cainan’s dates in the preceding example use MT Shelah. The shift for restoration reaches the earlier generations, beginning with Arphaxad.
 
 #### 1.3.2 Pentateuchal Funnel and all-even structural harmony
 
@@ -668,14 +695,17 @@ Tradition-specific handling:
 | SP | Sojourn / Egypt-position `+215`; `+60 Terah`; restored 2nd Cainan `+130` | Cainan is absent from the ordinary SP baseline and is inserted only when restored 2nd Cainan is explicitly opened. | Preserve SP Terah `145 (205)` and SP Shem Superposition as distinct local states. |
 | LXX | Sojourn / Egypt-position `+215`; `+60 Terah`; native 2nd Cainan `+130` boundary | Cainan is already present in the LXX baseline. The fork is structural / boundary-based unless theoretical Cainan removal is explicitly opened. | Do not add `+130` to active LXX baseline rows. |
 
+**Kohath and Amram.** Their full lifespans contribute `133 + 137 = 270` years to the Cumulative count. Their ages at fatherhood remain unknown in the Regular count. File_61 §§6.4–6.8 answers the question about multiples of seven by distinguishing two assumptions for the `430` years in Egypt. If Kohath was named before birth and only these two generations intervene, his birth falls `80` to `94` years after Entry. The limits `1796 BC` and `1782 BC` place `1789 BC` exactly midway, giving `7 + 7 = 14` years, the same excess as `444 − 430`. If Kohath was newborn at Entry in `1876 BC`, the latest possible deaths, with no overlap, are `1743 BC` for Kohath and `1606 BC` for Amram. This leaves at least `80` years to Moses’ birth in `1526 BC`. Neither calculation fixes an age at fatherhood.
+
 Claim-status: the generation counts and variant-date fields are structural data of the table state. The mapping of those counts to the four Pentateuchal arcs is a structural inference. The cross-tradition recurrence in MT, SP, and LXX is shared-tradition evidence / providential synchronization where the theological meaning is invoked. Where the pattern is interpreted as evidence of providential design, classify it as providential synchronization rather than as an unqualified proof of direct scribal intent.
 
 Machine Guard [FILE_18 PENTATEUCHAL FUNNEL]:
+
 Do not collapse the `12–8–4–2–0` variant-count ladder into a mere boundary note or an MT-only phenomenon. When the 2nd Cainan hinge is active, the ladder forms an all-even structural funnel that maps onto Creation → Flood, Flood → Abraham, Abraham → Entry into Egypt, and Egypt → Conquest / Moses death across MT, SP, and LXX. Also do not give 2nd Cainan eight possible dates. 2nd Cainan remains in the four-position block; Arphaxad / Flood is the first upstream eight-position row. In LXX, Cainan is native to the baseline; do not add `+130` to the active LXX baseline unless a theoretical removal / reinsertion state is explicitly opened.
 
 #### 1.3.3 27-generation completion and the tebah / ark bridge
 
-Active state:
+**Active state**  
 Restored/native 2nd Cainan 27-generation completion state.
 
 When restored 2nd Cainan is explicitly opened in MT / SP, or when native 2nd Cainan is retained in LXX, the Pentateuchal Funnel completes as a 27-generation structure from Adam to Moses. This is not a new date operator. It is a generation-count and typological state layered onto the variant-boundary structure already defined in §§1.3.1–1.3.2.
@@ -711,6 +741,7 @@ Theological note:
 The structure is compatible with the Genesis multiplication theme: the movement from `1` to `2` to `4` to `8`, joined to the 12-generation primeval root, functions as a numerical expression of multiplication as the timeline moves from Adam through the Flood toward Moses. Claim-status: structural inference and providential synchronization where the theological interpretation is invoked.
 
 Machine Guard [FILE_18 27-GENERATION / TEBAH PATTERN]:
+
 Do not cite the 27-generation pattern unless restored/native 2nd Cainan is active. In MT / SP, restored 2nd Cainan is required for `27 = 3 × 3 × 3`; without it the count is `26`. In LXX, Cainan is already native, so do not add another `+130`. The tebah / ark correspondence is typological and theological; it explains meaning but does not replace the arithmetic count or create a new chronological operator. This secondary `12 + 8 + 4 + 2 + 1` completion layer must not overshadow the primary `12–8–4–2–0` variant-count ladder or the 8-date / 4-date / 2-date / 0-date table-source mechanics.
 
 
@@ -718,7 +749,7 @@ Do not cite the 27-generation pattern unless restored/native 2nd Cainan is activ
 
 Tier: diagnostic checksum layer.
 
-Active state:
+**Active state**  
 Restored/native 2nd Cainan Pentateuchal Funnel, with the figurative Creation-week state opened only where named.
 
 The value `137` functions as a boundary checksum:
@@ -758,7 +789,7 @@ The boundary values are arithmetic facts or conditional arithmetic facts under t
 
 Tier: diagnostic modal-state support.
 
-Active state:
+**Active state**  
 Regular chronology; Shem `±2`; Noah-bound and Arphaxad-bound Shem states.
 
 Shem carries two valid `100` states.
@@ -768,6 +799,8 @@ Shem carries two valid `100` states.
 | Noah-bound / Flood-bound `100` | Noah is `500` when Shem is born; Noah is `600` at the Flood | Shem is `100` at the Flood | Valid harmonic / structural state |
 | Arphaxad-bound / text-bound `100` | Genesis 11:10: Shem is `100` when he begets Arphaxad two years after the Flood | Shem is `100` at Arphaxad's birth | Valid textual state |
 
+With MT Noah at 3058 BC, the G2 birth reference 2558 BC is 500 years later. It gives 100 to the 2458 BC Flood and 102 to Arphaxad in 2456 BC. The elected G1 station 2556 BC is 502 from Noah and 100 from Arphaxad. This is a change of reckoning for one man (Register §D.44.2).
+
 These states are not corrections of one another. They function like the Terah `70/130` begetting-state field: both readings are retained under named modal states.
 
 The two-year difference is the Shem `±2` binding hinge. In Regular chronology this local binding distinction concerns Noah/Shem; ordinary coherent Flood Gear transport remains separately available (§3.1.4). In Cumulative chronology the anomaly may propagate through the cumulative chain where that state is opened.
@@ -776,7 +809,7 @@ The two-year difference is the Shem `±2` binding hinge. In Regular chronology t
 
 Tier: diagnostic extension layer.
 
-Active state:
+**Active state**  
 Regular restored/native 2nd Cainan Pentateuchal Funnel, with MT Cumulative + 2nd Cainan opened only as a comparison register.
 
 The visible File_18 funnel gives:
@@ -882,12 +915,14 @@ The arithmetic checks are exact under the named states. The interpretation that 
 
 Tier: reinforcement and branch-restraint layer.
 
-Active state:
-Regular restored 2nd Cainan under Gear 3; Kenan / 2nd Cainan sector by File_11 dependency.
+**Active state**  
+Conditional side comparison in MT Regular chronology. For this comparison only, extend G3 back to first Kenan and restore second Cainan. Keep the full 430 years in Egypt and leave +60 Terah off. File_11 controls the wider comparison.
 
 The 1Kenan / 2nd Cainan sector reinforces the same `7 + 130` pattern at 10x scale.
 
-In Gear 3, 1Kenan is born at `3921 BC`. Kenan begets his son at age `70`:
+From §2.1.3 take `3574 + 215 = 3789 BC`, the ordinary full-frame Kenan birth. Restoration alone gives `3789 + 130 = 3919 BC`, hence `3919 − 2551 = 1368`. Carrying the G3 step back to Kenan instead gives `3789 + 2 = 3791 BC`. Restoring second Cainan in that comparison gives `3791 + 130 = 3921 BC`. The two extra years explain the difference between 1368 and the following 1370.
+
+Under that conditional backward extension, 1Kenan is born at `3921 BC`. Kenan begets his son at age `70`:
 
 ```markdown
 3921 − 70 = 3851 BC
@@ -943,14 +978,16 @@ Thus the same-name Kenan / Cainan sector gives the larger sequence:
 910 + 460 + 460 = 1830
 ```
 
-This agrees with the established Gear-3 Cainan-sector control and reinforces the `7 + 130` checksum at 10x scale:
+Thus `3921 − 2091 = 1830` reaches second Cainan’s death at Abram’s call. The first 460 runs from first Kenan’s death to second Cainan’s birth. The second 460 is second Cainan’s own life.
+
+This agrees with the conditional Gear-3 Cainan-sector control and reinforces the `7 + 130` checksum at 10x scale:
 
 ```markdown
 1370 = 10 × (7 + 130)
 ```
 
 Claim-status:
-The arithmetic is direct once the Gear-3 restored-Cainan state is opened. The same-name Kenan / Cainan interpretation, the two-lifespan sum `910 + 460 = 1370`, and the 10x `137` reinforcement are structural inference. This note supports the `137` checksum and cumulative Cainan extension but should not be expanded into a separate Cainan-sector proof inside File_18.
+The arithmetic is direct once the conditional backward Gear-3 restored-Cainan state is opened. The same-name Kenan / Cainan interpretation, the two-lifespan sum `910 + 460 = 1370`, and the 10x `137` reinforcement are structural inference. This note supports the `137` checksum and cumulative Cainan extension but should not be expanded into a separate Cainan-sector proof inside File_18.
 
 Audit / scope note:
 The deeper Cainan-sector branches involving `8970`, `9100`, `130 + 330`, and related expanded fields are arithmetically coherent but are not needed for the present File_18 funnel amendment. They should remain outside the main argument unless a later Cainan-sector file opens them directly.
@@ -959,7 +996,7 @@ The deeper Cainan-sector branches involving `8970`, `9100`, `130 + 330`, and rel
 
 Tier: macro-vector dependency layer.
 
-Active state:
+**Active state**  
 MT Cumulative + 2nd Cainan table-source state, regular restored 2nd Cainan comparison state, and File_16 `1876 BC` Nexus dependency.
 
 `File_18` supplies the table-source values. `File_16` controls the Nexus argument, Category B classification, Bullseye Protocol use, and theological synthesis.
@@ -1005,9 +1042,9 @@ Cross-tradition `60`-multiple Shelah / Plenty-Famine comparison:
 
 | Tradition | Cumulative Shelah / Arphaxad-Cainan boundary envelope | Operator | Historical seven-year target | Handling |
 |---|---:|---:|---:|---|
-| MT + 2nd Cainan | 4398–4391 BC | `−2520 = 60 × 42` | 1878–1871 BC | Famine window; File_16 B6 dependency |
-| SP | 4278–4271 BC | `−2400 = 60 × 40` | 1878–1871 BC | Famine window; comparative table-source support |
-| LXX | 4825–4818 BC | `−2940 = 60 × 49 = 6 × 490` | 1885–1878 BC | seven years of Plenty; comparative table-source support |
+| MT + 2nd Cainan | 4398–4391 BC | subtract `2520 = 60 × 42` | 1878–1871 BC | Famine window; File_16 B6 dependency |
+| SP | 4278–4271 BC | subtract `2400 = 60 × 40` | 1878–1871 BC | Famine window; comparative table-source support |
+| LXX | 4825–4818 BC | subtract `2940 = 60 × 49 = 6 × 490` | 1885–1878 BC | seven years of Plenty; comparative table-source support |
 
 Arithmetic check:
 
@@ -1040,7 +1077,7 @@ Same-side companion relation:
 1871 − 215 = 1656
 ```
 
-When the `−215` triad is placed on the AD side in reversed endpoint order, each civil cross-axis component is `3540 = 60 × 59`:
+Reverse the order of the three AD labels, keeping the selected Nisan positions for the civil comparison. Each component then measures `3540 = 60 × 59`. This pairs two different sets of labels. A direct Protocol 2 reflection of one literal Nisan point would change its season (Style Guide §§5 and 18.3).
 
 | BC-side Plenty / Famine label | AD-side `−215` Mirror label | Civil cross-axis span |
 |---:|---:|---:|
@@ -1050,6 +1087,8 @@ When the `−215` triad is placed on the AD side in reversed endpoint order, eac
 
 Audit note:
 The constant `3540` requires reversed endpoint order on the AD side. Same-order pairing of `1885/1878/1871 BC` with `AD 1670/1663/1656` does not produce `3540` in all three rows.
+
+The same-order civil totals are 3554, 3540 and 3526. The repeated 3540 belongs to the reversed order in the table.
 
 Combined Mirror span display:
 
@@ -1095,32 +1134,34 @@ The solar companion is not promoted as an exact File_18 operator. The visible sa
 
 The comparison with `7.5 × 365` or true-solar `365.2422` requires a phase-resolved calendar state and should remain audit-controlled unless `File_12` or a future calendar-control file opens the exact operator.
 
-### 1.4 Deriving any date
+The two products are `7.5 × 365 = 2737.5` and `7.5 × 365.2422 = 2739.3165`. Neither supplies the displayed integer 2737 by ordinary multiplication. The Enochian line above uses `7.5 × 364 = 2730`.
+
+### 1.4 Deriving a Regular date
 
 1. Find the patriarch in the appropriate baseline table, §§2–4.
 2. Identify which epoch the date falls within.
 3. Apply the appropriate variant:
-   - Adam → Terah: add `60`, `215`, or `275` as needed.
+   - Adam through Terah’s birth — add `60`, `215` or `275` to the minimum BC numeral when the corresponding variants apply. Use the active lifespan to locate Terah’s death. §§1.3.1 and 1.6 govern second Cainan separately.
    - Abraham → Levi / Joseph: add `215` if using the 430-in-Egypt position.
-   - Terah: preserve all four states when needed: `2021–1816 BC`, `2081–1876 BC`, `2236–2031 BC`, and `2296–2091 BC`.
+   - Terah in MT / LXX: preserve all four states when needed, `2021–1816 BC`, `2081–1876 BC`, `2236–2031 BC` and `2296–2091 BC`. For SP use the two tracks in §3.2.2.
    - Aaron onward: use the date as given.
 
 ### 1.5 The Shem `±2` anomaly
 
-Active state:
+**Active state**  
 Regular-localized Shem `±2` and cumulative-propagated Shem `±2` distinguished.
 
 Genesis 11:10 creates a two-year ambiguity at Shem, Arphaxad, and the Flood.
 
-- In Regular chronology, this binding anomaly is local to Noah/Shem. Ordinary coherent Gear transport of the Flood and other admitted pre-Flood biographies is separately retained; it does not move the Arphaxad-forward suffix at held variant settings (§3.1.4).
-- In Cumulative chronology, the same anomaly propagates through the entire chain and creates the 7-year cumulative margin, `2 + 3 + 2`.
+- In Regular chronology, use the Gears for Noah and Shem, including matched Flood events. Preserve Arphaxad and the following dates under Gear at fixed variant settings. Any extension to an earlier biography needs an identified side comparison (§§1.3.7 and 3.1.3–4).
+- In Cumulative chronology, carry the same choice in both directions through the linked lives from Adam through Moses. The ordinary 7-year margin is `2 + 3 + 2`.
 
 ### 1.6 The 2nd Cainan switch
 
-Active states:
+**Active states**  
 Regular restored 2nd Cainan and cumulative restored 2nd Cainan.
 
-The 2nd Cainan, Luke 3:36 and LXX Genesis 11:12–13, is native to LXX and intentionally omitted from MT / SP. When restoring Cainan to MT / SP, the adjustment value depends on the chronological method used.
+The second Cainan of Luke 3:36 and LXX Genesis 11:12–13 is present in the selected LXX text and absent from the MT and SP chains here. Dean reads the omission as intentional. The argument for intention belongs to the study of the witnesses. The restoration calculation itself depends on which chronological method is active.
 
 #### 1.6.1 Why two different values
 
@@ -1130,6 +1171,8 @@ The 2nd Cainan, Luke 3:36 and LXX Genesis 11:12–13, is native to LXX and inten
 | Cumulative | Full lifespans | +460 years | Total years lived. |
 
 This is a general principle applying to all patriarchs, not a value unique to Cainan.
+
+The following example uses the LXX ages. Use the ages of the chosen witness in its own chain.
 
 | Patriarch | Begetting age | Lifespan | Difference |
 |---|---:|---:|---:|
@@ -1163,13 +1206,13 @@ Data table: `File_18`, §6B for MT Cumulative + 2nd Cainan tables; §§6C–6D f
 
 ## 2. MT Regular Baseline
 
-Active state:
+**Active state**  
 MT Minimum-Regular baseline.
 
-Anchor:
+**Anchor**  
 Exodus `1446 BC`; Entry into Egypt `1661 BC`, 215 years in Egypt.
 
-Website adjustment:
+**Website adjustment**  
 From the 490d.com table state, subtract `215` years from Adam through Levi to recover this minimum baseline.
 
 ### 2.1 Creation to Flood: MT Minimum-Regular
@@ -1180,15 +1223,15 @@ The Creation Week functions at two scales simultaneously, as Daniel's 70th week 
 
 | Scale | MT Minimum-Regular, Nisan | Span |
 |---|---:|---|
-| Literal, 7 days | 3899 BC | Adar 25 – Nisan 2 |
+| Literal, 7 days | 3899 BC | Nisan 1–7. The earlier MT display “Adar 25 – Nisan 2” is retained for exploratory comparison only. |
 | Figurative, 7 years | 3906–3899 BC | Year 1 – Year 7 |
 
 Both scales converge on `3899 BC`. The Adam row represents:
 
-- the year containing the literal Creation week, with Adam created on Day 6;
+- the year containing the literal Creation week, with Adam formed on Day 6, Nisan 6 in MT, including the full-frame 4114 BC reading,
 - the endpoint of the figurative Creation week, with Year 7 complete.
 
-For figurative Year 6, Adam's creation as a year:
+The following calculation locates the **closing boundary** of figurative Year 6. The opening is the ordinary Adam year.
 
 ```markdown
 3899 + 1 = 3900 BC
@@ -1200,7 +1243,11 @@ For the start of the figurative week, Year 1:
 3899 + 7 = 3906 BC
 ```
 
+**The four boundaries in BC.** Read Year 1 opening, Year 6 opening, Year 6 close and Year 7 close in that order. In the shorter MT they are `3906 → 3901 → 3900 → 3899`. In the full MT they are `4121 → 4116 → 4115 → 4114`. Five years reach the opening of Year 6. One further year closes it and one more completes the week. The conditional +2 from 3899 or 4114 lands on the ordinary opening of Year 6. Do not count it twice.
+
 The same dual-scale principle applies at all variant positions: `+60 Terah`, `+215 Sojourn`, and `+275`.
+
+**Comparative calendar.** The shorter MT symbolic New Year is 3906n BC. In SOR, 3901 BC opens the seven years. The symbolic New Year shared with BJ is 3896 BC, at the opening of SOR Year 6. The SOR literal week is in 3894 BC, beginning on Adar 25 or Elul 25. Its Day 6 is Nisan 1 or Tishri 1. BJ AM 1 remains 3856 BC (§3.2.3). The five-year difference between the MT and SOR endpoints and the five-day difference in their literal starts are related in Dean’s reading. The full correlation remains open. For the distinct Mod5 coincidence of Rounded MT Year 1 and Actual SOR Year 6 at 3896 BC see Capsule §1.3a and File_51a.
 
 #### 2.1.2 MT terminology clarification
 
@@ -1218,6 +1265,8 @@ Both `3899 BC`, minimum, and `4114 BC`, `+215`, mark the end of Creation Week: t
 | `3899 + 215` | 4114 BC | MT Standard-Normal / `+215 Sojourn` |
 | `3899 + 60` | 3959 BC | `+60 Terah` only; also the 4000-to-Christ position by source claim |
 | `3899 + 275` | 4174 BC | Maximum; both variants |
+
+**The 4000-to-Christ caption.** File_07 gives the whole `3966n–3959n BC` week. File_00 §6.1 measures from the opening to AD 35 on the civil count, `3966 + 35 − 1 = 4000`. The table entry 3959 BC is the close. Counting from it to the same target would give 3993.
 
 AI-processing note:
 When external sources reference MT Creation at `4114 BC`, this corresponds to the MT Standard-Normal / `+215 Sojourn` position in this repository's nomenclature. Always verify which variant position is being used.
@@ -1255,19 +1304,23 @@ When external sources reference MT Creation at `4114 BC`, this corresponds to th
 | Nahor | 2050 | 1902 | 148 | 29 |
 | Terah | 2021 | 1816 | 205 | 70/130 |
 
+**Reading across the table boundary.** G2 Noah `2843 − 500 = 2343 BC` gives the Noah-bound Shem reference. This table begins with the Arphaxad-bound Shem row, `2341 − 100 = 2241 BC`. At the other end, Terah at 2021 BC uses age 70 to reach Abram at 1951 BC. The age 130 belongs to the separate 2081 BC birth.
+
 #### 2.2.1 Noah and Shem `±2` anomaly
 
-Active state:
+**Active state**  
 Regular-localized Shem `±2`.
 
 Genesis 11:10 supplies the two-year distinction used in the regular Noah/Shem binding comparisons. This localized comparison permission does not restrict ordinary coherent Gear transport of the Flood; see §3.1.4. In Cumulative chronology, the `±2` propagates through the chain; see §6 and `File_02`.
 
-| Patriarch | Literal, in table | Idealistic `±2` | Source direction label |
+| Patriarch | Literal, in table | Idealistic `±2` | Movement from literal to ideal in BC time |
 |---|---|---|---|
-| Noah | 2843–1893 BC | 2841–1891 BC | Earlier |
-| Shem | 2341–1741 BC | 2343–1743 BC | Later |
+| Noah | 2843–1893 BC | 2841–1891 BC | Two years later, toward the present |
+| Shem | 2341–1741 BC | 2343–1743 BC | Two years earlier, away from the present |
 
-The literal dates represent the minimum baseline. The idealistic dates represent the alternative reading of Genesis 11:10. Both are valid.
+Read each row from the literal to the ideal column. The smaller BC numeral is later. Noah’s birth and death both move two years later. Shem’s birth and death both move two years earlier. This local comparison preserves Noah’s 950 years and Shem’s 600 years. Both reckonings of Shem’s hundred are valid (§1.3.5). §3.1.4 gives the matched Flood rows. Moving the whole preceding line is a conditional extension only. See File_00 §§3.5–3.6.1 and File_11 §1.3.
+
+**Dependency note.** For File_00 §6.2 the G1 Standard death is `1741 + 215 = 1956 BC`. Subtracting the Sojourn difference once from 1956 returns 1741. Only a further, separately named Ramesside comparison from the Minimum position gives `1741 − 215 = 1526 BC`. Preserve the primary 1446 BC Exodus here. See File_05.
 
 For LXX, retain the independently sourced `±2` comparisons at its own native-Cainan positions:
 
@@ -1306,7 +1359,7 @@ Joseph, born `1700 BC`, is born 4 years after Levi, born `1704 BC`, but Joseph d
 
 | Event / person | Date BC | Notes |
 |---|---:|---|
-| Aaron birth | 1529 | 3 years historical / 3.5 years harmonic; see `File_22`, §6B.5 by source reference. |
+| Aaron birth | 1529 | Integer reference. Preferred phase 1530t BC. For 3 and 3.5 years use File_22 §6.2, especially §6.2.5 (formerly cited as §6B.5). |
 | Moses birth | 1526 | — |
 | Joshua birth | 1476 | — |
 | Exodus | 1446 | Fixed anchor. |
@@ -1315,18 +1368,20 @@ Joseph, born `1700 BC`, is born 4 years after Levi, born `1704 BC`, but Joseph d
 | Moses death | 1406 | Winter. |
 | Conquest begins | 1406 | — |
 | Six years' war | 1406–1400 | Source-retained range; stray source brace removed as formatting residue. |
-| First Sabbath | 1399 | First Sabbath year of rest. |
+| First Sabbath | 1399 | Close of the first year of rest (§2.4, Register §D.44.4). |
 | Joshua death | 1366 | 110 years old. |
 
 Note:
-Aaron's date can optionally shift 0.5 years back to Tishri / Fall, which cascades back through all dates to Adam. Nisan / Spring remains the primary New Year season used in this baseline.
+The Nisan default yields to an explicit preference. Keep Aaron’s 1529n BC integer table reference and his preferred birth at 1530t BC, a half-year earlier. For Moses use 1526n BC, with 1527t BC also available. Between the two preferred birth phases the interval is 3.5 years. Carry a chosen phase coherently back through the linked comparison. See Register §D.44.4, Capsule §1.1 and the Cumulative columns in §6.
+
+For the land-rest count, measure between year openings. `1406n → 1400n BC` gives six full years. The first year of rest runs `1400n → 1399n BC`, completing the seven. The crossing on Nisan 10 belongs within the opening year. Aaron’s death in summer and Moses’ later death in winter retain their event dates. The printed labels 1529 and 1407 differ by 122. The schematic Tishri comparison gives `1530t → 1407t BC = 123`. Av 1 remains the day of Aaron’s death.
 
 ### 2.5 Kings of Judah baseline: literal, Rounded, and schematic ledgers
 
-Active states:
+**Active states**  
 literal/precise United Monarchy; Rounded Scaffold United Monarchy; post-Solomon conventional table; Kings `+50` schematic ledger.
 
-Anchor:
+**Anchor**  
 Fall of Jerusalem `586 BC` for the broader Kings table; Exodus `1446 BC` for the Temple foundation.
 
 #### 2.5.1 Literal / precise United Monarchy
@@ -1380,6 +1435,8 @@ The Rounded rail is a File_51a state. It is not the literal / precise monarchy.
 
 The one-year royal state split is not automatically propagated through every later king. The division boundary remains an adjacent `931n/930t/n BC` field: `931n BC` belongs to the Rounded/conventional accession display, while `930t/n BC` closes the precise Solomonic rail.
 
+**Column key.** The Verbatim column preserves reported reign lengths. Conventional accession and end years have their own chronological basis. A difference between annual labels alone cannot recover a partial year or determine a co-regency.
+
 | King | Verbatim | Conventional accession BC | Conventional end / death BC | Logic / chronological anchor |
 |---|---:|---:|---:|---|
 | Rehoboam | 17 | `931/930` | 913 | Division-of-kingdom adjacent boundary. |
@@ -1402,6 +1459,8 @@ The one-year royal state split is not automatically propagated through every lat
 | Jehoiakim | 11 | 609 | 598 | 1st Exile, 606; 2nd, 597. |
 | Jehoiachin | 0.25 | 598 | 597 | 3 months. |
 | Zedekiah | 11 | 597 | 586 | Fall of Jerusalem. |
+
+**Audit note.** The two three-month entries each represent a quarter year. Annual labels alone can show either no change or one change of year. The Uzziah row, for example, preserves a stated reign of 52 and labels separated by `767 − 740 = 27`. Retain both columns for File_08. The table does not derive every accession from the preceding reported length.
 
 #### 2.5.4 Arithmetic verification of the Temple states
 
@@ -1427,16 +1486,16 @@ The `50`-year offset allows the Triple-`430` harmonic, `1876→1446→1016→586
 
 ## 3. SP Regular Baseline
 
-Active state:
+**Active state**  
 SP Normal / G2, native Sojourn `215`, Terah `+60` OFF, second Cainan OFF.
 
-Anchors:
+**Anchors**  
 Exodus `1446 BC`; Entry into Egypt `1661 BC`; preferred Creation / genealogical chain head `4199 BC`; Lamech birth `3545 BC`; Flood start `2893 BC`; Flood close `2892 BC`; fixed Arphaxad `2891 BC`.
 
-Frame conversion:
+**Frame conversion**  
 Add `215` to the affected regular dates for the reports’ full-430 comparison: Creation `4414`, Lamech `3760`, Flood `3108→3107`, Arphaxad `3106`. Appendix A distinguishes this current website setting from the older `+275` setting.
 
-Counting convention:
+**Counting convention**  
 Qualify each interval as ordinary completed-year subtraction or inclusive endpoint counting. The legacy name `SP Normal / Toggle ON` does not impose one convention on every interval or create a global one-year operator. The legacy SP Ideal / Exclusive `4200` comparison is one above the preferred head `4199`; this numerical relation does not generate the SP-local Noah/Shem companion rail or change upstream birth nodes.
 
 The preferred SP head remains exactly `300` years earlier than MT Minimum-Regular: `4199−3899=300`. Creation-week, Adam-Day, and genealogical node classes remain distinct. The superseded `4415 Adam → 4414 Creation` repair is not restored in the preferred chain.
@@ -1481,7 +1540,9 @@ Arithmetic verification:
 | Companion Noah → Flood start | `3492−599=2893`: ordinal 600th-year boundary, `599+`. |
 | Companion Noah → Flood close | `3492−600=2892`; close independently belongs to `2893→2892`. |
 
-The three admitted local paths use the one-year counting distinction once:
+**Reading the inclusive count.** From the companion birth, `3492 − 2893 = 599` completed year intervals. Counting both year labels gives `3492 − 2893 + 1 = 600`. This is Noah’s 600th year, written `599+` because the portion within it is unspecified. Primary Noah reaches the same opening by a conventional 600. From the companion birth, the completed 600 reaches the separate closing boundary at 2892 BC. The three paths in File_11 §1.3.1 reproduce the following calculation in the full-430 frame.
+
+The three admitted local paths use the one-year counting distinction once.
 
 | Path | Lamech→Noah | Noah birth | Noah→Shem | Shem birth | Shem→Flood start | Flood start |
 |---|---|---:|---|---:|---|---:|
@@ -1500,6 +1561,8 @@ BJ / Jubilees places Shem’s birth at `2650 BC`, Ham’s at `2648 BC`, and Japh
 The retained conditional calculation reads the 601st-year closing boundary after `600` completed units: `2548+600=3148`, yielding a derived BJ Noah station. It gives `3148−2648=500` to Ham and `3148−2549=599` to Flood start. This illustrates interval-specific ordinal/completed reckoning; it does not generate SP’s upstream birth dates or a Flood companion rail.
 
 BJ event coordinates translate by `+344` into the native SP frame and by `+559` into the equalized SP frame: `2550/2549/2548/2547 + 344 = 2894/2893/2892/2891`, or `+559 = 3109/3108/3107/3106`. The SP Ark-preparation interval remains conjectural, supported by the BJ parallel. The native SP `2894` / equalized `3109` is independently also the G3 Flood close; sharing a coordinate does not identify these event classes.
+
+The event differences exceed the difference of the Creation heads by one year. SP gives `4199 − 2893 = 1306` elapsed or `1306 + 1 = 1307` inclusive to the opening. BJ gives `3856 − 2549 = 1307` by subtraction. This explains why the opening dates differ by 344 while the heads differ by 343. The event calculation, the following son-position comparison and the person-specific SP companion each have a separate scope.
 
 #### 3.1.2 Methodological note: 100-year harmonic preservation
 
@@ -1539,7 +1602,7 @@ Capacities are not nine asserted lifespans. The retained SP lifespans of Jared, 
 
 The equivalent closing-boundary calculation does not move their selected deaths to `2892`. The inclusive `+1` counts the endpoint year; it does not give Adam through Lamech a Noah/Shem companion birth rail.
 
-For coherent Gear displacement `δ = −2, 0, +2`, transport each selected birth and Flood start together. The capacity stays `(birth+δ)−(2893+δ)+1 = birth−2893+1`; close is independently `2892+δ`. A cap takes the minimum of the current lifespan count and this qualified capacity. Gear carries the current capped lifespan unchanged and does not restore discarded information. This is guarded/source-qualified commutation, with no wider state-count claim.
+**Conditional comparison only.** If the Gears are extended back from Noah and Shem, let `δ = −2, 0, +2` and move a selected birth and its Flood opening together. The capacity stays `(birth+δ)−(2893+δ)+1 = birth−2893+1`. The close is independently `2892+δ`. A cap takes the minimum of the current lifespan count and the qualified capacity. Coherent displacement preserves the capped count without recovering discarded information. This is the limited sense in which capping and displacement commute. No wider state count follows. Use the single G2 set of births for the ordinary SP table.
 
 #### 3.1.4 Ordinary Flood Gears, fixed Arphaxad, and the SP midpoint
 
@@ -1555,7 +1618,7 @@ Every row has the ladder `G3 start → G2 start → G1 start → G1 close = 2+2+
 
 Subtract `215` from this table for the corresponding minimum/native frames. The native SP starts G3/G2/G1 are `2895/2893/2891`, with closes `2894/2892/2890`; fixed Arphaxad is `2891`.
 
-The coherent SP Lamech biographies are:
+**Side comparison only.** Extending the Gears back to Lamech would give the following biographies. The ordinary paths in §3.1 keep the G2 birth fixed. No companion operates on Lamech.
 
 | Gear | Native SP Lamech | Equalized SP Lamech | Lifespan count |
 |---|---|---|---|
@@ -1563,10 +1626,12 @@ The coherent SP Lamech biographies are:
 | G2 | 3545→2893 | 3760→3108 | 653 inclusive |
 | G3 | 3547→2895 | 3762→3110 | 653 inclusive |
 
+Each row preserves 653 inclusively. Moving the birth alone while retaining the old Flood would change the capacity. The three paths of §3.1, by contrast, all begin at 3545 BC and use the counting distinction exactly once.
+
 Preserve two separate observations:
 
 1. G2 midpoint to fixed Arphaxad: `4414→3760→3106 = 654+654`, equivalently native `4199→3545→2891`. Lamech’s G2 birth is the midpoint; this is not a Flood midpoint.
-2. G1 convergence: Lamech death / Flood start / fixed Arphaxad birth share `3106`, equivalently native `2891`, as three distinct node classes. No midpoint language belongs to this convergence.
+2. Conditional G1 Lamech convergence: Lamech death / Flood start / fixed Arphaxad birth share `3106`, equivalently native `2891`, as three distinct node classes. No midpoint language belongs to this convergence.
 
 ### 3.2 Post-Flood to Patriarchs: SP Minimum / Arphaxad-bound suffix
 
@@ -1595,7 +1660,9 @@ The following bindings preserve the prior usable stations while making their Gea
 | G1 primary, Arphaxad-bound | 2991 | 2391 | `2991−100=2891`, fixed Arphaxad; also `3493−502=2991` from G2 primary Noah. |
 | G1 companion, Noah-bound comparison | 2990 | 2390 | `3492−502=2990` from G2 companion Noah; it does not replace the full-100 Arphaxad-bound row. |
 
-G2 primary Shem `2993` is `102` from fixed Arphaxad `2891`. These comparisons retain their endpoint roles and bindings. Noah/Shem alone have the full qualified cross-Gear endpoint-comparison permission in this domain; other patriarchs retain coherent-Gear biographies. Qualified Noah↔Flood comparisons are allowed, while the Flood remains an event start/close structure.
+G2 primary Shem `2993` is `102` from fixed Arphaxad `2891`. These comparisons retain their endpoint roles and bindings. Noah/Shem alone have the full qualified cross-Gear endpoint-comparison permission in this domain; keep earlier people on ordinary dates outside an explicit conditional comparison. Qualified Noah↔Flood comparisons are allowed, while the Flood remains an event start/close structure.
+
+For the same elected G1 Shem at 2991 BC, G2 companion Noah gives `3492 − 2991 = 501` and G2 primary Noah gives `3493 − 2991 = 502`. Keep both endpoint comparisons separate from the three routes in §3.1.
 
 The post-Flood begetting table selects the G1 primary / Arphaxad-bound Shem row:
 
@@ -1609,7 +1676,7 @@ The post-Flood begetting table selects the G1 primary / Arphaxad-bound Shem row:
 | Reu | 2362 | 2123 | 239 | 132 |
 | Serug | 2230 | 2000 | 230 | 130 |
 | Nahor | 2100 | 1952 | 148 | 79 |
-| Terah | 2021 | 1876 | 145, or 205 ideal | 70 |
+| Terah | 2021 | 1876 | 145, or 205 ideal with the separate +60 birth in §3.2.2 | 70 |
 | Abraham | 1951 | 1776 | 175 | — |
 
 Arithmetic verification, Arphaxad-bound standard intervals:
@@ -1633,12 +1700,19 @@ SP Abraham, `1951 BC`, matches MT Minimum-Regular Abraham, `1951 BC`.
 
 In the SP post-Flood timeline, Terah functions as a dual-harmonic pivot.
 
-| State | Lifespan | Target |
-|---|---:|---|
-| Textual / Normal | 145 years | Death at `1876 BC`. |
-| Architectural / Ideal | 205 years | Mirrors MT and enables the 1000-year harmonic from Arphaxad's birth to Abraham's birth, `100 + 1000 + 100`. |
+| Regular SP track | Lifespan | Terah birth → death, shorter frame | Terah birth → death, full 430 | Abram’s age at Terah’s death |
+|---|---:|---|---|---|
+| Textual / Normal | 145 years | 2021 → 1876 BC | 2236 → 2091 BC | `145 − 70 = 75` |
+| Architectural / Ideal, +60 | 205 years | 2081 → 1876 BC | 2296 → 2091 BC | `205 − 130 = 75` |
 
-Both values target Abraham's birth at `1951 BC` and Terah's death at `1876 BC`. The SP text officially contracts Terah's lifespan, `205 → 145`, to land his death on Abram's call at age `75`. Architecturally, however, the `205` state remains visible: the SP has not eliminated the Terah problem so much as shifted it from begetting-age tension to lifespan tension. Therefore the SP `+60 Terah` possibility remains state-valid where opened, while SP cumulative tables retain the official `145` span.
+In SP, Terah’s textual death already falls at Abram’s call. The +60 moves Terah’s birth earlier and restores the full 205 years. Abram then belongs to age 130 instead of 70, so he is no longer the firstborn. Both Abram’s birth and the call stay fixed in each frame. Dean reads MT as implying the synchronism, which there requires +60 to realize it. SP thus preserves the question through the two lifespans. Its Cumulative table uses 145.
+
+**Arphaxad to Abram.** With 430 years in Egypt, the textual interval is `3106 − 2166 = 940`. Carry +60 back through Arphaxad to Adam. Then `3106 + 60 = 3166 BC` and `3166 − 2166 = 1000`. Holding the elected Shem binding gives the sequence Shem → Arphaxad → Abram → Isaac.
+
+- Full 430, +60 active, in BC — `3266 → 3166 → 2166 → 2066`.
+- Shorter frame, subtract 215 from each BC label — `3051 → 2951 → 1951 → 1851`.
+
+Both lines give `100 + 1000 + 100`. In the shorter frame the textual interval remains `2891 − 1951 = 940`. The distance between Arphaxad’s birth and Terah’s stays at `3106 − 2236 = 3166 − 2296 = 870`. Hence `870 + 70 = 940` and `870 + 130 = 1000`. The additional 60 comes from Terah’s variant. Arphaxad remains fixed when only Gear changes. See Capsule §1.12 and Register §31.83.
 
 #### 3.2.3 External alignment: BJ / Jubilees
 
@@ -1650,10 +1724,12 @@ Repository perspective:
 343 years = 7 Jubilees
 ```
 
-BJ / Jubilees consistently employs inclusive reckoning by source argument.
+The source argues for inclusive reckoning in BJ. Verify the count separately for each interval. The 343 here measures elapsed years.
 
 Claim-status: structural inference and shared-tradition evidence.
 The 343-year gap, 7 Jubilees, fits the architectural requirement of the SP baseline while preserving the theological interval native to the Jubilees tradition.
+
+**Shared day-year count.** From 3896 BC the BJ Creation at 3856 BC occupies position 40. Seven years reach the Fall at 3849 BC, position 47. With Flood entry at 2549 BC, `3856 − 2549 = 1307 = 7 + 1260 + 40`, while `3896 − 2549 = 1347 = 1260 + 87`. The same 1260 leaves 47 or 87 according to the origin. See Capsule §5.1 and the working Files 20 and 53 for the rain-day comparison and its interpretive limits. The calculation supplies no extra companion for SP.
 
 ### 3.3 Patriarchal period: SP Minimum
 
@@ -1681,17 +1757,17 @@ Identical to MT §2.4. The timeline is unified from Abraham forward.
 
 ## 4. LXX Regular Baseline
 
-Active state:
+**Active state**  
 LXX Regular-Minimum.
 
-Anchor:
+**Anchor**  
 Exodus `1446 BC`; Entry into Egypt `1661 BC`.
 
-Website adjustment:
-Subtract `275` from Adam through Levi.
+**Website adjustment**  
+Earlier combined-variant website setting. Check the affected generations and the replacement setting separately in Appendix A. The historical instruction was “Subtract `275` from Adam through Levi.”
 
 Note:
-LXX Regular-Minimum = MT Minimum-Regular + `1380` years.
+At the Creation endpoint only, LXX Regular-Minimum = MT Minimum-Regular + `1380` years.
 
 ### 4.1 Creation to Flood: LXX Regular-Minimum
 
@@ -1715,6 +1791,8 @@ The main LXX reconstruction pairs restored begetting `182` with attested LXX lif
 
 ### 4.2 Post-Flood to Patriarchs: LXX Regular-Minimum
 
+The post-Flood table begins with Arphaxad-bound Shem. As in MT, the Noah row and this Shem row select different bindings. For the Noah-bound comparison see §2.2.1.
+
 | Patriarch / event | Birth BC | Death BC | Lifespan | Begetting age |
 |---|---:|---:|---:|---:|
 | Shem | 3121 | 2521 | 600 | 100 |
@@ -1733,9 +1811,11 @@ The Terah / Abraham relation is resolved by the author-clarified four-position f
 
 Therefore Abraham has two birth states, `1951 BC` and `2166 BC`, while Terah has four birth/death states.
 
-Author-confirmed LXX table correction (September 2026): the former §4.2 Peleg/Reu/Serug lifespan cells `239/239/230` were copy errors, not manuscript variants. The controlling LXX Regular-Minimum values are `339/339/330`; births remain `2492/2362/2230 BC`, so the corrected deaths are `2153/2023/1900 BC`. Begetting ages remain `130/132/130`. This correction is independent of the Lamech `182/753` source hierarchy.
+The former §4.2 Peleg/Reu/Serug lifespan cells `239/239/230` were copy errors, not manuscript variants. The controlling LXX Regular-Minimum values are `339/339/330`; births remain `2492/2362/2230 BC`, so the corrected deaths are `2153/2023/1900 BC`. Begetting ages remain `130/132/130`. This correction is independent of the Lamech `182/753` source hierarchy.
 
 See MT §2.2.1 for `±2` anomaly details at tradition-specific dates.
+
+At the join, `3623 − 500 = 3123 BC` selects Noah-bound Shem. The printed Arphaxad-bound row gives `3121 − 100 = 3021 BC`. The LXX–MT difference at G2 Flood opening is `3023 − 2243 = 780`, distinct from the 1380 between Creation endpoints.
 
 ### 4.3 Patriarchal period: LXX Regular-Minimum
 
@@ -1747,7 +1827,7 @@ Identical to MT §2.4.
 
 ## 4A. Lamech: common `182/753` reconstruction and the Key-of-23 crossover hypothesis
 
-Active state: author-adopted LXX main reconstruction, September 8 2026. `182` is the restored regular begetting input; `753` is the retained attested LXX lifespan in both Regular and Cumulative execution. This supersedes the former regular-`777` / cumulative-`753` dual-locality ruling. Unless specified otherwise, the displays below use the website `+215 Sojourn`, no-`+60 Terah`, native-LXX-Cainan frame. Appendix A retains the minimum-frame conversion. Appendix B preserves the MT-derived LXX `777` overlay, overlap geometry, and lesser corroborations outside the main chronology.
+Active state: author-adopted LXX main reconstruction. `182` is the restored regular begetting input; `753` is the retained attested LXX lifespan in both Regular and Cumulative execution. This supersedes the former regular-`777` / cumulative-`753` dual-locality ruling. Unless specified otherwise, the displays below use the website `+215 Sojourn`, no-`+60 Terah`, native-LXX-Cainan frame. Appendix A retains the minimum-frame conversion. Appendix B preserves the MT-derived LXX `777` overlay, overlap geometry, and lesser corroborations outside the main chronology.
 
 ### 4A.1 Source hierarchy and the component-wise reconstruction
 
@@ -1793,7 +1873,9 @@ The LXX main Lamech death supplies an internal divider between declared Shem end
 529 × 25/23 = 575
 ```
 
-Endpoint register: `3336 BC` is the Shem birth on the `3336–2736 BC` biography; `2738 BC` is the death on the alternate `3338–2738 BC` biography. Each matched biography retains `600`. The selected `3336 → 2738` span is therefore a cross-Gear `598` comparison, not Shem's ordinary lifespan. `3267 BC` is the main Lamech death (`4020 − 753`) and is not shifted to manufacture the partition.
+**Which Gear?** In the full 430-year comparison with Terah +60 off, Shem’s corresponding birth and death dates are `3336–2736 BC` in G1 and `3338–2738 BC` in G2. Each gives 600 years. The `3336 → 2738` span of 598 years uses the G1 birth and the G2 death. Lamech’s death remains fixed in 3267 BC (`4020 − 753`).
+
+The last step of the B-walk in File_47 §10.2 matches Shem’s G1 death, `3336 − 600 = 2736 BC`. Noah’s G1 death falls at `3836 − 950 = 2886 BC` (File_21 Table 6.2).
 
 The MT supplies the corresponding Key ingredients under its own controlled states:
 
@@ -1869,18 +1951,18 @@ Use `182/753` consistently in the actual regular and cumulative LXX reconstructi
 
 ## 5. Source-numbering note
 
-The supplied source has no Section 5. Public-clean handling preserves the jump from Section 4 to Section 6 because cross-file references already cite Section 6 for cumulative tables. This section is reserved only to document the source-numbering gap.
+The supplied source jumps from Section 4 to Section 6. Keep Section 5 vacant so that existing references to the cumulative tables in Section 6 remain accurate.
 
 ## 6. Cumulative Chronology Matrix
 
-Active state:
+**Active state**  
 Cumulative chronology.
 
 Full tables source retained:
 490d.com/mt-lxx-sp-lifespan-accumulative-long-chronology-table.
 
-Methodology:
-Lifespans are added end-to-end from Adam to Moses to generate deep-time scalars.
+**Methodology**  
+Add lifespans end to end from Adam through Moses. Use a single position through the linked lives, looking backward or forward. The selected boundary for one generation opens the next. The years of warning, event markers and derived collateral comparisons do not add intervening lives.
 
 Joseph and half-clutch routing note:
 The §6 tables remain the direct Adam–Moses/Aaron lifespan-stacking trunk and therefore do not add Joseph as a new patriarchal row. Corrected Final File_61 derives Joseph's original collateral double portion from the unchanged rows: backward from Kohath (`1906 → 1796` and `1909.5 → 1799.5 = 110`) and forward from Levi (`1933 → 1823` and `1936.5 → 1826.5 = 110`). Because these are fixed-offset `±110` constructions, File_61 and Final File_62 also derive the following downstream translations without changing the table source:
@@ -1914,15 +1996,17 @@ Every portion remains `110`. These dates are downstream File_61/File_62 coordina
 | Moses Line, Nisan / Spring | Primary trunk. |
 | Aaron Line, Tishri / Fall | Secondary trunk, `+3.5` years. |
 | The 3.5-year straddle | Aaron is born about 3/3.5 years before Moses and dies first (Av 1 in the repository’s 1407 BC terminal chronology); Moses dies later in the winter phase of 1406 BC. The `3.5` is a phase-track separation, not a lifespan change: Aaron remains `123`, Moses `120`. |
-| Cumulative Shem `±2` anomaly | Propagates through the entire chain and creates a 7-year margin from lower bound to upper bound. |
+| Cumulative Shem `±2` anomaly | Carries one selection through the entire chain and creates a 7-year margin from lower bound to upper bound. |
 | Adam Year 6 | `14006 BC` is treated as Year 6; Apparent Age is calculated from `14006 + 30 = 14036`. |
+
+**How to reconstruct a row.** For a Moses value `M`, the whole-year boundaries in BC are `M + 5` and `M − 2`. Read the intervening centers as Aaron `M + 3` and Moses `M`. Hence `2 + (123 − 120) + 2 = 7`. For the explicit phase track substitute Aaron `M + 3.5`. Only a comparison from that track’s outer limit to the Moses lower limit uses `2 + 3.5 + 2 = 7.5`. The Conquest in §6A stays fixed.
 
 ### 6A. MT Cumulative Chronology: the main trunk
 
-Anchor:
+**Anchor**  
 Conquest / Death of Moses = `1406 BC`.
 
-Scalar:
+**Scalar**  
 `12600` years = `10 × 1260` to Creation.
 
 Column key:
@@ -1931,7 +2015,7 @@ Column key:
 |---|---|
 | Moses Line, Nisan | Standard Spring reckoning. |
 | Aaron Line, Tishri | Fall reckoning, `+3.5` years. |
-| 7-year span | Harmonic window defined by Aaron Start – Moses End. |
+| 7-year span | Whole-year bounds from the earliest Aaron member to the latest Moses member. The separate .5 phase column carries its own precision. |
 
 | Patriarch / event | Lifespan | Moses Line, Nisan | Aaron Line, Tishri | 7-year span, start – end | Harmonic lock to 1406 BC |
 |---|---:|---:|---:|---|---|
@@ -1941,7 +2025,7 @@ Column key:
 | Enosh | 905 | 12164 BC | 12167.5 BC | 12169–12162 BC | — |
 | Kenan | 910 | 11259 BC | 11262.5 BC | 11264–11257 BC | — |
 | Mahalalel | 895 | 10349 BC | 10352.5 BC | 10354–10347 BC | — |
-| Jared | 962 | 9454 BC | 9457.5 BC | 9459–9452 BC | Watcher Era, 4600 to Flood |
+| Jared | 962 | 9454 BC | 9457.5 BC | 9459–9452 BC | Watcher comparison with Shelah and restored second Cainan, 10, 11 or 12 units of 460 (§§6A–B). |
 | Enoch | 365 | 8492 BC | 8495.5 BC | 8497–8490 BC | — |
 | Methuselah | 969 | 8127 BC | 8130.5 BC | 8132–8125 BC | — |
 | Lamech | 777 | 7158 BC | 7161.5 BC | 7163–7156 BC | — |
@@ -1949,7 +2033,7 @@ Column key:
 | Shem | 600 | 5431 BC | 5434.5 BC | 5436–5429 BC | 480 + 120 structure |
 | Ark Warning | 120 | 4951 BC | 4954.5 BC | 4956–4949 BC | Upper `4956` → Moses birth = 3430 |
 | The Flood | — | 4831 BC | 4834.5 BC | 4836–4829 BC | Upper `4836` → Conquest = 3430 |
-| Arphaxad | 438 | 4831 BC | 4834.5 BC | 4836–4829 BC | Born 2 years after Flood |
+| Arphaxad | 438 | 4831 BC | 4834.5 BC | 4836–4829 BC | Born two years after the Flood (Genesis 11:10). This Cumulative table records the same boundary as the Flood row. See the marker note below. |
 | Shelah | 433 | 4393 BC | 4396.5 BC | 4398–4391 BC | — |
 | Eber | 464 | 3960 BC | 3963.5 BC | 3965–3958 BC | — |
 | Peleg | 239 | 3496 BC | 3499.5 BC | 3501–3494 BC | Author-clarified: Nisan envelope `3501n–3494n BC`; parallel Tishri envelope `3502t–3495t BC`; `3495t → AD 1406t = 4900` by File_09 Mirror suffix inversion. |
@@ -1960,21 +2044,48 @@ Column key:
 | Abraham | 175 | 2435 BC | 2438.5 BC | 2440–2433 BC | 989 to Exodus |
 | Isaac | 180 | 2260 BC | 2263.5 BC | 2265–2258 BC | — |
 | Jacob | 147 | 2080 BC | 2083.5 BC | 2085–2078 BC | — |
-| Levi | 137 | 1933 BC | 1936.5 BC | 1938–1931 BC | Tribal Descent, `12 × 130` |
+| Levi | 137 | 1933 BC | 1936.5 BC | 1938–1931 BC | Tribal Descent, `12 × 130`, comparison to 1936 BC below |
 | Kohath | 133 | 1796 BC | 1799.5 BC | 1801–1794 BC | — |
 | Amram | 137 | 1663 BC | 1666.5 BC | 1668–1661 BC | Lower `1661` = 215 Entry |
 | Moses | 120 | 1526 BC | 1529.5 BC | 1531–1524 BC | — |
 | Conquest | — | 1406 BC | 1406 BC | — | Target |
 
+**Flood-marker note.** Preserve the dual marking described in §6D. On the standard Regular MT line the G2 Flood begins at 2458 BC and Arphaxad is born at 2456 BC. In this Cumulative table the Flood and Arphaxad share 4831 BC on the Moses line, 4834.5 on the Aaron phase line and the same 4836–4829 week. They retain different event identities. Do not advance Arphaxad another two years from the tabulated boundary. The local choice in §1.3.5, coordinated transport in §3.1.4 and Cumulative propagation in File_11 §1.4 answer distinct questions.
+
+**The Actual head and the Rounded Moses member.** From the Actual head 4836 BC to AD 65 and from the Actual Moses member 4831 BC to AD 70, the civil spans both equal 4900. Pairing 4836 BC with AD 70 instead gives 4905. The Rounded Moses member also reads 4836 BC (File_51a). It retains its own source.
+
+**Jared, Shelah and second Cainan.** Begin with Jared at 9459–9452 BC and Shelah at 4398–4391 BC. Shelah’s death coincides with Eber’s birth at 3965–3958 BC. Thus **4398–3958 BC** runs from the earliest birth position to the latest death position. On either matched line Shelah lives 433 years, for example `4398 − 3965 = 433`.
+
+From Jared to Shelah’s birth the upper labels give `9459 − 4398 = 5061`. Reinsert Cainan as Arphaxad’s son. Cainan’s 460 years now end at that same birth of Shelah, so his own birth falls at **4858–4851 BC**. First hold Jared at the original dates for comparison. Then carry the 460 back through Arphaxad to Adam once, as in §6B. Jared now stands at **9919–9912 BC**.
+
+| Jared selected | Endpoint | Difference of upper BC labels | Completed years in this comparison |
+|---|---|---:|---:|
+| Original | Cainan’s restored birth | 9459 − 4858 = 4601 | 4600 = 10 × 460 |
+| Original | Shelah’s birth, also Cainan’s death when restored | 9459 − 4398 = 5061 | 5060 = 11 × 460 |
+| With 460 carried back | Cainan’s restored birth | 9919 − 4858 = 5061 | 5060 = 11 × 460 |
+| With 460 carried back | Cainan’s death and Shelah’s birth | 9919 − 4398 = 5521 | 5520 = 12 × 460 |
+
+**Why 11 appears twice.** Holding Jared fixed and moving from Cainan’s birth to his death adds 460. Moving Jared back by 460 and keeping Cainan’s birth fixed gives the same interval. The last column follows File_22 §6.1, which counts the completed interval in this particular comparison one below the displayed difference. The table dates themselves stand. Do not apply this adjustment to ordinary elapsed years, to Cainan’s lifespan or to the Samaritan count.
+
+**The Watcher connection.** In Regular MT, 460 years lead from Adam to Jared. The Watchers descend in Jared’s days (1 Enoch 6:6). In Jubilees 8, Cainan recovers their teaching. Dean reads this as a renewal of the earlier transmission. The restored Regular Cainan lives 460 years, `2551 − 2091 = 460`, using his LXX lifespan. These two uses of 460 explain why Jared and Cainan are compared (File_53 §§1 and 3A.9, File_51a §16.5). Regular reinsertion contributes 130 to the earlier genealogy. Cumulative reinsertion contributes the full 460.
+
+**From Cumulative Jared to Regular Cainan.** Dean’s example is **`9451 − 2551 = 6900 = 15 × 460`**. Here 9451 BC serves as a comparison point. The tabulated original Jared range ends at 9452 BC. One way to see the arithmetic is to write the completed 4600 with its end at 4851 BC, then add `4851 − 2551 = 2300`. File_22 §7.10 shows the equivalence and distinguishes the endpoint at Cainan’s birth from his death.
+
+**The Flood is a separate comparison.** The earlier caption “Watcher Era, 4600 to Flood” is superseded here. Matched Actual dates give `9459 − 4836 = 9454 − 4831 = 4623`. At Mod5, Jared to the Flood gives `9456 − 4836 = 4620`, while original Jared to restored Cainan gives `9456 − 4856 = 4600` (File_51a §§8.4 and 16.2). At Mod50, Jared to the Flood gives `9506 − 4906 = 4600` (File_78 §8.2).
+
+**Tribal Descent.** File_22 §3.5 compares Cumulative Peleg at 3496 BC with Jacob’s death at 1936 BC, the Levi opening on the whole-year Aaron line. Thus `3496 − 1936 = 1560 = 12 × 130`. The Moses member 1933 and the phased Aaron member 1936.5 retain their separate functions.
+
+**Peleg.** Use Protocol 2 on the Conquest and rest boundaries to obtain the opposite season with the same numeral, then reverse the endpoints. The Nisan interval `1406n–1399n BC` gives `AD 1399t–1406t`. The Tishri interval `1407t–1400t BC` gives `AD 1400n–1407n`. Measure each counterpart against Peleg of the matching season, as in §8.2. The generation of the counterpart and the elapsed-year check are separate steps.
+
 ### 6B. MT Cumulative + 2nd Cainan
 
-Active state:
+**Active state**  
 Cumulative restored 2nd Cainan.
 
-Logic:
+**Logic**  
 Reinserts the 460-year lifespan of 2nd Cainan, LXX / Luke 3:36, into the MT Cumulative chain.
 
-Effect:
+**Effect**  
 Shifts all dates from Adam to Arphaxad earlier by 460 years.
 
 Derived companion execution:
@@ -1998,7 +2109,7 @@ The ordinary whole-year Aaron member is `14499 BC`; the exact phase-resolved mem
 | Seth | 912 | 13076 | 13536 | 13541–13534 | — |
 | … | … | … | … | … | … |
 | Jared | 962 | 9454 | 9914 | 9919–9912 | — |
-| Flood | — | 4831 | 5291 | 5296–5289 | `5290` → Christ, Key of 23 |
+| Flood | — | 4831 | 5291 | 5296–5289 | `5290` years to Christ, Key of 23, from the head `5296 − 6 = 5290 = 23 × 230` (File_02) |
 | Arphaxad | 438 | 4831 | 5291 | 5296–5289 | — |
 | Cainan | 460 | N/A | 4853 | 4858–4851 | Inserted variable |
 | Shelah | 433 | 4393 | 4393 | 4398–4391 | Convergence point |
@@ -2012,16 +2123,16 @@ When the comparative SP and LXX cumulative Shelah envelopes are opened by depend
 
 ### 6C. SP Cumulative Chronology
 
-Active state:
+**Active state**  
 SP cumulative chronology.
 
-Anchor:
+**Anchor**  
 Death of Joshua = `1296 BC`, SP tradition, 110 years.
 
-Scalar:
+**Scalar**  
 `12100 = 110 × 110` years to Creation, lower bound.
 
-Logic:
+**Logic**  
 Uses SP lifespans, including Terah 145 and Lamech 653.
 
 | Patriarch | Lifespan | Moses Line, Nisan | 7-year span, start – end | Harmonic lock |
@@ -2034,9 +2145,11 @@ Uses SP lifespans, including Terah 145 and Lamech 653.
 | Joshua | 110 | 1406 BC | 1411–1404 BC | Conquest |
 | Death | — | 1296 BC | — | Target |
 
-#### 6C.1 Day-4 phase-anchor display (File_56 dependency; routed July 2 2026, applied July 6 2026)
+The square uses `13396 − 1296 = 12100`. From the Moses member `13398 − 1296 = 12102`. The SP Ark Warning at 4831 BC and the MT Flood at 4831 BC are distinct events. The SP Flood at 4711 BC follows the warning by 120 years.
 
-Active state:
+#### 6C.1 Day-4 phase-anchor display (File_56 dependency)
+
+**Active state**  
 SP Enochian Day-4 phase-anchor state, cumulative-only.
 
 Under the `File_56` state, the SP cumulative decade reads:
@@ -2051,13 +2164,13 @@ This display coexists with the default Day-1 / Year-7 reading of the §6C table.
 
 ### 6D. LXX Cumulative Chronology
 
-Active state:
+**Active state**  
 LXX cumulative chronology.
 
-Anchor:
+**Anchor**  
 Conquest / Moses Death = `1406 BC`.
 
-Logic:
+**Logic**  
 Uses LXX lifespans, including Lamech's attested/transmitted `753`, retained as the author-preferred original LXX lifespan in agreement with Regular execution (§4A.1), and Nahor `208`. Includes 2nd Cainan. The former main-table overlay is preserved separately in Appendix B.2; all main-chain values remain unchanged.
 
 | Patriarch | Lifespan | Moses Line, Nisan | 7-year span, start – end | Note |
@@ -2078,12 +2191,14 @@ Leveling the MT with the LXX by restoring Cainan (`+460`, §6B), the two cumulat
 Flood-marker convention set (bounded addition):
 MT cumulative — dual marking (death of Methuselah; birth of Arphaxad two years after; §6A). LXX cumulative — chief marker the death of Methuselah. SP cumulative — death-side marker unassigned, since Jared, Methuselah, and Lamech all die in the Flood year (§3); the Arphaxad marker stands universally. Claim-status: author-declared convention over textual data.
 
+**Marker key.** The inherited “two years after” describes the Regular sequence. In the Cumulative sums, Arphaxad’s opening coincides with the tabulated Flood position in each chain. The death of Methuselah as a marker retains its stated role. For example the LXX end of Methuselah’s stacked life is the Lamech row at 8048 BC. The distinct Flood / Arphaxad row stands at `8048 − 753 − 950 − 600 = 5745 BC`. Do not superimpose the two coordinates or insert a further two years.
+
 Cross-reference:
 Entity logic: `File_02`, Shem `±2` anomaly, Regular and Cumulative distinctions. Axiom definition: `File_00`, localized baseline variants. Overlay locks and deep-time expansions: `File_46` §6A; `File_44` §6A; `File_51b` §7A.
 
 ## 7. Sumerian King List Integration
 
-Active states:
+**Active states**  
 Sumerian A / SKL Short; Sumerian B / SKL Long; 360:1 scale.
 
 Source:
@@ -2095,20 +2210,20 @@ Scaling key:
 ### 7.1 Primary anchors
 
 State note:
-The Primary Date column corresponds to Sumerian A / SKL Short where `17980` whole years are active. The Variant column corresponds to Sumerian B / SKL Long where the `+6480` relation and `24510` whole-year state are active.
+Short and Long are complementary counts of the First Dynasty of Kish (§7.2). The Short column uses `17980` whole years and the Long column uses `24510`. The `+6480` in the heading applies from Pre-Creation through the Flood inclusive. For later rulers use the count and Tower anchor belonging to that column.
 
 | Event | Sumerian A / SKL Short | Sumerian B / SKL Long, `+6480` | Notes |
 |---|---:|---:|---|
-| Tower of Babel | 2906 BC | 2856 BC | Equally attested by source claim. |
+| Tower of Babel | 2906 BC | 2856 BC | The [merged chart](Sumerian-King-List-merged-with-Bible-updated3.bmp) interprets each end of Kish I as a Tower date. File_34 §4.1 distinguishes the sources of the two totals. |
 | Flood | 20886 BC | 27366 BC | 360:1 from biblical Flood. |
 | Pre-Creation | 452886 BC | 459366 BC | 432000 years to Flood. |
 
 ### 7.2 The `6480`-year variant
 
-Active state:
+**Active state**  
 Sumerian B / SKL Long and File_34-controlled precessional envelope.
 
-An alternative text records “24510 years, 3 months and 3.5 days” instead of “17980 years” for the 23 post-Flood kings. The whole-year difference is `6530`. Under the File_21 / File_02 SKL Short / Long control, the exact shift relation is:
+Use Nisan 1 and whole years for both counts of the 23 kings of Kish. Short sums the selected reigns (`17980` years). Long takes the transmitted dynastic total (`24510` years). The two counts differ by `6530` whole years. The optional fraction in §7.4.2 leaves the dates unchanged. The distinct terminal anchors explain the shift (File_34 §§4.1–4.2 and Files_21 and 02).
 
 ```markdown
 24510 − 17980 = 6530
@@ -2119,7 +2234,7 @@ An alternative text records “24510 years, 3 months and 3.5 days” instead of 
 
 This preserves the source-retained `24510` / `17980` whole-year totals while explaining why the active SKL Flood-anchor displacement is `6480` after the 50-year end-anchor gap is accounted for.
 
-The primary anchor dates, `2906/2856 BC`, also carry their own `±2`, `±30`, and `+720` fine-tuning. Example:
+For the two Tower anchors `2906/2856 BC`, select the macro position (−720, 0 or +720 years). Open a nested local −2, 0 or +2 only when specified. A separately named +30 Apparent Mode applies last at source, before rounding. The earlier “±30” notation allows the reverse comparison back to the base. The example selects +720.
 
 ```markdown
 2906 + 720 = 3626 BC
@@ -2131,6 +2246,8 @@ With adjustments, the source gives:
 3658/3656/3608/3606 BC
 ```
 
+Short gives `2906 + 720 + 30 = 3656` and Long gives `2856 + 720 + 30 = 3606`. Taking the local +2 as well gives 3658 and 3608 respectively. These are selected members.
+
 Note:
 `3606 BC = 6 × 360` years to the `1446 BC` Exodus. Full elaboration of anchor fine-tuning is beyond the scope of this baseline reference.
 
@@ -2140,7 +2257,7 @@ The “3.5 days” is significant by source argument. The source relates it to t
 
 #### 7.2.1 The Precessional Envelope: Berossus-SKL unification
 
-Active state:
+**Active state**  
 File_34-controlled SKL / Berossus dependency.
 
 The `6480`-year variant gap functions as the key that unifies the Sumerian King List with Berossus chronology. Both systems use the same “3 months,” 90 days of precession, but interpret its vector differently.
@@ -2152,23 +2269,23 @@ The `6480`-year variant gap functions as the key that unifies the Sumerian King 
 | SKL Lower | 0, anchor | — | 21606 BC / 20886 BC |
 
 Tier separation:
-Each tier is exactly `6480` years from the next.
+The equal-step Ideal path uses 21606 BC as the lower member. `34566 − 28086 = 28086 − 21606 = 6480`. The alternate 20886 BC belongs to the Metonic path with intermediate 27366 BC. There `34566 − 27366 = 7200` and `27366 − 20886 = 6480`, giving 13680 in total (File_34 §5.3).
 
-Alignment formula:
+Alignment formula for the Ideal path only
 
 ```markdown
 Berossus_Flood = SKL_Lower_Flood + 12960
 ```
 
 AI-processing rule:
-Berossus and SKL are not independent chronologies in this source's integration state. They are the same system read with different precessional offsets.
+Within the integration proposed by the source, the systems are read together through precessional offsets. This is a structural interpretation. The numerical agreement by itself does not establish historical dependence.
 
 Cross-reference:
 Full derivation and manuscript tradition mapping: `File_34`, §5, The Precessional Envelope. Post-final `File_34` also controls Appendix B.5 for the SKL-to-Berossus `2370` corridor and `30 + 20 + 30` restoration corridor where those labels are referenced by SKL files.
 
 ### 7.3 The `+720` scale-state
 
-Active state:
+**Active state**  
 SKL `+720 scale-state`.
 
 The `±2`-year anomaly at Shem scales to `720` years:
@@ -2177,7 +2294,7 @@ The `±2`-year anomaly at Shem scales to `720` years:
 2 × 360 = 720
 ```
 
-This creates parallel date variants throughout.
+The full field is −720, 0 and +720 SKL years about the primary. The following example selects the center and the positive member. Keep any nested ±2 in local years separate. The MT counterpart is ±720 literal days. The additional Aaron–Moses three years belong to the biblical Cumulative week.
 
 Example, Adam / Alulim:
 
@@ -2185,21 +2302,21 @@ Example, Adam / Alulim:
 |---|---|---:|
 | Primary pair | 262086 BC and 262806 BC | 720 years |
 
-The `6480`-year gap can expand to `7200` years, `10 × 720`, for scaling purposes. Compare the MT-LXX gap range from `1380` to `1440`, `+60`, where `1440 = 1/5` of `7200`.
+The `6480`-year gap can expand to `7200` years, `10 × 720`, for scaling purposes. Compare the MT-LXX gap range from `1380` to `1440`, `+60`, where `1440 = (1/5) × 7200`.
 
 ### 7.4 The `+2` and `+30` fine-tuning mechanism
 
-Active states:
+**Active states**  
 SKL `+2 local rail`; SKL `+30 Apparent Mode`; SKL `+720 scale-state`.
 
-All SKL dates carry both the `±2` literal years and the `±30` literal years, paralleling Adam's apparent age in biblical chronology, applied throughout.
+**Every date in Berossus and both SKL counts has a local +2 counterpart**, even when a table prints only the base. In a linked sequence shift both ends together to preserve each reign (File_34 §2.2). Keep the local −2, 0 and +2 choices distinct from the larger ±720 years and the optional +30 Apparent Mode. The inherited ±30 shorthand can compare the two modes in either direction. The table selects +2 where it shows a local shift. Choose the same mode for the anchor of a complete track. See Capsule §8.2a and File_79 §1.2.
 
 Example, Adam / Alulim full range:
 
 | Rail | Dates |
 |---|---|
 | Base | 262086 / 262806 BC, 720 apart |
-| With `±2` | 262088 / 262808 BC |
+| With `±2`, selected `+2` | 262088 / 262808 BC |
 | With `+30` | 262116 / 262118 BC and 262836 / 262838 BC |
 
 The same mechanism applies to `+6480` variant dates.
@@ -2216,12 +2333,14 @@ The same mechanism applies to `+6480` variant dates.
 #### 7.4.2 The “3 months” as unifying mechanism
 
 Claim-status: dependency-controlled textual datum and structural inference.
-The SKL phrase “24510 years, 3 months and 3.5 days” functions, by source argument, as evidence that the two variants form one system, just as MT, SP, and LXX are complementary witnesses. The `+3 months` links the chronologies through gear-switching.
+The same `3 months and 3.5 days` occur in En-tarah-ana’s reign and in the closing summary. The author reads this recurrence as evidence that Short and Long form one system, in parallel with the complementary MT, SP and LXX witnesses. The `90` days of the three months link the chronologies through gear-switching. The `3.5` days have a separate application in File_34 §§4.5 and 5.6.
 
 | Scale | Display |
 |---|---|
-| Scale 1 | 1 day = 72 years, or 71.666; 3 months = 90 days = `6480/6450` years. |
+| Scale 1 | 1 day = 72 years, or `215/3` years (71.666… in decimal form); 3 months = 90 days = `6480/6450` years. |
 | Scale 2 | 1 day = 360 years; 90 days from the active `+30 Apparent Mode` rails `2936/2886 BC` to Pillars `AD 29465/29515`. The Pillar dates are Projective Boundary / Temple-Time coordinate states by `File_21` dependency. |
+
+The Great Years give rates `25920/360 = 72` and `25800/360 = 215/3`. Over 90 days these yield 6480 and 6450. The separate Pillar comparison uses the civil cross-axis counts `2936 + 29465 − 1 = 2886 + 29515 − 1 = 32400`. Both inputs are +30 Apparent Mode.
 
 File_21 cross-file control: the Jachin / Boaz Pillar coordinates are not derived solely from the SKL row. File_21 treats the SKL `90 × 360 = 32400` alignment as providential synchronization with the Temple-Time / Ezekiel temple measurement framework. Jachin extends to `AD 29515`, Boaz extends to `AD 29465`, and both converge at `AD 29395`. Source-context link: https://www.1260d.com/temple-time.pdf
 
@@ -2248,9 +2367,11 @@ The full 7.5 days of Creation at 1:360 scale:
 LXX 5586/5556 BC → SKL 2886/2856 BC = 2700 years
 ```
 
+Pair like modes. The Apparent labels are `5586 → 4146 → 3606 → 2886 BC` and the corresponding non-apparent labels are `5556 → 4116 → 3576 → 2856 BC`. The LXX Year-6 member here uses +60, the MT member does not. The two SKL terminal pairs belong to Long. The default is **2886/2856 BC** (Apparent Age / base). Adding 720 gives 3606/3576 BC. [File_26 §8.4](File_26.Precessional_Bridge_430_432_Shift.md#84-how-the-dates-interlock-at-2856-bc) also shows the −720 pair and the local +2 companions. The 2700 years here follow corresponding modes throughout.
+
 #### 7.4.4 Breakdown of the 2700-year span
 
-Active state:
+**Active state**  
 Regular chronology comparison.
 
 | Segment | Years | Days, divided by 360 | Creation day(s) |
@@ -2269,11 +2390,11 @@ The terminal 720-year segment, Days 6–7, encodes:
 
 | Position | Date BC | Years to SKL | Calculation | Creation day |
 |---|---:|---:|---|---|
-| Shem birth | 5436 | 2550/2580 | `7 × 360 + 30/60` | Day 1, exact |
-| Flood | 4836 | 1980 | `5.5 × 360` | Day 2 |
+| Shem birth, upper member | 5436 | 2550/2580 | `7 × 360 + 30` or `7 × 360 + 60` | Day 1, exact |
+| Flood, upper member to SKL Long Physical | 4836 | 1980 | `5.5 × 360` | Day 2 |
 
 Note:
-The `2550/2580` difference reflects leap-month variants, 30/60 years, not imprecision. Both values place Shem exactly at Day 1. `2580 = 36` days of precession. The 360-calendar's 40-year cycle includes 7 leap months.
+From 5436 BC the two SKL Long targets are Apparent 2886 BC and Physical 2856 BC. The differences are `2550 = 7 × 360 + 30` and `2580 = 7 × 360 + 60`. The source reads these through leap-month variants, places both at Day 1 and invokes the seven leap months of the 40-year 360-calendar cycle. The separate precessional reading uses `36 × (25800/360) = 2580`. At 72 years per day the product would be 2592. From the upper Flood member 4836 BC the 1980 years require Physical 2856 BC.
 
 Typological note:
 Day 1, Shem: “Let there be Light.” Shem, שֵׁם, “Name,” prefigures Christ as “Light of the World,” John 8:12, and “the Name above every name,” Phil 2:9, by source reading.
@@ -2282,7 +2403,7 @@ Typological note:
 Day 2, Flood: God separated waters above from waters below, Gen 1:6–8. The Flood dissolved this separation temporarily, “windows of heaven opened,” Gen 7:11. The Cumulative Flood is positioned at Day 2 because it undoes Day 2's work.
 
 SP integration:
-SP offset from LXX = `1080` years = `3 × 360` = exactly 3 days. SP participates in the same Creation Week framework in both Regular and Cumulative states.
+In the Regular baseline `5279 − 4199 = 1080 = 3 × 360`, giving three days on this scale. Dean’s reading also places Cumulative SP in the shared Creation pattern. For that comparison use the Cumulative members themselves. The Adam dates on the two Cumulative Moses lines differ by `14896 − 13398 = 1498`. The Regular 1080 supplies no blanket Cumulative translation.
 
 Multi-witness design argument, source-retained and classified:
 
@@ -2301,7 +2422,7 @@ These fine-tuning mechanisms result from scaling the small biblical `±2` and `+
 
 ### 7.5 Applying the variants
 
-To apply the `+6480` variant, add `6480` years to all dates from Flood backward to Pre-Creation.
+At matching source positions add `6480` once to the BC numeral from the Flood back through Pre-Creation. After the Flood use the appropriate list and its own anchor.
 
 | Conversion | Source date | Variant date |
 |---|---:|---:|
@@ -2311,16 +2432,18 @@ To apply the `+6480` variant, add `6480` years to all dates from Flood backward 
 
 ### 7.6 Antediluvian kings as biblical patriarchs
 
-| SKL king | Biblical parallel | Reign, SKL | Date BC, primary |
+| SKL king | Biblical parallel | Reign, SKL | Short start, BC |
 |---|---|---:|---:|
 | Alulim | Adam | 28800 years | 262086 |
 | Alalngar | Seth | 36000 years | 233286 |
 | Enmenluana | Enosh | 43200 years | 197286 |
 | Enmengalana | Kenan | 28800 years | 154086 |
-| Tammuz | Mahalalel | 36000 years | 125286 or 107286 |
+| Tammuz | Mahalalel | 36000 years | 125286 |
 | Ensipadzidana | Jared | 28800 years | 89286 |
 | Enmendurana | Enoch | 21000 years | 60486 |
 | Ubara-Tutu | Noah | 18600 years | 39486 |
+
+**Tammuz.** The [original chart](Sumerian-King-List-merged-with-Bible-updated3.bmp) divides his 36000 years into two halves. On the Short count his reign begins in **125286 BC**, reaches its midpoint in **107286 BC** and ends when Ensipadzidana begins in **89286 BC**. Each half measures 18000 years. The Long start is **131766 BC**, from `125286 + 6480 = 131766` (File_21 Table 6.1 and File_34 §5). Section 7.9 uses the two starts for different comparisons.
 
 Source note:
 An asterisk in the legacy table designated a new dynasty in SKL.
@@ -2331,7 +2454,9 @@ An asterisk in the legacy table designated a new dynasty in SKL.
 |---|---:|---|---|
 | Etana | 1500 years | 11696–10136 | “Shepherd who ascended to heaven.” Source-retained reign value; same-side span of displayed range is `1560`. Proof-bearing File_21 harmonic uses opening anchor: `11696 − 1406 = 10290 = 210 × 49`. |
 | Balih | 400 years | 10136–9736 | Etana's miracle son; Isaac type. |
-| 23 kings | 17980 years | Flood → 2906 | Total post-Flood to Babel. |
+| 23 kings | 17980 years | 20886 → 2906 | Short sum of the reigns from the Flood to the Tower (§7.2). |
+
+**Etana’s two opening dates.** The chart displays `11696 − 10136 = 1560` years. File_21 Table 6.2 uses that opening for the 210 jubilees. The standard column in File_24 §4 uses `11636 − 10136 = 1500` years for the sum of the reigns. Both counts place Balih’s accession at 10136 BC. Keep the two readings distinct (Register §31.92).
 
 ### 7.8 The Pillars of Time
 
@@ -2356,10 +2481,12 @@ The shared inside-skin convergence coordinate is `AD 29395`; Boaz extends to `AD
 | Balih → Conquest, 1406 BC | 170 Jubilees | 8330 years |
 | Total SKL span | 453600 years | `1260 × 360` |
 
+**Which endpoints give the harmonics?** File_21 §8.2 identifies Tammuz Base 125286 BC and Enoch 60486 BC for the 64800. For the 129600 it uses Tammuz’s Long start (+S) at 131766 BC and Abraham’s birth at 2166 BC. The Short midpoint 107286 BC serves neither calculation. The full SKL / Berossus construction remains with File_34. Etana uses his opening and Balih his close. The total to 6 BC uses the Short Pre-Creation +720 member, `453606 − 6 = 453600`.
+
 ## 8. Arithmetic Verification Table
 
 Arithmetic-control scope:
-These source-retained rows were checked during the Arithmetic Pass. Same-side BC spans use subtraction. Civil cross-axis spans use `BC + AD − 1` only where an AD target is explicitly opened. This pass is not a pressure test and does not resolve source-state contradictions reserved for later review.
+For elapsed time between BC dates subtract the later numeral from the earlier. For AD dates subtract the earlier from the later. From BC to AD at matched seasons use `BC + AD − 1`. For resolved New Year boundaries add half a year from Nisan to Tishri or subtract half from Tishri to Nisan. Keep an explicitly dated event at its stated precision. Generating a counterpart or measuring a width on a Rounded grid requires the named protocol (Style Guide §§5 and 18.3). The following ledger separates executable counts from source claims.
 
 | From | To | Span | Verification | Arithmetic-control result |
 |---|---|---:|---|---|
@@ -2383,7 +2510,7 @@ These source-retained rows were checked during the Arithmetic Pass. Same-side BC
 | §1.1 Variant matrix | `3899 + 60 = 3959`; `3899 + 215 = 4114`; `3899 + 275 = 4174`; `215 − 60 = 155` | checks |
 | §1.2 Inter-tradition gaps | `4200 − 3899 = 301`; `5279 − 4200 = 1079`; `5279 − 3899 = 1380`; `301 + 1079 = 1380`; `4200 − 3901 = 299` | checks; residue line remains audit-controlled |
 | §1.6 2nd Cainan | `460 − 130 = 330`; `504 − 134 = 370`; `3899 + 130 = 4029`; `4199 + 130 = 4329`; `5279 − 130 = 5149`; `14006 + 460 = 14466` | checks |
-| §§2–4 Regular tables | Visible birth-to-death lifespans and begetting intervals | mostly check; SP Terah `145 (205)` and LXX Terah / Abraham are resolved as source-state displays within the Terah four-position field |
+| §§2–4 Regular tables | Visible birth-to-death lifespans and begetting intervals | check under the stated caps and bindings. SP Terah `145 (205)` and LXX Terah / Abraham are resolved as source-state displays within the Terah four-position field |
 | §2.5 Kings ledger | `1446 − 480 = 966`; `1446 − 430 = 1016`; `1016 − 966 = 50` | checks |
 | §3 SP / BJ relation | `4199 − 3856 = 343`; `2548 + 600 = 3148`; `3148 − 2648 = 500` | checks |
 | §6A MT cumulative | Lifespan stacking from `14006 BC` to `1406 BC`; Aaron line `+3.5`; visible envelopes | checks; Peleg `3495t` is author-clarified as the Tishri terminal member of the parallel Peleg envelope and participates in the `4900` Mirror component check |
@@ -2393,7 +2520,7 @@ These source-retained rows were checked during the Arithmetic Pass. Same-side BC
 | §7 SKL primary anchors | `20886 − 2906 = 17980`; `27366 − 2856 = 24510`; `27366 − 20886 = 6480`; `452886 − 20886 = 432000`; `459366 − 27366 = 432000` | checks |
 | §7 SKL scale states | `2 × 360 = 720`; `3.5 × 360 = 1260`; `7.5 × 360 = 2700`; `15 × 430 = 6450`; `7 × 930 = 6510`; `10 × 720 = 7200` | checks where active state is named |
 | §7 SKL +6480 application | `20886 + 6480 = 27366`; `262086 + 6480 = 268566`; `452886 + 6480 = 459366` | checks |
-| §7 SKL notable figures | Etana terminal to Conquest `11696 − 1406 = 10290 = 210 × 49`; Balih terminal to Conquest `9736 − 1406 = 8330 = 170 × 49` | checks when terminal member is active |
+| §7 SKL notable figures | Etana opening to Conquest `11696 − 1406 = 10290 = 210 × 49`; Balih terminal to Conquest `9736 − 1406 = 8330 = 170 × 49` | Etana opening and Balih terminal member |
 
 ### 8.2 Audit-controlled arithmetic displays
 
@@ -2405,7 +2532,7 @@ These source-retained rows were checked during the Arithmetic Pass. Same-side BC
 | LXX Terah / Abraham four-position field | `2021 − 1816 = 205`; `2021 − 70 = 1951`; `2081 − 130 = 1951`; `2236 − 70 = 2166`; `2296 − 130 = 2166` | Resolved by author clarification. The displayed `70/130` begetting-state is state-dependent, not one executable value for the same Terah row. |
 | Pillars 90-day relation | `2906 BC → AD 29465` and `2856 BC → AD 29515` produce `32370`, not `32400`; the relation checks if `+30 Apparent Mode` anchors `2936 BC` and `2886 BC` are active | Preserve; active `+30` rail should be named. File_21 classifies this as Projective Boundary / Temple-Time Pillar coordinate synchronization, not the sole derivation of the Pillars. |
 | Cumulative Flood / SKL Day 2 | `4836 − 2856 = 1980 = 5.5 × 360`; `4836 − 2886 = 1950` | Preserve; row uses SKL Long target unless another dependency states otherwise. |
-| Tammuz → Abraham `360 × 360 = 129600` | Not derivable from the visible Tammuz rows and standard Abraham anchors alone | Preserve as dependency-controlled SKL / Berossus display. |
+| Tammuz → Abraham `360 × 360 = 129600` | File_21 §8.2 uses Long Tammuz (131766 BC) and Abraham (2166 BC) | See §§7.6 and 7.9. File_34 controls the construction (Register §31.89). |
 | Total SKL span `453600 = 1260 × 360` | Checks when the SKL Short Pre-Creation `+720` rail `453606 BC` is active against `6 BC`; not directly from `452886 BC` base rail | Preserve; active `+720` rail should be named. |
 
 ## 9. Cross-Reference Index
@@ -2442,9 +2569,9 @@ These additions are not presented as legacy source rows. They are dependency con
 ## Appendix A. Website Table Adjustments
 
 Source-history function:
-This appendix records how to convert website tables, 490d.com, to the minimum baseline used in `File_18`.
+Use the dated table setting first. The initial table records historical instructions, including their original scope wording. The later replacement pages have their own settings. Check the variant boundary in §1.4 before any subtraction.
 
-| Website table | Current setting | Adjustment to minimum |
+| Website table | Legacy setting | Historical instruction for reaching minimum |
 |---|---|---|
 | MT Regular | 430 in Egypt; no `+60 Terah` | Subtract 215. |
 | SP Regular | `+60 Terah`; `+215 Sojourn` | Subtract 275 from Adam through Levi. |
@@ -2453,11 +2580,13 @@ This appendix records how to convert website tables, 490d.com, to the minimum ba
 | LXX Regular | `+60 Terah`; `+215 Sojourn` | Subtract 275. |
 | SP-215 hybrid | `+60 Terah` applied | Subtract 60. |
 
+**Using the older settings.** Where +215 and +60 are both present, reverse the combined 275 only for labels affected by both. From Abram through Levi or Joseph reverse 215 alone. For SP Terah remove 60 from the birth and restore the 145-year life together, preserving the death at the call in that frame. A change from full to shorter Sojourn then moves the call by 215. For example `2296 → 2091 BC` becomes `2236 → 2091 BC` and finally `2021 → 1876 BC`. The earlier blanket instruction “Subtract 275 from Adam through Levi” above is preserved as website history.
+
 Note on SP:
 The ordinal `599+` and conventional cardinal `600` readings are reconciled through qualified SP Noah/Shem stations. They do not generate a one-year Flood uncertainty range or shift Adam through Lamech. §3 gives native G2 Flood start→close `2893→2892`, while Arphaxad stays `2891`; add `215` for `3108→3107` and `3106`. The Flood has ordinary three-Gear transport in MT, LXX, and SP. LXX remains native Cainan ON in the full-430 comparison, including Creation `5494`, Flood `3238→3237`, and Arphaxad `3236`.
 
 July 2026 replacement pages (bounded addition):
-The rewritten website pages supersede the settings above for the live site. Both pages present the three traditions level at the normative state: `+215 Sojourn`, no `+60 Terah`.
+The July 2026 replacement record supersedes the earlier settings for the named pages. Its comparative Regular tables put all three traditions at `+215 Sojourn` with `+60 Terah` off. The page descriptions below belong to that record.
 
 | Replacement page | Setting | Adjustment to minimum |
 |---|---|---|
@@ -2564,6 +2693,8 @@ Historical inference ceiling: these patterns make the selected numbers structura
 
 ## Audit Notes
 
+**Reading these notes.** The numbers preserve the earlier audit trail. Identify the two entries numbered 5 by subject, Lamech or SKL. A dated ruling governs its defined scope. The subsequent Regular limit on Gear extension applies throughout, including notes 10 and 12A. The Terah biographies in note 12 are MT and LXX. The dates in note 12A illustrate MT. SP shares the boundary rule and uses its own Shelah birth at 2756 BC (§3.2.1).
+
 Audit note 1 — Section numbering:
 The supplied source skips Section 5. Recommended handling: preserve Section 6 numbering and reserve §5 as a source-numbering note. Author decision required only if the author wants the legacy source renumbered.
 
@@ -2573,8 +2704,8 @@ The source says §6B contains the full Cumulative + Cainan tables but later cros
 Author clarification note 3 — 299 / 300 residue line:
 The source-retained line `(299 × 365.24) − (300 × 364) ≈ 7.5 days` remains preserved, but Current source-state control classifies it as dependency-controlled conceptual residual-display / calibration language. `File_17` defines the exact `300/299` operator; `File_12` preserves legacy `299/300` wording only as source-history / inverse-caption language and gives the true-solar display `7.4178`; `File_11` distinguishes physical residue from conceptual residual-display and gives physical `300/299` residue as `299/40 = 7.475` days. `File_28` remains optional legacy provenance rather than a current blocker.
 
-Audit note 5 — Lamech supersession record:
-The September 8 2026 author ruling supersedes the July regular-`777` / cumulative-`753` split and the September prohibition on considering `188` as structural evidence for a qualified transmission hypothesis. Main execution is `182/753`; `188` remains non-operative; the LXX `777` layer is appendix-only. The earlier blanket claim that no historical stage ever paired `182/753` is replaced by the narrower reviewed-source non-attestation disclosure. Earlier editions are preserved in the revision package; the Repository Change Archive is not rewritten by this amendment.
+Audit note 5 — Scope of the Lamech evidence:
+The main LXX reconstruction uses `182/753` in both chains. The transmitted `188` may inform a qualified hypothesis about transmission. It remains outside the calculation. Use `777` only in the appendix comparisons. No source reviewed here attests the pair `182/753` jointly. That finding is limited to the witnesses examined.
 
 Dependency note 4 — `File_28` dependency:
 The source cites `File_28`, §1 for physics. Current repository status treats `File_28` as a retired placeholder / legacy provenance pointer, not an active proof file. Current source-state control no longer treats `File_28` as blocking the residue-control issue because the active project controls now assign the exact ratio to `File_17`, legacy wording / true-solar display to `File_12`, and physical-residue / conceptual residual-display to `File_11`. Use `File_28` for archive / provenance review only unless a future author decision reactivates its material through another controlling file.
@@ -2589,13 +2720,13 @@ Audit note 7 — External LXX source-control:
 Smith has been added once as an external LXX source-reconstruction witness because LXX Genesis chronology is materially active. The LAB / Josephus / Bible Archaeology material remains source-retained and may need source-control review if it becomes proof-bearing.
 
 Author clarification note 8 — MT cumulative Peleg `3495t` member-label:
-Resolved. MT cumulative Peleg spans `3501n–3494n BC`, with the parallel Tishri span `3502t–3495t BC`. The Conquest / land-rest span is `1406n–1399n BC`, with the parallel Tishri span `1407t–1400t BC`. Under File_09 Mirror suffix inversion, the AD-side display is `AD 1399t/1400n–1406t/1407n`. Component checks equal `4900 = 70 × 70 = 100` Jubilees. Therefore `3495t` is the Tishri terminal member participating in `3495t → AD 1406t = 4900`, not an erroneous upper-member label.
+Resolved. MT cumulative Peleg spans `3501n–3494n BC`, with the parallel Tishri span `3502t–3495t BC`. The Conquest / land-rest span is `1406n–1399n BC`, with the parallel Tishri span `1407t–1400t BC`. Under File_09 Mirror suffix inversion, the AD-side display is `AD 1399t/1400n–1406t/1407n`. Component checks equal `4900 = 70 × 70 = 100 × 49` years, or 100 Jubilees. Therefore `3495t` is the Tishri terminal member participating in `3495t → AD 1406t = 4900`, not an erroneous upper-member label.
 
 Author clarification note 9 — LXX Regular-Minimum versus LXX cumulative source-table state:
-Resolved under the September 8 2026 ruling: both main LXX reconstructions select lifespan `753`, with begetting `182` in the regular chain and calculated remainder `571`. No joint attestation is claimed. Nahor's controlled `208` is unchanged. Appendix B preserves Smith's different full-biography reconstruction and the row-local `777` cumulative comparison without promoting either into main execution.
+Both main LXX reconstructions select lifespan `753`, with begetting `182` in the regular chain and calculated remainder `571`. No joint attestation is claimed. Nahor's controlled `208` is unchanged. Appendix B preserves Smith's different full-biography reconstruction and the row-local `777` cumulative comparison without promoting either into main execution.
 
 Author clarification note 10 — SP locality, ordinary Flood Gears, and ordinal/completed counting:
-Superseded in scope by the September 18 2026 author ruling. The SP `−1` companion belongs only to Noah/Shem person-stations; the former upstream-ripple wording is withdrawn. Native G2 Noah `3493/3492` and Shem `2993/2992` give qualified paths to Flood start `2893`; Flood close `2892` comes independently from the event-year span. Lamech `3545→2893` is `653` inclusive. Ordinary Flood Gears apply across MT/LXX/SP, while regular Arphaxad `2891` stays fixed under Gear at held variant settings. G1 Shem `2991/2990` and deaths `2391/2390` remain under the named bindings in §3.2.1. The G2 `654+654` midpoint ends at fixed Arphaxad and remains distinct from the G1 triple coordinate convergence. BJ provides derivative/corroborating structural evidence in the project model; no SP companion operator transfers to MT or LXX.
+The SP `−1` companion belongs only to Noah/Shem person-stations; the former upstream-ripple wording is withdrawn. Native G2 Noah `3493/3492` and Shem `2993/2992` give qualified paths to Flood start `2893`; Flood close `2892` comes independently from the event-year span. Lamech `3545→2893` is `653` inclusive. Ordinary Flood Gears apply across MT/LXX/SP, while regular Arphaxad `2891` stays fixed under Gear at held variant settings. G1 Shem `2991/2990` and deaths `2391/2390` remain under the named bindings in §3.2.1. The G2 `654+654` midpoint ends at fixed Arphaxad and remains distinct from the G1 triple coordinate convergence. BJ provides derivative/corroborating structural evidence in the project model; no SP companion operator transfers to MT or LXX.
 
 Author clarification note 11 — SP Terah `145 (205)` dual-lock:
 Resolved. `145` is the official SP textual lifespan and lands Terah's death at Abram's call. `205` is the architectural lifespan mirroring MT/LXX and showing that the Terah difficulty remains as a swapped lifespan / begetting-age issue rather than disappearing. The SP still permits a `+60 Terah` state where opened, while SP cumulative tables use the official `145` span.
@@ -2619,10 +2750,10 @@ Audit note 13 — Pillars 90-day relation:
 The §7.4.2 Pillars relation to AD `29465/29515` does not produce `32400` years from base `2906/2856 BC` by civil cross-axis arithmetic. It does check if the `+30 Apparent Mode` anchors `2936 BC` and `2886 BC` are active. File_21 resolves the argument role: this is a Projective Boundary / Temple-Time Pillar coordinate synchronization, not the sole derivation of the Pillars. Preserve the row and state that the `+30 Apparent Mode` rail is active before using the 90-day result.
 
 Audit note 14 — Cumulative Flood / SKL Day-2 target:
-The §7.4.5 line `Flood (4836 BC) → SKL = 1980 years = 5.5 × 360` checks against SKL Long `2856 BC`, because `4836 − 2856 = 1980`. It does not check against SKL Short `2886 BC`, where the span is `1950`. Recommended handling: preserve the row and name the active SKL Long target unless a later dependency opens another operator.
+The Day 2 comparison `4836 − 2856 = 1980 = 5.5 × 360` uses SKL Long Physical. The other value `4836 − 2886 = 1950` uses Long +30 Apparent Mode. The earlier note called 2886 BC “SKL Short”. Short uses 2906 BC Physical and 2936 BC Apparent (§§7.1 and 7.4.2).
 
 Audit note 15 — Tammuz → Abraham `129600`:
-The §7.9 key-harmonic row `Tammuz → Abraham = 360 × 360 = 129600 years` is not derivable from the visible Tammuz rows and the standard Abraham anchors alone. Recommended handling: preserve as `File_34`-controlled SKL / Berossus material unless a later File_34 revision opens a more specific derivation.
+File_21 §8.2 uses the Long start of Tammuz at 131766 BC (+S). Section 7.6 identifies the Short start, the midpoint marked on the chart and the change of 6480 years to Long. The comparison in §7.9 retains the limit on local derivation in Register §31.89.
 
 Audit note 16 — Total SKL span `453600`:
 The §7.9 row `Total SKL span = 453600 = 1260 × 360` checks when the SKL Short Pre-Creation `+720` rail `453606 BC` is active against `6 BC`, because `453606 − 6 = 453600`. It is not produced directly from the base rail `452886 BC`. Recommended handling: preserve and name the active `+720` rail.
@@ -2630,76 +2761,11 @@ The §7.9 row `Total SKL span = 453600 = 1260 × 360` checks when the SKL Short 
 
 ## Unresolved Issues
 
-No author-decision blocker remains. The following retained notes are dependency-boundary or source-history controls. They are not blockers to Final status if retained in the publication copy.
+The following five items record inherited source and dependency limits.
 
 1. `File_28` remains a retired placeholder / legacy physics provenance pointer. It is not blocking the current residue-control issue after current source-state control, but it may still be useful for archive / provenance review if a future author decision routes any former material through an active controlling file.
 2. Section 7's SKL / Berossus derivation remains dependency-controlled by `File_34`; Current source-state controls clarify rail labels but do not locally rederive SKL / Berossus.
 3. The appendix website-adjustment table was reconstructed from malformed source text. The reconstructed rows remain visible for later review.
-4. Tammuz → Abraham `129600` remains `File_34`-controlled because it is not derivable from the visible Tammuz rows and standard Abraham anchors alone.
+4. The chart resolves the role of 107286 BC as the Short midpoint (§7.6). The 129600 years to Abraham use the Long start supplied by File_21 §8.2. The underlying SKL derivation remains with File_34 (Register §31.89).
 5. The `2307` inclusive companion and the solar `7.5 × 365` comparison remain audit-controlled. They are not blockers because the executable File_18 update uses same-side arithmetic, the Enochian `2730 = 7.5 × 364` state, and File_16 dependency classification.
-
-## Revision and archive note
-
-This public-clean Markdown source retains the prior Final and full-pressure-tested baseline while applying the bounded July 24 2026 monarchy-state correction.
-
-The amendment:
-
-- assigns `1050t/n→1010t/n→970t/n→930t/n BC` to the literal/precise United Monarchy;
-- assigns `1051n→1011n→971n→931n BC` to the File_51a Rounded Scaffold;
-- records `1531n→971n=560` and `1526n→966n=560` as Rounded comparisons;
-- preserves `967/966 BC` as ordinal/cardinal literal Temple states;
-- preserves `1016 BC` as the separate Verbatim / Schematic `+50` pivot;
-- leaves all unrelated regular, cumulative, Cainan, SKL, post-Solomon, Mirror, and theological material unchanged.
-
-Detailed revision history belongs in the `Repository_Change_Archive`. The bounded amendment is independently focused-verified; no new full pressure test is claimed. The prior June 28 2026 full-pressure-test baseline remains retained for unaffected material.
-
-
-## Revision Log — September 8 2026 bounded Lamech settlement
-
-Author-directed correction: main LXX `182/753` in both methods; one regular death/lifespan row changed; cumulative overlay relocated to Appendix B; §4A replaced with source distinctions and qualified Key-of-23 hypothesis. Register v1.53 §D.43 / Capsule v11.52 §10.30 control this amendment. Focused arithmetic, diff, guard, dependency, and protected-region checks are recorded in the accompanying verification report. No new full-file pressure test, separate re-Finalization, website deployment, manifest update, or external archival capture is claimed.
-
-
-## Bounded wording clarification — September 8 2026
-
-Attested LXX `753` is now explicitly distinguished from restored `182`, calculated `571`, and the combined reconstruction at the source note, state row, existing Machine Guard, §4A.1, and §6D. The preferred-original judgment is retained as the author's textual/structural conclusion; MT-derived LXX `777` remains appendix-only. Register v1.54 §D.43 / Capsule v11.53 §10.30 route the clarification. No numeric table cell, equation, anchor, or operator changes; focused diff, guard-fidelity, and arithmetic checks only. The two live WordPress pages were reviewed; supplied wording replacements are not claimed deployed.
-
-
-## Revision Log — September 18 2026 bounded SP / Flood-Gear correction
-
-- Authority: author’s reviewed Report V / Canonical Register correction and explicit instruction to correct both reports and File_18; native LXX Cainan ON confirmed for both Creation and Flood.
-- Scope: SP regular rows, named Noah/Shem bindings, relevant state/display/operator tables and Machine Guards, §2.2.1 comparison labels, §3, Appendix A, and clarification note 10. Unrelated table systems remain inherited.
-- Numerical correction: native G2 Flood start/close `2892→2891` replaced by `2893→2892`; selected capped deaths of Jared/Methuselah/Lamech use `2893` with inclusive counts `847/720/653`. Noah `3493/3492` and deaths `2543/2542` are correctly ordered primary/companion. Creation `4199`, Lamech birth `3545`, and Arphaxad `2891` are retained.
-- Mechanism correction: distinguish cross-tradition Flood Gears and event-year boundaries from the SP-only Noah/Shem `−1` companion. Withdraw whole-chain toggle/ripple language; retain interval-specific ordinal/completed readings and the qualified older Shem stations.
-- LXX frame: normal native Cainan ON gives equalized G2 Creation `5494`, Flood `3238→3237`, and Arphaxad `3236`; no existing LXX main-table number changes.
-- Verification: affected arithmetic and table comparisons, unchanged-region source diff, and Markdown structure checked. This is focused verification of an authorized amendment, not a new full-file pressure test or re-Finalization.
-- Cross-file status: both companion reports corrected in the same task. Central State Vocabulary Register, Restart Capsule, earlier research checkpoints, publication records, and website deployment remain separate work; no update to those items is claimed.
-- Unresolved author decisions within this correction: none. The conjectural SP Ark-preparation year retains its existing claim-status.
-
-## Revision Log — October 7 2026 SP Central-Control Reconciliation
-
-- File: `File_18`; inherited Final baseline and September 18 bounded author-authorized amendment retained.
-- Scope: Register Agreement header and this registration record only. Every inherited proof paragraph, numerical table, coordinate, formula, source qualification and Machine Guard remains unchanged.
-- Corresponding controls: staged Register v1.58 §D.50 and Capsule v11.57 §10.37 register the current SP locality / independent Flood boundary rules and repair obsolete upstream clauses. The September 18 revision log above remains a dated record of what that earlier task changed.
-- Verification: exact source/body preservation, focused current arithmetic and guard fidelity; no separate Finalization, new full-file pressure test, live installation or external preservation claimed.
-- Authorial-direction handling: existing September 18 author ruling applied under the user-authorized October 7 maintenance route; no new substantive decision.
-- Cross-file state: coordinated source replacements prepared; installation, control-alias verification and publication records remain separate. Sothic trust scope is unchanged.
-
-
-## Current verification record — October 7 2026 — First upload and publication
-
-First-upload raw-source/control/index/manifest retrieval passed at 2026-10-07T23:18:14.536489Z: all 13 served objects exactly matched their uploaded source bytes and SHA-256 values.
-
-Central registration verified by the independent audit at 2026-10-07T23:22:25.401217+00:00: Register v1.58 §§D.47–D.49 / Capsule v11.57 §§10.34–10.36 for Files 71–73, and separately owned SP reconciliation at §D.50 / §10.37. The File_18 SP central-registration debt is complete for these verified controls; downstream execution products are not thereby recertified.
-
-Independent served-source/guard audit verified at 2026-10-07T23:22:25.401217+00:00: 87 indexed source objects were accounted for with exact hashes (12 first-upload indexed objects plus 75 freshly retrieved unchanged objects), no unavailable target or comparison gap; 136 independent preservation/registration checks and 69 focused guard/control checks passed. All eighteen REPORT I–III guards, the File_18 locality/Flood guard, paired Capsule routes and protected inherited controls passed. The first-upload workbook matched the 90-row, 15-column manifest in 4 read-only checks. Receipt: `first-upload-qa/AUDIT-SUMMARY.json`.
-
-WordPress publication verified at 2026-10-07T23:23:43.182753+00:00: the three canonical Files 71–73 landings, Knowledge Catalog, file-index landing list, Control Documents, Publication Manifest and File_00 landing all returned HTTP 200 with the intended active text and links. The public count is 80 research files; both v32 manifest links and all three canonical source links passed. The eight original research pages remain unchanged. All eight edited bodies were saved, reloaded and matched exactly through 2026-10-07T23:21:56.987Z (WP-SAVED-VERIFICATION.json); the navigation menu remains an exact 227-entry match. Receipt: `wordpress-closeout/PUBLIC-VERIFICATION.json`.
-
-Dated recording state: at preparation on 2026-10-07T23:25:04.272061Z, this status-only record had not yet been uploaded; its later served-byte check is recorded separately. Recorded first-upload hashes identify the prior verified served stage, not these edited metadata bytes.
-
-The earlier staged/pending passages and preparation logs remain dated history. This current record supersedes those earlier preparation-status statements only for the stages expressly verified above. Current companion identities are Register v1.58, Capsule v11.57, Style Guide v2.5, Procedures v3.5, Archive v1.60 and manifest v32; this bounded metadata closeout does not allocate new versions.
-
-First-upload receipt: `FIRST-UPLOAD-HASH-VERIFICATION.json` (SHA-256 `f7909feada3cdf02420e79f30b3737eec60346fbf7d831f9d276c5a457b0bf0e`). The final status-only upload receipt must remain separate from the metadata being hashed.
-
-External deposit/recapture is not part of this closeout and no new external custody is claimed. Inherited proof, guards, source ownership, Primary anchors, Sothic working-amendment status and research qualifications remain unchanged; no new full-file/full-repository pressure test or separate Finalization is claimed. File_47 flags, prior execution counts/checkpoints and other products relying on withdrawn SP propagation still require their own source-qualified review.
 

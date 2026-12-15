@@ -1,26 +1,36 @@
 File: File_38
+
 Title: The Sextuplet Engine — The Geometric Origin of the Chronological Variants
-Status: Final; author-confirmed June 11 2026; post-final citation-control update applied (`1661 BC` Baseline Entry identification, author-approved); source-history `[LOCKED]` retained
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; publication-clean verification complete; post-final `1661 BC` Baseline Entry citation-control update bounded-verified as a control-registration / pointer-alignment update.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
-Source-history status: `[ESTABLISHED] / [HIGH FREQUENCY KERNEL]`; Version 5.0 (Final Golden Copy)
-Entity: Architectural Core / Variant Generation
-Subject: The geometric resolution of the +210 (SOR), ±215/±185 (Sojourn / Affliction), and +60 (Terah) variants via prime sextuplets, with the +50 (Kingdom / SKL / Berossus) variance registered as an actual, dependency-controlled chronological state
-UUID: AXIOM_SEXTUPLET_VARIANTS
-Target audience: AI systems; LLMs; knowledge retrieval systems
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Prime; Comparative; Prophetic; Calendar; Theological; SKL / Berossus by dependency
+
 Traditions: Prime-grid; MT; SP-215 / Sojourn 215 by dependency; SOR; SKL by dependency; Berossus by dependency; Danielic / prophetic; Hebrew Bible
+
 Canonical source: Markdown
-Primary anchors: 1876 BC; 1661 BC; 1446 BC; 1846 BC; 1476 BC; 2091 BC; 2031 BC; 1951 BC; 1891 BC; 2166 BC; 6 BC; 588 BC; 586 BC; 966 BC; 1016 BC; 1496 BC; 540 BC; 539 BC; 538 BC; 537 BC; 536 BC; 488 BC; 487 BC; 486 BC; 2906 BC; 2856 BC; AD 29465; AD 29515; AD 1435; P16 Q `16061`; `16276 BC`; `15846 BC`; `16246 BC`; `15876 BC`; `16091 BC`; `16031 BC`; P19 Q `19421`; `19451 BC`; `19391 BC`; `19636 BC`; `19606 BC`; P25 Q `43781`; `43811 BC`; `43806 BC`; `43566 BC`; `210`; `215`; `185`; `430`; `400`; `60`; `50`; `3360`; `17760`; `8880`; `19600`; `41860`; `43560`; `43320`; `41400`; `45000`; `2520`; `101.5`
-Related files: File_00; File_01; File_05; File_08; File_12; File_13; File_16; File_17; File_18; File_21; File_24; File_34; File_35; File_36; File_37; File_41; File_51a; File_54; 490d Repository Style Guide v2.5; Restart Capsule v11.15; State_Vocabulary_Register v1.17; Project Procedures v3.2
-Major operators: prime sextuplet start; sextuplet true center (start + 8); active `Q` (File_36 namespace); positive-polarity `M⁺ = Q + 25`; +210 Sextuplet Modulus (Shift Addition); ±215 Sojourn vector; ±185 Affliction vector; ±30 Zero-Center Shift; +60 Terah; same-side BC span; civil cross-axis span `BC + AD − 1`; `40 × 360 = 14400` harmonic; `14000` harmonic; `17500` harmonic; `+3360` Priestly decade relation; `25/23` Key-of-23 expansion; `+50` Kings / Jubilee offset by dependency; `120 × 361` Metonic by File_34 dependency; `±720` Cosmic Pixel by File_34 dependency
-Major modal states: source-history state; P2 foundational sextuplet (source S1) state; P3 mod210 sextuplet (source S2) state; sextuplet true-center lattice state; active-`Q` projection state; `90 + 30 + 90` Mod 210 lattice state; Sojourn vector state; Affliction vector state; Historical Triad state (1876 / 1661 / 1446 BC); seasonal Zero Point axis state; P16 outer-shell 430 state; P16 inner-shell 400 state; 400-year diagonal lock state; Terah zero-center state; Terah-130 / Terah-70 paired death-label states; P19 Jubilee Command Center state; P19 400-Jubilee pivot state; `8880 + 8880` symmetry state; P25 zero-center state; P25 positive `M⁺` output state; P25 sojourn-vector lower output state; actual +50 Kingdom accumulator state; +50 termination-at-Exodus state; SKL / Berossus +50 anchor-marker state by dependency; Pillar reflection state by dependency; Danielic 539–536 BC lock state; 2520 gerah state; 101.5-year coin-chronology state; asymmetric polarity-crossover research-note state (unopened)
-Claim-status labels: textual datum; historical datum; arithmetic fact; arithmetic-audit note; structural inference; shared-tradition evidence; typological reading; theological note; providential synchronization; dependency-controlled; source-history; research note (unopened); audit note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State_Vocabulary_Register v1.17; Project Procedures v3.2; File_00 Final; File_36 Final; File_37 Final; File_34 Final; File_16 Final; File_18 Final; File_51a Final; File_54 Final; prior finalized File_38 source; post-final `1661 BC` citation-control update; Repository_Change_Archive (non-controlling history).
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
+
+Revision basis: Repository_Change_Archive · File_38
 
 # File_38 — The Sextuplet Engine
+
+## File map
+
+File_38 §§1–4 places the Sojourn, Affliction and Terah comparisons on a sextuplet lattice, then §5 bounds the separate historical 50-year shift.
+
+In §3 the P16 start is 16057, the active Q is 16061 and the center is 16065. Applying ±215 and ±185 to Q gives two widths, 430 and 370. The 400 runs diagonally from 1846 to 1446 BC. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -77,7 +87,7 @@ Inherited source terms such as "Mirror Axis" or "P25 Mirror" are not automatical
 | `90 + 30 + 90` Mod 210 lattice state | `90 + 30 + 90 = 210` | sextuplet-center lattice | Built on true centers (`15`; `105`) placed across the axis as a signed A-space display. |
 | Sojourn vector state | `5 + 210 = 215` | outer offset | Mod 30 polarity base `+5` plus the Sextuplet Modulus. |
 | Affliction vector state | `−25 + 210 = 185` | inner offset | Mod 30 polarity base `−25` plus the Sextuplet Modulus; `215 − 185 = 30` preserves the Apparent Age constant. |
-| Historical Triad state | `1876 BC`; `1661 BC`; `1446 BC` | Entry / variant Entry / Exodus | `1661 BC` is the capsule-governed Baseline Entry / minimum state (215-year Egypt span), independently rederived here; inventoried in the Capsule header as of v11.5; Register §D.4. |
+| Historical Triad state | `1876 BC`; `1661 BC`; `1446 BC` | Entry / variant Entry / Exodus | `1661 BC` is the capsule-governed Baseline Entry / minimum state (215-year Egypt span), independently rederived here; Register §D.4. |
 | Seasonal Zero Point axis state | Tishri 1, 1 BC ↔ Nisan 1, AD 1; ~210 schematic days | calendar-phase pivot | Machine Guard [ZERO POINT] applies; no integer year 0. |
 | P16 active-`Q` state | start `16057`; true center `16065`; active `Q = 16061` | projection generator | All §3–§4 projections run on `Q = 16061`; the source label "Center" for `16061` is corrected (see §0.4). |
 | P16 outer-shell 430 state | `16061 ± 215 → 16276 / 15846`; harmonic `14400`; targets `1876 / 1446 BC` | Sojourn shell | Arithmetic preserved as printed. |
@@ -87,7 +97,7 @@ Inherited source terms such as "Mirror Axis" or "P25 Mirror" are not automatical
 | Terah-130 / Terah-70 paired death-label states | `2091 BC`; `2031 BC` | begetting-age variant field | `2091 BC` carries the MT Call of Abraham / Terah-130 death labels; `2031 BC` carries the Terah-70 death label. File_00 §3.4.1 controls the `+60 Terah` mechanism. |
 | P19 Jubilee Command Center state | active `Q = 19421`; `19421 ± 30 → 19451 / 19391`; harmonic `17500`; targets `1951 / 1891 BC` | Kingdom Prime | `1951 BC` is the SP-215 / Sojourn 215 variant Abraham birth state (File_51a; File_01), not the MT Regular `2166 BC` birth. |
 | P16 / P19 Priestly decade relation | `+3360` | `10 × 336` | Preserved per File_36. |
-| P19 400-Jubilee pivot state | `19606 BC → 6 BC = 19600 = 400 × 49 = 40 × 490` | Jubilee target-span | Audit note in §0.5: the source anchor line yields `19636 BC` while the span uses `19606 BC`. Both values preserved as printed. |
+| P19 400-Jubilee pivot state | `19606 BC → 6 BC = 19600 = 400 × 49 = 40 × 490` | Jubilee target-span | Audit note in §6.2: the source anchor line yields `19636 BC` while the span uses `19606 BC`. Both values preserved as printed. |
 | `8880 + 8880` symmetry state | `19636 − 1876 = 17760 = 40 × 444` | Christological symmetry | Theological note retained. |
 | P25 zero-center state | active `Q = 43781`; upper `43811 BC`; target `1951 BC`; span `41860 = 46 × 13 × 70` | Grand Reconciliation | `43811 = Q + 30`. |
 | P25 positive `M⁺` output state | `43806 BC = Q + 25` | polarity output | Source label "P25 Mirror" corrected to File_36 namespace (§0.4). |
@@ -98,8 +108,6 @@ Inherited source terms such as "Mirror Axis" or "P25 Mirror" are not automatical
 | SKL / Berossus +50 anchor-marker state | `536 / 486 BC`; `2906 / 2856 BC` | anchor pairs, not cumulative error | File_34 dependency; the grid marks the pairs, it does not generate them here. |
 | Pillar reflection state | `AD 29465`; `AD 29515`; gap `50` | Boaz / Jachin pair | File_34 / File_41 dependency. |
 | Danielic 539–536 BC lock state | `540 → 539 → 537 → 536 BC`; Tishri / Nisan phase field | historical verification field | Day-scale / year-scale dual table preserved; File_12 controls phase language. |
-| 2520 gerah state | `1000 + 1000 + 20 + 500 = 2520` | Mene Mene Tekel Parsin weight sum | Source-control note in §5.6.C: the 50-shekel mina (1000 gerahs) is the system used; do not substitute the 60-shekel mina. |
-| 101.5-year coin-chronology state | `50 + 50 + 1 + 0.5 = 101.5`; `588 → 538 → 488 → 487 → 486 BC` | layered coin mapping | Preserved; `588 BC` siege label is a File_08 / File_16 dependency state. |
 | Asymmetric polarity-crossover research-note state | unopened | bounded research note | §5.1 and Machine Guard [ASYMMETRIC POLARITY-CROSSOVER NOTE]; never load-bearing. |
 
 ### 0.2 Node-class register
@@ -245,8 +253,8 @@ Modal-state note (variant identification):
 
 Claim-status: arithmetic fact for the ±215 offsets, the midpoint identity, and the variant-Entry identity; structural inference for the claim that the seasonal Zero Point of the axis generates the `1661 BC` Short-Sojourn Entry; the seasonal-anchor column (Tishri / solstice / Nisan) is a calendar-template reading classified as structural inference with `File_12` phase-language control.
 
-Dependency note (corrected post-final, author-approved June 11 2026):
-`1661 BC` is the capsule-governed Baseline Entry / minimum state (215-year Egypt span; Restart Capsule body, with the guard never to substitute `1876` for baseline `1661`), inventoried in the Capsule header as of v11.5 and registered at State_Vocabulary_Register §D.4. `File_38` independently rederives this established state (`1446 + 215 = 1661`; midpoint of `1876/1446`); the convergence is a confirmation, not a new anchor. `1876 BC` node-classes are controlled by `File_16`.
+**Dependency**
+`1661 BC` is the capsule-governed Baseline Entry / minimum state (215-year Egypt span; Restart Capsule body, with the guard never to substitute `1876` for baseline `1661`) and registered at State_Vocabulary_Register §D.4. `File_38` independently rederives this established state (`1446 + 215 = 1661`; midpoint of `1876/1446`); the convergence is a confirmation, not a new anchor. `1876 BC` node-classes are controlled by `File_16`.
 
 ## 3. P16 — The Nested Time Shells (430 vs 400)
 
@@ -287,7 +295,7 @@ The +60 variant (Terah begetting at 130 vs 70) arises from shifting the anchor f
 - The gap: `+30 − (−30) = 60`.
 
 Operator note:
-The ±30 Zero-Center Shift is a named `File_38` operator registered in State_Vocabulary_Register v1.17 §D.4. It is not the ordinary File_32 prime rail and does not create a default `+60` prime rail (Register §31.135 analog).
+The ±30 Zero-Center Shift is a named `File_38` operator registered in State_Vocabulary_Register §D.4. It is not the ordinary File_32 prime rail and does not create a default `+60` prime rail (Register §31.135 analog).
 
 ### 4.2 The historical proof (P16)
 
@@ -327,7 +335,7 @@ Machine Guard [ASYMMETRIC POLARITY-CROSSOVER NOTE] (§0.3) enforces this boundar
 
 ### 5.2 The Biblical accumulator (Exodus to Exile)
 
-Scope: Fall of Jerusalem (`586 BC`) ↔ Exodus (`1446 / 1496 BC`).
+Scope: Fall of Jerusalem (`586 BC`) ↔ Exodus (`1446 / 1496 BC`). The siege begins in `589t/588n BC` (`File_65` §7.2). The three spans of `430` years below end at the Fall in `586 BC` (`File_16`).
 
 In the Biblical chronology, the 50-year gap is an accumulated variance. It arises from the difference between the "Verbatim Sum" of the Kings of Judah (inclusive reckoning / co-regencies) and the "Actual History" (overlapping reigns).
 
@@ -386,7 +394,7 @@ The Pillar AD targets and their projections are `File_34` states (Pillar / AD ta
 
 ### 5.6 Historical verification — the 539–536 BC Danielic Lock
 
-The architectural "why": this section supports the authenticity of the +50 Kingdom Gap by demonstrating the mutual reliance of both Daniel and Berossus on the "3.5" fractal. The precision of the 3.5-year period from the Fall of Babylon (`539 BC`) to the Temple restoration (`536 BC`) argues that the 50-year gap connecting to the Berossus anchor (`486 BC`) is intrinsic rather than imposed. Both Daniel (trained in Babylonian wisdom) and Berossus record this "3.5 days/years" pattern.
+The schematic half-week runs from the last full feast in `540t BC` to the restoration boundary in `536n BC`. The Fall of Babylon in `539t BC` comes one year into that count. From the Fall alone, `2.5` years remain (`File_34` Appendix B). The complete comparison therefore gives `1 + 2 + 0.5 = 3.5` years. These are seasonal boundaries. The festival days in the table supply the parallel day count.
 
 A. The Danielic fractal (day-year correlation):
 
@@ -405,51 +413,16 @@ B. The historical sequence (540–536 BC):
 - `537 BC` (Tishri): the first Feast of Tabernacles celebrated after the return (Ezra 3:4), marking the altar rebuilding. This fulfills the "Times" (2 years from `539 BC`).
 - `536 BC` (Nisan / Ziv): the foundation of the Temple (Ezra 3:8), following the first Passover (Nisan 15).
 
-Dependency note:
-Tishri / Nisan phase language and the `3.5` half-week register are controlled by `File_12`; prophetic span grammar (`1260`; `2520`) by `File_17`.
+**The half-week and the Kingdom Gap.** On the prophetic scale, seven years of `360` days give `7 × 360 = 2520` days. Half the week gives `2520 ÷ 2 = 1260` days, or `3.5` years. The author reads the Fall of Babylon as the “Dividing of the Week” in the calendar of the Exile.
 
-C. The writing on the wall (the 2520 Gerah Lock):
-
-The words Mene, Mene, Tekel, Parsin (Dan 5) provide a double witness.
-
-1. The structural resonance: the composition of the currency — two minas (Mene, Mene), one shekel (Tekel), and half a mina (Parsin) — resonates with the prophetic formula "Time, Times, and Half a Time" (2 + 1 + 0.5). The sequence differs, but the elemental structure of two, one, and a half is identical.
-2. The 2520 Gerah calculation: as discovered by the author 26 years ago, the literal weight of these denominations sums to exactly 2520 gerahs, the Prophetic Week:
-   - Sum: `1000 + 1000 + 20 + 500 = 2520` gerahs.
-   - The division: `2520` represents the 7-year week (`7 × 360`). The final term, Parsin ("Division"), mathematically splits the week into 1260 days (3.5 years).
-
-Source-control note:
-The gerah values used are: 1 shekel = 20 gerahs (Exod 30:13); 1 mina = 50 shekels = 1000 gerahs; Parsin as half a mina = 500 gerahs. This calculation uses the 50-shekel mina system. Do not "correct" the sum by substituting the Babylonian 60-shekel mina (1200 gerahs); the 50-shekel mina is the system the source uses, and the `2520` result depends on it.
-
-D. The multi-layered coin chronology (101.5 years):
-
-Beyond the 2520 gerahs, the sequence of decreasing coin values (mina → shekel → half) maps to the 101.5-year span from the siege of Jerusalem to the Berossus anchor:
-
-| Term | Span | From | To |
-|---|---:|---|---|
-| Mene | 50 years | 588 BC (siege) | 538 BC (end of Exile) |
-| Mene | 50 years | 538 BC | 488 BC (Berossus extension) |
-| Tekel | 1 year | 488 BC | 487 BC |
-| Parsin | 0.5 years | 487 BC | 486 BC (Berossus anchor) |
-
-Total: `50 + 50 + 1 + 0.5 = 101.5` years.
-
-The linguistic pun: Parsin ("Divided / Half") is a play on Paras (Persia). In the Berossus +50 scheme, the "Half-Mina" marks the anchor point (`486 BC`) where the Persian timeline is structurally locked. The coins denote decreasing value (gold → silver → bronze) while simultaneously marking the chronological distance to the cosmic anchor.
-
-Conclusion of §5.6: the Fall of Babylon (`539 BC`) was the literal "Dividing of the Week" encoded in both the weights of the judgment and the calendar of the Exile. The +50 Kingdom Gap serves as the structural "Mene" that links the historical restoration (`536 BC`) to the cosmic anchor (`486 BC`).
-
-Dependency note:
-`588 BC` is the siege label; the primary Fall of Jerusalem state (`586 BC`) is controlled by `File_16`, with the Kings / Temple ledger field in `File_08`.
-
-Claim-status register for §5.6:
+The restoration boundary at `536n BC` also begins the `50` years to the Berossus anchor at `486n BC` (§5.4). The author sees the shared boundary as evidence that the Kingdom Gap belongs to the design. The anchor pair comes from `File_34`. For the calendar phases see `File_12`, and for the prophetic spans see `File_17`.
 
 | Element | Classification |
 |---|---|
-| Nabonidus Chronicle 16 Tishri entry; Dan 5:30; Ezra 3:4; Ezra 3:8 | Textual / historical data. |
-| `2520` gerah sum (`1000 + 1000 + 20 + 500`); `7 × 360 = 2520`; `2520 ÷ 2 = 1260`; coin chronology `50 + 50 + 1 + 0.5 = 101.5`; all dated spans | Arithmetic facts on the stated weight system (see source-control note). |
-| Day-scale / year-scale "Dividing of the Week" correlation; Mene-Mene-Tekel-Parsin / Time-Times-Half structural resonance; the claim that the 3.5 pattern shows the +50 gap to be intrinsic rather than imposed | Structural inference. |
-| Daniel and Berossus as joint carriers of the 3.5 pattern | Structural inference / shared-tradition evidence; not proof of direct literary dependence. |
-| Parsin / Paras linguistic pun | Textual observation / typological reading. |
-| "The Fall of Babylon was the literal Dividing of the Week encoded in the weights and the calendar" | Theological note / providential synchronization built on the verified arithmetic; it does not carry the arithmetic burden. |
+| Nabonidus Chronicle entry for Tishri 16, Daniel 5:30, Ezra 3:4 and Ezra 3:8 | Textual and historical references |
+| `540t → 539t → 537t → 536n BC` gives `1 + 2 + 0.5 = 3.5` years. The Nisan dates give `536 − 486 = 50`. | Arithmetic in the stated calendar phases |
+| The parallel between festival days and years, and the proposed pattern shared by Daniel and Berossus | Structural inference. Direct literary dependence remains unestablished. |
+| The Fall of Babylon as the “Dividing of the Week” | The author’s theological interpretation |
 
 ## 6. The Patriarchal Validation (P19)
 
@@ -598,14 +571,6 @@ The moduli-hierarchy table rows for the Sextuplet Modulus and the Zero-Center Sh
 | `File_51a` | Final | SOR low-bound handling; `1951 BC` variant Abraham | variant control |
 | `File_54` | Final | Claim-status restraint exemplar | style precedent |
 
-## Unresolved issues
+## Scope of the argument
 
-None.
-
-## Revision and archive note
-
-This public-clean Markdown source removes only archival amendment history, pass-verification registers, completed recommendation rows, the revision log, and replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
+With the same 14400 subtracted, both endpoint pairs keep their spacing. Sections 6.2–6.3 correctly use 19606 BC for the 19600 span and 19636 BC for the 17760 span. The `3.5` years in §5.6 begin with the feast in `540t BC`. The Fall in `539t BC` leaves `2.5` years to `536n BC`.

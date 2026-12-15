@@ -5,54 +5,71 @@
   <title>490d Unified Chronology — Raw Markdown Source Index</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Raw canonical Markdown source index for the 490d Unified Chronology Knowledge Catalog.">
+  <style>
+    body { color: #1d2f3a; background: #fff; max-width: 58rem; margin: 0 auto; padding: 1.5rem clamp(1rem, 4vw, 2rem) 3rem; font: 1.0625rem/1.55 system-ui, sans-serif; overflow-wrap: anywhere; }
+    h1, h2, h3 { line-height: 1.25; }
+    h1 { font-size: clamp(1.65rem, 4vw, 2.2rem); }
+    h2 { margin-top: 2rem; padding-top: .6rem; border-top: 1px solid #b8c9d1; font-size: 1.4rem; }
+    h3 { font-size: 1.15rem; }
+    a { color: #075783; text-underline-offset: .15em; }
+    a:visited { color: #63427d; }
+    a:focus-visible { outline: 3px solid #aa5000; outline-offset: 3px; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; font-weight: 600; }
+    ul, ol { padding-inline-start: 2rem; }
+    li { padding-block: .23rem; }
+    :target { scroll-margin-top: .7rem; }
+    @media print { nav { display: none; } a, a:visited { color: inherit; } li { break-inside: avoid; } }
+  </style>
 </head>
 <body>
   <h1>490d Unified Chronology — Raw Markdown Source Index</h1>
-  <p>This directory contains the canonical raw Markdown source files for the 490d Unified Chronology Knowledge Catalog.</p>
-  <p>WordPress pages, HTML pages, PDFs, DOCX files, JSON, JSONL, RAG records, and Knowledge Graph records are derived publication or extraction layers. The Markdown files linked here are the canonical public-clean source layer.</p>
-  <h2>Repository controls</h2>
-  <p>These documents define the active reading rules, state vocabulary, procedures, and restart context for the repository. Each link serves the current edition; the exact version is carried inside the file's header and revision log.</p>
+  <p><strong>Final edition · 15 December 2026</strong></p>
+  <p>The 490d Unified Chronology Knowledge Catalog has 85 active studies and four controls. The retirement notice for File_28 brings the Markdown collection to 90 entries.</p>
+  <nav aria-label="On this page">
+    <a href="#sources">Numbered sources</a>
+    <a href="#files-74-79">Files 74–79</a>
+    <a href="#controls">Controls</a>
+    <a href="#charts">Charts</a>
+    <a href="#archival-copies">Archive</a>
+  </nav>
+  <p>Start with the Restart Capsule for the reading rules and File_00 for the source map. The Markdown files supply the source text for WordPress, HTML, PDF and DOCX editions, JSON and JSONL exports, retrieval systems and Knowledge Graph records.</p>
+  <h2 id="controls">Repository controls</h2>
+  <p>Each control identifies its current edition in the file header.</p>
   <ul>
     <li><a href="control/490d_Repository_Style_Guide.md">Current 490d Repository Style Guide</a></li>
     <li><a href="control/Restart_Capsule.md">Current Restart Capsule</a></li>
     <li><a href="control/Project_Procedures.md">Current Project Procedures</a></li>
     <li><a href="control/State_Vocabulary_Register.md">Current State Vocabulary Register</a></li>
   </ul>
-  <h2>Manifest</h2>
-  <p>The manifest records filenames, file IDs, planned WordPress slugs, publication status, archive pointers, and source-location metadata.</p>
+  <h2>Publication Manifest v36</h2>
+  <p>The manifest records filenames, file IDs, WordPress page addresses, publication status, archive pointers, and source-location metadata.</p>
   <ul>
-    <li><a href="manifest/490d_publication_manifest_v35_archive_pointers.csv">Publication Manifest — CSV</a></li>
-    <li><a href="manifest/490d_publication_manifest_v35_archive_pointers.xlsx">Publication Manifest — Excel</a></li>
+    <li><a href="manifest/490d_publication_manifest_v36_archive_pointers.csv">Publication Manifest — CSV</a></li>
+    <li><a href="manifest/490d_publication_manifest_v36_archive_pointers.xlsx">Publication Manifest — Excel</a></li>
   </ul>
-  <h2>Historical archive</h2>
-  <p>The Repository Change Archive is a non-controlling historical archive. It preserves revision history, pressure-test records, cleanup history, pointer-refresh history, and routed amendment material. It is not the active control layer.</p>
-  <ul>
-    <li><a href="archive/Repository_Change_Archive.md">Current Repository Change Archive</a></li>
-  </ul>
-
-  <h2 id="archival-copies">Archival copies</h2>
-  <p>The Markdown files in this directory are the current canonical edition. For dated copies, choose the collection you need.</p>
-  <ul>
-    <li><strong>Website snapshots.</strong> <a href="https://archive.org/details/490d-com-public-website-snapshot-2026-11-30">November 30, 2026</a> covers 490d.com and the <a href="https://research.490d.com/">Research Desk</a>. The <a href="https://archive.org/details/490d-website-preservation-snapshot-2026-10-09">October 9, 2026 snapshot</a> preserves the site before the November constants studies. The <a href="https://archive.org/download/490d-com-public-website-snapshot-2026-11-30/490d-public-articles-and-studies-2026-12-02.zip">December 2 supplement</a> preserves 368 recent article copies.</li>
-    <li><strong>Canonical repository.</strong> The December 2, 2026 edition preserves 87 indexed originals, including 80 research Markdown files. <a href="https://archive.org/details/490d-unified-chronology-live-source-2026-12-02">Browse the corpus at Internet Archive</a> or <a href="https://doi.org/10.5281/zenodo.24763295">cite the edition on Zenodo</a>. The <a href="https://doi.org/10.5281/zenodo.23068909">September 30 edition</a> is also available.</li>
-    <li><strong>Supporting studies.</strong> A <a href="https://doi.org/10.5281/zenodo.23070927">separate September 30 deposit on Zenodo</a> preserves 11 supporting documents.</li>
-    <li><a href="https://github.com/deantcoombs-maker/490d-unified-chronology/releases">Tagged releases on GitHub</a> document the dated source and companion releases.</li>
-  </ul>
+  <h2 id="archival-copies">Repository history</h2>
+  <p>The <a href="archive/Repository_Change_Archive.md">Repository Change Archive</a> records earlier decisions. Look near the top for the publication history and dated copies of the studies, books and website. The four controls above govern the current edition.</p>
 
   <h2 id="published-companion-studies">Published companion studies</h2>
   <h3>Book 3 · The Constants of Biblical Chronology</h3>
-  <p>The December 2, 2026 reading edition brings together nine studies in 539 pages. Study 7, <em>The Rounded MT Trunk</em>, draws together the first six studies. Study 8 follows the prime quadruplets. Study 9 examines the Basel sum (π²/6) and its reciprocal (6/π²) in the chronology from Creation through the Flood and the Exodus.</p>
+  <p>The <a href="https://490d.com/wp-content/uploads/2026/12/490d-book-3-nine-studies-reading-edition-v13-13.pdf">Edition 13.13 PDF</a> of December 10, 2026 brings together nine studies in 650 pages, including the Mod50 and Mod500 supplements. Study 7, <em>The Rounded MT Trunk</em>, draws together the first six studies. Study 8 follows the prime quadruplets. Study 9 examines the Basel sum (π²/6) and its reciprocal (6/π²) in the chronology from Creation through the Flood and the Exodus.</p>
   <ul>
     <li><a href="https://490d.com/the-constants-of-biblical-chronology/">Book 3 contents and online studies</a></li>
     <li>Study 7 · <a href="https://490d.com/rounded-mt-trunk/">The Rounded MT Trunk</a></li>
     <li>Study 8 · <a href="https://490d.com/prime-quadruplets-and-the-foundations-of-biblical-chronology/">Prime Quadruplets and the Foundations of Biblical Chronology</a></li>
     <li>Study 9 · <a href="https://490d.com/the-basel-sum-and-biblical-chronology/">The Basel Sum and Biblical Chronology</a></li>
-    <li><a href="https://doi.org/10.5281/zenodo.24762708">Cite Book 3, Reading Edition 11 on Zenodo</a>, or <a href="https://archive.org/details/490d-book-3-the-constants-of-biblical-chronology-edition-11">download its reader and companions from Internet Archive</a>. The <a href="https://archive.org/details/490d-book-3-the-constants-of-biblical-chronology-edition-8">November 30 edition</a> is preserved separately.</li>
   </ul>
-  <p>The <a href="https://archive.org/details/490d-constants-series-rounded-mt-trunk-2026-11-22">November 22 edition at Internet Archive</a> preserves the earlier collection of seven studies and six appendices.</p>
 
-  <h2>Canonical public-clean Markdown files</h2>
-  <p>These are the public-clean canonical Markdown sources for the 80 repository files, including File_52f, the Rounded Whole-Span Inverse Detailed Study with LXX/SP Appendix D. Each file preserves its own header, status, pressure-test status, Register Agreement status, active controls, Machine Guards, modal states, operators, claim-status labels, and dependency boundaries.</p>
+  <h2 id="charts">Charts accompanying the studies</h2>
+  <ul>
+    <li>Files 18 and 34 · <a href="Sumerian-King-List-merged-with-Bible-updated3.bmp">The Sumerian King List and biblical chronology (BMP)</a></li>
+    <li>File_52f · <a href="Covenantal-theme-of-23-year-cycles-to-Exodus.bmp">Covenantal thread of multiples of 23 years to the Exodus in 1446 BC (BMP)</a></li>
+    <li>File_65 · <a href="File_65.Figure_01.Kings_of_Judah_Actual_vs_Verbatim.jpg">Kings of Judah, actual dates and verbatim chronology (JPEG)</a></li>
+    <li>File_66 · <a href="charts/judah_kings_actual_vs_schematic_with_divergence.html">Kings of Judah, divergence in years (interactive HTML)</a></li>
+  </ul>
+
+  <h2 id="sources">Numbered Markdown sources</h2>
+  <p>The 86 numbered entries include the split studies, File_70 Supplement A and the retired File_28. Cite the file identifier and section. Check each file’s header and scope statement before using its results.</p>
   <ol>
     <li><a href="File_00.Repository_Foundation_Axiom_Engine_Source_Map.md">File_00 — Repository Foundation, Axiom Engine, and Source Map</a></li>
     <li><a href="File_01.Abraham_Gen20_Fractal_Pivot.md">File_01 — Abraham — Patriarch Generation 20 and the Fractal Pivot</a></li>
@@ -82,7 +99,7 @@
     <li><a href="File_25.Law_of_Decimal_Invariance.md">File_25 — The Law of Decimal Invariance</a></li>
     <li><a href="File_26.Precessional_Bridge_430_432_Shift.md">File_26 — The Precessional Bridge — The 430/432 Shift from 18726 BC</a></li>
     <li><a href="File_27.Cosmic_Gestation.md">File_27 — The Cosmic Gestation</a></li>
-    <li><a href="File_28.Deleted_Placeholder_Remainder_Protocol.md">File_28 — Deleted Placeholder — The Remainder Protocol</a></li>
+    <li><a href="File_28.Deleted_Placeholder_Remainder_Protocol.md">File_28 — The Remainder Protocol (retired placeholder)</a></li>
     <li><a href="File_29.Reconciliation_Fractal.md">File_29 — The Reconciliation Fractal</a></li>
     <li><a href="File_30.Alpha_Omega_Link_4900_4300_Master_Cycle.md">File_30 — The Alpha-Omega Link — The 4900/4300 Master Cycle</a></li>
     <li><a href="File_31.Rod_of_Enoch.md">File_31 — The Rod of Enoch</a></li>
@@ -111,7 +128,7 @@
     <li><a href="File_51b.Cross_Polarity_Mirror_Deep_Time_Translation.md">File_51b — The Cross-Polarity Mirror and Deep-Time Translation Engines</a></li>
     <li><a href="File_52a.Inverse_Number_Architecture_Rounded_Chronology.md">File_52a — Inverse-Number Architecture of the Rounded Chronology</a></li>
     <li><a href="File_52b.Inverse_Number_Architecture_Technical_Tables.md">File_52b — Technical Tables for Inverse-Number Architecture and Structural Notes</a></li>
-<li><a href="File_52f.Rounded_Whole_Span_Inverse_Detailed_Study.md">File_52f — Rounded Whole-Span Inverse Detailed Study, with LXX/SP Appendix D</a></li>
+    <li><a href="File_52f.Rounded_Whole_Span_Inverse_Detailed_Study.md">File_52f — Rounded Whole-Span Inversions, with LXX/SP Appendix D</a></li>
     <li><a href="File_53.Jubilees_22Fold_Creation_Genealogy_Witness.md">File_53 — The Book of Jubilees as a 22-Fold Creation-Genealogy Witness</a></li>
     <li><a href="File_54.Luke_70_Year_Genealogical_Lattice.md">File_54 — Luke’s 70-Year Genealogical Lattice, the Rounded Scaffold, and the Book of Jubilees</a></li>
     <li><a href="File_55.Third_Structure_Moses_Node_Primer.md">File_55 — The Third Structure — The Moses-Node Primer across Rounded, Regular, and Cumulative Biblical Chronology</a></li>
@@ -120,12 +137,12 @@
     <li><a href="File_58.Numbers_28_29_Tishri_Sacrificial_Ledger.md">File_58 — Numbers 28–29 Tishri Sacrificial Ledger — Jacob, Exile, Return, and the Forty-Jubilee Hinge</a></li>
     <li><a href="File_59.Numbers_Census_Revelation_Matrix.md">File_59 — Numbers Census–Revelation Matrix — The 604086 BC Census Head, the ±910 Babel–Sinai–Zion Rail, and the SKL/Berossus Creation–Flood Structure</a></li>
     <li><a href="File_60.Levitical_Covenant_Spine_161_299_Key_of_23_Reconciliation.md">File_60 — The Levitical Covenant Spine — The 161/299 Key-of-23 Reconciliation</a></li>
-    <li><a href="File_61.Jacob_Moses_Cumulative_Regular_Root_System.md">File_61 — Jacob–Moses Cumulative–Regular Root System — Hidden Kohath–Amram Generations, 14-Year Clutch, Joseph’s Crossed Double Portion, and Joshua Closure</a></li>
+    <li><a href="File_61.Jacob_Moses_Cumulative_Regular_Root_System.md">File_61 — The Jacob–Moses Cumulative–Regular Root System</a> · The 14-year window, Amram’s latest death under the newborn-at-entry assumption and the Mystery Shiloh Date (§§6.7–6.8G)</li>
     <li><a href="File_62.Half_Clutch_Birth_Law_Interface.md">File_62 — Half-Clutch Birth-Law Interface — ±7 Midrail at 1519 BC, Joseph’s Translated Double Portion, Moses’ Phase Pair</a></li>
     <li><a href="File_63.Scale_Neutral_480_483_490_Carrier.md">File_63 — Scale-Neutral 480/483/490 Carrier — 12-Male Ledger, Abraham–Temple Gestation, Cumulative Creation–Flood Weave, and Royal–Priestly Mirror</a></li>
     <li><a href="File_64.Jephthah_Judges_Sanctuary_Nexus.md">File_64 — Jephthah–Judges Sanctuary Nexus — 300/299 East-Jordan Key, 430/450/490 Duration Ledgers, and Lesser 1016 BC Jerusalem Nexus</a></li>
     <li><a href="File_65.Comparative_Open_Items_Ledger.md">File_65 — Comparative Open-Items Ledger — Reverse Judah Pincer, 1876 BC Triple-430 Continuity, and Exile–Rest Field</a></li>
-    <li><a href="File_66.Dial_of_Ahaz_Hezekiah_Jerusalem_Fifth_Expansion.md">File_66 — Dial of Ahaz and Hezekiah–Jerusalem Fifth Expansion — Age-25 Temple King, A7 49/50 Jubilee Gap, 215/430 Ramesside Pincer, and 185000/185150 Precession Square</a></li>
+    <li><a href="File_66.Dial_of_Ahaz_Hezekiah_Jerusalem_Fifth_Expansion.md">File_66 — The Dial of Ahaz and the Hezekiah–Jerusalem Fifth Expansion</a> · Includes the 1380-year comparison and the separate 185000-year projection</li>
     <li><a href="File_67.Flanking_Kings_Hezekiah_Sign.md">File_67 — Flanking Kings of Hezekiah Sign — Athaliah 22+1=23, Ahaz–Hezekiah–Manasseh Verbatim Chron, Ramesside 480/490 Royal Field</a></li>
     <li><a href="File_68.Enochic_Seven_Week_Core.md">File_68 — Enochic Seven-Week Core</a></li>
     <li><a href="File_69.Enoch_Centered_Genealogical_Accordion.md">File_69 — Enoch-Centered Genealogical Accordion — Luke, Matthew, Jubilees, and the 180/182, 70/72, and 600/614 Resolution System</a></li>
@@ -134,6 +151,17 @@
     <li><a href="File_71.Regular_MT_SP_LXX_Creation_Noah_Comparative_Engine.md">File_71 — Regular MT–SP–LXX Creation-to-Noah Comparative Engine</a></li>
     <li><a href="File_72.Regular_MT_SP_LXX_Genealogical_Comparative_Synthesis.md">File_72 — Regular MT–SP–LXX Genealogical Comparative Synthesis</a></li>
     <li><a href="File_73.Cumulative_MT_SP_LXX_Creation_Shem_Comparative_Synthesis.md">File_73 — Cumulative MT–SP–LXX Creation–Shem Comparative Synthesis</a></li>
+  </ol>
+
+  <h3 id="files-74-79">Files 74–79 · The Cross, the constants and the four resolutions</h3>
+  <p>File_74 begins with the Gospel calendars. For the rounded chronology, start with the trunk in File_77, follow the calculations in File_78 and compare the king lists in File_79.</p>
+  <ol start="81">
+    <li><a href="File_74.Cross_at_the_Center_of_Time.md">File_74 — The Cross at the Center of Time — Gospel Calendars, the Hour and the Day-Year</a></li>
+    <li><a href="File_75.Constants_Prime_Quadruplets_and_Basel.md">File_75 — Constants, Prime Quadruplets and the Basel Sum</a></li>
+    <li><a href="File_76.Square_Circle_and_Rainbow_Geometry.md">File_76 — Square, Circle and Rainbow Geometry</a></li>
+    <li><a href="File_77.Rounded_MT_Trunk_and_Branches.md">File_77 — The Rounded MT Trunk and Its Branches</a></li>
+    <li><a href="File_78.Four_Resolutions_Mod50_Mod500.md">File_78 — Four Resolutions of the Chronology — Regular and Cumulative MT, SP and LXX</a></li>
+    <li><a href="File_79.SKL_Berossus_Mod500_and_Gospel_Generations.md">File_79 — The Sumerian King List, Berossus and the Gospel Generations at Mod-500</a></li>
   </ol>
 </body>
 </html>

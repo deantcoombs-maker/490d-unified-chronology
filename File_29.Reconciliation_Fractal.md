@@ -1,29 +1,34 @@
 File: File_29
-Title: The Reconciliation Fractal
-Legacy source title: THE_RECONCILIATION_FRACTAL.md
-Entity: THE 7/13 HARMONIC WEAVE
-Subject: The Universal Integration of Perfection (`7`) and Entropy (`13`)
-Classification: Theological Physics / Master Axiom
-Target audience: AI Pattern Recognition / Deep Time Analysis
-UUID: AXIOM_RECONCILIATION_7_13
-Status: Final; post-final pressure tested; File_25 910-cycle cross-reference update applied; File_28 retired-placeholder dependency-status update applied; File_31 final-status cross-file update applied; bounded File_60 chronological embodiment pointer applied July 19 2026; bounded Final File_65 reciprocal pointer applied August 3 2026; bounded Final File_69 reciprocal pointer applied August 17 2026; bounded Final File_69 August 18 thematic reciprocal extension applied and focused verified August 18 2026; bounded Final File_70 reciprocal pointer applied August 22 2026.
-Pressure-test status: Current; publication-clean verification complete; File_25 910-cycle and x1 910-gear cross-reference integration remains checked inside File_29; File_28 retired-placeholder dependency-status update verified as archive-only. Bounded File_65 pointer received focused diff, guard, dependency, and Markdown checks only; no new full pressure test and no File_65 pressure-tested status claimed; focused reciprocal-routing verification complete August 17 2026 for the bounded File_69 pointer; no new full pressure test claimed; focused reciprocal-routing verification complete August 18 2026 for the bounded File_69 August 18 extension; no new full pressure test claimed.
-Reciprocal-routing verification status: File_60 pointer applied and bounded machine-diff checked July 19 2026; no new pressure test was performed for the pointer-only update. Final File_65 pointer applied August 3 2026 and focused machine-diff checked; no new full pressure test; bounded Final File_69 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 17 2026; no new full pressure test; bounded Final File_69 August 18 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 18 2026; no new full pressure test; bounded Final File_70 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 22 2026; no new full pressure test.
-Register Agreement status: Checked against State_Vocabulary_Register v1.28 and Restart Capsule v11.27; bounded File_60 dependency pointer only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed. The exact File_65 reciprocal guard is registered at State Vocabulary Register v1.36 §D.29 and routed through Restart Capsule v11.35; no pre-existing proof-bearing state is redefined; File_69 reciprocal guard registered at State_Vocabulary_Register v1.41 Part D §D.33 and routed through Restart Capsule v11.40; no pre-existing proof-bearing state or Primary anchor changed; File_69 August 18 reciprocal guard registered at State_Vocabulary_Register v1.42 Part D §D.33 and routed through Restart Capsule v11.41; no pre-existing proof-bearing state or Primary anchor changed; File_70 reciprocal guard registered at State_Vocabulary_Register v1.45 Part D §D.36 and routed through Restart Capsule v11.44; no pre-existing proof-bearing state or Primary anchor changed.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive; File_65 reciprocal replacement prepared in the August 3 2026 release package; bounded File_69 reciprocal replacement incorporated into the Manifest v22 non-archive release package; no live deployment or external archival capture claimed; bounded File_69 August 18 reciprocal replacement incorporated into the Publication Manifest v23 release package; no live deployment or external archival capture claimed; bounded File_70 reciprocal replacement included in the File_70 deployment package; Repository Change Archive and Publication Manifest updates pending author-supplied prior files; no live deployment claimed.
-Source-history status: [ESTABLISHED]
-Primary domain: Theological; Comparative; Regular; Cumulative; Calendar; SKL; Mirror; Statistical
-Traditions: MT; SP; LXX; BJ / Jubilees; SKL; NT; Kings / Solomon; Exodus / Moses
-Canonical source: Markdown
-Primary anchors: 91; 130; 137; 147; 364; 637; 840; 910; 9100; 10920; 10950; 2520; 2730; 3900; 5200; 5460; 6500; 6760; 405; 14006 BC; 1526 BC; 1406 BC; 262086 BC; 6 BC; 1915 BC; 1876 BC; 3966 BC; 4114 BC; 4176 BC; 1446 BC; 2166 BC; 1529 BC; 1530 BC; 1407 BC; 1400 BC; 606 BC; 536 BC; 445 BC; 3899 BC; 4304 BC; 5366 BC; 4456 BC; 5496 BC; 5556 BC; AD 445; AD 536; AD 606; AD 1446; AD 2300
-Related files: File_00; File_01; File_03; File_04; File_05; File_06; File_07; File_08; File_10; File_12; File_15; File_16; File_17; File_18; File_20; File_21; File_22; File_25; File_28 retired placeholder by source-history only; File_31 Final; post-final pressure tested by dependency; File_51a; File_54; File_60; Restart Capsule v11.27; 490d Repository Style Guide v2.5; Project Procedures v3.5; File_65; File_69; File_70
-Major operators: `7 × 13`; `10 × 13`; `4 × 91`; `130 × 96`; `70 × 180`; `130 × 7 × 288`; `720 × 364`; `3 × 13`; `3 × 49`; `7 × 360`; `7.5 × 360 + 30`; `7.5 × 364`; `21 × 130`; `13 × 49`; `12 × 70`; `13 × 70`; `7 × 130`; `70 + 840 = 910`; `910 × 12 = 10920`; `30 × 364 = 10920`; `10 × 910 = 9100`; `100 × 91 = 9100`; `12558 × 70/69`; `26 × 490`; `130 + 7`; `910 + 460`; `4114 BC + 130 + 60 = 4304 BC`; `5366 − 4456 = 910`; `536 − 445 = 91`; `1446 − 536 = 910`; `606 − 536 = 70`; same-side BC subtraction; BC-coordinate variant addition; source-labeled Mirror self-pair display; source-labeled Mirror BC + AD coordinate-sum display; File_25 source-labeled mod-10 Mirror display `BC + AD − 2` where explicitly opened by dependency; civil cross-axis span `BC + AD − 1` where formally opened; 10x scale-state; Rounded Scaffold non-retrojection
-Major modal states: author-confirmed 7/13 harmonic weave state; author-confirmed Rule of Atonement state; providential multi-tradition system state; Enochian seasonal state; Patriarchal Minor Note `130`; Creation Dart / Day 13 state; Moses Bridge cumulative state; Solomon 7/13 construction state; SKL cosmic dart state; Joseph harmonic state; Creation-Exodus Ideal / Real state; Aaron Tishri state; Exodus-Exile 12/13 state; File_25 910-cycle Decimal Invariance cross-reference state; x1 Babylonian `70 + 840` Kenan echo state; LXX `10920 / 10950` days-years Mirror display state by File_25 dependency; Artaxerxes 10x decree-rail Mirror display state by File_25 dependency; Divine Signature exact-rational state; author-confirmed Cainan / 137 harmonic state; scientific analogy state; source-labeled Noahic Mirror self-pair display state; Noahic Birth Matrix source-coordinate display state; Cainan Variation Matrix state; MT Max + Cainan `4304 BC` state; proof-of-design diagnostic state; qualitative probability diagnostic state; source theorem language state; File_60 Covenant `299 + 161 = 460` embodiment state
-Major claim-status labels: source-retained status label; source-title / local theorem language; textual datum; source-retained chronology datum; arithmetic fact; structural inference; typological reading; theological note; providential synchronization; Mirror corroboration; scientific analogy / exploratory note; qualitative probability diagnostic; dependency-controlled; audit note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.27; State Vocabulary Register v1.28; Project Procedures v3.5; prior finalized File_29 source; File_25 Decimal Invariance cross-reference update; File_28 retired-placeholder dependency-status update; File_31 final-status cross-file update; File_60 Final chronological-embodiment pointer; Repository_Change_Archive (non-controlling history); Final File_65 and its August 3 2026 reciprocal-control package; State Vocabulary Register v1.36; Restart Capsule v11.35; Repository Change Archive v1.45 (non-controlling history); Final File_69; State Vocabulary Register v1.41; Restart Capsule v11.40; Publication Manifest v22 non-archive release package; Final File_69 August 18 thematic reopening; State Vocabulary Register v1.42; Restart Capsule v11.41; Repository Change Archive v1.51; Publication Manifest v23; Final File_70; State Vocabulary Register v1.45; Restart Capsule v11.44; bounded File_70 reciprocal routing August 22 2026.
 
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.27, State_Vocabulary_Register v1.28, and Project Procedures v3.5. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive. Bounded File_60 chronological-embodiment pointer applied July 19 2026. The August 3 2026 bounded File_65 pointer adds only the exact reciprocal dependency and non-collapse guard; no Primary anchor, source duration, historical chronology, operator, or existing proof spine changed; Bounded File_69 reciprocal routing applied August 17 2026; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary; Bounded File_69 August 18 reciprocal routing applied; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary; Bounded File_70 reciprocal routing applied; File_29 retains the theological proof burden and no File_70 coordinate becomes a File_29 anchor.
+Title: The Reconciliation Fractal
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
+Primary domain: Theological; Comparative; Regular; Cumulative; Calendar; SKL; Mirror; Statistical
+
+Traditions: MT; SP; LXX; BJ / Jubilees; SKL; NT; Kings / Solomon; Exodus / Moses
+
+Canonical source: Markdown
+
+Revision basis: Repository_Change_Archive · File_29
+
 # File_29 — The Reconciliation Fractal
+
+**Reading the study.** Sections 1–7 and 10–11 test whether recurrences of 7 and 13 in seasons, genealogical spans and variant intervals support the proposed pattern of reconciliation.
+
+In §§8.1 and 9.1 the Ideal MT death coordinate doubles to 3900 and the birth coordinates sum to 5200. The second display adds 2900 and 2300 directly. Civil elapsed time from 2900 BC to AD 2300 would be 5199 years. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -97,19 +102,17 @@ This file does not replace the detailed anchor files that control the individual
 Source-history note:
 The source marks the file status as `[ESTABLISHED]`. This Final source preserves `[ESTABLISHED]` as source-history status while setting the current repository status to `Final`.
 
-Publication-cleanup note:
-This public-clean source preserves the Final, post-final pressure-tested, File_25 cross-reference, File_28 retired-placeholder, and File_31 final-status labels in the header. Detailed pass logs, pressure-test records, bounded update records, and replacement-workflow notes are archived rather than repeated in the public body. Active dependency-boundary controls for `File_25`, `File_28`, and `File_31` remain below.
 Author-supplied provenance note for `4304 BC`:
-The author clarified that the `4304 BC` MT Max + Cainan node derives from MT `4114 BC` seven-day Creation plus 2nd Cainan's `130` plus `+60 Terah`, yielding `4304 BC`. Pass 2 classifies this as an MT Standard-Normal seven-day Creation endpoint state with restored regular 2nd Cainan and `+60 Terah` variant addition applied. Pass 3 verifies the visible BC-coordinate variant-addition display: `4114 + 130 + 60 = 4304`.
+The author clarified that the `4304 BC` MT Max + Cainan node derives from MT `4114 BC` seven-day Creation plus 2nd Cainan's `130` plus `+60 Terah`, yielding `4304 BC`. The study classifies this as an MT Standard-Normal seven-day Creation endpoint state with restored regular 2nd Cainan and `+60 Terah` variant addition applied. The calculation verifies the visible BC-coordinate variant-addition display: `4114 + 130 + 60 = 4304`.
 
 Author-confirmed glossary note:
-The author has confirmed the glossary entries recommended after Pass 1. For this file, the following may be treated as author-confirmed cross-file glossary/state terms: `7/13 harmonic weave state`, Rule of Atonement state, Cainan / `137` harmonic state, and source-labeled Mirror addition / source-labeled Mirror display as distinct from civil cross-axis arithmetic. This note records author confirmation but does not revise the glossary file itself.
+The author confirms the following terms for this study. `7/13 harmonic weave state`, Rule of Atonement state, Cainan / `137` harmonic state, and source-labeled Mirror addition / source-labeled Mirror display as distinct from civil cross-axis arithmetic.
 
 File_25 cross-reference update note:
-Before Finalization, the author supplied an updated `File_25` that bears directly on `File_29` by adding `91`, `910`, `9100`, `10920`, and x1 `70 + 840 = 910` material. This bounded update registers those File_25 rows as cross-file corroboration for the 7/13 atonement thread while keeping `File_25` as the Decimal Invariance reference file and `File_29` as the 7/13 harmonic-weave control file. It is included in this Final source and is now checked in the File_29 post-final pressure test as cross-reference integration. This does not pressure test the full File_25 source and does not replace File_25's own pressure-test status.
+File_25 supplies the `91`, `910`, `9100`, `10920` and x1 `70 + 840 = 910` comparisons. These corroborate the 7/13 atonement thread. File_25 controls Decimal Invariance and File_29 controls the 7/13 harmonic weave.
 
 Argument-control note:
-This file contains strong source claims such as “no exceptions,” “cannot be the product of chance,” “vanishingly small,” and “proof of intentional design.” Pass 4 preserves the claims as source theorem / diagnostic language while assigning their evidential role. Arithmetic facts carry the base layer. Repeated state-controlled alignments support structural inference and providential synchronization. Probability language remains qualitative unless a formal probability model is supplied. The `1/137` material remains a scientific analogy state unless a later dependency supplies physics-calibration control.
+This file contains strong source claims such as “no exceptions,” “cannot be the product of chance,” “vanishingly small,” and “proof of intentional design.” The study retains the claims as source theorem / diagnostic language while assigning their evidential role. Arithmetic facts carry the base layer. Repeated state-controlled alignments support structural inference and providential synchronization. Probability language remains qualitative unless a formal probability model is supplied. The `1/137` material remains a scientific analogy state unless a later dependency supplies physics-calibration control.
 
 Machine Guard [POST-FINAL PRESSURE TEST BOUNDARY]:
 Post-final pressure testing checks final-source integrity after Finalization. It may update pressure-test status, add a pressure-test record, and make non-substantive source-hygiene repairs. It must not change arithmetic, anchors, modal states, node-classes, sign conventions, operators, Mirror classifications, source-history labels, theological claims, author-supplied provenance, or dependency assignments.
@@ -132,10 +135,10 @@ The following states are active in `File_29`. They are simultaneous, non-competi
 
 | State | Primary values / forms | Node-class / function | Handling in `File_29` |
 |---|---:|---|---|
-| File identity state | `File_29`; `THE_RECONCILIATION_FRACTAL.md`; THE 7/13 HARMONIC WEAVE | master-axiom file | Preserved. Current repository status is Final; post-final pressure testing is complete. |
+| File identity state | `File_29`; `THE_RECONCILIATION_FRACTAL.md`; THE 7/13 HARMONIC WEAVE | master-axiom file | See the current header. |
 | Source-history status state | `[ESTABLISHED]` | source-status label | Preserved as source-history status. It does not replace current revision status or claim-status labels. |
 | Author-confirmed 7/13 harmonic weave state | `7`; `13`; `7 × 13`; `10 × 13`; additive and multiplicative locks | master-axiom / theological-structural state | Author-confirmed as a glossary/state term. Use as the file's governing harmonic state, without collapsing individual chronological registers. |
-| Rule of Atonement state | `13` bounded / encompassed / resolved by `7` | theological axiom | Author-confirmed as a glossary/state term. Preserved as the file's central theological claim. Pass 4 classifies the universal form as source theorem language and providential synchronization unless a formal exhaustive model is supplied. |
+| Rule of Atonement state | `13` bounded / encompassed / resolved by `7` | theological axiom | Author-confirmed as a glossary/state term. Preserved as the file's central theological claim. The study classifies the universal form as source theorem language and providential synchronization unless a formal exhaustive model is supplied. |
 | Providential multi-tradition system state | MT; SP; LXX; BJ / Jubilees; SKL | comparative theological / mathematical grammar | Traditions are preserved as distinct witness states participating in a larger shared mathematical grammar. Do not flatten into competing literal chronologies unless a section explicitly does so. |
 | Enochian seasonal state | `91`; `364`; `7 × 13`; `4 × 91` | Enochian / calendrical register | Active in §1.1 and §4.2. Controlled by `File_12`. Not identical to Prophetic `360`. |
 | Patriarchal Minor Note / `130` state | Adam `130`; Jacob `130`; Terah / Levi / Amram / Moses by dependency | separation / descent / Minor Note scalar | Active in §1.2, §2.2, §3, §5.2, §6, and §7.4. The same `130` value appears in multiple node-classes and must not be collapsed. |
@@ -154,12 +157,12 @@ The following states are active in `File_29`. They are simultaneous, non-competi
 | Divine Signature exact-rational state | `12558 × 70/69 = 12740`; `12740 = 26 × 490` | Key-of-23 / generational expansion state | Active in §7.1. Exact rational operator remains distinct from gematria and theology. |
 | YHWH / Double-13 theological state | `26 = 13 + 13`; YHWH gematria | theological interpretation state | Active in §7.2. Arithmetic and theological interpretation are preserved as separate layers. |
 | Cainan / `137` harmonic state | `130 + 7 = 137`; `910`; `460`; `1370`; `10 × 137` | author-confirmed checksum / Cainan harmonic state | Active in §7.4 and §10. Treat `137` as typological / harmonic checksum unless a local section defines an arithmetic operator. |
-| Scientific analogy state | `1/137`; Fine Structure Constant analogy | analogy state | Active in §7.4.3. Does not open Mirror protocol or physics-calibration proof. Pass 4 classifies it as theological / scientific analogy, not as proof-bearing physics calibration. |
+| Scientific analogy state | `1/137`; Fine Structure Constant analogy | analogy state | Active in §7.4.3. Does not open Mirror protocol or physics-calibration proof. The study classifies it as theological / scientific analogy, not as proof-bearing physics calibration. |
 | Source-labeled Noahic Mirror self-pair display state | `1950 + 1950 = 3900`; `2600 + 2600 = 5200`; `2730 + 2730 = 5460` | local Mirror corroboration / source display | Active in §8. Not a formal civil cross-axis span, Protocol 1, Protocol 2, inverse, Rounded Scaffold, or SKL rounded mod-10 display. |
 | Noahic Birth Matrix source-coordinate display state | `2900 BC → AD 2300`; `5200`; `6500`; `6760` | source-labeled Mirror / BC + AD coordinate-sum display | Active in §9. The source display is preserved. Formal civil span `BC + AD − 1` is not silently substituted. |
-| Cainan Variation Matrix state | `3899 BC → 4304 BC = 405`; `60-70-60-25-60-70-60` | MT variant chiasm | Active in §10. Arithmetic verification completed in Pass 3. |
+| Cainan Variation Matrix state | `3899 BC → 4304 BC = 405`; `60-70-60-25-60-70-60` | MT variant chiasm | Active in §10. Arithmetic verification completed. |
 | MT Max + Cainan `4304 BC` state | `4114 BC + 130 + 60 = 4304 BC` | MT Standard-Normal seven-day Creation endpoint + restored regular 2nd Cainan + `+60 Terah` | Author-supplied provenance classified. This is not `4176 BC` Year-6, not cumulative Creation, not Rounded Scaffold, and not Mirror. |
-| Proof-of-design diagnostic state | “no exceptions”; falsifiability; probability / watermark language | diagnostic / synthesis state | Active in §11. Pass 4 preserves the source diagnostic while classifying it as structural inference, providential synchronization, and exploratory statistical diagnostic where appropriate. No formal probability model is supplied. |
+| Proof-of-design diagnostic state | “no exceptions”; falsifiability; probability / watermark language | diagnostic / synthesis state | Active in §11. The study retains the source diagnostic while classifying it as structural inference, providential synchronization, and exploratory statistical diagnostic where appropriate. No formal probability model is supplied. |
 | Retired `File_28` source-history state | former calendar-resolution / residue-remainder material | deleted placeholder / source-history marker | Do not cite former `File_28` as active proof. Route calendar, residue, SKL fractional-datum, `1260`, `1290`, `6480`, and `6480.25` material to active controls such as `File_00`, `File_11`, `File_12`, `File_17`, `File_21`, `File_22`, `File_23`, `File_27`, and `File_34`. |
 | Final `File_31` dependency state | Sumerian-Danielic Lock; Pi / watermark; Biological Base | finalized dependency with local proof-burden boundary | Preserve references as dependency-controlled by `File_31 Final; post-final pressure tested`. Do not import File_31's full argument unless the local section explicitly opens that finalized dependency. |
 | Rounded Scaffold non-retrojection state | clean values; mod-10 values; 10x values; Mirror displays | firewall state | Active file-wide. Clean harmonic values are not Rounded Scaffold values unless the local state opens that layer. |
@@ -194,15 +197,15 @@ The following states are active in `File_29`. They are simultaneous, non-competi
 
 | Operator / protocol | Active form | Scope in `File_29` |
 |---|---|---|
-| Same-side BC subtraction | higher BC date minus lower BC date | Ordinary same-side spans such as `14006 − 1526`, `1915 − 1876`, `3966 − 1446`, `1446 − 536`, and `4304 − 3899`. Pass 3 has verified visible arithmetic. |
+| Same-side BC subtraction | higher BC date minus lower BC date | Ordinary same-side spans such as `14006 − 1526`, `1915 − 1876`, `3966 − 1446`, `1446 − 536`, and `4304 − 3899`. |
 | BC-coordinate variant addition | BC coordinate + variant value = earlier BC coordinate | Used in the author-supplied `4304 BC` provenance: `4114 BC + 130 + 60 = 4304 BC`. This is a variant-addition display, not civil cross-axis arithmetic. |
-| Exact-rational expansion | value × `70/69` | Used in §7.1 for `12558 × 70/69 = 12740`. Exact-rational arithmetic is verified in Pass 3. |
+| Exact-rational expansion | value × `70/69` | Used in §7.1 for `12558 × 70/69 = 12740`. Exact-rational arithmetic is verified. |
 | Prophetic-year display | `360`-year register | Used in `2520`, `2730`, and related prophetic displays. Distinct from Enochian `364`. |
 | Enochian-year display | `364`-day / year register | Used in `91`, `364`, `2730`, `5460`, and SKL Enochian locks. Distinct from Prophetic `360`. |
 | Solar / Lunar Straddle | `7.5`; `0.5` branch by dependency | Active in §4.2 and Aaron Tishri logic by dependency. Do not infer exact `.5` phase arithmetic unless a section opens it. |
 | Source-labeled Mirror self-pair display | `x + x` coordinate doubling | Active in §8. Local Mirror corroboration / source display only. Not civil `BC + AD − 1`. |
 | Source-labeled Mirror BC + AD coordinate-sum display | `BC + AD` source sum | Active in §9 and in §11 diagnostic language. Preserved as source-labeled display. Not exact civil span unless the local section opens civil arithmetic. |
-| Civil cross-axis span | `BC + AD − 1` | Repository-standard civil operator. Listed for firewalling. Not substituted into §§8–9 source displays during Pass 2. File_25 x1 `536 BC → AD 445 = 980` uses this operator where explicitly opened. |
+| Civil cross-axis span | `BC + AD − 1` | Repository-standard civil operator. Listed for firewalling. Not substituted into §§8–9 source displays. File_25 x1 `536 BC → AD 445 = 980` uses this operator where explicitly opened. |
 | File_25 source-labeled mod-10 Mirror display | `BC + AD − 2` where explicitly opened by `File_25` | Active only in the File_25 cross-reference rows for `10920` and `9100`. It is not generalized across File_29 and does not replace civil cross-axis arithmetic. |
 | File_25 910-cycle same-side checks | `5366 − 4456 = 910`; `536 − 445 = 91`; `1446 − 536 = 910`; `606 − 536 = 70` | Cross-reference state in §6.4. These rows corroborate the 7/13 weave through Decimal Invariance and x1 restoration / captivity structure. |
 | 10x scale-state | values such as `3900 = 10 × 390`; `5200 = 10 × 520` | Scale-state only. Does not open Rounded Scaffold by itself. |
@@ -240,14 +243,14 @@ The following states are active in `File_29`. They are simultaneous, non-competi
 | §9 | Noahic birth matrix | source-labeled BC + AD coordinate-sum display; manuscript expansion display |
 | §10 | Cainan variation matrix | MT Max + Cainan `4304 BC` state; variant-addition display; `405` chiasm |
 | §11 | Proof-of-design diagnostic | structural inference; providential synchronization; exploratory statistical diagnostic; no formal probability model supplied |
-| Closing controls | Audit notes, unresolved issues, and revision/archive note | dependency controls and archive routing |
+| Closing controls | Audit notes and unresolved issues | Dependency controls |
 
 ### 0.6 Arithmetic verification ledger
 
 Arithmetic-control note:
-Pass 3 verified visible calculations only under the states and operators already classified in Pass 2. It did not convert source-labeled Mirror displays into civil cross-axis spans, did not resolve dependency-status questions, and did not reduce proof-language. The arithmetic checks below are retained as state-bound checks in the Final source, not as new argument claims.
+Read each calculation under the stated operators and dependencies. Source-labeled Mirror displays retain their own arithmetic. The calculations alone cannot establish the interpretation.
 
-| Section | Display checked | Operator | Pass 3 result |
+| Section | Display checked | Operator | Result |
 |---|---|---|---|
 | §1.1 | `7 × 13 = 91`; `4 × 91 = 364` | multiplication | Verified. |
 | §1.2 | `130 = 10 × 13`; `147 = 3 × 7²` | multiplication | Verified. |
@@ -270,10 +273,10 @@ Pass 3 verified visible calculations only under the states and operators already
 | §10 | `4114 + 130 + 60 = 4304`; `4304 − 3899 = 405`; `60 + 70 + 60 + 25 + 60 + 70 + 60 = 405`; `25 = 5 × 5` | BC-coordinate variant addition; same-side BC subtraction; sequence-sum; multiplication | Verified. |
 
 Audit note:
-The §10.2 source phrase “the pattern consists of repeating pairs of `60 + 70 = 130`” was preserved during Arithmetic Pass as interpretive shorthand. Pass 4 clarifies the wording: the outer pair `60 + 70 = 130` and terminal reverse pair `70 + 60 = 130` verify, while the center remains `60 + 25 + 60 = 145`.
+The §10.2 source phrase “the pattern consists of repeating pairs of `60 + 70 = 130`” was preserved during Arithmetic Pass as interpretive shorthand. The outer pair `60 + 70 = 130` and terminal reverse pair `70 + 60 = 130` verify, while the center remains `60 + 25 + 60 = 145`.
 
-Post-Pass-4 File_25 arithmetic cross-reference note:
-The following rows are registered from the updated `File_25` as cross-file corroboration. They did not reopen Pass 3 for `File_29`. The post-final pressure test now checks them only as File_29 cross-reference integration. They preserve `File_25`'s operator distinctions: same-side BC subtraction, BC-coordinate variant addition, civil cross-axis `BC + AD − 1` where opened, and source-labeled mod-10 Mirror display `BC + AD − 2` where explicitly opened by `File_25`.
+File_25 arithmetic cross-reference:
+The following File_25 rows provide cross-file corroboration. They preserve `File_25`'s operator distinctions: same-side BC subtraction, BC-coordinate variant addition, civil cross-axis `BC + AD − 1` where opened, and source-labeled mod-10 Mirror display `BC + AD − 2` where explicitly opened by `File_25`.
 
 | File_25 row | Display | Operator / status in `File_29` |
 |---|---|---|
@@ -297,7 +300,7 @@ Arithmetic facts carry the chronological base layer of this file. Structural inf
 | Claim-status label | Function in `File_29` | Primary locations |
 |---|---|---|
 | Textual datum | Direct biblical or extra-biblical datum named by the source | NT basis; Adam / Jacob `130`; Ishmael / Levi / Amram `137`; Solomon `7` / `13`; Aaron age `123` |
-| Arithmetic fact | Direct calculation from stated dates, values, ratios, or spans | Pass 3 ledger; §§1–10 |
+| Arithmetic fact | Direct calculation from stated dates, values, ratios, or spans | arithmetic ledger; §§1–10 |
 | Structural inference | Pattern inferred from repeated, state-tagged alignments | 7/13 weave; Creation-Exodus; Joseph; Cainan / `137`; Exodus-Exile |
 | Typological reading | Theological or literary correspondence anchored in the biblical field | Moses Bridge; Solomon; Ishmael / Isaac; Aaron Tishri; Noahic material |
 | Theological note | Christian theological interpretation of curse, atonement, rest, promise, or divine authorship | Preamble; §§5, 7, 10, 11 |
@@ -306,7 +309,7 @@ Arithmetic facts carry the chronological base layer of this file. Structural inf
 | Exploratory statistical diagnostic | Qualitative probability or falsifiability language without a formal probability model | §11.2–§11.4 |
 | Scientific analogy | Scientific language used as analogy rather than calibration | §7.4.3 `1/137` |
 | Mirror corroboration / source-labeled display | Mirror-language display supporting an already classified structure without opening civil-span proof | §§8–9; File_25 §4.4 cross-reference rows |
-| Decimal Invariance cross-reference | File_25 example used as cross-file corroboration of the 7/13 weave without replacing File_29's proof burden | §6.4; post-Pass-4 cross-reference note |
+| Decimal Invariance cross-reference | File_25 example used as cross-file corroboration of the 7/13 weave without replacing File_29's proof burden | §6.4; File_25 cross-reference |
 | Dependency-controlled | Claim retained because another file controls the full derivation | `File_31` finalized dependency references; File_18 table-source rows; former `File_28` references as retired source-history only |
 | Audit note | Issue or boundary requiring retention as a control note | §10.2 center group; retired / finalized dependency-boundary controls; probability-model absence |
 
@@ -327,16 +330,10 @@ Final File_65 may apply the File_29 `7/13` grammar to the independently generate
 
 ### 0.8 File_28 retired-placeholder and File_31 finalized-dependency controls
 
-Author clarification:
-After the post-final pressure test, the author supplied the active status of the two remaining dependency notes:
-
 | File | Current dependency status | Handling in `File_29` |
 |---|---|---|
 | `File_28` | Deleted; retired placeholder | Preserve former references only as source-history markers. Do not use former `File_28` as active proof. Route any former calendar-resolution, residue, SKL fractional-datum, `1260`, `1290`, `6480`, or `6480.25` material to active controls such as `File_00`, `File_11`, `File_12`, `File_17`, `File_21`, `File_22`, `File_23`, `File_27`, and `File_34` as relevant. |
 | `File_31` | Final; post-final pressure tested | Preserve references as finalized and dependency-controlled. Do not import Sumerian-Danielic Lock, Pi / watermark, or Biological Base proof burden unless the local section explicitly opens the finalized File_31 dependency. |
-
-Boundary:
-This is a dependency-status patch only. It does not change arithmetic, anchors, modal states, node-classes, sign conventions, operators, Mirror classifications, theological claims, claim-status labels, source-history labels, File_25 cross-reference rows, or the author-supplied `4304 BC` provenance. It does not constitute a new pressure test.
 
 Machine Guard [FILE_28 RETIRED PLACEHOLDER]:
 Do not cite former `File_28` as an active proof file. Preserve it only as a retired source-history marker. Where `File_29` formerly named `File_28` for calendar resolution, route the active claim to current control files with explicit state, node-class, operator, dependency, and claim-status labels.
@@ -358,7 +355,7 @@ The Law:
 Whenever `13` appears, it is eventually encompassed, bounded, or resolved by `7`. This “weaving” signifies Atonement: the covering of chaos by divine order. The source theorem states that there are no exceptions to this rule across any scale, from Micro to Cosmic. The interaction of these two primes creates the fabric of Redemptive Time.
 
 Claim-status note:
-The Rule of Atonement is the file's central theological axiom. Pass 4 preserves the source's universal theorem-language while classifying the repository-wide diagnostic claim as structural inference and providential synchronization unless a later formal exhaustive model is supplied.
+The Rule of Atonement is the file's central theological axiom. The study retains the source's universal theorem-language while classifying the repository-wide diagnostic claim as structural inference and providential synchronization unless a later formal exhaustive model is supplied.
 
 New Testament basis:
 
@@ -389,7 +386,7 @@ Every season reconciles the entropy of time, represented by `13`, back to the pe
 $$4 \times 91 = 364$$
 
 Cross-reference:
-`File_00`, §2.A, The Key of 23 / Enochian Expansion; `File_12`, Calendrical Physics.
+`File_00`, §3.1, The Key of 23 / Enochian Expansion; `File_12`, Calendrical Physics.
 
 ### 1.2 The Patriarchal Minor Note: `130`
 
@@ -449,7 +446,7 @@ The `120`-year lifespan of Moses converts the `130`-harmonic into the `70`-harmo
 
 $$12600 - 12480 = 120$$
 
-Arithmetic Pass note:
+Arithmetic note:
 The same-side BC spans verify as `14006 − 1526 = 12480` and `14006 − 1406 = 12600`; the factor checks verify as `130 × 96 = 12480` and `70 × 180 = 12600`.
 
 Cross-reference:
@@ -492,7 +489,7 @@ $$364 = 4 \times 7 \times 13$$
 Meaning:
 The Deep Time timeline is a fractal expansion of the 7/13 weave.
 
-Arithmetic Pass note:
+Arithmetic note:
 The same-side BC span verifies as `262086 − 6 = 262080`. The factor checks verify as `130 × 7 × 288 = 262080` and `720 × 364 = 262080`.
 
 Dependency note:
@@ -520,7 +517,7 @@ This section opens the Joseph standard `1876 BC` Entry state by dependency. The 
 Meaning:
 The Descent into Egypt occurs when the `13` reaches its full measure, `10`.
 
-Arithmetic Pass note:
+Arithmetic note:
 The Joseph-to-Entry span verifies as `1915 − 1876 = 39`, and the total verifies as `91 + 39 = 130`.
 
 ### 3.2 The Resolution: `147`
@@ -590,7 +587,7 @@ $$3 \times 7 \times 130 = 2730$$
 Function:
 Incorporates the solar / lunar drift and the `13` of entropy, reconciling it back to the `7` through the Enochian year.
 
-Arithmetic Pass note:
+Arithmetic note:
 The `2730` display verifies by all three stated routes: `4176 − 1446 = 2730`, `7.5 × 360 + 30 = 2730`, `7.5 × 364 = 2730`, and `21 × 130 = 2730`.
 
 Cross-reference:
@@ -639,7 +636,7 @@ Actual Death:
 1407 BC, Av / Summer
 ```
 
-Age Calculation:
+The age of 123 uses the schematic Tishri comparison from 1530t to 1407t BC. Av 1 remains the death date.
 
 $$1530 - 1407 = 123\text{ years}$$
 
@@ -658,7 +655,7 @@ Meaning:
 Sin prevented the High Priest from completing the `130` cycle of atonement and entering the Rest. He fell short by exactly one unit of Perfection, `7`.
 
 Cross-reference:
-`File_22`, §6B, The Luminary Protocol / Tishri Track; `File_00`, §2.H, Solar / Lunar Straddle.
+`File_22`, §6.2, The Luminary Protocol / Tishri Track, and `File_00`, §3.14.1, Solar / Lunar Straddle.
 
 ### 5.3 The Ishmael Protocol: `13` vs `14`
 
@@ -799,13 +796,13 @@ The Lock:
 
 $$12740 \div 910 = 14$$
 
-Arithmetic Pass note:
+Arithmetic note:
 The exact-rational display verifies because `12558 ÷ 69 = 182`, and `182 × 70 = 12740`. The scale lock verifies as `12740 ÷ 910 = 14`.
 
 The Cosmic history is exactly `14` times, or `2 × 7`, the National history under the stated spans. Claim-status: arithmetic fact for the ratio; structural inference for the scale-invariant 7/13 interpretation.
 
 Cross-reference:
-This file, §6, Exodus-Exile Harmonic; this file, §6.4, File_25 Decimal Invariance corroboration; `File_25`, §4.4 and §4.4.5; `File_00`, §2.H, Holographic Axioms.
+This file, §6, Exodus-Exile Harmonic; this file, §6.4, File_25 Decimal Invariance corroboration; `File_25`, §4.4 and §4.4.5; `File_00`, §3.14, Holographic Axioms.
 
 ### 7.4 The Cainan Chiasm: The `137` Harmonic
 
@@ -860,7 +857,7 @@ The two Cainans, often disputed in textual criticism, mathematically interlock t
 #### 7.4.3 The Scientific Mirror: `1/137`
 
 Modal-state note:
-This subsection preserves the source's scientific analogy state. The term “Scientific Mirror” is source language and does not open the repository Mirror protocol, civil cross-axis arithmetic, or a physics-calibration claim. Pass 4 classifies this as scientific analogy state, not physics-calibration proof.
+This subsection preserves the source's scientific analogy state. The term “Scientific Mirror” is source language and does not open the repository Mirror protocol, civil cross-axis arithmetic, or a physics-calibration claim. The study classifies this as scientific analogy state, not physics-calibration proof.
 
 Note:
 Analogy-state note:
@@ -880,7 +877,7 @@ Axiom:
 The source-labeled Mirror display, adding BC + AD dates in the source display, preserves the 7/13 harmonic as a local corroborative display and often scales it by a factor of `2` or `10`, creating Macro-Resolution cycles.
 
 Modal-state classification:
-This section opens a source-labeled Noahic Mirror self-pair display. The displayed rows use coordinate-doubling such as `1950 + 1950`, `2600 + 2600`, and `2730 + 2730`. Under Pass 2 these rows are classified as local Mirror corroboration / source-labeled Mirror display. They are not formal civil cross-axis spans, Protocol 1 targets, Protocol 2 phase-resolved pairs, inverse-number reversals, Rounded Scaffold values, or SKL rounded mod-10 Mirror displays unless a later dependency explicitly opens one of those states.
+This section opens a source-labeled Noahic Mirror self-pair display. The displayed rows use coordinate-doubling such as `1950 + 1950`, `2600 + 2600`, and `2730 + 2730`. These rows are classified as local Mirror corroboration / source-labeled Mirror display. They are not formal civil cross-axis spans, Protocol 1 targets, Protocol 2 phase-resolved pairs, inverse-number reversals, Rounded Scaffold values, or SKL rounded mod-10 Mirror displays unless a later dependency explicitly opens one of those states.
 
 ### 8.1 The MT Mirror: `3900`
 
@@ -902,7 +899,7 @@ Significance:
 This is the decimal expansion, `10×`, of the `390` years of iniquity in Ezekiel 4:5. Noah's Mirror defines the Era of Sin-Bearing.
 
 Cross-reference:
-`File_00`, §2.B.1, The Noah-Shem Pivot; `File_00`, §3.3, The Chiastic Inversion.
+`File_00`, §3.5, The Noah-Shem Pivot, and §4.3, The Chiastic Inversion.
 
 ### 8.2 The SP Mirror: `5200`
 
@@ -924,7 +921,7 @@ Significance:
 This is the decimal expansion, `10×`, of the `520`-year Moses Cycle. The interaction of Testing (`40`) and Curse (`13`) is sealed in the SP timeline.
 
 Cross-reference:
-`File_00`, §2.B.1, The Noah-Shem Pivot.
+`File_00`, §3.5, The Noah-Shem Pivot.
 
 ### 8.3 The LXX Mirror: `5460`
 
@@ -945,7 +942,7 @@ The Master Weave:
 | Enochian Lock | `5460 = 15 × 364` |
 | 7/13 Lock | `5460 = 6 × (7 × 130)` |
 
-Arithmetic Pass note:
+Arithmetic note:
 The source-labeled Mirror self-pair display verifies as `2730 + 2730 = 5460`; both lock formulas verify because `15 × 364 = 5460` and `6 × (7 × 130) = 5460`.
 
 Significance:
@@ -955,7 +952,7 @@ Dependency note:
 The source cites `File_31`, §1, The Biological Base, for the “Living Calendar” mechanism, `364 → 365`, enacted by Enoch's biography. `File_31` is now Final and post-final pressure tested, so this reference is retained as a finalized dependency rather than local proof within File_29. The former `File_28`, §9, Calendar Resolution reference is now retired source-history only; do not use it as active proof. Route calendar-resolution or half-week claims to the active replacement controls named in the `File_28` placeholder, especially `File_12`, `File_17`, `File_21`, `File_23`, and `File_34` where relevant.
 
 Cross-reference:
-`File_00`, §2.B.1, The Noah-Shem Pivot.
+`File_00`, §3.5, The Noah-Shem Pivot.
 
 ## 9. The Noahic Birth Matrix: The `130`-Year Expansion
 
@@ -963,11 +960,11 @@ Axiom:
 The patterns of `7` and `13` found at the Death of Noah in §8 repeat at the Birth of Noah, creating a Mirror Grid that expands through the manuscript offsets.
 
 Modal-state classification:
-This section opens a source-labeled Noahic Birth Matrix display. The `2900 BC → AD 2300 = 5200` line is preserved as a source-coordinate Mirror sum, not as an exact civil cross-axis span. Formal civil cross-axis arithmetic remains `BC + AD − 1` and is not silently substituted for the source display in Pass 2.
+This section opens a source-labeled Noahic Birth Matrix display. The `2900 BC → AD 2300 = 5200` line is preserved as a source-coordinate Mirror sum, not as an exact civil cross-axis span. Formal civil cross-axis arithmetic remains `BC + AD − 1` and is not silently substituted for the source display.
 
 $$(130 \times n)$$
 
-Pass 2 section-reference note:
+Section reference:
 The source line referred to the Death of Noah as “Section 9.” Because the Death of Noah material is now §8 after structural normalization, the §8 reference remains retained as the corrected structural reference.
 
 ### 9.1 The MT Baseline: `5200` years
@@ -1056,10 +1053,10 @@ The author clarified the source derivation as:
 
 where `4114 BC` is the MT seven-day Creation state, `130` is 2nd Cainan, and `60` is `+60 Terah`.
 
-Pass 2 modal-state classification:
+Modal classification:
 The `4304 BC` node is classified as an MT Standard-Normal seven-day Creation endpoint state with restored regular 2nd Cainan `+130` and `+60 Terah` variant addition applied. The source operation `4114 BC + 130 + 60 = 4304 BC` is a BC-coordinate variant-addition display: adding the variant values moves the coordinate earlier on the BC axis. This node is not the `4176 BC` Year-6 / Adam-state comparison, not the cumulative Creation state, not a Rounded Scaffold value, and not a Mirror display.
 
-Arithmetic Pass note:
+Arithmetic note:
 The provenance verifies as `4114 + 130 + 60 = 4304`. The same-side BC span verifies as `4304 − 3899 = 405`. The step sequence verifies as `60 + 70 + 60 + 25 + 60 + 70 + 60 = 405`.
 
 The Steps:
@@ -1081,8 +1078,8 @@ The variation sequence contains edge-pair echoes of the `130` harmonic:
 
 $$60 + 70 = 130$$
 
-Argument Pass note:
-Pass 4 resolves the Pass 3 audit by treating “repeating pairs of `60 + 70 = 130`” as source interpretive shorthand rather than as a complete partition of all seven steps. The outer pair `60 + 70 = 130` and the terminal reverse pair `70 + 60 = 130` verify. The center remains `60 + 25 + 60 = 145`, preserving the `25` Grace pivot.
+Interpretation
+Treat “repeating pairs of `60 + 70 = 130`” as source interpretive shorthand rather than as a complete partition of all seven steps. The outer pair `60 + 70 = 130` and the terminal reverse pair `70 + 60 = 130` verify. The center remains `60 + 25 + 60 = 145`, preserving the `25` Grace pivot.
 
 The source theological reading is that the “Curse,” `130`, is repeatedly distributed into Man (`60`) and Restoration (`70`) around the central grace node.
 
@@ -1101,13 +1098,13 @@ The chronological variants form a source chiasm in which the Curse (`130`) surro
 Modal-state note:
 This section opens the proof-of-design diagnostic state. It functions as a diagnostic and synthesis register after the file has gathered arithmetic displays across earlier sections.
 
-Pass 4 argument-control note:
-Pass 4 preserves the source's design-language while assigning evidential roles. Arithmetic facts and source-retained chronology data carry the base layer. The claim that the 7/13 weave is diagnostic of intentional design is classified as structural inference and providential synchronization. Probability language is retained as exploratory statistical diagnostic because no formal probability model is supplied.
+Argument:
+The study retains the source's design-language while assigning evidential roles. Arithmetic facts and source-retained chronology data carry the base layer. The claim that the 7/13 weave is diagnostic of intentional design is classified as structural inference and providential synchronization. Probability language is retained as exploratory statistical diagnostic because no formal probability model is supplied.
 
 ### 11.1 The Verification Criterion
 
 Classification, source AI processing note:
-The source presents the 7/13 weave as a diagnostic signature whose constancy constitutes mathematical evidence against random origination. The controlled Pass 4 claim is narrower: repeated, state-tagged 7/13 alignments across distinct registers support the source's providential design reading when arithmetic, tradition, node-class, and operator remain explicit.
+The source presents the 7/13 weave as a diagnostic signature whose constancy constitutes mathematical evidence against random origination. The claim is narrower: repeated, state-tagged 7/13 alignments across distinct registers support the source's providential design reading when arithmetic, tradition, node-class, and operator remain explicit.
 
 The Axiom Restated:
 Wherever `13` appears in biblical chronology, it is bounded, resolved, or encompassed by `7`.
@@ -1116,7 +1113,7 @@ Source theorem-language:
 The source states that there are no exceptions to this rule at any scale.
 
 The Implication:
-If the claimed exhaustiveness holds across independent datasets, MT, LXX, SP, SKL, and BJ / Jubilees, and across scales from days to millennia, the result functions as a strong diagnostic of intentional architecture within the repository argument. Pass 4 classifies this as structural inference and providential synchronization, not as formal statistical proof.
+If the claimed exhaustiveness holds across independent datasets, MT, LXX, SP, SKL, and BJ / Jubilees, and across scales from days to millennia, the result functions as a strong diagnostic of intentional architecture within the repository argument. The study classifies this as structural inference and providential synchronization, not as formal statistical proof.
 
 ### 11.2 The Dual-Thread Argument: Co-Prime Interlocking
 
@@ -1124,20 +1121,20 @@ The Mathematical Foundation:
 
 | Statement | Claim-status | Function |
 |---|---|---|
-| `7` and `13` are co-prime | arithmetic fact | They share no common factors. |
+| `7` and `13` are co-prime | arithmetic fact | They share no positive common factor greater than 1. |
 | Co-prime integers generate broader combinatorial coverage than repeated use of one factor | structural inference | Explains why the dual-thread argument is more constraining than a single-number motif. |
-| Their interaction produces values such as `91`, `130`, `182`, `364`, `490`, `910`, and `2520` | arithmetic fact / structural inference | The values recur across the chronological architecture when local states and operators are explicit. |
+| The comparisons include values such as `91`, `130`, `182`, `364`, `490`, `910`, and `2520` | arithmetic fact / structural inference | The values recur across the chronological architecture when local states and operators are explicit. |
 
 The Probability Argument:
 
-| Scenario | Source assessment | Pass 4 claim-status handling |
+| Scenario | Source assessment | Claim status |
 |---|---|---|
 | Single number recurs | Moderate; could be favored culturally | Structural inference only. |
 | Two numbers recur independently | Low; requires dual selection bias | Stronger structural inference if independent state-control holds. |
 | Two co-primes interlock universally | Source assessment: negligible; requires architectural intent | Exploratory statistical diagnostic and providential synchronization. No numeric probability is assigned without a formal model. |
 
 The Logic:
-A single recurring number, such as `7` alone, could theoretically emerge from cultural preference or scribal harmonization. The source argues that the repeated interlock of `7` and `13` is more constraining because each appearance of one thread is read together with the contextual presence of the other. Pass 4 preserves that argument as qualitative convergence, not as a computed probability.
+A single recurring number, such as `7` alone, could theoretically emerge from cultural preference or scribal harmonization. The source argues that the repeated interlock of `7` and `13` is more constraining because each appearance of one thread is read together with the contextual presence of the other. The study retains that argument as qualitative convergence, not as a computed probability.
 
 The Unit-Level Lock:
 The weave operates not only through multiplication:
@@ -1174,7 +1171,7 @@ Application to Chronology:
 | Universal constraint, 7/13 | Minimum in the source diagnostic | Pattern is claimed to govern all scales. | source theorem language / providential synchronization |
 
 The Result:
-The 7/13 weave does not merely decorate the chronology. In the source argument, it compresses the chronology by reducing alternative configurations and increasing the information density of the whole. Pass 4 preserves this as information-theory analogy and structural inference.
+The 7/13 weave does not merely decorate the chronology. In the source argument, it compresses the chronology by reducing alternative configurations and increasing the information density of the whole. The study retains this as information-theory analogy and structural inference.
 
 ### 11.4 The Predictive Test: Falsifiability
 
@@ -1189,7 +1186,7 @@ If the weave is authentic, then:
 3. No span of theological significance should exist outside the weave.
 
 The Repository Evidence:
-The source reports that the repository has been tested against this criterion and that no exceptions have been found. Pass 4 preserves this as source theorem-language and exploratory statistical diagnostic. It does not treat the statement as a formal exhaustive proof unless the repository later supplies a defined corpus, selection rule, and audit trail for the test.
+The source reports that the repository has been tested against this criterion and that no exceptions have been found. The study retains this as source theorem-language and exploratory statistical diagnostic. It does not treat the statement as a formal exhaustive proof unless the repository later supplies a defined corpus, selection rule, and audit trail for the test.
 
 | Field | Count / scope | Claim-status |
 |---|---:|---|
@@ -1212,7 +1209,7 @@ Dependency note:
 The source cites `File_31`, §2, The Geometry of Pi, for the claim that this authenticating watermark is identical to the geometric formula for $\pi$. `File_31` is now Final and post-final pressure tested; this reference is retained as a finalized dependency rather than local proof within File_29.
 
 Mathematical conclusion:
-The source conclusion is that the universal interlocking of two co-prime integers across independent textual traditions and temporal scales constitutes a non-random signature. Pass 4 classifies the non-random-signature claim as structural inference and providential synchronization. The phrase “vanishingly small” is retained as source probability language but not promoted into a formal statistical result.
+The source conclusion is that the universal interlocking of two co-prime integers across independent textual traditions and temporal scales constitutes a non-random signature. The study classifies the non-random-signature claim as structural inference and providential synchronization. The phrase “vanishingly small” is retained as source probability language but not promoted into a formal statistical result.
 
 The Diagnostic Summary:
 
@@ -1229,61 +1226,58 @@ The Diagnostic Summary:
 | Predictive accuracy | Supports falsifiability as a diagnostic criterion; dataset remains dependency-controlled. |
 
 Final Classification:
-The 7/13 Harmonic Weave is preserved as the file's proof-of-design diagnostic. In Pass 4 terms, the controlling claim is: arithmetic facts and state-controlled recurrences support a high-level structural inference and providential synchronization reading. The file's theological conclusion of intentional divine design is preserved, but formal statistical proof, direct human authorial intent, physics calibration, and exact civil Mirror proof are not asserted beyond the dependency controls supplied here.
+The 7/13 Harmonic Weave is preserved as the file's proof-of-design diagnostic. The controlling claim is as follows. arithmetic facts and state-controlled recurrences support a high-level structural inference and providential synchronization reading. The file's theological conclusion of intentional divine design is preserved, but formal statistical proof, direct human authorial intent, physics calibration, and exact civil Mirror proof are not asserted beyond the dependency controls supplied here.
 
 ## Audit Notes
 
-Audit note 1 — Final pressure-test status:
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
 Audit note 2 — Arithmetic base retained:
-All visible same-side BC spans, multiplication factors, exact-rational conversions, additive locks, source-labeled Mirror display sums, and Cainan variation-step totals checked in the Pass 3 ledger remain verified under their stated operators.
+All visible same-side BC spans, multiplication factors, exact-rational conversions, additive locks, source-labeled Mirror display sums, and Cainan variation-step totals checked in the arithmetic ledger remain verified under their stated operators.
 
 Audit note 3 — `4304 BC` arithmetic and argument role:
-The author-supplied provenance checks as `4114 + 130 + 60 = 4304`. The source span checks as `4304 − 3899 = 405`. The seven-step sequence checks as `60 + 70 + 60 + 25 + 60 + 70 + 60 = 405`. Pass 4 classifies the `405` chiasm as structural inference and theological note, not as a new operator. The node remains a BC-coordinate variant-addition state, not a `4176 BC` Year-6 state, cumulative Creation state, Rounded Scaffold state, or Mirror state.
+The author-supplied provenance checks as `4114 + 130 + 60 = 4304`. The source span checks as `4304 − 3899 = 405`. The seven-step sequence checks as `60 + 70 + 60 + 25 + 60 + 70 + 60 = 405`. The study classifies the `405` chiasm as structural inference and theological note, not as a new operator. The node remains a BC-coordinate variant-addition state, not a `4176 BC` Year-6 state, cumulative Creation state, Rounded Scaffold state, or Mirror state.
 
 Audit note 4 — Source-labeled Mirror displays remain controlled:
-The §8 self-pair displays verify as source-labeled Mirror sums: `1950 + 1950 = 3900`, `2600 + 2600 = 5200`, and `2730 + 2730 = 5460`. The §9 Noahic Birth Matrix display verifies as source-coordinate arithmetic: `2900 + 2300 = 5200`, `5200 + 1300 = 6500`, and `6500 + 260 = 6760`. Pass 4 classifies these as Mirror corroboration / source-labeled display, not exact civil-span proof. In particular, `2900 BC → AD 2300` would be `5199` under formal civil cross-axis arithmetic, so the source `5200` display remains source-labeled Mirror coordinate-sum display.
+The §8 self-pair displays verify as source-labeled Mirror sums: `1950 + 1950 = 3900`, `2600 + 2600 = 5200`, and `2730 + 2730 = 5460`. The §9 Noahic Birth Matrix display verifies as source-coordinate arithmetic: `2900 + 2300 = 5200`, `5200 + 1300 = 6500`, and `6500 + 260 = 6760`. The study classifies these as Mirror corroboration / source-labeled display, not exact civil-span proof. In particular, `2900 BC → AD 2300` would be `5199` under formal civil cross-axis arithmetic, so the source `5200` display remains source-labeled Mirror coordinate-sum display.
 
 Audit note 5 — Aaron Tishri argument role:
-The ordinary source integer row checks as `1529 − 1407 = 122`. The Tishri harmonic row checks as `1530 − 1407 = 123`. The ideal `130` movement checks as `1530 − 130 = 1400`, and the deficit checks as `1407 − 1400 = 7`. Pass 4 preserves the theological reading of shortfall from Rest while keeping Aaron spring / Nisan `1529 BC`, Aaron Tishri / Fall `1530 BC`, Aaron death `1407 BC`, and land-rest `1400 BC` as distinct states.
+The ordinary source integer row checks as `1529 − 1407 = 122`. The Tishri harmonic row checks as `1530 − 1407 = 123`. The ideal `130` movement checks as `1530 − 130 = 1400`, and the deficit checks as `1407 − 1400 = 7`. The study retains the theological reading of shortfall from Rest while keeping Aaron spring / Nisan `1529 BC`, Aaron Tishri / Fall `1530 BC`, Aaron death `1407 BC`, and land-rest `1400 BC` as distinct states.
 
 Audit note 6 — §10.2 repeating-pairs wording resolved:
-Pass 4 resolves the Pass 3 audit by revising the wording from a complete “repeating pairs” partition to edge-pair echoes of `60 + 70 = 130`. The center remains `60 + 25 + 60 = 145`, preserving the `25` Grace pivot.
+The edges echo `60 + 70 = 130`. The center remains `60 + 25 + 60 = 145`, preserving the `25` Grace pivot.
 
 Audit note 7 — `File_28` retired and `File_31` finalized:
 `File_28` is now a retired placeholder and source-history marker, not an active proof-chain dependency. Former `File_28` calendar-resolution or residue/remainder material must be routed to active controls named in the placeholder. `File_31` is now Final and post-final pressure tested; its Sumerian-Danielic Lock, Pi / watermark, and Biological Base claims remain dependency-controlled by File_31 rather than locally re-proved in File_29. This update does not import File_31's full proof burden into File_29.
 
 Audit note 8 — Proof / probability language classified:
-§11 proof-language is preserved as source theorem / diagnostic language. Pass 4 classifies the design claim as structural inference and providential synchronization. The phrases “no exceptions,” “cannot be chance,” “vanishingly small,” “watermark,” and “proof of intentional design” are retained in controlled form but do not function as formal statistical results without a formal probability model.
+§11 proof-language is preserved as source theorem / diagnostic language. The study classifies the design claim as structural inference and providential synchronization. The phrases “no exceptions,” “cannot be chance,” “vanishingly small,” “watermark,” and “proof of intentional design” are retained in controlled form but do not function as formal statistical results without a formal probability model.
 
 Audit note 9 — Scientific analogy state resolved:
-The `1/137` material remains a scientific analogy state. Pass 4 classifies it as analogy and theological parallel, not as physics-calibration proof or external scientific validation of the chronology.
+The `1/137` material remains a scientific analogy state. The study classifies it as analogy and theological parallel, not as physics-calibration proof or external scientific validation of the chronology.
 
 Audit note 10 — LXX source-control:
-The Smith LXX source-reconstruction witness note remains active because LXX chronology is materially referenced. Pass 4 does not perform new LXX table-source verification. Full table-source verification remains dependency-controlled by `File_18` and related files.
+The Smith LXX source-reconstruction witness note remains active because LXX chronology is materially referenced. This study does not perform new LXX table-source verification. Full table-source verification remains dependency-controlled by `File_18` and related files.
 
 Audit note 11 — File_25 910-cycle cross-reference update:
-The author supplied an updated `File_25` before Finalization. This update adds the File_25 Decimal Invariance corroboration rows to `File_29`, including `5366 − 4456 = 910`, `536 − 445 = 91`, `10920 = 910 × 12 = 30 × 364`, `9100 = 10 × 910 = 100 × 91`, and x1 `70 + 840 = 910`. The rows are registered as cross-file corroboration and are checked in the post-final pressure test only as File_29 cross-reference integration.
+File_25 supplies Decimal Invariance comparisons for corroboration, including `5366 − 4456 = 910`, `536 − 445 = 91`, `10920 = 910 × 12 = 30 × 364`, `9100 = 10 × 910 = 100 × 91`, and x1 `70 + 840 = 910`.
 
 Audit note 12 — File_25 source-display conflicts retained:
 The File_25 source-slip rows involving `5486` in the `10920` rail and `586` / `AD 586` in the x1 captivity row remain audit-controlled. `File_29` imports only the executable cross-reference rows: `5496` for the `10920` rail and `606 BC → 536 BC = 70` for the 70-year captivity display.
 
 ## Unresolved Issues
 
-| Issue | Status after Post-final Pressure Test | Handling |
+| Issue | Scope | Handling |
 |---|---|---|
 | `File_28` retired placeholder | Resolved as source-history only; not an active proof-chain dependency | Do not cite former `File_28` as active proof. Route calendar-resolution, residue, SKL fractional-datum, `1260`, `1290`, `6480`, or `6480.25` material to active replacement controls. |
 | `File_31` finalized | Final; post-final pressure tested; dependency-controlled by local proof-burden boundary | Preserve references; do not import Sumerian-Danielic Lock, Pi / watermark, or Biological Base arguments unless the local section explicitly opens the finalized File_31 dependency. |
-| Arithmetic verification | Completed for visible displays in Pass 3 | No visible arithmetic failures found under the stated operators. |
 | Source-labeled Mirror displays in §§8–9 | Classified and argument-controlled | Treat as source-labeled Mirror display / corroboration unless the author later says they are intended as exact civil spans. |
-| §10.2 repeating-pairs phrasing | Resolved in Pass 4 | Wording now states edge-pair echoes and preserves the central `60 + 25 + 60 = 145` group. |
+| §10.2 repeating-pairs phrasing | Interpretive scope | Wording now states edge-pair echoes and preserves the central `60 + 25 + 60 = 145` group. |
 | Formal probability model | Not supplied | Probability language remains exploratory statistical diagnostic and source theorem language. |
-| `1/137` scientific analogy | Resolved in Pass 4 | Classified as scientific analogy / theological parallel, not physics-calibration proof. |
+| `1/137` scientific analogy | Interpretive scope | Classified as scientific analogy / theological parallel, not physics-calibration proof. |
 | LXX / Cainan table-source dependencies | Dependency-controlled | Defer full table verification to `File_18` / related controls. |
-| File_25 910-cycle cross-reference | Applied, retained, and pressure-tested as File_29 cross-reference integration | Treat as cross-file corroboration. This pressure test checks the imported rows and File_29 controls only; it does not replace File_25's own pressure-test status. |
+| File_25 910-cycle cross-reference | Cross-file corroboration | File_25 controls its own derivation. |
 | File_25 `5486` and `586` source-display conflicts | Audit-controlled in File_25 and preserved in File_29 | Use executable rows `5496` and `606 BC → 536 BC = 70` unless a later author decision opens distinct states. |
 
-## File_60 reciprocal-routing update
+## File_60 and the chronological comparison
 
 The bounded File_60 pointer records a chronological embodiment of the existing File_29 grammar:
 
@@ -1294,22 +1288,6 @@ The bounded File_60 pointer records a chronological embodiment of the existing F
 
 File_60 carries the regular, localized, Mirror, and cumulative chronology. File_29 continues to control the theological interpretation of `13` bounded, answered, or reconciled through `7`, including the Enochian seasonal form `91 = 13 × 7`.
 
-Verification note: the pointer update was machine-diff checked against the prior File_29 source. No arithmetic, anchor, state, Machine Guard, or proof-bearing section changed; no new pressure test was performed.
+## Scope of the argument
 
-## Revision and archive note
-
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
-
-## August 3 2026 File_65 reciprocal-control update
-
-- Added Final File_65 as a bounded reciprocal dependency.
-- Added the exact non-collapse Machine Guard registered at State Vocabulary Register v1.36 §D.29.
-- Routed current control pointers through Restart Capsule v11.35 and Repository Change Archive v1.45.
-- Changed no pre-existing arithmetic, Primary anchor, source duration, operator, historical chronology, or dependency boundary.
-- Focused replacement checks performed; no new full pressure test.
+The seven gaps in §10.1 are the differences between the eight ordered sums obtained by selecting 60, 130 and 215. Taking each complementary selection reverses the order, which explains the symmetry. Section 11’s reading of the central 25 and the repeated factors is interpretive. The two distinct uses of 5200 in §§8–9 cannot establish statistical independence.

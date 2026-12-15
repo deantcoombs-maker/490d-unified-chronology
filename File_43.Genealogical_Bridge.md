@@ -1,27 +1,34 @@
 File: File_43
+
 Title: Genealogical Bridge
-Entity: Genealogical Bridge (Matthew / Luke)
-Classification: Theological Lattice / Genealogical Harmonics
-UUID: GEN_BRIDGE_LUKE_MATT_SPLIT
-Status: Final; File_44 terminology-harmonization cycle integrated and focused pressure tested during trust-status equalization; prior post-final pressure-tested status retained as source-history; source status DEFINED retained; bounded Final File_69 reciprocal pointer applied August 17 2026; bounded Final File_69 August 18 thematic reciprocal extension applied and focused verified August 18 2026.
-Pressure-test status: Current; focused pressure test complete for the File_44 terminology-harmonization finalization and public-clean cleanup; prior June 8 2026 post-final and Alpha-Omega 22-fold focused tests retained; focused reciprocal-routing verification complete August 17 2026 for the bounded File_69 pointer; no new full pressure test claimed; focused reciprocal-routing verification complete August 18 2026 for the bounded File_69 August 18 extension; no new full pressure test claimed.
-Reciprocal-routing verification status: Bounded Final File_69 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 17 2026; no new full pressure test was performed for this pointer-only update; bounded Final File_69 August 18 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 18 2026; no new full pressure test.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed; File_69 reciprocal guard registered at State_Vocabulary_Register v1.41 Part D §D.33 and routed through Restart Capsule v11.40; no pre-existing proof-bearing state or Primary anchor changed; File_69 August 18 reciprocal guard registered at State_Vocabulary_Register v1.42 Part D §D.33 and routed through Restart Capsule v11.41; no pre-existing proof-bearing state or Primary anchor changed.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive; bounded File_69 reciprocal replacement incorporated into the Manifest v22 non-archive release package; no live deployment or external archival capture claimed; bounded File_69 August 18 reciprocal replacement incorporated into the Publication Manifest v23 release package; no live deployment or external archival capture claimed.
-Source status: DEFINED (Harmonized with v10.1 capsule protocol)
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: NT Genealogical; Theological; Comparative; Structural
+
 Traditions: NT / Luke; NT / Matthew; Davidic typological framing by dependency
+
 Canonical source: Markdown
-Primary anchors: 5326 BC; 5286 BC; 5256 BC; 2806 BC; 2876 BC; 6 BC; 36 BC; AD 25; AD 65; AD 135; 2450; 8050; 8750; 700; 14006 BC
-Dependency-controlled explanatory anchors: 5356/5286 BC; 36 BC/AD 35; AD 5285/5355; AD 5355; 10710; 10780; 153; 154; 22 × 490; 22 × 7 × 70
-Related files: File_00; File_13; File_15; File_32 by bounded P2 dependency; File_33 by Prime–Civil / Polarity Namespace reinforcement; File_42 by bounded geometry-first source-history support; File_44 as downstream / reciprocal scaling-law context; File_53 by File_54 dependency; File_54; Restart Capsule v11.15; State Vocabulary Register v1.17; 490d Repository Style Guide v2.5; Project Procedures v3.2; File_69
-Major operators: 70-year generational carrier; LukeSpan; LukeIntervals; MattSpan_BirthHinge; MattSpan_Carrier; File_32 / File_33 positive-polarity date-output / rails-space `B/M` state where the P2 positive rails-window is opened; File_32 / File_33 negative-polarity / signed A-space bridge where the P2 bridge is opened; P2 positive rails-window local Operator A; P2 negative-polarity / signed A-space local Operator B; 25/23; 50 × 49; 5 × 490; 125 × 70; 5³ × 70; civil cross-axis span `BC + AD − 1`
-Major modal states: LukeSpan names-span state; LukeIntervals interval-count state; Luke birth-hinge bracket state; Luke P2 rail-bracket state; MattSpan_BirthHinge state; Matthean head-envelope marker state; MattSpan_Carrier state; File_32 / File_33 Prime–Civil / Polarity Namespace state; P2 positive rails-window local Operator A state; P2 negative-polarity / signed A-space local Operator B state by bounded File_32 dependency; P2 local-label restraint state; display-table-only genealogy ledger; author-resolved figurative God bookend label state; bounded File_32 P2 namespace state; File_44 reciprocal scaling-law context state; double-generational knot compositional state; Job-only restoration warrant state; outer Luke rail / overlapped middle-generation state by File_54 dependency; Alpha-Omega 22-fold bracket state by File_54 / File_53 dependency; Revelation threefold Alpha-Omega reception-history note; Jubilee bridge state; MirrorVolume span-provenance state; ordinary Key-of-23 whole-year expansion state; Seal700 state; cumulative cube lock state; optional 40/70/100 display motif state; inactive Residue Protocol state
-Major claim-status labels: textual / genealogy-count datum by dependency; arithmetic fact; exact-ratio arithmetic fact; structural inference; structural / compositional operator; display motif; typological framing; author-clarified theological note; author-clarified typological note; reception-history note; shared-tradition evidence; source-retained structural label; dependency-controlled; Machine Guard; argument-control result; audit note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; source `FILE_43: GENEALOGICAL_BRIDGE.md`; File_54 Final comparison; File_32 / File_33 Prime–Civil / Polarity Namespace controls; File_44 Final Post-Final Pressure Tested reciprocal scaling-law controls; prior finalized File_43 source; Repository_Change_Archive (non-controlling history); Final File_69; State Vocabulary Register v1.41; Restart Capsule v11.40; Publication Manifest v22 non-archive release package; Final File_69 August 18 thematic reopening; State Vocabulary Register v1.42; Restart Capsule v11.41; Repository Change Archive v1.51; Publication Manifest v23.
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive; Bounded File_69 reciprocal routing applied August 17 2026; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary; Bounded File_69 August 18 reciprocal routing applied; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary.
+
+Revision basis: Repository_Change_Archive · File_43
 
 # File_43 — Genealogical Bridge
+
+**Reading the study.** Sections 2–5 separate names from intervals in Luke and Matthew, then combine the two interval counts and test the resulting 8050 years.
+
+In §3.4 the 76 entries from Adam through Jesus in Luke and 41 from Abraham through Jesus in Matthew give 75 and 40 intervals between row openings. The preceding God row and following final generation have separate functions in the chart. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -72,9 +79,6 @@ Terminology-control rule:
 Where this file preserves the local shorthand `Operator A` and `Operator B`, those labels are confined to the P2 split only: local Operator A is the P2 positive rails-window `6 BC / 36 BC`; local Operator B is the P2 negative-polarity / signed A-space bridge `6 BC / AD 25`. These labels must not be exported to unrelated ratio expansions, scaling operators, or later prime-grid systems.
 
 This file does not replace `File_13`, `File_15`, `File_32`, `File_33`, `File_42`, `File_44`, or `File_54`. It depends on them only where their local states are active.
-
-Publication-cleanup note:
-This public-clean source preserves the Final status, prior post-final pressure-tested source-history, and the caution that the current File_44 terminology-harmonization finalization was focused pressure tested during trust-status equalization. Detailed pass ledgers, pressure-test records, harmonization logs, and revision-log material are archived rather than repeated in the public body.
 
 Argument-control rule:
 Arithmetic locks and span provenance carry the file’s base layer. Display motifs and compositional warrants may frame the genealogy ledger, but they do not create arithmetic drivers.
@@ -130,7 +134,7 @@ A shared value, date, span, or generation count does not create identity unless 
 | §7 | Prohibits 30-year straddling | File_32 / File_33 P2 namespace; local Operator A / Operator B separation |
 | §8 | Preserves the cumulative cube lock | dependency-controlled `8750` cube lock |
 | §9 | Restricts the 40/70/100 triad | display motif only; anti-overfitting guard |
-| Revision sections | Records completed passes, source-history finalization, pressure-test status, and current File_44 terminology-harmonization cycle | no arithmetic or argument-status overclaim; current harmonized final source focused pressure tested during trust-status equalization |
+| Scope of the argument | Claim boundaries | See the local controls for File_44 terminology |
 
 ## 0.3 Machine Guards
 
@@ -405,6 +409,7 @@ This register confirms modal-state boundaries created or sharpened by the reopen
 
 Modal-state result:
 No modal-state correction is required beyond confirming and recording these boundaries.
+
 ## 0.13 Harmonization arithmetic confirmation register
 
 Active state:
@@ -667,6 +672,8 @@ This chart is a mechanized ledger of the 70-year carrier applied to the dual-bra
 
 Display-label audit state:
 The author-resolved `God` entry in the Matthew-side display column is a figurative Luke-derived bookend label. It refers to `Adam, son of God` and to Christ the Son of God, completing the bookend frame of `1 + 75 + 1` generations. It is not a Matthean textual datum, not an arithmetic input, and not a claim that God came into existence before Adam.
+
+The Matthew column extends backward for comparison from Abraham at 2806 BC. Its entries before Abraham are supplied by the parallel arrangement. The 2876 BC boundary at the head of the Terah row is the bracket in §3.2.
 
 | Primary 70-year generation | Matthew's genealogy | Luke's genealogy |
 |---|---|---|
@@ -973,6 +980,8 @@ Lock:
 Argument-control note:
 The arithmetic is verified locally, but the claim remains dependency-controlled. `File_43` preserves this lock because it is already authorized by the capsule anchor set; it does not independently prove the cumulative system.
 
+Here 5256 BC is Adam’s row in §3.4, calculated as 6 + 5250. The alternate projection from 36 BC gives 5286 BC in §2.3.
+
 ## 9. Optional display motif — 40/70/100 triad
 
 Active state:
@@ -990,16 +999,13 @@ The values `30`, `40`, and `100` within the Davidic decomposition and the 40/70/
 
 ## 10. File_44 harmonization control note
 
-The File_44 terminology-harmonization cycle is retained as active dependency-control language only.
-
-| Area | Public-clean handling |
+| Area | Dependency rule |
 |---|---|
 | File_32 / File_33 namespace | Active P2 terminology routes through the File_32 / File_33 Prime–Civil / Polarity Namespace. |
 | P2 Operator A/B labels | Retained only as local shorthand for the P2 split: Operator A names the P2 positive rails-window `6 BC / 36 BC`; Operator B names the P2 negative-polarity / signed A-space bridge `6 BC / AD 25`. |
 | File_42 relationship | Retained as geometry-first source-history support only; not reactivated as File_43's active P2 dependency route. |
 | File_44 reciprocal context | Retained as downstream / reciprocal scaling-law context only; not proof-bearing upstream. |
 | Coordinate Mirror | Secondary agreement where explicitly opened; not primary polarity generation. |
-| Arithmetic and anchors | No arithmetic, anchor, node-class, sign-convention, Mirror-protocol, theological-claim, or dependency-lock correction is made in this public-clean source. |
 
 ## 13. Final Audit Notes
 
@@ -1035,12 +1041,6 @@ Henry B. Smith Jr.'s LXX Genesis 5 / 11 reconstruction witness remains inactive 
 
 ## 14. Final Unresolved Issues and Dependency Notes
 
-No finalization source blocker was identified. No argument-status, arithmetic, modal-state, or dependency-lock correction is required.
-
-The current File_44 terminology-harmonization finalization remains focused pressure tested during trust-status equalization; this caution is preserved in the header rather than expanded as a pressure-test log.
-
-The following items remain dependency-controlled rather than unresolved:
-
 | Issue | Handling |
 |---|---|
 | File_44 reciprocal registration | Resolved as downstream context only; keep it from becoming proof-bearing upstream. |
@@ -1050,12 +1050,6 @@ The following items remain dependency-controlled rather than unresolved:
 | Alpha-Omega `22 × 490` bracket | Preserved as typological / reception-history framing by `File_54` / `File_53` dependency. |
 | Smith LXX source-reconstruction witness | Not active; revisit only if LXX Genesis 5 / 11 reconstruction becomes local to the argument. |
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
+All 78 displayed intervals are contiguous and 70 years wide, including 6 BC to AD 65. The pre-Abraham entries on Matthew’s side align the columns. Only the 5250 and 2800 of §5.1 enter the expansion. The 700 added by the ratio does not depend on the Job reading in §6 or the 30-year comparisons in §7.

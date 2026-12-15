@@ -1,26 +1,34 @@
 File: File_07
-Title: Creation — The Seed and Decimal Root
-Entity: CREATION
-Classification: The Seed / The Decimal Root
-UUID: EVENT_CREATION_GEN1
-Status: Final; supplemental pressure tested; post-fifth-pressure comparative 430 / LXX 3680 bridge, MT 430 / 500 decimal-root micro-patch, MT 430 / 500 scale-guard micro-patch, corrected Double Sibling Witness addendum, dense `3450` Key-of-23 note, `5390` Mirror-translation note, average-collapse addendum, File_14 cross-file dependency update, File_19 Temple 430 coreference cross-file update, 1876 Cainan macro-vector cross-file update, and File_34 citation-control update applied; SOR full-stack shared-label note applied (July 2026); SP Day-4 phase-anchor exception applied (File_56 dependency; routed July 2 2026, applied July 6 2026); October 6 2026 bounded 2 Esdras supportive-literature integration applied to this source; inherited Final baseline retained; focused verification only, no new full-file pressure test.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Public-clean resolution status: v1.1 author-approved closeout of retained File_07 audit/classification items. Existing arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, and dependency boundaries are preserved. The previously dependency-controlled restored MT `70/69` route is displayed as a resolved endpoint-form equation using existing `4304 BC` endpoint-form state.
-Pressure-test status: Current; focused pressure test complete for the File_14 and File_19 bounded cross-file updates and public-clean cleanup; File_34 citation-control update focused pressure tested June 3 2026; detailed pressure-test records archived. Focused check complete for the SOR full-stack shared-label note. Focused check complete for the SP Day-4 phase-anchor exception (File_56 dependency).
-Register Agreement status: Checked against State_Vocabulary_Register v1.19 and active companion controls; bounded SP Day-4 phase-anchor exception (one §1 exception paragraph; File_56 dependency; routed July 2 2026, applied July 6 2026) only; no pre-existing arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
-Primary domain: Regular; Cumulative; Comparative; SKL; Calendar; Prophetic; Theological; Mirror
-Traditions: MT; SP; LXX; BJ; SKL; 4 Ezra / 2 Esdras — supportive literature
-Canonical source: Markdown
-Primary anchors: 3899 BC; 3959 BC; 4114n/4115t BC; 4174n/4175t BC; 14011–14004 BC; 14006 BC; 14009 BC; 14471–14464 BC; 14466 BC; 14469 BC; 3901 BC; 3906 BC; 3836 BC; 4116 BC; 4146 BC; 4176 BC; 4186 BC; 4416 BC; 4106 BC; 4306 BC; 4304 BC; 2648 BC; 2243 BC; 4342t/4341n BC; 4336 BC; 4335 BC; 4336n–4335n BC; 4335t/4334n BC; 4334n/4335t BC; 4334 BC; 4266 BC; 4265 BC; 4272t/4271n BC; 4260t/4259n BC; 4036 BC; 3966 BC; 3436 BC; 3441 BC; 3366 BC; 2736 BC; 2666 BC; 2136 BC; 2141 BC; 2236 BC; 2166 BC; 2091 BC; 2066 BC; 1886 BC; 1816 BC; 1286 BC; 1291 BC; 1236 BC; 1216 BC; 967 BC; 966 BC; 946 BC; 591 BC; 586 BC; 541 BC; 537 BC; 536 BC; 521 BC; 516 BC; 1878–1871 BC; 1876 BC; 1846 BC; 1486 BC; 1476 BC; 1446 BC; 1445 BC; 1406 BC; 42t/41n BC; 36n BC; 6 BC; 1 BC; AD 15; AD 25; AD 27; AD 34t/35n; AD 35n; AD 65; AD 85; AD 135; AD 4334t/4335n; AD 4335n; 4311 BC; 4251 BC; 4246 BC; 4096 BC; 4091 BC; 4031 BC; 3961 BC; 3876 BC; 3871 BC; AD 315; AD 385; AD 4265; AD 615; AD 685; AD 1215; AD 1285; AD 1915; AD 1985; AD 2515; AD 2585; AD 2765; AD 2835; AD 3365; AD 3435; AD 4065; AD 4135; AD 4665; AD 4735; AD 4965; AD 5035; AD 5525; AD 5595; AD 4335; AD 4305; 2456 BC; 2516 BC; 2586 BC; 1916 BC; 1986 BC; 4966 BC; 5036 BC; 5516 BC; 5556 BC; 5586 BC; AD 5515; AD 5555; AD 5585; AD 6215; AD 6285; 6216 BC; 6286 BC; 4636 BC; 4566 BC; AD 4565; AD 4635; 5156 BC; 27366 BC; 20886 BC; 459366 BC; 4206 BC; 5486 BC; 5086 BC; 5079 BC; 1806 BC; 1399 BC; 4906 BC; 4896 BC; 4296 BC; 2746 BC; 2146 BC; 846 BC; 4546 BC; 3246 BC; 2646 BC; 2396 BC; 1796 BC; 1096 BC; 496 BC; AD 845; AD 495; 4046 BC; 5396 BC; 6196 BC; 6696 BC; 1346 BC; AD 5; AD 805; AD 1305; AD 4895; AD 4905; 6996 BC; 3196 BC; 2946 BC; 2696 BC; 2446 BC; AD 855; AD 1355; AD 1405; AD 1445; 4971 BC; 4471 BC; 921 BC; 421 BC; 4121 BC; 4051 BC; 71 BC; 31 BC; AD 30; AD 70; AD 420; AD 920; AD 4970; AD 600
-Related files: `File_00`; `File_01`; `File_02`; `File_03`; `File_05`; `File_06`; `File_14`; `File_16`; `File_17`; `File_18`; `File_19`; `File_22`; `File_34`; `File_51b`; `File_20`; Restart Capsule v11.55; 490d Repository Style Guide v2.5; `File_08`
-Major operators: Creation-week day-year template; same-side BC subtraction; civil cross-axis span `BC + AD − 1`; Protocol 1 Mirror pure coordinate reflection `BC + AD = 28000`; `+60 Terah`; `+215 Sojourn`; `+275`; regular restored 2nd Cainan `+130`; cumulative restored 2nd Cainan `+460`; Shem `±2`; Aaron/Moses `3`; possible Aaron/Moses `3.5`; EnvNorm `7`; EnvSpread `7.5`; `0.5 → 5.0` EnvSpread scaling; `7 × 10 = 70`; `7.5 × 10 = 75`; phase-resolved Mirror coordinate-comparison; `4300 + 70 + 4300`; `4300 + 75 + 4300`; `+30 Apparent Age`; Key of 23 `25/23`; source label Key of 69 `70/69`; decimal-seasonal slide; `10x` scale-state; `2300`; `2700 = 2300 + 400 = 7.5 × 360`; local Inverted Mirror sequence; high-path macro sequence `300 + 600 + 700 + 600 + 250 + 600 + 700 + 600`; nested 1/10 micro-sequence `30 + 60 + 70 + 60 + 25 + 60 + 70 + 60`; `5+2` / `50+20` parallel side-state; EnvSpread `4341 BC` 5-year side-rail; Temple / Exile 430-year macro-pattern; Solomonic / Zerubbabel 20-year construction envelope; Ezekiel `430 = 390 + 40` field; high-path `215 / 2150` Sojourn-variant split; LXX Ezekiel `190 / 1900` harmonic; Key-of-23 `345 / 3450` Prophetic expansion `70/69`; Priestly `25/23` macro-palindrome; `10x` macro-palindrome closure; `1x` micro-palindrome closure; palindrome node-count rule `9 offsets → 10 dates`; micro Prophetic Gear `345 × 70/69 = 350`; micro Priestly Gear `345 × 25/23 = 375`; side-rail high-path lock to `3876 BC`; AD 385 / 2550 harmonic capstone; `2550 = 1260 + 1290 = 2520 + 30`; `6+1` prophetic Creation-week terminal structure; AD 385 `5+2` prophetic-day split; AD 385 `2520` macro-sequence lock; forward AD Mirror projection of the completed `4650` macro-palindrome; civil Mirror-coordinate display `AD x ↔ (x + 1) BC`; baseline crisscross `4336 + 4265 − 1 = 8600 = 4300 + 4300`; terminal crisscross `5036 + 4965 − 1 = 10000 = 5000 + 5000`; EnvSpread scale ladder `0.5 → 5 → 50 → 500 → 5000`; selected forward-AD Flood row comparison `2456 + 60 = 2516` and `2456 + 130 = 2586`; terminal `7200 = 10 × 720 = 20 × 360`; Joshua terminal 70-year envelope; terminal 490-year locks `4900 = 10 × 490` and `6370 = 13 × 490 = 130 × 49`; Terah-Abraham / Roman / terminal triple-70 double envelope; Abrahamic `2300` palindrome `720 + 860 + 720`; terminal AD 5595 Priestly expansion; `19600 = 40 × 490`; Apparent Age Mirror `1260/1290` terminal lock; exploratory SKL precessional lock `25920`; quarter-precession `6480 = 18 × 360`; maximum SKL Pre-Creation macro-lock `459366 + 5035 − 1 = 464400 = 1290 × 360`; SKL antediluvian span `432000 = 120 × 3600`; terminal Conquest-to-AD 5035 Priestly expansion `6440 × 25/23 = 7000`; LXX / MT restored-comparison offset `1380 − 130 = 1250`; LXX terminal Creation-week partition `30 + 30 + 10 = 70`; LXX AD 5595 dual confirmation `5520 × 70/69 = 5600`; LXX baseline / terminal crisscross checks `11100` and `12500 = 10 × 1250`; SP comparative offset `+300`; SP baseline crisscross `9200 = 4600 + 4600`; SP Priestly expansion `9200 × 25/23 = 10000`; SP `4650` projection to AD 15 / AD 85; SP terminal comparison `9300`, `6900`, `9890 × 25/23 = 10750`, and exhaust pair `5595 − 4665 = 930`; `5595 − 4735 = 860`; Adam `930 + 70` reception-history fractal `9300 + 700 = 10000`; MT `430 + 70 = 500` decimal-root wing and terminal `4300 + 700 = 5000` half-crisscross, with actual-variant / `10x` scaled-Creation-week guard; comparative 430-year envelope `4636 − 4206 = 430` and `1876 − 1446 = 430`; `2760 = 2 × 1380 = 6 × 460` comparative bridge; LXX `3680 × 25/23 = 4000` deliverer bridge; LXX Creation-week / Conquest-week envelope `5086–5079 BC → 1406–1399 BC`; Double Sibling Witness `10x` variant matrix `600 + 700 + 600 + 250 + 600 + 700 + 600 = 4050`; Enochian `300/299` `+10` upper-half shift; corrected Noah/Shem same-slot offset `500`; corrected four-slot Noah/Shem table; fourfold `3450 = 23 × 150` slot displacement; `3450 × 70/69 = 3500`; `3450 × 25/23 = 3750`; Prophetic `+50` Cainan/460 field; Priestly `+300` Danielic/490 midpoint field; corrected crossover envelope `7000 / 7500 / 8000`; diagonal `8000 − 1100 = 6900`; `6900 × 70/69 = 7000`; `6900 × 25/23 = 7500`; Conquest-facing `6696 − 1406 = 5290 = 23 × 230`; Slot 1 bridge `3246 − 1406 = 1840`; `3680 × 25/23 = 4000`; corrected Danielic weave `9, 10, 11, 17, 20, and 21 × 490`; `5390 = 11 × 490 = 77 × 70` civil Mirror translation; average-collapse diagnostic; civil-linear mean convention; Noah/Shem average row `4971 / 921 / 4471 / 421 BC`; AD 30 biological-fractal convergence; AD 70 Danielic / Temple circuit; Creation average `4121 BC`; scaled Creation block `4121 → 4051 BC`; `4050` projection to `71 → 1 BC`; `71 BC ↔ AD 70`; Cainan macro-vector `2520`; `2300`; `2730`; `1260 → 1290 → 1260`
-Major modal states: literal Creation-week; figurative Creation-week; Protocol 1 selected 28000 coordinate-reflection state; Creation-week endpoint state; prime/chronology Year-6 / Adam state; regular MT four-position matrix; regular restored 2nd Cainan `+130` state; cumulative MT Creation-week; restored cumulative 2nd Cainan `+460` Creation-week; cumulative-propagated Shem `±2`; apparent-age overlay; SP physical / MT apparent gestation crossover; Famine-window field; local Inverted Mirror / reverse-sequence projection; subordinate Ramesside-related comparison field; restored-Cainan high-path `4306 BC` Year-6 state; Creation / Flood `405` head-field; restored high-path apparent-age macro-sequence; nested 1/10 high-path micro-sequence; `4334 BC` parallel side-state; EnvSpread `4341 BC` 5-year side-rail; phase-resolved EnvSpread Mirror band; Nisan EnvNorm Mirror rail; Ezekiel `430/400` micro-seed; Step-6 `50+20` ministry-target micro-breakdown; Temple / Exile 430-year macro-pattern; high-path `215 / 2150` split state; LXX Ezekiel `190 / 1900` arm state; Key-of-23 `345 / 3450 → 3500` state; Priestly `25/23` macro-palindrome state; `1x` micro-palindrome state; Decimal Root 10-node palindrome-count state; micro Prophetic 5-year lock; Priestly side-rail high-path lock; AD 385 terminal companion state; 2550 harmonic / 6+1 prophetic week capstone; AD 385 `5+2` prophetic-day split; AD 385 `2520` macro-sequence lock; forward AD Mirror projection state; terminal crisscross / `10000`-year Mirror envelope state; forward AD Flood-pivot row comparison state; terminal `7200` harmonic state; terminal Joshua 70-year envelope state; Terah-Abraham / Roman / terminal double-envelope state; Abrahamic `2300` palindrome state; terminal AD 5595 / `40 × 490` cumulative Creation lock state; Apparent Age Mirror `1260/1290` terminal lock state; exploratory SKL precessional lock state; maximum SKL Pre-Creation `1290 × 360` macro-lock state; terminal Conquest-to-AD 5035 `7000` Creation-week corroboration state; LXX / MT 1250 terminal coupling state; LXX AD 5595 dual-confirmation state; SP comparative 9200 / 10000 Priestly crisscross state; SP AD 15 / AD 85 projection state; SP terminal double-palindrome comparison state; SP terminal exhaust 860 / 930 pairing state; Adam 9300 / 10000 terminal fractal state; MT 430 / 500 decimal-root wing state; MT 430 / 500 actual-variant / `10x` scaled-Creation-week guard state; comparative 430 / 2760 bridge state; LXX 3680 / 4000 Joseph-Joshua deliverer bridge state; LXX Creation-week / Conquest-week envelope state; Corrected Double Sibling Witness of the `10x` Variant Matrix state; MT Shem sanctuary-witness state; Noah Flood / new-Creation witness state; corrected Noah/Shem same-slot witness state; `5390 = 11 × 490 = 77 × 70` Mirror-translation state; Average Collapse of the Noah/Shem Sibling Matrix and Creation Block state; Cainan / Famine envelope-to-envelope dependency state
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.18; State Vocabulary Register v1.19; Project Procedures v3.3; prior finalized source; listed file dependencies; Repository_Change_Archive (non-controlling history).
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.18, State_Vocabulary_Register v1.19, and Project Procedures v3.3. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive. Bounded SOR full-stack shared-label note registered from the Regular-page publication discussion record. Bounded SP Day-4 phase-anchor exception applied per File_56 §10 routing (routed July 2 2026, applied July 6 2026).
 
-Current integration controls (October 6 2026): State_Vocabulary_Register v1.56 §D.45; Restart Capsule v11.55 §10.32; Style Guide v2.5; Project Procedures v3.5; Repository_Change_Archive v1.58; Publication Manifest v30.
-Revision / Register Agreement note (October 6 2026): the bounded additions and reciprocal routes were checked for exact payload fidelity, declared-state arithmetic, verbatim guard agreement, heading placement, and preservation of inherited proof bodies and primary table coordinates. Earlier revision bases and certifications remain historical to their source editions. Local release candidate prepared; public deployment has not been verified.
+Title: Creation — The Seed and Decimal Root
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
+Primary domain: Regular; Cumulative; Comparative; SKL; Calendar; Prophetic; Theological; Mirror
+
+Traditions: MT; SP; LXX; BJ; SKL; 4 Ezra / 2 Esdras — supportive literature
+
+Canonical source: Markdown
+
+Revision basis: Repository_Change_Archive · File_07
+
 # File_07 — Creation: The Seed and Decimal Root
+
+**Reading the study.** File_07 builds its decimal comparison from the eight MT Year 6 openings (§2.11.1a), develops the 430 and 405 spans in §5.1 and tests the scaled 4050 in Addenda A–B.
+
+In §1.1 the Minimum +60 week runs from 3966n BC to 3959n BC. Its opening is 4000 civil years before AD 35, while the close is 3993 years before that target. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -42,9 +50,6 @@ Revision / Register Agreement note (October 6 2026): the bounded additions and r
 | `File_51b` | Cross-polarity Mirror / deep-time translation-engine dependency where the LXX `11100` and `12500` crisscross values are later expanded beyond the bounded `File_07` note. |
 | Restart Capsule v11.15 | Repository-wide anchors, operators, modal states, and civil-span convention. |
 | `File_08` | Temple-display controller for §1.6A: historical `967/966 BC`, controlled `966–959 BC` display, and `7` / `7.5` calendar distinction. |
-
-Dependency note:
-`File_07` has completed final and supplemental pressure-tested source integration. Active additions remain in the body, Machine Guards, Addendum A, and Addendum B. Detailed pass history, pressure-test records, micro-patch records, and update-record pointers are archived rather than repeated in the public body. No cross-file source is altered by this public-clean cleanup; dependency-controlled items remain labeled rather than inferred.
 
 ## 0. File-function
 
@@ -76,9 +81,6 @@ The file records Creation as a multi-state chronological field:
 | Exploratory SKL precessional / macro-prophetic locks | Dependency-controlled comparison of `27366 BC` and `20886 BC` SKL Flood anchors with the Exodus and AD 5035 terminal boundary through `25920` and `6480`; the maximum `459366 BC` SKL Pre-Creation baseline through `1290 × 360`; and the terminal `1406 BC → AD 5035` Priestly expansion to `7000`. |
 | Decimal Root | Cumulative Creation values divided by `10`, with the decimal-seasonal slide targeting Nisan / Spring states. |
 
-Finalization note:
-This Final source incorporates structural, terminology, modal-state, arithmetic, and argument-control normalization, together with the high-path apparent-age addendum. Claim-status labels are used where they prevent arithmetic facts, structural inferences, typological readings, Mirror labels, and dependency-controlled claims from collapsing into one evidential layer.
-
 Modal-state rule:
 A shared date-label, number, span, suffix, slash-pair, symbolic pattern, or Mirror label does not create identity unless state, node-class, tradition, and operator agree.
 
@@ -94,7 +96,7 @@ The following states are active in `File_07`. They are simultaneous, non-competi
 | Figurative Creation-week state | 7 years | day-year Creation-week | Preserved. It converges with the literal state at the displayed endpoint. |
 | Creation-week endpoint state | 3899n BC; 3959n BC; 4114n/4115t BC; 4174n/4175t BC | Day 7 complete / Year 7 complete | Preserved as endpoints. Do not collapse with Year-6 / Adam states. |
 | Creation-week wrapper state | 3906n→3899n BC; 3966n→3959n BC; 4121n/4122t→4114n/4115t BC; 4181n/4182t→4174n/4175t BC | 7-year Creation-week block | Preserved as a block state, not a single date. |
-| Native MT prime/chronology Year-6 / Adam state | 3901 BC; 3961 BC; 4116 BC; 4176 BC; related `n/t` forms | animals and Adam creation state in native 26-patriarch MT | Preserved as distinct from Creation endpoint state, restored-Cainan Year-6 states, and rounded comparison states. Shared-label note (July 2026): the SOR full-stack head (`+130 +60 +30`; `File_20` §7A.3) closes onto `4116 BC`, this state’s Year-6 member — shared label, distinct states; do not collapse. |
+| Native MT prime/chronology Year-6 / Adam state | 3901 BC; 3961 BC; 4116 BC; 4176 BC; related `n/t` forms | animals and Adam creation state in native 26-patriarch MT | Preserved as distinct from Creation endpoint state, restored-Cainan Year-6 states, and rounded comparison states. Shared-label note: the SOR full-stack head (`+130 +60 +30`; `File_20` §7A.3) closes onto `4116 BC`, this state’s Year-6 member — shared label, distinct states; do not collapse. |
 | MT four-position state | Minimum; `+60`; `+215`; `+275` | regular variant matrix | Terminology normalized with source labels retained. |
 | Cumulative MT Creation-week state | 14011–14004 BC; centers 14006 BC and 14009 BC | cumulative Creation-week span | Preserved as a cumulative state; not an ordinary regular Creation endpoint. |
 | Restored regular 2nd Cainan Year-6 state | `+130`; 4031 BC; 4091 BC; 4246 BC; 4306 BC; related endpoint forms 4029 BC; 4089 BC; 4244 BC; 4304 BC | regular begetting-age insertion / restored 27-patriarch comparison field | Author decision applied: regular restored 2nd Cainan uses `+130`, distinct from cumulative `+460`; it is not native MT by itself. |
@@ -107,14 +109,14 @@ The following states are active in `File_07`. They are simultaneous, non-competi
 | `+30 Apparent Age` state | 3931 BC; 3991 BC; 4146 BC; 4206 BC | apparent-age overlay | Preserved as overlay state. Do not propagate into the whole chronology unless locally stated. |
 | Restored high-path apparent-age axis | 4336 BC | restored-Cainan MT `+60` Year-6 high-path + `+30 Apparent Age` overlay | Author high-path addendum applied: `4306 + 30 = 4336`. This is the high-path Apparent Age Zero axis. |
 | Restored high-path macro-sequence state | 4336/4266 BC → 4036/3966 BC → 3436/3366 BC → 2736/2666 BC → 2136/2066 BC → 1886/1816 BC → 1286/1216 BC → 586/516 BC → AD 15/AD 85 | macro descent by `300`, `600`, `700`, `600`, `250`, `600`, `700`, `600` | Preserved as a structural spine. Same-side BC subtraction governs BC rows; Step 8 uses civil cross-axis arithmetic. Not formal Mirror protocol. |
-| Step-6 `50+20` ministry-target state | 1286 BC → 1236 BC → 1216 BC; AD 25; AD 27 | internal `50+20 = 70` breakdown inside Step 6 of the restored high-path macro-sequence | Added by post-pressure micro-patch. `1236 BC → AD 25` gives `1260`; `1216 BC → AD 27` gives `1242`, and `1242 × 70/69 = 1260`. Both targets belong to the “about 30 years old” ministry window. |
-| Temple / Exile 430-year macro-pattern state | 966/946 BC; 586 BC; 536/516 BC; 390 + 40; 430; 860 | Solomonic / Zerubbabel construction-envelope bridge and Ezekiel Exile target field | Added by post-pressure micro-patch. Same-side BC spans govern the Temple / Exile rows. The broader 1446/1445 BC Exodus / Tabernacle field is dependency-aware, but the exact `2 × 430` equation uses `1446 BC`. |
+| Step-6 `50+20` ministry-target state | 1286 BC → 1236 BC → 1216 BC; AD 25; AD 27 | internal `50+20 = 70` breakdown inside Step 6 of the restored high-path macro-sequence | `1236 BC → AD 25` gives `1260`; `1216 BC → AD 27` gives `1242`, and `1242 × 70/69 = 1260`. Both targets belong to the “about 30 years old” ministry window. |
+| Temple / Exile 430-year macro-pattern state | 966/946 BC; 586 BC; 536/516 BC; 390 + 40; 430; 860 | Solomonic / Zerubbabel construction-envelope bridge and Ezekiel Exile target field | Same-side BC spans govern the Temple / Exile rows. The broader 1446/1445 BC Exodus / Tabernacle field is dependency-aware, but the exact `2 × 430` equation uses `1446 BC`. |
 | File_19 literal post-exilic 430 coreference state | 967 BC second month → 537 BC second month = 430; ordinary display 966 BC → 536 BC = 430 | month-aware Temple foundation-to-foundation coreference | Added by File_19 cross-file update. Preserve as adjacent-state supplement to the existing Temple / Exile 430-year macro-pattern. Do not replace the ordinary `966 BC → 536 BC` display. |
 | Nested 1/10 high-path micro-sequence state | 4341/4336 BC → 4311/4306 BC → 4251/4246 BC → 4181/4176 BC → 4121/4116 BC → 4096/4091 BC → 4036/4031 BC → 3966/3961 BC → 3906/3901 BC | forward-in-time micro-sequence by `30`, `60`, `70`, `60`, `25`, `60`, `70`, `60` | Preserved as the 1/10 nested form of the macro sequence. The `+` display marks forward movement in time, so BC labels decrease. |
 | `4334 BC` parallel side-state | 4341 BC ↔ 4334 BC | `5+2 = 7` micro-delta; `7 × 10 = 70` macro-delta | Preserved as side-state only. It does not replace the main `4336 BC` high-path apparent-age baseline. |
-| EnvSpread `4341 BC` side-rail state | 4341 BC; 3441 BC; 2141 BC; 2091 BC; 1291 BC; 591 BC; 541/521 BC | 10x expression of the `0.5` Nisan/Tishri phase offset; secondary preparatory / revelatory shadow rail | Added by post-pressure micro-patch. The primary high-path macro-sequence remains `4336/4266 BC`; the `4341 BC` rail is a secondary EnvSpread side-state, not a replacement baseline. |
-| Phase-resolved EnvSpread Mirror band | 4342t/4341n BC → 4335t/4334n BC; 4272t/4271n BC; 4260t/4259n BC; 42t/41n BC → AD 34t/35n; AD 4334t/4335n | Mirror coordinate-comparison / Mirror corroboration for the `7.5 × 10 = 75` side-rail | Added by post-pressure micro-patch. The central cross-axis band is `75` years; the two outer legs are `4300` years each. Tishri/Nisan suffixes invert across the Mirror. |
-| Nisan EnvNorm Mirror rail | 4336n BC → 4335n BC; 36n BC → AD 35n; AD 4335n | Mirror coordinate-comparison / Mirror corroboration for the `7 × 10 = 70` Nisan rail | Added by post-pressure micro-patch. The central cross-axis band is `70` years; the two outer legs are `4300` years each. No Tishri phase is opened in this rail. |
+| EnvSpread `4341 BC` side-rail state | 4341 BC; 3441 BC; 2141 BC; 2091 BC; 1291 BC; 591 BC; 541/521 BC | 10x expression of the `0.5` Nisan/Tishri phase offset; secondary preparatory / revelatory shadow rail | The primary high-path macro-sequence remains `4336/4266 BC`; the `4341 BC` rail is a secondary EnvSpread side-state, not a replacement baseline. |
+| Phase-resolved EnvSpread Mirror band | 4342t/4341n BC → 4335t/4334n BC; 4272t/4271n BC; 4260t/4259n BC; 42t/41n BC → AD 34t/35n; AD 4334t/4335n | Mirror coordinate-comparison / Mirror corroboration for the `7.5 × 10 = 75` side-rail | The central cross-axis band is `75` years; the two outer legs are `4300` years each. Tishri/Nisan suffixes invert across the Mirror. |
+| Nisan EnvNorm Mirror rail | 4336n BC → 4335n BC; 36n BC → AD 35n; AD 4335n | Mirror coordinate-comparison / Mirror corroboration for the `7 × 10 = 70` Nisan rail | The central cross-axis band is `70` years; the two outer legs are `4300` years each. No Tishri phase is opened in this rail. |
 | High-path `215 / 2150` split state | 4306/4246/4176/4116 BC → 4091/4031/3961/3901 BC; 4036/3436/2736/2136 BC → 1886/1286/586 BC / AD 15 | Sojourn-variant split and its `10x` macro expression | Added by post-second-pressure micro-patch. The `215` gap separates the upper and lower halves of the nested micro-sequence; the `2150` gap separates the corresponding macro blocks. |
 | LXX Ezekiel `190 / 1900` arm state | `60 + 70 + 60 = 190`; `600 + 700 + 600 = 1900` | upper and lower arm harmonic tied to the LXX Ezekiel `150 + 40 = 190` comparison state | Added as secondary comparative tradition-state material. It does not replace the MT Ezekiel `390 + 40 = 430` state. |
 | Key-of-23 `345 / 3450 → 3500` state | 4306→3961 BC; 4246→3901 BC; 4036→586 BC; 3436 BC→AD 15; 536 BC; AD 65 | Prophetic Gear `70/69` applied to the `345 / 3450` spine | Added as secondary high-path closure. The `+50` expansion overlays the `586 → 536 BC` and `AD 15 → AD 65` nodes. |
@@ -260,10 +262,8 @@ This register identifies date-labels most likely to be misapplied by future retr
 | §4 | The `270 + 40` birth pattern | SP physical Year-6; MT apparent-age axis; purification-complete endpoint |
 | §5 | The 2300 / 2700 Inverted Mirror and restored high-path apparent-age sequences | local reverse sequence; `2300`; `2700`; high-path macro-sequence; 1/10 micro-sequence; EnvSpread `4341 BC` side-rail; phase-resolved EnvSpread Mirror band; Nisan EnvNorm Mirror rail; `430/400` Ezekiel micro-seed; Temple / Exile 430-year macro-pattern; `215/2150`; `190/1900`; `345/3450`; `10x` and `1x` palindrome closures; AD 385 / 2550 capstone; forward AD Mirror projection; terminal crisscross / doubled-palindrome overlay; Adam 9300 / 10000 terminal fractal; MT 430 / 500 decimal-root wing and scale guard; terminal Joshua / Roman double envelope; Abrahamic 2300 palindrome; LXX AD 5595 dual confirmation; SP comparative 9200 / 10000 crisscross; SP AD 15 / AD 85 projection; exploratory SKL precessional / macro-prophetic lock; terminal AD 5035 / 7000 Conquest-Creation check; same-side BC projection; civil cross-axis span where AD targets are active |
 | §6 | Cross-reference index | dependency tracking |
-| §7 | Resolved audit and dependency notes | final closeout controls; no author-decision blockers |
-| §8 | Publication-pointer note | file-reference drift handled as publication hygiene |
-| §9–§10 | Unresolved issues and recommended cross-file updates | final source controls; dependency tracking |
-| Revision and archive note | Records public-clean archive routing and preservation controls | publication cleanup |
+| §7 | Audit and dependency notes | Classification and evidence |
+| §10 | Cross-file dependencies | Dependency tracking |
 | Addendum A | Records the Double Sibling Witness of the `10x` Variant Matrix | addendum-local structural corroboration; same-side BC subtraction; civil cross-axis span `BC + AD − 1`; `5390` civil Mirror translation; no Protocol 1 / inverse activation |
 | Addendum B | Records the average-collapse diagnostic of the Noah/Shem sibling matrix and Creation block | civil-linear mean convention for averages; AD 30 / AD 70 Christological-target diagnostic; `4050` Creation-block projection; no new chronology |
 
@@ -592,7 +592,7 @@ The locally executable arithmetic checks under the stated operators after applyi
 | Theological note | Theological meaning preserved without making theology carry the arithmetic burden. |
 | Reception-history note | Book of Jubilees, rabbinic, or ancient Jewish tradition material preserved as comparative witness rather than as replacement chronology. |
 | Exploratory note | Coherent but non-load-bearing observation retained for later dependency review. |
-| Audit note | Value, state, operator, classification, or dependency requiring later review. No author-decision blocker remains in this Final source. |
+| Audit note | Value, state, operator, classification, or dependency requiring later review. |
 
 Claim-status rule:
 Arithmetic facts and source-retained chronology data carry the base layer of the file. Structural inferences may support the argument when state, node-class, tradition, and operator are explicit. Mirror, typological, theological, reception-history, and exploratory material may explain or corroborate the structure, but they must not replace arithmetic verification.
@@ -625,7 +625,7 @@ This section establishes chronology data and arithmetic facts. Interpretive clai
 
 All dates represent the end of the Creation-week, Day 7 complete / Year 7 complete, unless a local state explicitly identifies Year 6 or another node-class.
 
-SP Day-4 phase-anchor exception (File_56 dependency; routed July 2 2026, applied July 6 2026): under the `File_56` SP Enochian Day-4 phase-anchor state, the SP cumulative envelope foot `13396 BC` is Day 10 complete rather than Day 7 / Year 7 complete. The default endpoint reading remains active for MT, LXX, and all SP regular chronology.
+SP Day-4 phase-anchor exception (File_56 dependency): under the `File_56` SP Enochian Day-4 phase-anchor state, the SP cumulative envelope foot `13396 BC` is Day 10 complete rather than Day 7 / Year 7 complete. The default endpoint reading remains active for MT, LXX, and all SP regular chronology.
 
 The literal seven-day Creation-week and the figurative seven-year Creation-week converge at these endpoints. In the repository Creation-week wrapper, the Year-6 / Adam label is `CW6(CE) = CE + 2` in BC display. Example retained from source: `4116n/4117t BC` for the MT `+215` position.
 
@@ -646,8 +646,8 @@ regular MT four-position Creation endpoint matrix.
 
 | Variant | Day / Year 1 start | Day / Year 7 end | Logic | Baseline reference |
 |---|---:|---:|---|---|
-| MT Minimum-Regular / source MT Minimum | 3906n BC | 3899n BC | No-variant baseline | `File_18`, §2A |
-| MT Minimum-Regular +60 / source MT +60 | 3966n BC | 3959n BC | `+60 Terah` only; 4000 years to Christ | — |
+| MT Minimum-Regular / source MT Minimum | 3906n BC | 3899n BC | No-variant baseline | `File_18`, §2.1 |
+| MT Minimum-Regular +60 / source MT +60 | 3966n BC | 3959n BC | `+60 Terah` only. From the opening in 3966n BC to AD 35, the civil span is 4000 years (File_00 §6.1). | — |
 | MT Standard-Normal / source MT +215 (“Standard”) | 4121n / 4122t BC | 4114n / 4115t BC | 1656 to Flood, 2458 BC | Common working position |
 | MT Standard-Normal +60 / source MT +275 (“Maximum”) | 4181n / 4182t BC | 4174n / 4175t BC | `+60 Terah` and `+215 Sojourn` combined | Full variant stack |
 
@@ -705,7 +705,7 @@ restored cumulative 2nd Cainan, adding `460` years.
 | Combined span | — | 14464 BC | 14471 BC |
 
 Processing note:
-The `±2` Shem anomaly is not localized in cumulative chronology. It propagates through the entire patriarchal chain from Shem to Moses. This differs from regular chronology, where `±2` affects only Noah and Shem. Cross-reference retained from source: `File_02`, Shem `±2` Anomaly.
+In the Cumulative count the chosen Shem position carries through the connected sequence, as the Creation rows above illustrate. Use one displacement for the selected line. Do not repeat it at every birth. In the Regular count distinguish the local Noah/Shem comparison at a fixed Flood from moving Noah and Shem with their matched Flood row. An extension farther back belongs to an explicitly conditional comparison. See File_02 §6, File_11 §§1.3–1.4 and File_18 §3.1.4.
 
 ### 1.6 Clarification on terminology: MT Standard versus MT Minimum
 
@@ -714,6 +714,8 @@ The `4114n/4115t BC` date, labeled source MT `+215` above, is commonly called �
 - produces the familiar 1656 years to the Flood, `4114 → 2458 BC`;
 - aligns with traditional Ussher-style chronological reckonings;
 - is the most frequently referenced Creation date in scholarship.
+
+The last two observations describe the source’s view of the literature. The calculation here establishes the interval within the MT model. It gives no frequency count of dates used by other scholars.
 
 However, per the source’s `File_18` baseline methodology, the true minimum is `3899n BC`, the position with no variants applied.
 
@@ -766,6 +768,8 @@ This convergence does not make the literal seven-day sequence identical to the f
 
 Cross-reference retained from source:
 Baseline data: `File_18`, §2A. Theory: `File_00`, §2.H. Variant data: `File_18`, §1A. Anomaly logic: `File_02`, Shem `±2` cumulative propagation.
+
+For the current sections see File_18 §§1.1 and 2.1, File_00 §6.1 and File_02 §§6.4–6.6.
 
 ## 2. Logic Engine
 
@@ -2776,6 +2780,8 @@ Modal-state note:
 Arithmetic-control note:
 Both displayed derivations check: `3900 + 215 + 60 + 1 = 4176`; `4146 + 30 = 4176`.
 
+By the week in §1.1, five years from 4181n BC give 4176n BC. Five years from 4182t BC give 4177t BC and six give 4176t BC. Thus 4176 is the shared numeral. The Tishri calculation reaches the close of Year 6. The ordinary Nisan opening gives 4176n to 1876n BC in the 2300-year comparison below (File_17 §13.2). These are different seasonal instants.
+
 #### 5.2.3 Step 2: project forward 2300 years
 
 Active source:
@@ -2983,12 +2989,12 @@ Pattern echo: `File_16`, §§4–5, `1876 BC` micro-patterns. Biological validat
 
 | Source reference retained from `File_07` | Current handling |
 |---|---|
-| `File_18`, §2A | Baseline MT Minimum / regular matrix dependency. |
-| `File_18`, §1A | Four-position variant data dependency. |
+| `File_18`, §2.1 | Baseline MT Minimum / regular matrix dependency. |
+| `File_18`, §1.1 | Four-position variant data dependency. |
 | `File_02`, §6, The Shem `±2` Anomaly | Current terminology checked for localized regular versus cumulative-propagated state language. |
-| `File_00`, §3.14, Holographic Axioms | Current named-section reference refreshed during pressure test. |
-| `File_00`, §3.15.1, Triple witness: `30 + 2` core pattern | Current named-section reference refreshed during pressure test. |
-| `File_16`, §4.1, Year 2 of Famine: the Shem echo | Current named-section reference refreshed during pressure test. |
+| `File_00`, §3.14, Holographic Axioms | Holographic Axioms. |
+| `File_00`, §3.15.1, Triple witness: `30 + 2` core pattern | Triple witness. |
+| `File_16`, §4.1, Year 2 of Famine: the Shem echo | Famine and the Shem comparison. |
 | `File_16`, §§1.4–1.5, Triple `430` and `+50` Jubilee Offset | Temple / Exile 430-year macro-pattern context; historical and schematic Temple ledgers remain dependency-aware. |
 | `File_17`, §5.4, Additional `430` components | Ezekiel `390 + 40 = 430` component control. |
 | `File_14` | Biological and Numerical Fractals dependency: `270`, `275`, `276`, `280`, purification structures, variant-gap gestation, and typological mirroring where opened. |
@@ -2998,8 +3004,6 @@ Pattern echo: `File_16`, §§4–5, `1876 BC` micro-patterns. Biological validat
 
 
 ## 7. Resolved audit and dependency notes
-
-The following notes are retained as resolved classification or dependency controls. They are not author-decision blockers.
 
 Resolved note 1 — restored MT `70/69` route to `2940`
 Route A is executable when the stated `File_00` expansion-vector dependency is active. Route B is now locally displayed through the restored endpoint-form state: `4304 − 1406 = 2898 = 42 × 69`; `2898 × 70/69 = 2940 = 6 × 490`. This closes the former missing-equation note. The equation must not be run from the restored-Cainan high-path Year-6 state `4306 BC`.
@@ -3013,37 +3017,26 @@ The local source uses `4106 BC` as purification-complete / Conquest-bridge endpo
 Resolved note 4 — Mirror terminology
 The `2300` / `2700` section is classified for `File_07` as source-labeled local reverse-sequence projection plus same-side BC projection. Formal Protocol 1 coordinate reflection is active only in the bounded `28000` arithmetic-control row. It does not reclassify the `2300` / `2700` section, the EnvSpread Mirror band, or the Nisan EnvNorm Mirror rail as Protocol 1. File_00-style adjusted cumulative AD 14000 Mirror display remains distinct from File_07's selected pure `BC + AD = 28000` checks.
 
-## 8. Publication-pointer note
+## 10. Cross-file dependencies
 
-Remaining file-reference drift is publication hygiene, not a substantive blocker. Clear `File_00`, `File_02`, and `File_16` section labels have already been refreshed. Remaining dependency/publication labels for `File_18`, `File_14`, `File_22`, and later files should be refreshed when those files receive standalone WordPress and raw Markdown URLs.
-
-## 9. Unresolved issues
-
-None.
-
-## 10. Recommended cross-file updates
-
-| Target | Recommended update |
+| Source | Check when applying the comparison |
 |---|---|
-| `File_00` | Ensure restored-Cainan `4306 BC` high-path language distinguishes native MT 26-patriarch state from restored 27-patriarch state; note the `4336 BC` high-path apparent-age axis, the secondary `4341 BC` EnvSpread side-rail, the phase-resolved EnvSpread Mirror band, the Nisan EnvNorm Mirror rail, the AD 385 / 2550 harmonic capstone, the forward AD Mirror projection to AD 5035, the exploratory SKL precessional / maximum Pre-Creation lock, the terminal AD 5035 / 7000 Conquest-Creation check, the AD 5595 terminal expansion / `40 × 490` cumulative Creation lock, the terminal Joshua / Roman double-envelope comparison, and the bounded Protocol 1 `28000` coordinate-reflection control if later foundation-level controls are refreshed; align local Mirror terminology with `File_07`'s reverse-sequence, Mirror-coordinate, and Protocol 1 classifications. |
+| `File_00` | Ensure restored-Cainan `4306 BC` high-path language distinguishes native MT 26-patriarch state from restored 27-patriarch state; note the `4336 BC` high-path apparent-age axis, the secondary `4341 BC` EnvSpread side-rail, the phase-resolved EnvSpread Mirror band, the Nisan EnvNorm Mirror rail, the AD 385 / 2550 harmonic capstone, the forward AD Mirror projection to AD 5035, the exploratory SKL precessional / maximum Pre-Creation lock, the terminal AD 5035 / 7000 Conquest-Creation check, the AD 5595 terminal expansion / `40 × 490` cumulative Creation lock, the terminal Joshua / Roman double-envelope comparison, and the bounded Protocol 1 `28000` coordinate-reflection control. Align local Mirror terminology with `File_07`'s reverse-sequence, Mirror-coordinate, and Protocol 1 classifications. |
 | `File_01` | If the terminal double-envelope comparison is cited later, check `2236 BC` as the Terah-birth comparison label, `2166 BC` as Abraham birth, and the `2166 BC → AD 135 = 2300` Abrahamic-palindrome field against Abraham-file state controls. |
 | `File_02` | Ensure Shem `±2` terminology in `File_07` conforms to current localized regular versus cumulative-propagated controls; if the corrected Double Sibling Witness addendum is cited later, compare the MT Shem and Noah coordinates, especially `2746/2146 BC`, `3246/2646 BC`, `5396/1346 BC`, `6696/2646 BC`, and `4836 BC`, against Flood / Shem / Noah controls; compare the exploratory `27366 BC / 20886 BC` SKL precessional note, the `459366 BC` maximum SKL Pre-Creation baseline, the §5.1.16 row-level `2456 + 60 = 2516` / `2456 + 130 = 2586` Flood-pivot comparison, and the SP `+300` / `9200` comparative crisscross against final Flood/SKL terminology if later cited. |
 | `File_03` | If the LXX `3680` deliverer bridge is cited later, preserve `1806 BC` as a rounded / comparison target for Joseph’s death and do not overwrite the standard `1805 BC` Joseph death-state or the Rounded Scaffold clarity-only controls. |
 | `File_05` | Compare `14466–14465 BC` cumulative Year-6 handling against `File_07` restored cumulative Creation-week centers and the `14490/14700` harmonic. |
-| `File_06` | Preserve `0.5 → 5.0`, EnvNorm / EnvSpread, `10x` terminology, and the Joshua `1476 BC → 1406 BC` envelope and the `1406–1399 BC` Conquest / land-rest envelope without restoring the removed United Kingdom `~405` table; compare the `4341 BC` side-rail, the phase-resolved `7.5 → 75` Mirror band, the Nisan `7 → 70` Mirror rail, and the new `10x` macro-palindrome / `1x` micro-palindrome terminology against existing Leader's Gap and EnvSpread controls if later cited. |
+| `File_06` | Preserve `0.5 → 5.0`, EnvNorm / EnvSpread, `10x` terminology, and the Joshua `1476 BC → 1406 BC` envelope and the `1406–1399 BC` Conquest / land-rest envelope. Compare the `4341 BC` side-rail, the phase-resolved `7.5 → 75` Mirror band, the Nisan `7 → 70` Mirror rail, and the `10x` macro-palindrome / `1x` micro-palindrome terminology against existing Leader's Gap and EnvSpread controls if later cited. |
 | `File_16` | Align Famine-window references, especially `1878 BC`, `1876 BC`, `1871 BC`, and `1846 BC`, with final `File_16` state labels; compare the Temple / Exile 430-year macro-pattern and the new comparative `4636–4206 BC → 1876–1446 BC` bridge with `File_16` Triple-430, `1876 BC` Nexus, Cainan, and historical Temple ledger controls. |
 | `File_17` | Check `4050`, `5750`, `500`, `3450`, `3500`, `3750`, `2300 = 5 × 460`, `2760 = 6 × 460`, `4140 = 9 × 460`, `4600 = 10 × 460`, `2940 = 6 × 490`, `2450 = 5 × 490`, `7000 / 7500 / 8000`, `1100 / 6900`, `490`, `4900`, `5390 = 11 × 490 = 77 × 70`, `4971`, `4471`, `921`, `421`, `5000`, `4500`, `950`, `450`, `421 BC → AD 70 = 490`, `AD 70 → AD 4970 = 4900`, `4121`, `4051`, `71 BC`, `1 BC`, `AD 30`, `AD 70`, `1840 × 25/23 = 2000`, `8330`, `9800`, `10290`, `9200 × 25/23 = 10000`, `2300`, `2700`, `2730`, `1290`, `1242 → 1260`, `14700`, `2550 = 1260 + 1290`, `2520 + 30`, `720 + 1830 = 2550`, `7200 = 10 × 720 = 20 × 360`, `6480 = 18 × 360`, `464400 = 1290 × 360`, `432000 = 120 × 3600`, `6440 × 25/23 = 7000`, `1406 BC → AD 5595 = 7000`, `14006 BC → AD 5595 = 19600 = 40 × 490`, `AD 5595 → AD 4335/4305 = 1260/1290`, `6 BC → AD 5515 = 5520`, `5520 × 70/69 = 5600`, `6 BC → AD 5595 = 5600`, `1476 BC → AD 4965 = 6440`, `1476 BC → AD 5525 = 7000`, `2236 BC → AD 65 = 2300`, `2166 BC → AD 135 = 2300`, `586 BC → AD 135 = 720`, `8600 = 4300 + 4300`, `10000 = 5000 + 5000`, `4650 + 4650 = 9300 = 10 × 930`, `9300 + 700 = 10000`, `5595 − 4665 = 930`, `5595 − 4735 = 860`, `2136 BC → AD 385 = 2520`, `390 + 40 = 430`, `4636 − 4206 = 430`, `2760 = 6 × 460`, `3680 × 25/23 = 4000`, `4336 − 3906 = 430`, `430 + 70 = 500`, `4300 + 700 = 5000`, `645 = 1.5 × 430`, the EnvSpread Mirror `4300 + 75 + 4300` display, the Nisan EnvNorm Mirror `4300 + 70 + 4300` display, the Protocol 1 `BC + AD = 28000` coordinate-reflection control, Temple / Exile 430 component terminology, LXX Ezekiel `190/1900`, Key-of-23 `345/3450`, and the `375/3750` Priestly closures against final prophetic span-component controls. |
-| `File_18` | Confirm current section names for the four-position Creation matrix and baseline data; if the corrected Double Sibling Witness addendum is cited later, confirm the restored MT `4246 BC` node behind the valid Slot 2 `4546 BC` placement, preserve the corrected same-slot Noah/Shem offset of `500`, check the addendum-local `5390 = 11 × 490 = 77 × 70` Mirror-translation note if cited later, and preserve the Addendum B average-collapse values `4971 / 921 / 4471 / 421 BC` if the diagnostic is cited later. |
-| `File_14` | File_14 reference-drift item resolved by File_14 Final post-final pressure-tested dependency update. Biological / gestation references for `270`, `275`, `276`, `280`, `+30`, and `+40` remain dependency-controlled and should be made load-bearing only where the local section explicitly opens the relevant File_14 state. |
+| `File_18` | Use the four-position Creation matrix and baseline data. If the corrected Double Sibling Witness addendum is cited later, confirm the restored MT `4246 BC` node behind the valid Slot 2 `4546 BC` placement, preserve the corrected same-slot Noah/Shem offset of `500`, check the addendum-local `5390 = 11 × 490 = 77 × 70` Mirror-translation note if cited later, and preserve the Addendum B average-collapse values `4971 / 921 / 4471 / 421 BC` if the diagnostic is cited later. |
+| `File_14` | Biological / gestation references for `270`, `275`, `276`, `280`, `+30`, and `+40` remain dependency-controlled and should be made load-bearing only where the local section explicitly opens the relevant File_14 state. |
 | `File_22` | If later Decimal Root expansion is opened, confirm the broader Decimal Bridge derivation while preserving File_07's local resolution that `14006 / 10 = 1400.6` is a source-defined Spring / Nisan display-state. |
 | `File_34` | If the exploratory SKL precessional / macro-prophetic lock is cited later, verify the `27366 BC` and `20886 BC` SKL Flood anchors, the `459366 BC` maximum SKL Pre-Creation baseline, the `432000` antediluvian span, the `6480` variant field, and the terminal AD 5035 boundary against the full SKL / Berossus derivation. |
 | `File_51b` | If the LXX `11100` / `12500` crisscross note is expanded later, keep the `File_07` use bounded and compare the deeper translation-engine claims against the formal Cross-Polarity Mirror file rather than loading them into `File_07`. |
 
 
 ## Addendum A. The Corrected Double Sibling Witness of the `10x` Variant Matrix
-
-Addendum status:
-Active public-clean addendum. Detailed pressure-test records for the corrected addendum, dense `3450` note, and `5390` Mirror-translation note are archived rather than repeated in the public body.
 
 Active state:
 `10x` sibling-witness overlay. This addendum uses same-side BC subtraction for BC descents and civil cross-axis span `BC + AD − 1` only where an AD coordinate is displayed. It does not open Protocol 1, Protocol 2, inverse-number logic, or the deferred `100x` deep-time scenario.
@@ -3139,6 +3132,8 @@ The corrected same-slot offset is `500`, not `350`:
 $$3246-2746=500.$$
 
 $$2646-2146=500.$$
+
+These birth dates use the full-Sojourn G1 pair with Terah +60 and the Regular Cainan addition of 130. Noah gives 3056 + 60 + 130 = 3246 BC and Shem gives 2556 + 60 + 130 = 2746 BC. Their 600-year comparisons end at the matched Flood opening and Shem’s death respectively.
 
 The earlier `4546 BC` Noah head is a valid Slot 2 placement of Noah’s `600` span, but it is not the controlling head for the same-slot Noah/Shem witness. The same-slot comparison requires the following four-slot table.
 
@@ -3407,8 +3402,7 @@ The corrected same-slot Noah/Shem offset is `500`, not `350`. The `4546 BC → 4
 
 ## Addendum B. Average Collapse of the Noah/Shem Sibling Matrix and Creation Block
 
-Addendum status:
-Active public-clean addendum. Detailed supplemental pressure-test records are archived rather than repeated in the public body. This addendum is not a replacement for Addendum A.
+Addendum B supplements Addendum A.
 
 Active state:
 Average-collapse diagnostic applied to the corrected Noah/Shem table and to the MT Creation high-path / low-path seed. This addendum uses the civil-linear mean convention only for averaging mixed BC/AD columns. In that convention, `Y BC = +Y` and `AD Y = 1 − Y`. Ordinary spans still use same-side subtraction or civil cross-axis span `BC + AD − 1`.
@@ -3595,12 +3589,6 @@ The arithmetic permits a restrained typological reading: the averaged sibling st
 Machine Guard [FILE_07 AVERAGE COLLAPSE]:
 The average-collapse addendum is a diagnostic of the corrected Noah/Shem table and the MT Creation seed. It uses civil-linear averaging only to compute mixed BC/AD column means. It does not create a new chronology, does not replace Addendum A, does not convert AD 30 or AD 70 into exclusive historical claims, does not change the `4050` sibling-overlay state, and does not open Protocol 1 or inverse-number logic. Ordinary span arithmetic remains same-side subtraction or civil cross-axis `BC + AD − 1`.
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
-
-No prior arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. This v1.1 replacement adds only the author-approved resolved closeout notes and the existing endpoint-form restored-route display `4304 − 1406 = 2898 = 42 × 69`; `2898 × 70/69 = 2940 = 6 × 490`.
+Section 1.6A gives 3000 on both matched boundaries only with the shorter Sojourn and +60, using the specified 2 Esdras reading. In §2.11.1a the 405 follows from 215 + 60 + 130. Scaling the seven gaps by ten yields 4050 before the two 300 extensions. In B.2 averaging necessarily preserves the constant 500 and 4050 differences of A.3, so the means provide a diagnostic of the table. The readings of AD 30 and AD 70 in B.3–6 are further interpretations.

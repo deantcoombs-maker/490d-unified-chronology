@@ -1,34 +1,34 @@
 File: File_62
+
 Title: The Half-Clutch Birth-Law Interface
-Subtitle: The `±7` Midrail at `1519 BC`, Joseph’s Translated Double Portion, Moses’ Phase Pair, and the Joshua `216` Closure
-Status: Final; author-invoked Finalization complete July 23 2026; bounded Jacob–Moses dual-`490` amendment and secondary Noah–Jacob–Exodus lattice retained; full post-final pressure test complete July 23 2026; bounded File_61 corrective amendment fulfilled July 23 2026; bounded File_63 reciprocal carrier pointer applied July 24 2026; bounded Final File_68 reciprocal pointer applied August 13 2026
-Finalization status: Complete July 23 2026 — temporary pass-language removed or normalized; verified proof spine, state firewalls, appendices, and File_61 handoff retained; the later File_61 correction and File_63 reciprocal pointer are bounded post-final routing updates and do not reopen the proof spine
-Pressure-test status: Complete July 23 2026 — `1071/1071` independent arithmetic, factorization, rail, Joseph, Mosaic/Daniel, Joshua, BJ/Noah, state-firewall, dependency-integrity, diff-scope, Machine Guard, Markdown-structure, and publication-clean checks PASS; `115/115` arithmetic-ledger rows; `37/37` Machine Guards unique; `14/14` Markdown tables structurally valid; `284/284` code-fence markers balanced; no proof-bearing arithmetic correction required; no publication blocker; later File_61 fulfillment and File_63 pointer were machine-diff checked without claiming a new full pressure test; focused reciprocal-routing verification complete August 13 2026 for the bounded File_68 pointer; no new full pressure test claimed
-Pass 2 verification status: Complete July 23 2026 — `679/679` arithmetic, source-state, modal-state, structure, diff, and lint checks PASS; `79/79` arithmetic-ledger rows contiguous and unchanged; `13/13` Markdown tables structurally valid; `31/31` Machine Guards present and unique; `228/228` code-fence markers balanced; machine diff and change-class audit complete; no proof-bearing arithmetic correction required; this historical Pass 2 baseline preceded Finalization and does not substitute for the post-final pressure test
-Focused amendment verification status: Complete July 23 2026 — `67/67` focused arithmetic, phase, state-firewall, ledger, Markdown, and lint checks PASS; `112/112` arithmetic-ledger rows contiguous; `36/36` Machine Guards unique; `14/14` Markdown tables structurally valid; `280/280` code-fence markers balanced; no proof-bearing arithmetic correction required; the prior formal Pass 2 baseline remains retained as pre-Finalization history
-Reciprocal-routing verification status: Bounded File_63 pointer and stale File_61 handoff-closure refresh applied July 24 2026; focused machine diff and structural checks PASS; no new full pressure test is claimed for this pointer-only / status-consistency update; bounded Final File_68 pointer applied and focused machine-diff, dependency, guard, and Markdown checks completed August 13 2026; no new full pressure test
-Register Agreement status: Checked against State_Vocabulary_Register v1.32 and Restart Capsule v11.31; File_62 remains controlled at Register Part D §D.26, File_63 is routed at §D.27, and the reciprocal pointer changes no File_62 arithmetic, Primary anchor, modal-state logic, node-class, operator, sign convention, slash-pair, range, envelope, Mirror protocol, prior Machine Guard, claim-status label, theological claim, or dependency boundary; File_68 reciprocal guard registered at State Vocabulary Register v1.40 Part D §D.32 and routed through Restart Capsule v11.39; no pre-existing proof-bearing state or Primary anchor changed
-Publication-cleanup status: Public-clean Final Markdown; bounded File_61 fulfillment wording and File_63 reciprocal routing applied; Repository Change Archive, Manifest, and derived publication layers remain separate later tasks
-Source-history status: New companion file generated from the post-File_61 investigation of the full clutch, its exact half-clutch midpoint, Joseph’s inherited collateral translations, Moses’ phase-paired birth, Joshua’s fixed cumulative endpoint, and the comparative hermeneutic of the Book of Jubilees
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Cumulative; Regular; Comparative; Calendar; Prophetic; Theological
+
 Traditions: MT `+215`; MT Minimum / `−215`; localized LXX `−33` by dependency; cumulative MT; BJ / Jubilees by comparison; Priestly; Prophetic; Enochian; Hebrew Bible; NT / Revelation by typological comparison
+
 Canonical source: Markdown
-Classification: Chronological Synthesis / Half-Clutch Interface / Birth-Law and Collateral Translation
-UUID: PROTOCOL_HALF_CLUTCH_BIRTH_LAW_INTERFACE
-Primary textual corpus: Genesis 15–22; Genesis 28–30; Genesis 35; Genesis 37; Genesis 41–50; Exodus 2; Exodus 4; Exodus 6–13; Leviticus 12; Numbers 11; Numbers 20; Deuteronomy 34; Joshua 5; Joshua 24; Daniel 9; Daniel 12; Matthew 18; Luke 1–2; Revelation 11–12; Jubilees 2–6; Jubilees 14; Jubilees 27–31
-Primary source anchors: `2438.5/2435 BC`; `2263.5/2260 BC`; `2083.5/2080 BC`; `1936.5/1933 BC`; `1799.5/1796 BC`; `1666.5/1663 BC`; `1529.5/1529/1526 BC`; `1486 BC`; `1447t/1446n BC`; `1407t/1406n BC`; `1366 BC`; `1296 BC`; Joseph `1915–1805 BC`; Levi `1919–1782/1749 BC`; Isaac `2066–1886 BC`; Abraham `2166 BC`
-Proposed phase-paired coordinates: Jacob at Bethel / Haran `1930t/1929n BC`; Moses `1527t/1526n BC`; Aaron `1530t/1529n BC`; plague-opening / Exodus `1447t/1446n BC`
-Secondary comparison anchor: author-designated Noah Gear-1 comparison at `3056 BC`, source-controlled by File_00 / File_51a and used only in Appendix D
-Derived Danielic phase coordinates: Midian / Jan-1 pivot `1486 BC`; whole-year companion `1450t/1449n BC`
-Derived half-clutch coordinates: Moses/Nisan `2428`; `2253`; `2073`; `1926`; `1789`; `1656`; `1519 BC`; Aaron/Tishri exact `2431.5`; `2256.5`; `2076.5`; `1929.5`; `1792.5`; `1659.5`; `1522.5 BC`
-Derived full-clutch coordinates indexed here: Moses/Nisan `2421`; `2246`; `2066`; `1919`; `1782`; `1649`; `1512 BC`; Aaron/Tishri exact `2424.5`; `2249.5`; `2069.5`; `1922.5`; `1785.5`; `1652.5`; `1515.5 BC`
-Primary values: `3`; `3.5`; `4`; `7`; `7.5`; `14`; `19.5`; `20`; `23`; `27`; `30`; `33`; `40`; `40.25`; `43.75`; `66`; `72`; `80`; `80.5`; `83`; `87.5`; `90`; `110`; `123`; `130`; `133`; `137`; `147`; `161`; `175`; `180`; `216`; `230`; `270`; `273`; `322`; `324`; `336`; `354`; `360`; `364`; `400`; `402.5`; `430`; `437.5`; `442.75`; `460`; `480`; `481.25`; `483`; `483.5`; `487`; `490`; `525`; `1127`; `1610`; `14700`; `147000`; `161700`; `176400`
-Related files: File_00; File_01; File_03; File_04; File_05; File_06; File_07; File_09; File_11; File_12; File_14; File_15; File_16; File_17; File_18; File_20; File_22; File_23; File_29; File_51a; File_53; File_55; File_58; File_60; File_61; File_63; Restart Capsule v11.31; State Vocabulary Register v1.32; File_68
-Major operators: same-side BC subtraction; cumulative lifespan stacking; local full clutch `T14(C)=C−14`; exact half-clutch midpoint `H7(C)=C−7=[C+T14(C)]/2`; bilateral `±7` relation around `H7`; one-boundary contraction; two-boundary restoration; fixed-offset collateral translation; ordinary `3`-year Aaron/Moses branch; phase-resolved `L=3.5`; EnvNorm `7`; EnvSpread `7.5`; localized LXX `−33` by dependency; MT `−215` translation by dependency; Priestly Key `25/23`; Prophetic Key `70/69`; Priestly `336`; Prophetic `360`; Enochian `364`; whole-year shorthand; Tishri/Nisan phase display; `10x` Mosaic birth-unit scaling; twelve-quarter carrier `12×40.25=483`; local-subset Priestly expansion `402.5+(80.5×25/23)=490`; whole-carrier Prophetic expansion `483×70/69=490`; full Priestly conversion `483×25/23=525`; calendar-equivalent day closure `525×336=490×360`; count-forward and count-backward Joseph insertion; Joshua fixed-endpoint contraction
-Major modal states: full-clutch state; half-clutch midpoint state; original / midpoint / translated three-rail state; male `7+33=40` state; female `14+66=80` state; Jacob phase-paired `1930t/1929n` call state; Moses phase-paired `1527t/1526n` birth state; Aaron phase-paired `1530t/1529n` birth state; quarter-year `40.25→43.75` Key state; half-year `80.5→87.5` Key state; twelve-quarter `483=3×161=69×7` carrier state; dual-`490` closure state; Priestly `525×336` / Prophetic `490×360` day-equivalence state; whole-year `480+3/3.5` companion state; factor-`33` day-lattice corroboration state; Joseph inherited-translation state; forward translated Joseph state; backward translated Joseph state; invariant `27` corridor; cyclic triple-`110` ledger; Levi–Judah `3+1+3` midpoint state; Joseph terminal calendar state; lifespan-class `147/133` and `137/123` state; Kohath–Amram `270` three-rail state; Joshua `230→216` fixed-endpoint contraction state; BJ explicit-hermeneutic witness state; BJ reconstructed-spine state; BJ surface-ledger divergence state; Jacob `483→490` Danielic-carrier state; Exodus 4 firstborn / circumcision typological state; fulfilled File_61 correction / non-regression handoff state; File_63 scale-neutral carrier downstream dependency state; Noah–Jacob–Exodus secondary `161`-lattice corroboration state
-Revision basis: 490d Repository Style Guide v2.5; Project Procedures v3.5; Restart Capsule v11.31; State_Vocabulary_Register v1.32; corrected Final File_61 with bounded File_62 amendment; Final File_63 as downstream carrier synthesis; File_60 Final; File_22 cumulative controller; File_03 and File_04 regular biography controllers by dependency; File_18 table source; File_14 birth-law controller; File_12 / File_23 phase and calendar controllers; File_20 / File_53 BJ comparison controls; author-directed discussion through the Jacob–Moses dual-`490` carrier amendment and the secondary Noah–Jacob–Exodus `161` lattice of July 23 2026; author-invoked Finalization and full post-final pressure test; bounded File_63 reciprocal-routing update July 24 2026; listed repository dependencies; Final File_68 after the August 13 2026 Finalization refresh; State Vocabulary Register v1.40; Restart Capsule v11.39
+
+Revision basis: Repository_Change_Archive · File_62
 
 # File_62 — The Half-Clutch Birth-Law Interface
+
+**Reading the study.** File_62 §§1.1–1.5 and 3–5 derives a seven-year midpoint from the fourteen-year Cumulative translation and tests Leviticus 12’s two birth intervals against Moses and Joseph.
+
+Section 1 gives 1519 BC midway between 1526 and 1512 BC. Moses’ birth stays at 1526 BC, and in §9 the shift of the starting point alone shortens the span to Joshua’s fixed 1296 BC endpoint from 230 to 216 years. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -53,7 +53,7 @@ Dependency note:
 `File_62` is a companion synthesis. It may execute local arithmetic from controlled source coordinates, but it does not replace `File_22` as cumulative controller, `File_03` / `File_04` as regular-biography controllers, `File_14` as birth-law controller, or `File_20` / `File_53` as BJ comparison controllers.
 
 Corrective-fulfillment and downstream-routing note:
-The bounded File_61 amendment was applied July 23 2026. Corrected File_61 now preserves Joseph’s fixed-offset clutch inheritance, classifies `1519 BC` as the exact midpoint of `1526/1512 BC`, and routes the detailed proof to File_62. File_63 is the downstream carrier-application file: it begins from File_62’s controlled `40/40.25`, `480/483`, and dual-`490` results but does not revise File_62, globalize `H7/T14`, or make the Half-Clutch Root Theorem depend upon macro landings.
+File_61 preserves Joseph’s fixed-offset clutch inheritance, classifies `1519 BC` as the exact midpoint of `1526/1512 BC`, and routes the detailed proof to File_62. File_63 is the downstream carrier-application file: it begins from File_62’s controlled `40/40.25`, `480/483`, and dual-`490` results but does not revise File_62, globalize `H7/T14`, or make the Half-Clutch Root Theorem depend upon macro landings.
 
 ### File_68 Jacob–Joseph midpoint-envelope reciprocal note
 
@@ -195,9 +195,9 @@ Textual data, source-controlled chronology, and declared arithmetic carry the ba
 | Priestly / Prophetic day-equivalence state | `483×25/23=525`; `525×336=490×360=176400` | calendar-register equivalence | Exact day total; does not identify a Priestly year with a Prophetic year. |
 | Whole-year `480` companion state | `1930t/1929n→1450t/1449n=480`; tail `3.5/3` to `1446n` | phase companion to the `483` carrier | Preserves the ordinary `3` and phase `3.5`; `483.5` remains a companion phase span, not Daniel’s integer `483`. |
 | Factor-`33` day-lattice state | `161700=33×70²=33×4900` | nested corroboration inside the Priestly day ledger | Exact factorization; not by itself a literal `7+33=40` partition. |
-| Joseph fixed-offset inheritance | `T(L±110)=T(L)±110` | collateral translation law | Corrects File_61’s present exclusion of Joseph from automatic inherited translation. |
+| Joseph fixed-offset inheritance | `T(L±110)=T(L)±110` | collateral translation law | File_61 §11.3A now applies this translation to Joseph’s two Cumulative portions. |
 | Joseph forward translated state | `1919/1922.5→1809/1812.5=110` | Levi-anchored collateral branch | Compared first with actual Joseph because it supplies the clearest narrative week. |
-| Joseph backward translated state | `1892/1895.5→1782/1785.5=110` | Kohath-anchored collateral branch | Supplies `23/20`, `133/130`, and Levi-death landing. |
+| Joseph backward translated state | `1892/1895.5→1782/1785.5=110` | Kohath-anchored collateral branch | From 1915 BC the gaps to birth and death are 23 and 133 years on Moses’ line, 19.5 and 129.5 on Aaron’s exact line, or 20 and 130 with Aaron’s whole-year labels. |
 | Actual Joseph state | `1915→1805=110` | regular biography | Fixed reference; never translated by this file. |
 | Invariant `27` corridor | forward head − backward head = `27` | Joseph double-portion separation | Preserved at birth and death on every translated rail. |
 | Common `83` overlap | three Joseph lives share `83` | central overlap | Generates cyclic rotations of the same `110`. |
@@ -214,7 +214,7 @@ Textual data, source-controlled chronology, and declared arithmetic carry the ba
 | Localized LXX `−33` state | regular family-unit comparison | subordinate regular variant | Used only where the node and dependency are declared. |
 | BJ explicit-hermeneutic state | Jubilees 3; 14; 27–31 | ancient comparative witness | Demonstrates acceptable numerical exegesis; not a replacement chronology. |
 | BJ reconstructed-spine state | `1981→1881→1821→1691` | author-supplied correction of conflicting BJ surface dates | Locks stated `100+60+130` first, then studies divergences. |
-| File_61 correction-fulfillment state | clutch scope; `1519`; Joseph translation; Joshua `216` | fulfilled cross-file corrective handoff | Bounded correction applied and focused pressure tested; retained as a non-regression routing state. |
+| File_61 dependency | clutch scope, `1519`, Joseph translation, Joshua `216` | cross-file controls | See §13 for the rules. |
 | Noah–Jacob–Exodus `161` lattice | `3056→1929→1446 = 7×161 + 3×161 = 10×161` | secondary macro-lattice corroboration | Appendix-only; author-designated Noah Gear-1 comparison. It does not alter the half-clutch theorem or promote `3056 BC` to a File_62 primary anchor. |
 
 ### 0.6 Claim-status control
@@ -902,7 +902,7 @@ Half-clutch:14 |13
 Full clutch: 7 |20
 ```
 
-Again the total remains `27` while one heptad moves from one side to the other at each gear position.
+Again the total remains `27` while one heptad moves from one side to the other at each seven-year step.
 
 ### 6.4 The three `110` lives are cyclic rotations
 
@@ -1540,7 +1540,7 @@ Thus cattle-service completion, Jordan crossing, Exodus, and Conquest remain ins
 
 ### 11.4 Reconstructed BJ spine first
 
-The comparative method begins by locking BJ’s stated age spine:
+For the BJ comparison, begin with Abram’s BJ birth in 1981 BC and apply the MT ages 100, 60 and 130 (File_20 §§7.1 and 7A2.5). The dates below are BC.
 
 ```text
 Abraham 1981
@@ -1559,18 +1559,18 @@ Jacob age at BJ Bethel 1742=79
 Entry 1691→Exodus 1446=245
 ```
 
-BJ’s surface jubilee dates that contradict the stated ages are retained as evidence of the author’s numerical priorities. They are not allowed to overwrite the reconstructed spine silently.
+The 245 years to the Exodus are half of 490. Retain divergent jubilee dates as evidence for comparison. They do not change the dates assigned to Isaac, Jacob or the entry into Egypt.
 
 ### 11.5 Divergences are useful evidence
 
-BJ’s forced Bethel date produces:
+The BJ Bethel date gives two intervals.
 
 ```text
 1742→1406=336
 1742→1399=343=7×49
 ```
 
-The tension with the preferable MT age `77` reveals how highly the BJ author valued the house, land, priestly year, and jubilee structure. The inconsistency is therefore interpretively useful after the biographical spine has been secured.
+On this reconstruction Jacob is 79 at the BJ Bethel date, since `1821 − 1742 = 79`. The MT comparison uses 77. The two additional years make the tension visible. Dean reads the links to the house, the land, the priestly year and the jubilee as clues to the author’s priorities. A later amendment is also possible.
 
 ### 11.6 Covenant of Pieces and the divided `490`
 
@@ -1623,7 +1623,7 @@ BJ makes its sacred arithmetic explicit but sometimes allows the wooden mod-`7` 
 
 ### 11.9 Methodological conclusion
 
-BJ exposes the algorithm; the MT integrates it. BJ’s explicit numerical hermeneutic makes it a powerful comparative key, while its forced divergences remain useful evidence after the stated biographical spine is locked.
+BJ makes numerical relationships explicit that the study also traces within the MT. Its divergent dates remain useful for comparison once the dates calculated from the patriarchal ages are fixed.
 
 ## 12. The Half-Clutch Root Theorem
 
@@ -1653,13 +1653,11 @@ female:1526→1512→1446=14+66=80
 
 The half-clutch reveals that the full `14` is not merely a translation quantum. It is a double heptad capable of resolving into male and female birth-law structures, Priestly half-weeks, and fixed-endpoint contractions. The Jacob–Moses carrier further shows that `40.25`, `80.5`, `161`, `483`, and `490` are not isolated harmonics: `483=12×40.25=3×161`, and the same seven-year completion is recovered locally through `25/23`, globally through `70/69`, and calendrically through `525×336=490×360`. The patterns arise readily because the regular and cumulative machines use the same lifespans at different resolutions and because uniform translation preserves every internal relation.
 
-## 13. Fulfilled File_61 correction and non-regression handoff
-
-The bounded File_61 corrective amendment was applied July 23 2026 and focused pressure tested. This section preserves the exact handoff so later revisions do not regress to the superseded restrictions.
+## 13. File_61 and the limits of the clutch
 
 ### 13.1 Applied clutch-scope guard
 
-Corrected File_61 now states:
+File_61 gives the controlling rule.
 
 > The clutch acts directly on the declared cumulative trunk. A collateral coordinate defined by a fixed arithmetic distance from a translated trunk boundary inherits the same translation automatically. Joseph’s `±110` branches therefore translate with Levi and Kohath while remaining collateral and non-genealogical.
 
@@ -1716,9 +1714,9 @@ Joshua regular death 1366
 Joshua cumulative endpoint 1296
 ```
 
-# Appendix A. Arithmetic ledger
+## Appendix A. Arithmetic ledger
 
-The following ledger records the principal proof-bearing equations. All rows were rechecked in the formal Pass 2 Verification script.
+The following ledger records the principal proof-bearing equations.
 
 | ID | Equation | Result | Status |
 |---|---|---:|---|
@@ -1838,15 +1836,15 @@ The following ledger records the principal proof-bearing equations. All rows wer
 | A114 | `1929−1446` | `483=3×161=69×7` | Jacob–Exodus carrier |
 | A115 | `3056−1446` | `1610=10×161=70×23` | secondary Noah–Exodus lattice total |
 
-# Appendix B. Diagram set and secondary Joseph calendar notes
+## Appendix B. Diagram set and secondary Joseph calendar notes
 
-## B.1 Original, half, and full clutch
+### B.1 Original, half, and full clutch
 
 ```text
 Original C ──7──▶ H7(C) ──7──▶ T14(C)
 ```
 
-## B.2 Male and female terminals
+### B.2 Male and female terminals
 
 ```text
 Male:
@@ -1856,13 +1854,13 @@ Female:
 1526 ──14──▶ 1512 ──66──▶ 1446
 ```
 
-## B.3 Joseph three-life rotation
+### B.3 Joseph three-life rotation
 
 ```text
 1919 ─4─ 1915 ─23─ 1892 ─83─ 1809 ─4─ 1805 ─23─ 1782
 ```
 
-## B.4 Joseph terminal calendar ladder
+### B.4 Joseph terminal calendar ladder
 
 | Joseph terminal coordinate | From Abraham `2166` | To Tabernacle `1445` | Sum |
 |---:|---:|---:|---:|
@@ -1877,7 +1875,7 @@ Female:
 
 The ladder is secondary corroboration. The main proof requires only the controlled Joseph coordinates and fixed anchors.
 
-## B.5 Joshua `216`
+### B.5 Joshua `216`
 
 ```text
 Moses birth 1526
@@ -1887,18 +1885,18 @@ clutch pivot 1512
 Joshua cumulative 1296
 ```
 
-# Appendix C. BJ reconstruction and divergence ledger
+## Appendix C. BJ reconstruction and divergence ledger
 
-## C.1 Governing method
+### C.1 Governing method
 
-1. Lock the stated biographical spine.
+1. Use Abram’s BJ birth at 1981 BC with the MT ages 100, 60 and 130 through entry into Egypt.
 2. Distinguish surface jubilee dates from reconstructed age-consistent dates.
 3. Identify each contradiction explicitly.
-4. Ask what sacred-mathematical structure the forced date produces.
+4. Ask which numerical or theological relationship the transmitted date illustrates.
 5. Compare that explicit BJ structure with the implicit MT architecture.
 6. Preserve claim-status restraint: BJ illumination is not proof of direct MT dependence.
 
-## C.2 Reconstructed BJ spine
+### C.2 Reconstructed BJ spine
 
 ```text
 Abraham 1981
@@ -1910,7 +1908,7 @@ Jacob   1821
 Entry   1691
 ```
 
-## C.3 Principal overt BJ structures
+### C.3 Principal overt BJ structures
 
 | BJ event | Coordinate | Comparison span | Form |
 |---|---:|---:|---:|
@@ -1924,13 +1922,13 @@ Entry   1691
 | Animals’ birth / Abram-return coordinate | `1896` | `490` to `1406 BC` | `70×7` |
 | Abraham death | `1806` | `400` to `1406 BC` | Covenant fulfillment frame |
 
-## C.4 Divergence principle
+### C.4 Divergence principle
 
-BJ’s inconsistencies remain useful after the spine is secured. They disclose what the author was willing to distort in order to preserve an overt calendar, jubilee, priestly, royal, or land structure. The MT generally preserves comparable mathematical density without allowing one overt system to overwhelm the biography.
+Once the working sequence is fixed, a divergent date may reveal a calendar, jubilee, priestly, royal or land pattern. The comparison cannot decide who introduced the difference. Dean sees comparable mathematical density in the MT while the ages there remain coherent.
 
-# Appendix D. Exploratory or deferred material
+## Appendix D. Exploratory or deferred material
 
-## D.1 Noah–Jacob–Exodus secondary `161` lattice
+### D.1 Noah–Jacob–Exodus secondary `161` lattice
 
 The author-designated Noah Gear-1 comparison at `3056 BC` extends the already established Jacob–Exodus carrier without changing File_62’s proof spine:
 
@@ -1949,7 +1947,7 @@ Therefore:
 
 This demonstrates a larger `161` lattice joining Noah, Jacob’s Bethel / Haran call, and the Exodus. It remains secondary corroboration: it does not derive the half-clutch, does not extend `H7` or `T14` into the Noah field, and does not replace the source-state handling of `3056 BC` in File_00 / File_51a.
 
-## D.2 Other exploratory or deferred material
+### D.2 Other exploratory or deferred material
 
 The following remain outside the proof spine:
 
@@ -1959,21 +1957,6 @@ The following remain outside the proof spine:
 4. The superposed `270+260+270=800` volume and proposed `140` overlap. The simpler identities `133+137=270` and `147+123=270` presently carry greater explanatory clarity.
 5. Statistical claims concerning the full set of meaningful landings. Most outputs are dependent consequences and require a purpose-built null model before probability language is warranted.
 
-# Finalization and post-final pressure-test note
+## Scope of the argument
 
-This Final source preserves the completed File_61 corrective handoff, all fixed Mosaic and Joshua anchors, and the priority of the `±7` half-clutch theorem over its Joseph, phase, Joshua, BJ, secondary Noah-lattice, and downstream File_63 carrier implications. The accepted Draft, formal Pass 2 Verification, focused Jacob–Moses dual-`490` amendment, author-invoked Finalization, and full post-final pressure test remain retained as source-history baselines. The July 24 File_63 reciprocal pointer is a bounded routing update and does not constitute a new full pressure test.
-
-## Revision Log
-
-- File: `File_62`
-- Revision date: July 24 2026
-- Style Guide version: v2.5
-- Restart Capsule version: v11.31
-- State Vocabulary Register version: v1.32
-- Prior source state: author-invoked Finalization and full post-final pressure test complete July 23 2026; `1071/1071` checks PASS
-- Passes completed: accepted Draft working base; formal Pass 2 Verification Pass; bounded Jacob–Moses dual-`490` amendment; focused amendment verification; author-invoked Finalization; full post-final pressure test; bounded File_61 correction-fulfillment consistency refresh; bounded File_63 reciprocal-routing update
-- Changes in the July 24 routing update: (1) File_61 pending-correction language converted to fulfilled / non-regression language; (2) File_63 downstream carrier pointer added to the header and dependency table; (3) control pointers advanced to Register v1.32 and Capsule v11.31; (4) no arithmetic, anchor, operator, phase pair, range, envelope, proof theorem, Machine Guard inventory, claim-status boundary, or theological claim changed
-- Unresolved issues: Repository Change Archive, Publication Manifest, indexes, and derived publication layers remain separate later tasks
-- Author decisions retained: File_62 remains the detailed half-clutch controller; corrected File_61 remains the concise root-system controller; File_63 controls downstream scale-neutral carrier applications; no dependency direction is reversed
-- Verification status: bounded machine diff, guard-count, table, code-fence, heading, and stale-pending-language checks PASS; no new full pressure test claimed
-- Status: Final; full post-final pressure-test status retained; File_61 correction fulfilled; File_63 reciprocal routing complete; no publication blocker
+The forward Joseph span starts at Levi’s boundary and the backward span ends at Kohath’s. In §§5–6 shifting both of those boundaries together preserves the 110 years of each life, the 27 years between them and the common 83 years. The 7 + 33 and 14 + 66 readings in §3 depend on the comparison with Leviticus 12. In §8.6B only 80.5 years receive the local 25/23 expansion, while the 70/69 alternative applies to all 483 years.

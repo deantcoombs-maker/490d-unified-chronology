@@ -1,19 +1,26 @@
 File: File_28
-Title: Deleted Placeholder — The Remainder Protocol
-Status: Deleted; retired placeholder
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Not applicable to active proof content; retired-placeholder publication-clean verification complete; archive-only routing confirmed.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
-Former title: The Remainder Protocol
-Former entity: Key of 23 Residue Logic
-Former source-history status: [AXIOMATIC]
-Primary domain: Calendar; Prophetic; SKL; Theological
-Canonical source: Markdown
-Related files: File_00; File_11; File_12; File_17; File_21; File_22; File_23; File_27; File_34; File_51a; File_54
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; File_00; File_11; File_12; File_17; File_21; File_22; File_23; File_27; File_34; File_51a; File_54; author retirement decision; Repository_Change_Archive (non-controlling history).
 
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
+Title: Deleted Placeholder — The Remainder Protocol
+
+Status: Retired placeholder · Audit only
+
+Edition: 15 December 2026 · Review 28a
+
+Primary domain: Calendar; Prophetic; SKL; Theological
+
+Canonical source: Markdown
+
+Revision basis: Repository_Change_Archive · File_28
+
 # File_28 — Deleted Placeholder: The Remainder Protocol
+
+## Reading this record
+
+Sections 0–0.2 explain why the former Remainder Protocol was retired and direct readers to its active replacements.
+
+File_28 preserves the former number and title only. For the exact 6480.25 days and the rounded display of 6480 days, see File_21, Theorem 35.7. This record preserves the reason for retirement. Use the replacement sources named below.
+
+For the current Three-Gear definitions use File_11 §§1–2. File_28 remains outside the active proof sequence.
 
 ## 0. Deletion notice
 
@@ -82,32 +89,8 @@ If a later file needs a rounded-display differential formerly associated with Fi
 Audit note 3:
 If a later file uses Spider / Pinion / Ring language, it should cite `File_11` or another active gear-control file rather than the retired File_28 placeholder.
 
-## 0.5 Unresolved issues
+Keep this position in the sequence to preserve file numbering. For residue and Key-of-23 remainders, consult the appropriate active source in Files 00, 11, 17, 21, 22, 23, 27 and 34.
 
-No unresolved issue remains inside `File_28` because the file is retired.
+## Scope of the argument
 
-The following topics remain available only by dependency:
-
-| Topic | Status after retirement |
-|---|---|
-| Residue Protocol definitions | Active elsewhere; not controlled by `File_28`. |
-| SKL fractional datum | Active elsewhere; not controlled by `File_28`. |
-| `1260` and `1290` span-component grammar | Active elsewhere; not controlled by `File_28`. |
-| Exact `6480.25` versus rounded `6480` | Active elsewhere; not controlled by `File_28`. |
-| Former rounded-display differentials | Deleted from local proof use. |
-
-## 0.6 Recommended cross-file updates
-
-1. Update the repository index to mark `File_28` as `Deleted; retired placeholder`.
-2. Remove `File_28` from active proof-chain citations where residue, SKL, Danielic, or precessional arguments are being made.
-3. Route active residue and Key-of-23 remainder material to `File_00`, `File_11`, `File_17`, `File_21`, `File_22`, `File_23`, `File_27`, and `File_34` as appropriate.
-4. Where a current file still names `File_28` as unavailable, replace that note with this deleted-placeholder status after publication.
-5. Preserve this placeholder in the sequence so later files do not renumber around the deletion.
-
-## Revision and archive note
-
-This public-clean Markdown source removes only archival amendment history, pass logs, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
+The distinction in §§0.1–0.3 prevents the SKL fraction of 3.5 days from being read as a prophetic half-week. The sum in the File_27 pointer illustrates that file’s abridgment. It supplies no new proof here.

@@ -1,29 +1,38 @@
 File: File_52a
+
 Title: Inverse-Number Architecture of the Rounded Chronology
-Status: Final; post-final pressure tested June 26 2026; author §14 non-load-bearing Mirror-row removal integrated; marked Final June 26 2026; sampled post-equalization pressure test complete
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; sampled post-equalization pressure test complete; publication-clean verification complete; post-final pressure test of June 26 2026 retained.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Rounded; Inverse; Regular; Cumulative; Mirror; Comparative; Theological
+
 Traditions: MT; LXX by dependency; BJ / Jubilees by dependency; SKL by dependency where File_52b opens the supplement
+
 Canonical source: Markdown
-Primary anchors: 14006 BC; 13016 BC; 12026 BC; 41006 BC; 14726 BC; 14556 BC; 14526 BC; 1406 BC; 4106 BC; 3656 BC by File_52b dependency; 2706 BC; 2496 BC; 2414 BC by File_52b dependency; 2166 BC; 2006 BC; 1876 BC; 1446 BC; 6 BC; AD 48095; AD 48995; AD 53495
-Related files: File_00; File_13; File_15; File_16; File_17; File_18; File_43; File_51a; File_51b; File_51c; File_52b; File_52c; File_52d; File_52e; File_54; Restart Capsule v11.15; State Vocabulary Register v1.17; 490d Repository Style Guide v2.5; Project Procedures v3.2; `File_52f`
-Major operators: base-10 digit reversal; Rounded inverse axiom; mod-5 normalization; placeholder force; no-placeholder compression by File_52b dependency only; same-side BC span; civil cross-axis span `BC + AD − 1` where opened; A-space display where explicitly opened; Key of 23 `25/23`; Prophetic expansion `70/69`; regular trunk `2700 → 7200`; cumulative trunk `12600 → 62100`; cumulative / regular transfer bridge `9900`; triadic anchor-field; midpoint; centroid; apparent-age `+30` overlay; File_52c second-order closure by dependency
-Major modal states: File identity state; Rounded Scaffold dependency state; inverse-number architecture state; regular trunk inverse state; cumulative trunk inverse state; placeholder-preserving inverse state; no-placeholder technical supplement state; regular inverse begetting-chain dependency state; cumulative inverse lifespan-chain dependency state; 2nd Cainan overlay state; Mirror compatibility state; A-space / civil-span distinction state; triadic anchor-field state; Christ super-anchor state; apparent-age propagation state; File_52b technical dependency state; File_52c second-order boundary state
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; `File_00` foundation / archive-routing precedent; `File_51a`; `File_52b`; `File_54`; prior `File_52a` Final and post-final pressure-tested source; author §14 non-load-bearing Mirror-row removal decision; Repository_Change_Archive (non-controlling history).
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
 
-Rounded-coordinate clarification: Author-directed September 25 2026; signed mod-5 calculations and symmetric BC/AD display labels are distinguished from literal civil counts; amendment examples and bounded diffs verified; no new full-file pressure test or central-register update claimed.
-Rounded whole-span anchor clarification: Author-directed September 25 2026; 6/1406 BC for Rounded birth/event sources ending in 6 and 1/1401 BC for those ending in 1; segmented chains retain their stated rules; bounded amendment verification only, with no new full-file pressure test or central-register update claimed.
-
-October 7 2026 bounded File_52f integration: Added File_52f as the detailed whole-span and comparative-spine application while preserving File_52c second-order closure and the File_52b technical boundary. Inherited Final and pressure-test status applies to the prior source; this amendment receives focused verification only, with no new full-file pressure test or deployment claimed.
+Revision basis: Repository_Change_Archive · File_52a
 
 # File_52a — Inverse-Number Architecture of the Rounded Chronology
 
+**Reading the study.** Sections 2–6 and 10–11 show how reversing an entire Rounded interval differs from reversing its component intervals. Section 16 tests the resulting dates against the centers of the three starting dates.
+
+In §§4–6 the single 2700 from 4106 to 1406 BC reverses to 7200 and gives 8606 BC. Reversing 1650 and 1050 separately gives 5610 and 5010, hence 12026 BC from the same anchor. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
+
 ## Author clarification — Rounded coordinates and civil spans (20260925)
 
-Author clarification: Dean, September 25 2026. Scope: the pure Rounded coordinate and display convention in Files 51a, 51b, 52a, and 52b. The choice to use a civil count as an input to a particular mixed inverse/expansion construction remains explicit and provisional.
+This clarification applies to the pure Rounded coordinate and display convention in Files 51a, 51b, 52a, and 52b. The choice to use a civil count as an input to a particular mixed inverse/expansion construction remains explicit and provisional.
 
 The Rounded calculation takes place on signed multiples of five. Write its coordinate as $q$:
 
@@ -113,8 +122,7 @@ The file defines base-10 digit reversal as an inverse-number operator and applie
 
 This file is architectural. It states the trunk, branch, and first-order centered logic. It does not reproduce the full technical tables. `File_52b` carries the dense tables and technical supplement. `File_52c` carries the second-order closure.
 
-Publication-cleanup note:
-This public-clean source preserves the Final and post-final pressure-tested status, including the author decision that removed the non-load-bearing §14 Mirror-row use from the local argument. Detailed pass notes, arithmetic-verification ledgers, machine-diff records, finalization records, pressure-test repetition, and cross-file recommendation history are archived rather than repeated in the public body.
+The excluded §14 Mirror row carries no weight in this argument.
 
 Argument-control rule:
 Arithmetic facts and explicitly stated operators carry the base layer of the argument. Structural inferences identify how repeated inverse, Rounded, Mirror-compatible, and Key-of-23 relations interlock. Theological or providential readings, where present by dependency, explain why a structure matters, but they do not replace arithmetic, modal-state, node-class, or operator control.
@@ -126,7 +134,7 @@ A shared date-label, span, operator, Mirror term, or apparent-age label does not
 
 | State | Primary values / forms | Node-class / function | Handling in `File_52a` |
 |---|---:|---|---|
-| File identity state | `File_52a`; Inverse-Number Architecture | inverse-number architecture file | Preserved. Current source is Final; post-final pressure tested. |
+| File identity state | `File_52a`; Inverse-Number Architecture | inverse-number architecture file | See §2.1 for the whole-span selector. |
 | Rounded Scaffold dependency state | `4106 BC`; `14006 BC`; `1406 BC` | Rounded regular Creation, Rounded cumulative Creation, Conquest anchor | Controlled by `File_51a`. This file uses these poles as inverse-number anchors. |
 | Base-10 inverse-number state | digit reversal | inverse operator | Reverses the base-10 digits of a span or structured value. Not a Mirror protocol. |
 | Mod-9 reversal grammar | reversal differences divisible by `9` | decimal arithmetic grammar | Preserved as mechanism for `90`, `990`, `1980`, `2700`, and `9900`. |
@@ -294,6 +302,8 @@ This value is especially suited to inverse arithmetic for four reasons.
 
 First, `9900` is decimal-reversal friendly: `9900` reverses to `0099`, that is, to the stable kernel `99` once leading placeholders are ignored.
 
+Here 0099 is the raw string reversed without retaining placeholder value. Under the whole-span rule in §2.1 the core 99 stays 99 and the two trailing zeros stay in place, so the inverse of 9900 is 9900.
+
 Second, `9900` is the formal span joining the cumulative and regular Creation rails.
 
 Third, `9900` lies naturally on the `360` lattice:
@@ -448,6 +458,8 @@ Therefore:
 ```
 
 So `12026 BC` is reached not only by the macro outline `1650 + 1050`, but also by the finer internal backbone `1050 + 600 + 1050`. This route-independence is one of the strongest signs of robustness.
+
+For this partition the equality follows from 5010 + 600 = 5610. The same rule does not apply to every split. In §5 the two reversed parts total 10620, while reversing their combined 2700 in §4.1 gives 7200.
 
 The same backbone is reinforced by the two framing patriarchs:
 
@@ -658,6 +670,8 @@ Thus the cumulative line independently converges on the same inverse Creation as
 ```
 
 This double witness is one of the main reasons the inverse system cannot be reduced to random noise.
+
+This is a judgment about the agreement of the two selected partitions. Their arithmetic alone supplies no probability for chance agreement.
 
 ## 11. Secondary cumulative inverse: emergence of `13016 BC`
 
@@ -1115,7 +1129,7 @@ whose two internal centers are:
 (41006 + 4106 + 1406) / 3 = 15506 BC
 ```
 
-Likewise, the inverse-of-the-inverse triad:
+The first inversions use 1406 BC. For the next step switch to 6 BC. Subtracting 6 from 63506, 8606 and 1406 leaves 63500, 8600 and 1400. Inverting these amounts gives 53600, 6800 and 4100. Restoring 6 gives the following triad.
 
 ```markdown
 53606 BC; 6806 BC; 4106 BC
@@ -1183,16 +1197,6 @@ This does not prove that inverse-number grammar is the only organizing principle
 
 File_52b supplies the technical tables, full decadal counts, constrained chains, no-placeholder and reverse-jubilee corroborations, and denser technical support. File_52c carries the argument forward into the inverse of the inverse and the fuller second-order closure of the main trunk.
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-## Revision note — October 7 2026 File_52f integration
-
-Whole-span application pointer and reciprocal boundary guard; older File_52c proof burden and File_52b technical scope retained. The newly registered whole-span report is File_52f; the existing File_52c second-order study retains its identity. This bounded source amendment is verified by the integration diff and routing checks and does not claim a new full-file pressure test.
+The two Regular routes in §§5–6 agree because the reversed 1650 equals the sum of the reversed 1050 and 600. Section 10 obtains 12026 BC from the different Cumulative pair 9170 and 3430. The §11 partitions both give 13016 BC. These are checks on selected divisions. The agreement does not hold for reversal in general, and §16.1 correctly notes that the midpoint to centroid ratio follows from the construction.

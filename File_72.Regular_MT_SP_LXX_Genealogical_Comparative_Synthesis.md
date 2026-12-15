@@ -1,19 +1,34 @@
 File: File_72
+
 Title: Regular MT–SP–LXX Genealogical Comparative Synthesis
-Status: Final — author-authorized October 7 2026; consolidated source review complete; registration and publication pending Spot installation
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Regular; Comparative; Calendar; Theological
+
 Traditions: MT; SP; LXX; bounded BJ/Jubilees corroboration
-Canonical source: Markdown; source rows, anchors, and generic operators retain their existing Repository owners
-Primary anchors: MT Creation endpoint 4114 BC; Year-6 opening 4116 BC; G2 Flood start 2458 BC; fixed Arphaxad 2456 BC; Abram 2166 BC; Conquest 1406 BC
-Related files: File_71 / Report I; Files 00/01/02/05/06/07/11/12/14/15/16/17/18/20/46/53/54/63/69; broader context pointers to Files 09/22/58–60/70 and Supplement A; Report III
-Major operators: regular Cainan 130; Terah 60; selected SP +215 positional equalization; named ordinary Gear and SP local person-companion; generated anchored translation; exact ratios 25/23, 70/69, 300/299; separately declared calendar/scalar comparisons
-Major modal states: Regular Actual Nisan; Cainan all OFF / all ON; native versus restored Cainan; Terah OFF with named ON comparisons; G2 primary default; explicit G1 elected-line module; SP inclusive counts and completed capacities; generated geometry; corporate-Adam projection
-Revision basis: Original Report II, September 2 2026; shared overlap-and-correction audit and consolidated revision October 7 2026; author-authorized adapted workflow and Finalization October 7 2026; Style Guide v2.5; Procedures v3.5; Restart Capsule v11.56; State Vocabulary Register v1.57; File_18 September 18 SP amendment
-Source review: 23 relevant public files checked and rechecked October 7 2026, byte-identical to the reviewed basis, plus the author-finalized local File_71 continuity source; the local File_71 installation remains separate from the live index
-Registration and publication: Final source prepared; not yet installed or centrally registered; existing Repository controls and public files are unchanged
-Publication targets: https://490d.com/source/490d-unified-chronology/File_72.Regular_MT_SP_LXX_Genealogical_Comparative_Synthesis.md; /file-72-regular-mt-sp-lxx-genealogical-comparative-synthesis/; File_71 then File_72 installation order, with File_71 publication separately pending
+
+Canonical source: Markdown
+
+Revision basis: Repository_Change_Archive · File_72
 
 # Regular MT–SP–LXX Genealogical Comparative Synthesis
+
+**Reading the study.** File_72 §§2.2, 4.1–4.5 and 5.1–5.4 track the Regular MT, SP and LXX differences from Adam to the point where their birth dates agree at Terah.
+
+On the full 430-year comparison with Cainan omitted, raw SP Lamech at 53 gives Noah at 3707 BC. Counting 52 completed years gives the G2 primary 3708 BC (§2.2). In §4.1 the 500 to Shem requires Noah in the same Gear as Shem. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## 0. File-function and controls
 
@@ -35,7 +50,7 @@ The arithmetic gives a compact, conditional account of the received field. Its p
 | Running total versus Cumulative | A running total here sums regular begetting ages. Repository Cumulative chronology stacks lifespans and remains outside this study's proof. |
 | SP counts | Inclusive lifespan counts, completed-year subtraction, and equivalent capacities to Flood close are labelled separately. A capacity does not change the selected physical death. |
 | Generated and projected geometry | Translated heads, formal Jared elision, calendar contractions, and the corporate Eve 930 projection are declared constructions. They do not replace source biographies. |
-| Evidence | Exact arithmetic, structural interpretation, theology, and transmission hypotheses retain different claim statuses. The weighted Shelah/Cainan center remains provisional pending its full selection algorithm. |
+| Evidence | Exact arithmetic, structural interpretation, theology, and transmission hypotheses retain different claim statuses. |
 
 ### 0.2 File map
 
@@ -56,16 +71,16 @@ The arithmetic gives a compact, conditional account of the received field. Its p
 
 | Source owner | Retained responsibility | Local use |
 |---|---|---|
-| [File_18](https://490d.com/source/490d-unified-chronology/File_18.Chronological_Data_Tables.md), §§2–4A and September 18 amendment | MT/SP/LXX source rows; restored/native Cainan; operative Lamech; current SP person/event stations | Every chronology row and biography binding |
-| [File_71 / Report I](https://490d.com/source/490d-unified-chronology/File_71.Regular_MT_SP_LXX_Creation_Noah_Comparative_Engine.md) | Author-finalized local comparative parent; publication by Spot pending in the checked index | Inherited 190/405 field, 1250/650 gaps, half-gap hubs, and 1656 spine; the prospective URL is an installation target |
+| [File_18](https://490d.com/source/490d-unified-chronology/File_18.Chronological_Data_Tables.md), §§2–4A | MT/SP/LXX source rows; restored/native Cainan; operative Lamech; current SP person/event stations | Every chronology row and biography binding |
+| [File_71 / Report I](https://490d.com/source/490d-unified-chronology/File_71.Regular_MT_SP_LXX_Creation_Noah_Comparative_Engine.md) | Comparative parent | Inherited 190/405 field, 1250/650 gaps, half-gap hubs, and 1656 spine |
 | Files 00/02/11/17/46 | Anchors, Noah/Shem/Flood ontology, ordinary Gear, and exact Key protocols | Named comparison states and generated span applications |
 | Files 07/12/14 | Creation markers, calendar bodies, and boundary distinctions | Year-6 / Day-13 envelopes; 364/365 and 180/182 comparisons |
 | Files 01/05/06/15/16/63 | Abrahamic and Conquest target roles; generation/scale distinctions | Held 1406 target and Cainan/Terah 2091 convergence |
 | Files 20/53/54/69 | BJ/Jubilees, literal 49 versus completion 50, genealogy and Enoch/Cainan context | Bounded corroboration and claim-status discipline |
 | Files 58–60 and Supplement A | Broader Atonement Weave | Context pointer for LXX 6+7=13; no complete parent proof is rederived here |
-| Files 09/22/70 and Supplement A; Report III | Cumulative architecture and later comparative development | Historical research route in Appendix D; no cumulative date claim enters the Regular proof |
+| Files 09/22/70 and Supplement A; Report III | Cumulative architecture and later comparative development | Research questions in Appendix D; no cumulative date claim enters the Regular proof |
 
-Current Register §D.43 governs the LXX Lamech source hierarchy; §D.44 governs relevant Shem/Terah/week distinctions. File_18's published September 18 SP amendment controls its current station and inclusive-count bindings; that source retains central-registration debt. This file recognizes the source amendment without treating that debt as closed.
+Register §D.43 governs the LXX Lamech source hierarchy and §D.44 the relevant Shem, Terah and week distinctions. File_18 governs the SP stations and inclusive counting. See Register §D.50 and Capsule §10.37.
 
 ### 0.4 Local non-collapse guards
 
@@ -85,7 +100,7 @@ Machine Guard [REPORT II PROJECTION AND SCALE]:
 Derive Day-13/14 opening and close from the Year-6 envelope. The corporate Eve 930 is a theological projection. A scalar, calendar day, ordinary year, and year-of-years comparison require their declared scale and endpoint roles.
 
 Machine Guard [REPORT II CLAIM STATUS]:
-Retain positive structural and providential readings alongside exact conditional arithmetic. Correlated constructions are not independent witnesses. The weighted-center claim awaits a full algorithm; transmission and unique-generator hypotheses remain unproved.
+Retain positive structural and providential readings alongside exact conditional arithmetic. Correlated constructions are not independent witnesses. Transmission and unique-generator hypotheses remain unproved.
 
 ## 1. Comparison states and source inputs
 
@@ -421,6 +436,8 @@ Matched G1 primary Noah births `3706 / 3706 / 3056` give the round `500` relatio
 
 The native-LXX-ON versus MT-OFF gap `130+650=780` at Shem/Arphaxad belongs to a different, mixed-Cainan comparison. It is not the gap in this all-OFF table. An all-ON comparison preserves the corresponding `650` because MT/SP receive the same upstream `130` already native to LXX; Shelah onward remains fixed.
 
+For example, removing Cainan from native LXX changes G1 Shem from 3336 to 3206 BC. Against MT G1 Shem at 2556 BC the difference falls from 780 to 650. In G2 the corresponding LXX pair is 3338 and 3208 BC, measured against MT 2558 BC.
+
 ### 4.2 Seven gaps close through six centuries and a half-century
 
 Shem's common `100` carries the `650` gap unchanged to Arphaxad. The seven positive gap states then count down:
@@ -447,13 +464,11 @@ $$
 
 Thus each non-MT lane contributes `6×100+50=650`. Nahor is one named father but contributes half of a centenary differential unit. The repeated equality notation records six distinct parent rows; it does not collapse six persons into one.
 
-### 4.3 Named count and the provisional weighted center
+### 4.3 The thirteenth name
 
-The Cainan-OFF inventory has `26` names from Adam through Moses; all-ON has `27`. The study separately proposes a **centenary-weighted** convention in which Nahor's `50` counts as half the ordinary `100` differential unit. The seven post-Flood differing fathers therefore carry `6+1/2=6.5` such units.
+Count Adam as `1`. Shem is `11` and Arphaxad `12`. When second Cainan is omitted, Shelah is `13` in the list of `26` names through Moses. When he is included, second Cainan is `13` and Shelah `14` in the list of `27`. The author reads this thirteenth position as a symbolic center. For its significance see `File_53` §3 and `File_54` §12.3.
 
-Under that proposed convention the source designates Shelah as the privileged center with Cainan OFF, and second Cainan as the center with Cainan ON. This positive weighted-center reading is retained; it is not asserted to be the ordinary median of equally weighted names.
-
-Dependency note [WEIGHTED GENERATION CENTER]: The source supplies the `50/100` weighting rationale and the Shelah/Cainan center designations, but not a complete reproducible algorithm assigning weights/positions across all `26/27` names and selecting the center. The `6.5` differential-unit total is exact; it does not alone derive either named center. The centering result remains provisional under that author-defined convention until its full weighting and selection rule are supplied.
+The half-century in §4.2 measures the difference between Nahor’s begetting ages. Each list counts Nahor once.
 
 ### 4.4 LXX and SP variant inventories
 
@@ -508,11 +523,13 @@ $$
 
 This is a count of non-MT **lane-slots**, not `23` distinct people or independent textual witnesses. The structural proposal is complementary allocation before Noah followed by a shared countdown afterward.
 
+The nine fathers before Noah each contribute once. The same seven fathers after the Flood each contribute twice, once in LXX and once in SP. That gives 9 + 7 = 16 distinct fathers and 9 + 2 × 7 = 23 differences.
+
 ## 5. The Flood pivot and the three `1656` roles
 
 ### 5.1 Raw `22+1=23` and the signed pivot
 
-All `13` LXX differing ages are divisible by `10`. Of the `10` SP differences, nine are divisible by `10`; raw `−129` is the exception. Hence the raw textual comparison has:
+All `13` LXX age differences from MT are divisible by `10`. For Seth the difference is `205 − 105 = 100` years. Nine of the `10` SP differences are divisible by `10`. The exception is the raw difference `−129`. The raw textual comparison therefore gives the following count.
 
 $$
 22\ \mathrm{decadal\ values}+1\ \mathrm{nondecadal\ value}=23,
@@ -644,10 +661,10 @@ The report's argument has three distinct burdens. Exact calculations establish t
 |---|---|---|
 | Primary arithmetic spine | The Adam-to-Noah table; full and elided Creation ladders; Kenan hubs; post-Flood odd countdown; lane-slot counts; raw `182−53=129`; ten-term `950`; three `1656` equations; projected `720/728`; selected MT `2160`; and the four-corner biography matrix. | Exact source computations or exact consequences of declared constructions. Generated projections retain their additional assumptions and node classes. |
 | Strong structural readings | Seven begetting patriarchs as Creation days; `3+3+1`; Kenan as center of the `625/325` and `130/60/190` fields; Jared's internal century transfer; Day-5/Day-7 flanks recovering Cainan `130+330`; Cainan/Terah convergence at `2091 BC`; `22+1=23`; the one-year completion of `129`; ten terms corresponding to Adam–Noah's ten positions; and the corporate-Adam tri-manuscript invariant. | The original study's strong interpretation of the exact selected field. The day mapping, corporate reading, and proposed design are interpretations of its organization rather than additional raw textual ages. |
-| Subordinate corroboration | Enoch `364/365` and `69/70`, Enochian `299→300`, qualified SP `180/182`, square/Jubilee and historical `653` count constructions, Genesis 9 backward-walking typology, and the weighted Shelah/Cainan center. | Appendices A–C and §4.3 explain or corroborate the simpler main spine. They do not carry its primary burden. |
+| Subordinate corroboration | Enoch `364/365` and `69/70`, Enochian `299→300`, qualified SP `180/182`, square/Jubilee and historical `653` count constructions, Genesis 9 backward-walking typology, and the thirteenth position in the genealogy. | Appendices A–C and §4.3 explain or corroborate the simpler main spine. They do not carry its primary burden. |
 | Transmission or providential interpretation | The proposed purposeful organization of the variant field, its theological/providential significance, and possible transmission explanations. | Positive readings retain their appropriate claim status. A historical claim that one identifiable scribe consciously encoded the entire field remains subordinate and unproved. Arithmetic compatibility does not identify an ancient author, scribe, or sequence of transmission. |
 
-The subordinate calendar and square comparisons remain distinct: A.2 carries `299×300/299=300`; A.6 retains the historical SP Lamech `653` count geometry beside the current dated `654` midpoint, the `587/588` Adam-year counting comparison with only `588=12×49`, and `785→784` with `784=28²=16×49`. A.4 retains Methuselah's completed closing path `720=120+480+120` beside the primary `719` elapsed-year path. A.3 retains the qualified `180/182` comparison; C.2 retains Genesis 9's backward-walking typology. The weighted center at §4.3 remains an author-defined structural proposal where a complete weighting/center algorithm has not been supplied; it is not presented as a reproduced ordinary-median theorem.
+The subordinate calendar and square comparisons remain distinct: A.2 carries `299×300/299=300`; A.6 retains the historical SP Lamech `653` count geometry beside the current dated `654` midpoint, the `587/588` Adam-year counting comparison with only `588=12×49`, and `785→784` with `784=28²=16×49`. A.4 retains Methuselah's completed closing path `720=120+480+120` beside the primary `719` elapsed-year path. A.3 retains the qualified `180/182` comparison; C.2 retains Genesis 9's backward-walking typology.
 
 Several conclusions share inputs. The two halves of a repeated rail, a normalization of the same scalar sequence, the four additive matrix corners, and their equal cross-corner sums are correlated consequences of the chosen construction. Their exact agreement supports the report's proposed organization without multiplying them into independent witnesses. The corporate `720/728` theorem is exact conditional on its `930` projection, held Gear, and three named Noah targets; it does not supply a literal Eve biography. The compact grammar remains a source-bound compression proposal, not a proved unique generator or minimum-description theorem.
 
@@ -846,7 +863,7 @@ $$
 =654+654=1308.
 $$
 
-Lamech's G2 birth is the midpoint from Creation to fixed Arphaxad. Separately, G1 Lamech death / G1 Flood start / fixed Arphaxad share `3106 BC` as distinct node classes; that coordinate convergence is not a midpoint. The square and Jubilee witnesses retain their positive role as secondary corroboration of the main one-unit argument.
+Lamech's G2 birth is the midpoint from Creation to fixed Arphaxad. Only if the G1 comparison is extended back to Lamech does his death (3758 to 3106 BC, 653 years inclusive) join the G1 Flood opening and fixed Arphaxad birth at `3106 BC`. The three events remain distinct. No midpoint follows from their shared date. The square and Jubilee witnesses retain their positive role as secondary corroboration of the main one-unit argument.
 
 ## Appendix B. Day 13/14, Corporate Adam, and the doubled calendar closure
 
@@ -1151,19 +1168,15 @@ $$
 
 The `49`, `490`, and square signatures strengthen the report's biographical checksum reading. The literal Jubilee count `49` remains distinct from the matrix's factor `50` and any completion/announcement idiom; generated corner sums and the center do not become primary source anchors.
 
-## Appendix D. Source history and cumulative research agenda
+## Appendix D. Source controls and cumulative research agenda
 
-### D.1 Original status and current Lamech settlement
+### D.1 LXX Lamech
 
-The source is the September 2, 2026 report `Regular_MT-SP-LXX_Comparative_Genealogical_Engine_Report_II_20260902.md`. Its closing §§61–71 and final ledger repeat the core results now consolidated at §6.1 and in their operative derivations. Original §§72–74 supply the evidence hierarchy; §§75–80 record the then-current correction, the end of the Regular discussion, and the proposed cumulative continuation. Those discussion-status statements are historical provenance, not an active instruction to suspend this edition or the basis of this edition's author-authorized Final status.
-
-Original §75 classified transmitted Lamech `188` as corruption-only and categorically restricted its numerical interpretation. Later File_18 §4A and current State Vocabulary Register §D.43 supersede that restriction in scope. The operative LXX main reconstruction uses restored begetting `182` with attested lifespan `753`; remainder `571=753−182` is calculated. The combined `182/753` biography is component-wise reconstructed: no surviving joint attestation has been identified in the reviewed sources, while `753` itself is attested and its preferred-original status is the author's textual/structural judgment.
+Under File_18 §4A and Register §D.43, the operative LXX main reconstruction uses restored begetting `182` with attested lifespan `753`; remainder `571=753−182` is calculated. The combined `182/753` biography is component-wise reconstructed: no surviving joint attestation has been identified in the reviewed sources, while `753` itself is attested and its preferred-original status is the author's textual/structural judgment.
 
 Transmitted `188` remains non-operative. A possible Key-of-23 gain-transfer/conflation origin may nevertheless be examined as an author-favored but unproved structural/transmission hypothesis. It is not an admitted main-chain begetting-age variant, and its generated comparisons do not prove an identifiable scribal mechanism or preserve the unchanged `1656` birth chain. LXX use of `777` is an MT-derived, non-propagating appendix overlay; MT's own `777` remains unchanged. This study inherits that current source hierarchy without replacing the begetting paths already based on `182`.
 
-The original correction-preparation and separate-registration statements remain part of the dated source record. The Lamech settlement is now controlled by File_18 §4A/Register §D.43; the later File_18 September 18 SP amendment retains its separately recorded central-registration debt. These histories must not be merged into a claim that every current source amendment or this study's local conventions have already been centrally registered.
-
-### D.2 State boundaries retained from the original restart
+### D.2 State boundaries
 
 | Boundary | Current handling |
 |---|---|
@@ -1199,8 +1212,6 @@ The original §§77–80 identified seven research subjects. They remain a sourc
 
 The original starting question survives: how do the cumulative MT, SP, and LXX Creation and Noah/Shem nodes reproduce, enlarge, or rotate the Regular relations `1250=950+300`, `650=950−300`, `600+1+349=950`, Triple-`1656`, and projected `720/728`? The objective is a small grammar with high explanatory reach. Whether one grammar can generate those systems after their source rows, node classes and anchors have been declared remains a research question; the historical agenda is not a unique-generator theorem.
 
-## Revision Log
+## Scope of the argument
 
-October 7 2026 — The author authorized Finalization of the reviewed Report II if no outright canonical contradiction was found. The fresh source and index check found no such contradiction and confirmed File_72 was unassigned. This edition assigns the stable File_72 identity and records Final source status. Its registration and public installation are prepared for Spot and remain pending; File_71 is the finalized local comparative parent whose separate installation precedes this file.
-
-The Finalization changes only identity, status, dated revision lineage, source-recheck and publication wording, including stable publication wording in the source-ownership guard. The reviewed argument, every displayed mathematical block, table values, all six REPORT II guard labels and their state/ownership boundaries, weighted-center provisional status, and the existing research qualifications are retained. The published File_18 SP amendment's separate central-registration debt remains pending. This bounded Finalization does not claim a new full-file or full-repository pressure test.
+The age sums in §2.2 reproduce each gap. The SP shift at Lamech redistributes the final 650 between the two adjacent gaps. It leaves the Flood year fixed. In §§4.4–5.2 the 23 differences count seven fathers twice and the 22 decadal differences depend on SP 53. The three spans of 1656 reach different events (§B.4). The corporate Eve lifespan of 930 is a projection. Equal opposite sums in §C.4 follow from using every row and column once in each sum. They do not independently select those biographies.

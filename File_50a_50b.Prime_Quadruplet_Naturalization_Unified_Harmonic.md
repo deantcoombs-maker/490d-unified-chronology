@@ -1,64 +1,61 @@
 File: File_50a_50b
+
 Title: Prime Quadruplet Naturalization and Unified Harmonic System — Combined Summary and Source Pointer
-Status: Full replacement merge; combines `File_50a` Final summary / source-pointer and `File_50b` revised summary / source-pointer with File_50c exact-token correction applied; no further condensation; File_50a full 100-row Naturalized Master Table retained
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; full pressure test complete during post-equalization sampled QA; File_50a full Naturalized Master Table and File_50c exact-token correction retained; no second condensation performed; no publication blocker.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Prime; Geometric; Methodological; Cosmological (typological)
+
 Traditions: MT; SP; LXX (Regular and Cumulative); SKL; Berossus
-Canonical source: Markdown; repository-side combined summary and source-pointer file
-Primary anchors: none introduced (civil dates are chronology outputs controlled elsewhere; grid and naturalized values are File_50a-derived)
-Related files: File_00; File_22; File_32; File_33; File_34; File_39; File_40; File_49; File_50a; File_50b; File_50c; File_50d_50e; File_51a; Restart Capsule v11.15; State Vocabulary Register v1.17; 490d Repository Style Guide v2.5; Project Procedures v3.2
-Major operators: naturalization `P_nat = P − 11`; Base-90 grid `V = round(P_nat / 90) × 90`; Civil clutch `Civil = V + 6`; three-state Diff `D = P_nat − V ∈ {0, +30, −30}`; P1 bypass; File_50b interpretive scale readings by File_50a dependency; File_50c Bipartite Grid Landing by dependency
-Major modal states: File_50a three-state gear-selector state; P2 naturalization-zero state; P1 no-naturalization bypass state; Civil / Sumerian-360 / Cosmic-25920 three-scale states; Mod-7 admission-constraint state; File_50b interpretive-synthesis state; File_50c dependency-controlled Bipartite Grid Landing state
-Revision basis: `File_50a_Summary_and_Source_Pointer_Full_Table_Confirmed.md`; `File_50b_File50c_Exact_Token_Correction_Full_Replacement.md`; File_00 foundation / archive-routing precedent; 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; Repository_Change_Archive (non-controlling history).
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
+
+Canonical source: Markdown
+
+Revision basis: Repository_Change_Archive · File_50a_50b
 
 # File_50a–50b — Prime Quadruplet Naturalization and Unified Harmonic System
 
+## File map
+
+File_50a §1.1a records the first 100 quadruples on a 90-unit grid. File_50b §§1–5 compares selected ordinary, naturalized and grid values with chronological targets.
+
+In Part A §1.1a the first row shows the mechanical cell 6. The bypass in §1.3 gives AD 1, which Part B §2 displays. For P6 the naturalized 1470 and grid 1440 become 1476 and 1446 BC after adding 6. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
+
 ## 0. File-function
 
-This file is a full replacement merge of the existing `File_50a` and `File_50b` repository-side summary / source-pointer files.
+`File_50a` remains the geometric data layer. State Vocabulary Register §D.16 supplies the compact retrieval entry for its Naturalized Master Table, naturalization, Base-90 grid, Civil clutch, Diff / three-state gear selector, P2 origin, and P1 bypass vocabulary. `File_50b` remains the interpretive synthesis layer. `File_50c` remains the full canonical executable Bipartite Grid Landing file and is not reproduced here.
 
-The merge is not a second condensation. It preserves the current summarized content of both source files, including the full File_50a 100-row Naturalized Master Table and the File_50b File_50c exact-token correction applied during the File_50c cascade.
+### 0.1 Section references
 
-`File_50a` remains the geometric data layer. State Vocabulary Register v1.17 §D.16 now supplies the compact retrieval entry for its Naturalized Master Table, naturalization, Base-90 grid, Civil clutch, Diff / three-state gear selector, P2 origin, and P1 bypass vocabulary. `File_50b` remains the interpretive synthesis layer. `File_50c` remains the full canonical executable Bipartite Grid Landing file and is not reproduced here.
-
-### 0.1 Merge-preservation rule
-
-- The `File_50a` section below embeds the current confirmed File_50a summary / source-pointer content with the full Naturalized Master Table retained.
-- The `File_50b` section below embeds the current corrected File_50b summary / source-pointer content.
-- No summarized File_50a or File_50b content has been removed or re-condensed.
-- One inherited comma-grouped numeral in a File_50b audit note was normalized from inherited comma-grouped source formatting to `21660` for repository no-comma formatting; the arithmetic claim and audit issue are unchanged.
-- Part-local section references such as §5 and §8 retain their original meaning inside their embedded source sections.
+Use section numbers within their own part. The 100-row Naturalized Master Table is in Part A §1.1a. The full articles are linked in Part A §5 and Part B §8.
 
 ---
 
 ## Part A. File_50a Summary and Source Pointer
 
-The content in this part preserves the current File_50a summary and source-pointer file, including the full 100-row Naturalized Master Table.
+- Major operators: naturalization `P_nat = P − 11`; Base-90 grid `V = round(P_nat / 90) × 90`; Civil clutch `Civil = V + 6`; three-state Diff `D = P_nat − V ∈ {0, +30, −30}`; P1 bypass (return civil AD 1)
+- Major modal states: three-state gear-selector state (0 / +30 / −30); P2 naturalization-zero state; P1 no-naturalization bypass state; Civil / Sumerian-360 / Cosmic-25920 three-scale states; Mod-7 admission-constraint state
 
-File: File_50a
-Title: Prime Quadruplet Naturalized Master Table (Indices 1–100) — Repository Summary and External-Source Pointer
-Status: Final — author-confirmed June 13 2026; full Naturalized Master Table embedded at §1.1a; summary / external-source pointer
-Primary domain: Prime; Geometric; Methodological
-Traditions: MT (chronology targets); SKL; Berossus (deep-time scale references)
-Canonical source: Markdown (repository-side summary); full raw form hosted externally — see §5; the 100-row Naturalized Master Table is carried in full at §1.1a
-Primary anchors: none introduced (civil outputs such as 1446 BC are chronology outputs controlled elsewhere; grid values are File_50a-derived)
-Related files: File_00; File_32; File_33; File_34; File_49; File_50b; File_50c; File_50d_50e; File_51a; Restart Capsule v11.15; State Vocabulary Register v1.17
-Major operators: naturalization `P_nat = P − 11`; Base-90 grid `V = round(P_nat / 90) × 90`; Civil clutch `Civil = V + 6`; three-state Diff `D = P_nat − V ∈ {0, +30, −30}`; P1 bypass (return civil AD 1)
-Major modal states: three-state gear-selector state (0 / +30 / −30); P2 naturalization-zero state; P1 no-naturalization bypass state; Civil / Sumerian-360 / Cosmic-25920 three-scale states; Mod-7 admission-constraint state
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; Repository_Change_Archive (non-controlling history).
+## File_50a — Prime Quadruplet Naturalized Master Table (Repository Summary and External-Source Pointer)
 
-# File_50a — Prime Quadruplet Naturalized Master Table (Repository Summary and External-Source Pointer)
-
-## 0. File-function
+### 0. File-function
 
 This file is the repository-side summary of File_50a and a pointer to its full raw form. The full File_50a — the operator definitions, the 100-row Naturalized Master Table (indices 1–100), the Mod-7 filter, the three-scale treatment, and the distribution table — is held externally as the source of record (§5). The 100-row Naturalized Master Table itself is now carried in full at §1.1a by author direction (it is the foundational data layer); the remaining raw apparatus — the Mod-7 filter, three-scale treatment, and full prose — stays external.
 
 It lets a reader or AI system identify what File_50a governs, recover the reusable operators and the three-state rule without the full table, read the layer's epistemic constraints, and follow the pointer for full detail. It carries the 100-row master table in full at §1.1a (verified against the §1.1 operators); where this summary and the raw article differ on any other content, the raw article is authoritative for its own data and the controlling files in §4 are authoritative for shared prime-architecture states. File_50a is the geometric data layer of the Prime branch; File_50b carries the interpretive synthesis and File_50c the transmission and deep-time mechanics.
 
-### 0.1 Claim-status control
+#### 0.1 Claim-status control
 
 Style Guide §2B labels as used here:
 
@@ -72,11 +69,11 @@ Style Guide §2B labels as used here:
 
 Primary-burden rule (§2B.3): the Naturalized Grid is a provisional organizing geometry, not an established chronological anchor. No structural inference or typological reading in File_50a carries a chronological claim on its own. The article's framing that the prime sequence "generates" ancient chronology numbers is structural inference, not demonstrated causation.
 
-## 1. Summary of the operators and the three-state rule
+### 1. Summary of the operators and the three-state rule
 
 File_50a takes the prime-quadruplet start sequence (the article's stated source label: OEIS A007530; `P = 5, 11, 101, 191, 821, 1481, …`), removes a fixed offset, maps the result to a Base-90 grid, and reads the residual deviation as a three-valued state. The reusable core is the four operators and the resulting rule.
 
-### 1.1 The operators
+#### 1.1 The operators
 
 | Operator | Definition | Note |
 |---|---|---|
@@ -87,9 +84,9 @@ File_50a takes the prime-quadruplet start sequence (the article's stated source 
 
 Arithmetic fact (verified by script against the raw §6 table, indices 1–100): `P_nat = P − 11`, `V = round(P_nat / 90) × 90`, and `Civil = V + 6` hold for every row, and the Diff equals `P_nat − V` for every row. Every `Original` value in the table is a genuine prime-quadruplet start (`P, P+2, P+6, P+8` all prime, tested live). Verification scope and method are recorded in the Audit notes.
 
-### 1.1a Naturalized Master Table (indices 1–100)
+#### 1.1a Naturalized Master Table (indices 1–100)
 
-Carried in full at author direction: this is the foundational data layer ("the source code") from which the rest of the Prime branch derives, and it is to sit near the head of the consolidated File_50 hub. Values are byte-identical to the raw §6 table with thousands-commas removed per Style Guide §1.2, and were verified row-by-row against an independent regeneration from the §1.1 operators — all 100 `Original` values reproduce the quadruplet-start sequence and each is a valid quadruplet start. The state distribution and the raw-§7 discrepancy are recorded at §1.5; the §7 table is not reproduced here.
+Carried in full at author direction: this is the foundational data layer ("the source code") from which the rest of the Prime branch derives, and it is to sit near the head of the consolidated File_50 hub. Values are byte-identical to the raw §6 table with thousands-commas removed per Style Guide §4.1, and were verified row-by-row against an independent regeneration from the §1.1 operators — all 100 `Original` values reproduce the quadruplet-start sequence and each is a valid quadruplet start. The state distribution and the raw-§7 discrepancy are recorded at §1.5; the §7 table is not reproduced here.
 
 Column definitions:
 
@@ -214,12 +211,18 @@ Companion layers (raw §8; full dependency detail at §4):
 | File_50a (this file) | Geometric | Raw naturalized grid data; "the source code" |
 | File_50b | Interpretive | Synthesis of P1–P24 against the three scales, Cumulative Chronology, and the SKL/Berossus lattice |
 | File_50c | Transmission and deep-time mechanics | Bipartite Grid Landing (Mod720 Funnel), Dual-Polarity 0-Strike, Sparsity Proof, Cluster Compression |
-| Capsule Appendix A | Targeting | Maps primes to civil anchors via locked spans (S) and TargetRules |
+| “Capsule Appendix A” in the article | Targeting | The article associates primes with civil anchors via locked spans (S) and TargetRules. See the current Capsule §1.18 on permitted anchors. |
 | Cumulative Prime Table | Cumulative | Cumulative and interim sums of prime gaps; carries the Interim Cum Sum column used in File_50b §2.4 |
 
-Layer relationship: Capsule Appendix A gives the *what* (which civil date each prime targets); File_50a gives the *where* (which Base-90 state each prime occupies); File_50b gives the *why* (how the three states, three scales, and harmonic keys read ancient chronology as one system).
+The article assigns three functions to these layers. Its “Capsule Appendix A” names the target, File_50a supplies the Base-90 position and File_50b offers the interpretation. The present Capsule Appendix A lists core constants. Section 1.18 distinguishes a target from an approved prime-vector anchor. Use the article for its individual assignments and the current Capsule for that distinction.
 
-### 1.2 The three states
+#### 1.1b P31 as midpoint on the Base-90 grid
+
+Compare rows 4, 31 and 45 of §1.1a. Their grid values are `180`, `72180` and `144180`. Adding `6` to each leaves the intervals intact. The Civil dates are **186 BC, 72186 BC and 144186 BC**, exactly `72000` years apart. In units of `90` the three positions are `2`, `802` and `1602`.
+
+The differences `0, +30, −30` explain why P31 lands `30` years later than its ordinary `B⁺` date while P45 lands `30` years earlier than its own. File_32 §§1.8–1.8a derives `Civil = B⁺ − D` and distinguishes P45’s quintuplet from the sextuplet containing P2. This comparison uses the existing rows and the rules in §1.1. See State Vocabulary Register §31.151 and §D.16.
+
+#### 1.2 The three states
 
 For indices 2–100, `D` is exactly one of three values:
 
@@ -229,9 +232,9 @@ For indices 2–100, `D` is exactly one of three values:
 | State +30 | +30 | `90k + 30` | High offset; Messianic / Heptadic (7-based) rail. |
 | State −30 | −30 | `90k − 30` | Low offset; historical contraction. |
 
-The article reads the Diff not as noise but as a gear selector choosing between a 360-based geometric rail and a 7-based Heptadic rail (its "Three Rails"). That mechanism and the rail labels are structural inference and typological reading; the regularity that `D ∈ {0, +30, −30}` is an arithmetic fact for the tested range 1–100 and is not asserted for all `n`.
+The article reads the Diff not as noise but as a gear selector choosing between a 360-based geometric rail and a 7-based Heptadic rail (its "Three Rails"). That mechanism and the rail labels are structural inference and typological reading; the regularity that `D ∈ {0, +30, −30}` is an arithmetic fact for the tested range 2–100 and is not asserted for all `n`.
 
-### 1.3 The P1 exception and Machine Guard
+#### 1.3 The P1 exception and Machine Guard
 
 P1 (`Q = 5`) yields `P_nat = −6`, which does not conform to the three-state rule; its Diff of −6 is the article's P1/P2 "Clutch" gap. P1 is the singular pivot preceding the first sextuplet-embedded quadruplet seed (the quadruplet at `Q = 11`, embedded in the first prime sextuplet). The article's Machine Guard for any automated logic:
 
@@ -240,15 +243,15 @@ If Index == 1: Bypass Mod-90 naturalization; return absolute Civil anchor AD 1.
 Do not process P1 through the Base-90 grid operators.
 ```
 
-Audit note: under the grid operators P1's Civil cell computes to 6 (that is, 6 BC); the AD 1 anchor for P1 comes from the bypass, not from the table cell. The article states P2 supplies the mathematical zero (6 BC) and P1 the civil anchor (AD 1), so the P1↔P2 gap is 6 years (6 BC to AD 1, no year 0), consistent with the −6 Diff; this is in tension with the article's separate phrasing of an "11-year interval (6 BC to AD 6)." Recorded for author decision; not resolved here.
+**The two civil intervals.** The P1 table cell gives 6 BC. Applying the bypass gives AD 1. From P2 at 6 BC to that AD 1 anchor the elapsed time is `6 + 1 − 1 = 6` years, matching the magnitude of the −6 Diff. The article’s eleven-year span ends at AD 6. From 1 BC to AD 6 is a second six-year interval. The two intervals overlap by one year, from 1 BC to AD 1, so `6 + 6 − 1 = 11`. This count uses like phases. File_77 Appendix A.1 treats the half-year reflection separately.
 
-### 1.4 The Mod-7 admission constraint
+#### 1.4 The Mod-7 admission constraint
 
 Arithmetic fact: for `P` to start a quadruplet (`P, P+2, P+6, P+8`), `P` cannot be `≡ 5 (mod 7)`, else `P+2` is divisible by 7. The sole `Original ≡ 5 (mod 7)` in the table is P1 (`Q = 5`), where `P+2 = 7` is itself the prime 7 — the documented P1 exception. The admissible residue classes `{11, 101, 191} (mod 210)` for indices 2–100 (with P1 = 5) are verified against the table.
 
 Dependency note: the article additionally asserts a "Mod 7 Residue 0 and 2 dominance" observed in biblical chronology and ties it to the Shem ±2 anomaly of Restart Capsule §1.5. That claim is about chronology outputs controlled elsewhere, not about File_50a's own columns; against this file's own data the dominant naturalized residues are 0 and 5, not 0 and 2. Routed to the chronology files and Capsule §1.5 (confirmed present); not adopted here as a File_50a result.
 
-### 1.5 State distribution (verified)
+#### 1.5 State distribution (verified)
 
 Excluding the P1 exception (indices 2–100, 99 entries):
 
@@ -260,27 +263,29 @@ Excluding the P1 exception (indices 2–100, 99 entries):
 
 Statistical result, verified by recount of the raw §6 Diff column. The +30 and −30 states are not equal (34 versus 30).
 
-Audit note: the raw article's §7 distribution table prints 37 / 31 / 31 and states the ±30 states are "perfectly balanced." Those counts do not follow from the §6 master table, whose Diff column gives 35 / 34 / 30; the master table is internally consistent and the §7 summary is the discrepant element. The verified figures are reported above per author direction; correction of the raw §7 is an author-decision item (see Audit notes).
+Audit note: the raw article's §7 distribution table prints 37 / 31 / 31 and states the ±30 states are "perfectly balanced." Those counts do not follow from the §6 master table, whose Diff column gives 35 / 34 / 30; the master table is internally consistent and the §7 summary is the discrepant element. The author selects the verified figures above. The external article retains its original wording.
 
-### 1.6 Reconstruction
+#### 1.6 Reconstruction
 
 The full 100-row master table is now carried at §1.1a; it also remains fully regenerable on demand from §1.1, with no dependence on the external link, so the data layer survives a transcription error or loss of the raw. Procedure: sieve the primes; keep each `P` for which `P, P+2, P+6, P+8` are all prime (the quadruplet starts; first values 5, 11, 101, 191, 821, 1481, …); then apply `P_nat = P − 11`, `V = round(P_nat / 90) × 90`, `Civil = V + 6`, and `D = P_nat − V`. The three-state rule (§1.2), the Mod-7 constraint and admissible residues (§1.4), the scale governors and constants (§2), and the distribution (§1.5) all follow from that output. The pointer (§5) remains the source of record for the exact rows and the article's prose; the geometric data layer itself survives loss of the raw.
 
-## 2. The three scales of time (reported structural inference)
+### 2. The three scales of time (reported structural inference)
 
 The article reads the system as a three-gear chronometer, each scale a magnification of the one below. Carried here as structural inference and typological reading, not as chronological proof:
 
 | Scale | Unit | Governors (grid value) | Article's reading |
 |---|---|---|---|
-| 1 — Civil | 1 year | P1 (−6), P2 (0) | The "Clutch": P2 = mathematical zero (6 BC); P1 = civil anchor (AD 1). |
+| 1 — Civil | 1 year | P1 (Diff −6, bypass), P2 (grid 0) | The "Clutch": P2 = mathematical zero (6 BC); P1 = civil anchor (AD 1). |
 | 2 — Sumerian | 360 years | P2 (0), P3 (90), P4 (180) | Seasonal quadrant: winter / spring / summer at 0 / 90 / 180. |
 | 3 — Cosmic | 25920 years | P13 (12960), P19 (19440) | Great Year: P13 = half a Great Year (`180 × 72 = 12960`); P19 = `12960 + 6480 = 19440`, a deep-time seasonal shift. |
 
 Arithmetic fact: the Scale-3 constants check — `180 × 72 = 12960`, `25920 / 2 = 12960`, `12960 + 6480 = 19440`; P13 grid = 12960 and P19 grid = 19440 in the table. The 6480 step is a repository value carried in the precessional machinery (File_39 / File_40; Register §D.5) and routes there.
 
-Audit note: the article's Scale-2 prose states "P4 (180) anchors the Exodus (1446 BC)," but the master table gives P4 → 186 BC and P6 → 1446 BC, and the §6 reading-example assigns 1446 BC (Exodus) to P6. P4 and P6 cannot both be the 1446 BC civil node. The table-consistent reading is P6 → 1446 BC; whether §4's P4 attribution is a slip for P6 or a distinct Scale-2 (360-gear) mapping with an unstated conversion is an author-decision item, not resolved here.
+**Exodus and the two uses of P4.** The article’s Scale-2 statement “P4 (180) anchors the Exodus (1446 BC)” cannot describe the civil date in its grid table. The table and the article’s §6 example both assign 1446 BC to P6.
 
-## 3. Epistemic status and permitted claims
+File_33’s Square of Seasons gives the other route. The ordinal 4 supplies 4² × 90 = 1440, and 1440 + 6 = 1446 BC. The P4 grid date remains 186 BC, or 1260 years after the Exodus. P6 reaches 1446 BC on the grid itself. These are distinct uses of an index. The earlier article’s intention remains a matter of attribution.
+
+### 3. Epistemic status and permitted claims
 
 File_50a is the geometric data layer; it is not proof of a causal or historical relationship between prime-quadruplet structure and biblical or Sumerian chronology. The bounded claims are: (a) for indices 1–100, the naturalized prime-quadruplet starts fall on the Base-90 grid with deviation in `{0, +30, −30}` (P1 excepted) — an arithmetic fact of the tested range; (b) the resulting civil landings coincide with named chronology nodes (for example P6 → 1446 BC) — coincidence with chronology controlled elsewhere, not derivation of it.
 
@@ -288,7 +293,7 @@ File_50a is the geometric data layer; it is not proof of a causal or historical 
 - Range bound: the three-state regularity is verified for indices 1–100 only; it is not asserted for all `n`.
 - Interpretive layers (the three rails, the seasonal quadrants, the Great-Year reading, the Messianic/Heptadic labels) are structural inference and typological reading and do not carry chronological burden on their own (§2B.3).
 
-## 4. Cross-file relationships and dependency boundaries
+### 4. Cross-file relationships and dependency boundaries
 
 - File_32 controls the prime-architecture states this layer extends: the Prime Quadruple scaffold, Modulo 30 / Modulo 210 corridor logic, the P1–P100 polarity-date table, and the Formation Wobble. The File_50-series Naturalized Grid extends File_32 but is not a File_32 default local operator (per Register: File_50-series Naturalized Grid / Bipartite Grid Landing may extend File_32 but must not be retrojected into File_32's ordinary operators).
 - File_49 is the sibling prime-quadruplet protocol file; File_50a is its Prime-branch companion (File_49; File_50a–50e). File_49 uses the rail base `B = Q − 11`; File_50a's naturalization `P_nat = P − 11` is the same offset read as a grid coordinate.
@@ -300,45 +305,34 @@ File_50a is the geometric data layer; it is not proof of a causal or historical 
 
 Dependency note: civil dates such as 1446 BC are MT chronology outputs controlled in the chronology files; File_50a lands on them, it does not derive them. The naturalization, grid, and Civil-clutch operators are File_50a-local conventions and must be cited as such if reused.
 
-## 5. Pointer to the full raw article
+### 5. Pointer to the full raw article
 
 Full raw File_50a — the operator definitions, the Mod-7 filter, the three-scale treatment, the distribution table, the companion-file cross-reference, and the full prose — is held at the URL below. The 100-row Naturalized Master Table is now also carried locally at §1.1a; the raw remains the source of record for everything not reproduced here:
 
 https://490d.com/file_50a-prime-quadruplet-naturalized-master-table-indices-1-100/
 
-Source of record for all detail not reproduced here. Per the repository link-normalization plan, this conformed file points to the current publication URL; update the link only if the page is divided or relocated, without altering content.
+This article is the source of record for details omitted here.
 
 ## Audit notes
 
 - Verification scope and method: this summary recomputed the full arithmetic chain (`P_nat`, `V`, `Civil`, `D`) from the raw §6 table's own `Original` column and tested each `Original` for the quadruplet property by live primality test (not from external data). The §6 master table is internally consistent across all 100 rows; every `Original` is a valid quadruplet start; residue classes `{11, 101, 191} (mod 210)` hold for indices 2–100. The 100-row table is reproduced locally at §1.1a; the raw article remains the source of record for unreproduced apparatus and prose.
-- Raw §7 distribution discrepancy: the raw §7 prints 37 / 31 / 31 ("perfectly balanced"); the §6 Diff column gives 35 / 34 / 30. The verified figures are carried in §1.5. Correction of the raw §7 is an author-decision item.
-- Raw §4 Exodus attribution: "P4 (180) anchors the Exodus (1446 BC)" conflicts with the table (P4 → 186 BC; P6 → 1446 BC) and the §6 reading-example (P6 → 1446 BC). Author-decision item.
-- Raw P1/P2 interval: the −6 Clutch (P1↔P2 = 6 years) is in tension with the article's "11-year interval (6 BC to AD 6)" phrasing and its AD 1 / AD 6 endpoints. Author-decision item.
-- Capsule citation resolution: Capsule §1.5 (Shem ±2 anomaly) remains the confirmed route for the article's Mod-7 claim under the current Capsule pointer. The article's other Capsule cross-references — §2.6.2 and §7.0.2 (sextuplet-embedded quad seed; boundary note), §7.0.4 (TargetRules), §4.4 (SKL tier gaps), and the description of "Capsule Appendix A" as a prime-to-target map via locked spans — remain dependency items for author confirmation. The sextuplet concept is carried by File_39 / Register §D.5 rather than imported as a File_50a local proof.
+- **Distribution.** The raw article’s §7 reports 37 / 31 / 31. Use the verified §1.5 counts of 35 / 34 / 30 from the master table in its §6.
+- **Exodus.** The grid places P4 at 186 BC and P6 at 1446 BC. File_33’s separate ordinal calculation reaches 1446 BC from the index 4. The original §4 does not specify which calculation the writer intended.
+- **Civil intervals.** The P1 bypass and the full interval to AD 6 use different endpoints (§1.3).
+- **Capsule references.** Section 1.5 gives the Shem comparison, §1.18 controls prime anchors and spans, §7.1a describes the grid and §8 gives the SKL and Berossus anchors. The article’s §2.6.2 and §7.0.2 (sextuplet and boundary), §7.0.4 (TargetRules), §4.4 (SKL tier gaps) and “Capsule Appendix A” describe its own source references. Their exact edition remains unidentified. For the sextuplet use File_39 and Register §D.5.
 - Mod-7 "0 and 2" claim: not supported against File_50a's own columns (naturalized residues dominate at 0 and 5); attributed by the article to chronology outputs and Capsule §1.5; routed there.
-- Source-label and formatting: the OEIS A007530 label is the author's and was not independently checked. The raw article carries thousands-commas throughout (a Style Guide no-comma deviation); this summary is comma-free. These are raw-article items, addressed only in an approved raw rewrite, with all data preserved byte-identical.
+- The author supplies the OEIS A007530 label. It was not independently checked.
 
 ---
 
-## Part B. File_50b Summary and Source Pointer
+### Part B. File_50b Summary and Source Pointer
 
-The content in this part preserves the current File_50b summary and source-pointer file, using the File_50c exact-token corrected replacement as the source.
+- Major operators: inherited from File_50a — naturalization `P_nat = P − 11`; Base-90 grid `V = round(P_nat / 90) × 90`; Civil clutch `Civil = V + 6`; three-state Diff `D = P_nat − V ∈ {0, +30, −30}`; P1 bypass (return civil AD 1). Added in File_50b: Key of 23 ratios (25/23, 70/69, 300/299; Capsule §1.14); three scales (×1 Civil, ×360 Sumerian, ×72 → 25920 Cosmic); Universal Four-Position Matrix (+0 / +60 / +215 / +275; Capsule §1.2); Three-Gear Protocol (G1 = 0 / G2 = +2 / G3 = +4 → 2456 / 2458 / 2460 BC; Capsule §1.16); cross-axis civil span `BC + AD − 1`; mod-210 framework (File_32) for the +30 / +60 bridge
+- Major modal states: three-state gear-selector (0 / +30 / −30); P2 naturalization-zero; P1 no-naturalization bypass; Civil / Sumerian-360 / Cosmic-25920 three-scale; Grid / Prophetic / Priestly three-rail; Naturalized vs Grid vs mod-210 (+30 / +60 bridge); Regular vs Cumulative target; four-position matrix; Three-Gear / Flood-Gear rail; Jachin / Boaz Pillar and AD 29515; micro / macro holographic scale
 
-File: File_50b
-Title: The Prime Quadruplet Chronology — Unified Harmonic System — Repository Summary and External-Source Pointer
-Status: Revised summary / external-source pointer; File_50c exact-token cross-file correction applied June 18 2026
-Primary domain: Prime; Methodological; Cosmological (typological)
-Traditions: MT; SP; LXX (Regular and Cumulative); SKL; Berossus (deep-time scale references)
-Canonical source: Markdown (repository-side summary); full raw form hosted externally — see §8
-Primary anchors: none introduced (civil dates such as 1446 BC are chronology outputs controlled in the Capsule / chronology files; grid and naturalized values are File_50a-derived)
-Related files: File_00; File_22; File_32; File_33; File_34; File_39; File_40; File_49; File_50a; File_50c; File_50d_50e; File_51a; Restart Capsule v11.15; State Vocabulary Register v1.17 §D.10 by File_50c dependency
-Major operators: inherited from File_50a — naturalization `P_nat = P − 11`; Base-90 grid `V = round(P_nat / 90) × 90`; Civil clutch `Civil = V + 6`; three-state Diff `D = P_nat − V ∈ {0, +30, −30}`; P1 bypass (return civil AD 1). Added in File_50b: Key of 23 ratios (25/23, 70/69, 300/299; Capsule §1.14); three scales (×1 Civil, ×360 Sumerian, ×72 → 25920 Cosmic); Universal Four-Position Matrix (+0 / +60 / +215 / +275; Capsule §1.2); Three-Gear Protocol (G1 = 0 / G2 = +2 / G3 = +4 → 2456 / 2458 / 2460 BC; Capsule §1.16); cross-axis civil span `BC + AD − 1`; mod-210 framework (File_32) for the +30 / +60 bridge
-Major modal states: three-state gear-selector (0 / +30 / −30); P2 naturalization-zero; P1 no-naturalization bypass; Civil / Sumerian-360 / Cosmic-25920 three-scale; Grid / Prophetic / Priestly three-rail; Naturalized vs Grid vs mod-210 (+30 / +60 bridge); Regular vs Cumulative target; four-position matrix; Three-Gear / Flood-Gear rail; Jachin / Boaz Pillar and AD 29515; micro / macro holographic scale
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; Repository_Change_Archive (non-controlling history).
+## File_50b — The Prime Quadruplet Chronology, Unified Harmonic System (Repository Summary and External-Source Pointer)
 
-# File_50b — The Prime Quadruplet Chronology, Unified Harmonic System (Repository Summary and External-Source Pointer)
-
-## 0. File-function
+### 0. File-function
 
 This file is the repository-side summary of File_50b and a pointer to its full raw form. The full File_50b — the complete prose of Parts I–VI, all worked examples, and the article's framing — is held externally as the source of record (§8), not carried in the repository, by author decision. This summary carries the generating rules, the specific derived numbers, and the conclusions densely enough to reconstruct the gist if the raw were lost (see the Reconstruction note in §1).
 
@@ -346,7 +340,7 @@ File_50b is the **interpretive synthesis layer** of the Prime branch: it reads t
 
 The explicit sub-file label "File_50b" is retained in the header and in claims so that existing dependency edges (File_00 source-history; File_33 → File_50a output; Capsule File_50-series scope) stay resolvable after the planned consolidation of File_50a–50e into a single File_50 hub.
 
-### 0.1 Claim-status control
+#### 0.1 Claim-status control
 
 Style Guide §2B labels as used here:
 
@@ -361,13 +355,13 @@ Style Guide §2B labels as used here:
 
 Primary-burden rule (§2B.3): the Naturalized Grid and the prime-to-chronology coincidences are a provisional organizing geometry, not an established chronological anchor. No structural inference or typological reading in File_50b carries a chronological claim on its own. The article's framing that the prime sequence "generates" or is the "source code" of ancient chronology is structural inference, not demonstrated causation. Per the registered prime-grid convergence restraint, convergence may be described as structurally significant but is not formal statistical proof absent a probability model; per the inherited-label guard, vivid source terms are preserved where not false but not promoted to proof status.
 
-## 1. The inherited engine and the +30 / +60 Terah bridge
+### 1. The inherited engine and the +30 / +60 Terah bridge
 
-### 1.1 Inherited operators (File_50a)
+#### 1.1 Inherited operators (File_50a)
 
 Every File_50b reading is built on four File_50a operators applied to the prime-quadruplet starts (OEIS A007530; `P = 5, 11, 101, 191, 821, 1481, …`): `P_nat = P − 11`; `V = round(P_nat / 90) × 90`; `Civil = V + 6`; `D = P_nat − V`. The Diff `D` is the gear selector, always 0, +30, or −30 for indices 2–100 (P1 excepted, bypass to AD 1). Three keys of 23 convert grid spans to other ledgers: 25/23 (Priestly / Ring, K336), 70/69 (Prophetic / Pinion, K360; e.g. 1260 → 1290 is the leap variant, and 70/69 is the exact ratio), 300/299 (Enochian / Spider, K364). Capsule §1.14.
 
-### 1.2 The +30 / +60 Terah bridge
+#### 1.2 The +30 / +60 Terah bridge
 
 Arithmetic fact: the +30-Diff primes among P1–P24 are P6, P10, P13, P16, P17, P20, P21, P23 (verified against the Diff column). The article reads the naturalized +30 as additive to the 30-rail already present in File_32's mod-210 tables, giving a combined +60 for these primes — aligned with Terah's +60 (Capsule §1.2 four-position matrix). The Terah +60 derivation: Genesis 11:26 names Terah a father at 70, but Acts 7:4 + Genesis 12:4 place Terah at 130 at Abraham's birth, so the 70 is the firstborn (Haran), giving Terah born 2296 BC (+60), Haran 2226 BC, Nahor 2196 BC, Abram 2166 BC (the three sons 30 years apart). Theological note for the firstborn reading; the dates are Capsule-controlled.
 
@@ -380,15 +374,15 @@ Each +30 prime's three civil readings (mod-210 / naturalized / grid) lock onto t
 | P13 | 13026 / 12996 / 12966 | 10800 | 30 × 360 (precession half-cycle, macro) |
 | P23 | 31746 / 31716 / 31686 | 29520 | 25920 + 3600 (Precession + Sar) |
 
-(Sons: Haran 2226, Nahor 2196, Abram 2166. Each prime's three civil values sit exactly 720 / 1260 / 10800 / 29520 above the three sons respectively.)
+(Sons: Haran 2226, Nahor 2196, Abram 2166. The P6 dates are 720 years later than the corresponding births. P10, P13 and P23 are respectively 1260, 10800 and 29520 years earlier.)
 
-### 1.3 Reconstruction
+#### 1.3 Reconstruction
 
-Regenerable from §1.1 with no external dependence: the full P1–100 table (sieve quadruplet starts; apply the four operators), every Diff state, and **every pure-prime span identity in §§2–6** (they are arithmetic on the naturalized, grid, and polarity-reflected coordinates plus fixed constants). **Not** regenerable here, and routed to the named source: the Appendix A civil targets (Capsule Appendix A / TargetRules), the cumulative-interim values (Cumulative Prime Table; File_50a §8), the Mod720 strike classifications and the SKL / Berossus epoch mechanics (File_50c; File_34), and the precessional constants 25920 / 51840 (File_39 / File_40). The pointer (§8) remains the source of record for the full prose and exact detail.
+Regenerable from §1.1 with no external dependence: the full P1–100 table (sieve quadruplet starts; apply the four operators), every Diff state, and **every pure-prime span identity in §§2–6** (they are arithmetic on the naturalized, grid, and polarity-reflected coordinates plus fixed constants). **Not** regenerable here, and routed to the named source: the article’s “Appendix A” civil targets (for permitted prime anchors see Capsule §1.18), the cumulative-interim values (Cumulative Prime Table; File_50a §8), the Mod720 strike classifications and the SKL / Berossus epoch mechanics (File_50c; File_34), and the precessional constants 25920 / 51840 (File_39 / File_40). The pointer (§8) remains the source of record for the full prose and exact detail.
 
-## 2. The index readings (P1–P24)
+### 2. The index readings (P1–P24)
 
-Index data are byte-identical to File_50a §1.1a (comma-free). Function and Appendix-A target are the File_50b interpretation. All Mod720 strike statuses (Tri-Node Strike / 0-Strike, Single Hit, Dual Hit, Double Dual Hit, Cluster Bracket) are **File_50c-controlled** and route there; they are not reproduced as File_50b claims.
+Indices 2–24 follow File_50a §1.1a. The P1 civil cell here applies the AD 1 bypass of §1.3. Function and Appendix-A target are the File_50b interpretation. All Mod720 strike statuses (Tri-Node Strike / 0-Strike, Single Hit, Dual Hit, Double Dual Hit, Cluster Bracket) are **File_50c-controlled** and route there; they are not reproduced as File_50b claims.
 
 | P | Orig | Nat | Grid | Civil BC | Diff | Function and Appendix-A target (structural inference / typological reading unless noted) |
 |---|---|---|---|---|---|---|
@@ -400,24 +394,31 @@ Index data are byte-identical to File_50a §1.1a (comma-free). Function and Appe
 | 6 | 1481 | 1470 | 1440 | 1446 | +30 | Mosaic Anchor, double rail: Grid → Exodus 1446 BC, Nat → Joshua's birth 1476 BC. Appendix A 1446 BC. |
 | 7 | 1871 | 1860 | 1890 | 1896 | −30 | Jubilee Master; P7 → Conquest = 490 (70 × 7). Appendix A 1406 BC (Conquest). |
 | 8 | 2081 | 2070 | 2070 | 2076 | 0 | Universal Joint; 2070 = 30 × 69 = 90 × 23; the Key-of-23 master. Appendix A 6 BC (Tri-Seal). |
-| 9 | 3251 | 3240 | 3240 | 3246 | 0 | Keystone; terminus of the First Man (A_Right 4176 BC − 930 = 3246; A_Right is the Capsule MT Year-6 +60 / Gear-3 state, not a Creation endpoint). Appendix A 946 BC (Solomon / Temple). |
+| 9 | 3251 | 3240 | 3240 | 3246 | 0 | Keystone; terminus of the First Man (A_Right 4176 BC − 930 = 3246; A_Right is the MT Year 6 opening with Terah +60. Reading 4174 BC as shifted to 4176 BC requires the separate conditional G3 comparison). Appendix A 946 BC (Solomon / Temple). |
 | 10 | 3461 | 3450 | 3420 | 3426 | +30 | Tithe; 180 greater than P9; 3450 = 1150 × 3. Appendix A 2456 BC (Flood Gear 1). |
 | 11 | 5651 | 5640 | 5670 | 5676 | −30 | Gateway: breach from Regular into Cumulative structure (packets of 490 and 1260). Appendix A 1446 BC (Exodus / Joseph). |
-| 12 | 9431 | 9420 | 9450 | 9456 | −30 | Watchers' Epoch (Jared); 4600 Watcher harmonic (File_18 Jared note; see Audit). Appendix A 2456 BC (7 millennia). |
+| 12 | 9431 | 9420 | 9450 | 9456 | −30 | Watchers' Epoch (Jared); 4600 Watcher harmonic. At Mod5, Jared to restored second Cainan gives 9456 − 4856 = 4600 (File_51a §8.4, table of multiples of 230). Jared to the Flood gives 9456 − 4836 = 4620. See File_18 §6A on the earlier caption. Appendix A 2456 BC (7 millennia). |
 | 13 | 13001 | 12990 | 12960 | 12966 | +30 | Precession half-cycle; 12960 = 180 × 72; mirrors P4 (180) at cosmic scale. Appendix A 2856 BC (Babel). |
 | 14 | 15641 | 15630 | 15660 | 15666 | −30 | Super-Creation node; Key-of-23 backbone (23 × 430). |
 | 15 | 15731 | 15720 | 15750 | 15756 | −30 | Square of Grace; 15750 × 2 = 31500 = 1260 × 25. |
-| 16 | 16061 | 16050 | 16020 | 16026 | +30 | Article: shares the 14610 Exodus constant with P6 (Audit: computed P6↔P16 span is 14580 on every rail). |
-| 17 | 18041 | 18030 | 18000 | 18006 | +30 | Hosea "Out of Egypt" (Hosea 11:1) scaled 25/23; → 6 BC. Appendix A 6 BC (article labels 430 × 42; Audit: 430 × 42 = 18060 vs the 18000 grid span). |
+| 16 | 16061 | 16050 | 16020 | 16026 | +30 | Article: shares the 14610 Exodus constant with P6 (Audit: computed P6↔P16 span is 14580 on like rails. File_36 §11.3 gives 16056 − 1446 = 14610 across the ordinary base and grid dates). |
+| 17 | 18041 | 18030 | 18000 | 18006 | +30 | “Out of Egypt” (Hosea 11:1). The grid date gives the `25/23` comparison. The “Stations of Sojourn” span of `430 × 42` uses the apparent date `18066 BC` from File_32. Both reach the Appendix A target of `6 BC`. See below. |
 | 18 | 18911 | 18900 | 18900 | 18906 | 0 | Completes the 1260 × 3 pattern of P7 / P11 / P12, scaled ×10. |
 | 19 | 19421 | 19410 | 19440 | 19446 | −30 | Deep-time seasonal shift; 12960 + 6480 = 19440 (grid). |
-| 20 | 21011 | 21000 | 20970 | 20976 | +30 | Creation Week / Flood clamp; dual state (21000 Creation/Jubilee; 20970 Prophetic/69). Article: P20 → Cumulative Creation 14006 = 7000 (Audit: span is 6994). |
-| 21 | 22271 | 22260 | 22230 | 22236 | +30 | Complex pair with P20: P20 grid + (−P21 grid) = 20970 + 22230 = 43200 = 21600 + 21600. |
+| 20 | 21011 | 21000 | 20970 | 20976 | +30 | Creation Week / Flood clamp; dual state (21000 Creation/Jubilee; 20970 Prophetic/69). Article: P20 → Cumulative Creation 14006 = 7000. The subtraction 21000 − 14006 = 6994 mixes a naturalized value and a date. File_32 §6 Part V gives 21006 − 14006 = 7000. |
+| 21 | 22271 | 22260 | 22230 | 22236 | +30 | Complex pair with P20: P20 grid − (−P21 grid) = 20970 + 22230 = 43200 = 21600 + 21600. |
 | 22 | 25301 | 25290 | 25290 | 25296 | 0 | (Carried in the master table; not separately developed in the raw §2.) |
 | 23 | 31721 | 31710 | 31680 | 31686 | +30 | Double Arch; western pillar spanning 61200 to the eastern Pillar Jachin (AD 29515): 31686 + 29515 − 1 = 61200. Appendix A AD 25 (Messiah Prime) / 4116 BC (MT Creation Lock). |
 | 24 | 34841 | 34830 | 34830 | 34836 | 0 | Sabbath Capstone; span to 536 BC = 34300 = 70 × 7 × 70. Appendix A 536 BC. |
 
-## 3. Structural architecture (raw Part III)
+**P17 and the two spans to 6 BC.** The grid and apparent dates serve different comparisons.
+
+- **Grid date · 18006 BC.** The interval to the Exodus is `18006 − 1446 = 16560`. Holding `18006 BC` fixed and expanding the span gives `16560 × 25/23 = 18000` years. This reaches `18006 − 18000 = 6 BC`.
+- **Apparent date · 18066 BC.** File_32 §6 Part V gives the ordinary P17 base `18041 − 5 = 18036 BC` and the apparent date `18036 + 30 = 18066 BC`. From this date, `18066 − 6 = 18060 = 430 × 42` years.
+
+The `60` years between the two starting dates follow the two steps of §1.2. The naturalized value `18030` stands `30` above the grid value `18000`. Adding `6` to each gives `18036 BC` and `18006 BC` respectively. The apparent rail adds the second `30` to `18036 BC`.
+
+### 3. Structural architecture (raw Part III)
 
 All spans below are arithmetic facts verified by script on the naturalized (Nat), grid (Grid), and polarity-reflected (−) coordinates; the readings attached to them are structural inference or typological reading.
 
@@ -425,7 +426,22 @@ All spans below are arithmetic facts verified by script on the naturalized (Nat)
 
 **Three-fold prophetic matrix (×3):** P6 Nat 1470 = 490 × 3 (Daniel 9); P4→P6 = 1290 = 430 × 3 (Daniel 12 / Ezekiel 4); P6→P7 = 390 (Ezekiel 4); P8→P9 = 1170 = 390 × 3; −P7→P7 grid = 1890 × 2 = 3780 = 1260 × 3; P10 Nat 3450 = 1150 × 3 and −P10→P10 = 6900 = 2300 × 3 (Daniel 8); 1335 × 2 = 2670 = P5 Grid 810 − (−P7 Nat −1860); 111 harmonic 3330 = P9 Nat 3240 − (−P3 Grid −90) = P7 Nat 1860 − (−P6 Nat −1470).
 
-**Index mimicry and Daniel's 483:** Quad 1 = {5, 7, 11, 13} points to indices P5 and P13; Quad 2 = {11, 13, 17, 19} points to P11 and P19. P5(Nat 810)→P11(Nat 5640) = 4830 = 483 × 10 (Daniel 9's 69 weeks); × 70/69 = 4900 (the full 70 weeks). Quad 1 span P5→−P13 = 810 − (−12990) = 13800 = 23 × 600; Quad 2 span P11→P19(Nat) = 13770, with the mod-30 gear supplying the missing 30 to reach the same 13800. (Audit: the article's "every mimicked span resolves to the 690 harmonic" example — P5→P19 = 18630 = 690 × 27 — uses P19's grid value 19440; P19's naturalized value gives 18600, not a multiple of 690. The universal claim holds only with per-span rail selection.)
+**Index mimicry and Daniel’s 483.** The outer members of Quad 1, `{5, 7, 11, 13}`, point to P5 and P13. Those of Quad 2, `{11, 13, 17, 19}`, point to P11 and P19. The naturalized P5 and P11 give `5640 − 810 = 4830 = 483 × 10`, ten times the 69 weeks of Daniel 9. Expanding by `70/69` gives `4900`, ten times the full 70 weeks.
+
+The author allows the `30` adjustment to be chosen separately for each comparison. State which coordinate each index supplies. For Quad 1, reflect the naturalized P13 to obtain `810 − (−12990) = 13800 = 23 × 600`. For Quad 2, the two naturalized values give `19410 − 5640 = 13770`. Keep P11 at `5640` and take P19 at its grid value `19440`. This adds the required `30` and gives `19440 − 5640 = 13800`. Moving P11 to its grid value as well would leave `19440 − 5670 = 13770`.
+
+**All six spans for these four coordinates.** One fixed selection works throughout this example. P5 (`810`), naturalized P11 (`5640`), reflected naturalized P13 (`−12990`) and grid P19 (`19440`) each leave remainder `120` on division by `690`. Their pairwise differences are therefore multiples of `690`.
+
+| Pair | Difference | Multiple of 690 |
+|---|---:|---:|
+| P5 and P11 | `5640 − 810 = 4830` | 7 |
+| P5 and −P13 | `810 − (−12990) = 13800` | 20 |
+| P5 and P19 | `19440 − 810 = 18630` | 27 |
+| P11 and −P13 | `5640 − (−12990) = 18630` | 27 |
+| P11 and P19 | `19440 − 5640 = 13800` | 20 |
+| −P13 and P19 | `19440 − (−12990) = 32430` | 47 |
+
+The claim about every span applies to these four signed coordinates. For example, using naturalized P19 in the P5 comparison would give `19410 − 810 = 18600`, which leaves a remainder of `660` on division by `690`.
 
 **Decimal calendrical matrix (P10 = 3450, ×10):** P10→P3 grid 90 = 3360 = 336 × 10 (Priestly year); P10→−P3 grid = 3540 = 354 × 10 (lunar year); P10→−P4 grid −180 = 3630 = 3600 + 30 (best-fit solar/Enochian proxy on the mod-30 lattice).
 
@@ -433,17 +449,17 @@ All spans below are arithmetic facts verified by script on the naturalized (Nat)
 
 **Millennial week (1 day = 1000 years):** P8 − (−P10) = 5520, × 25/23 = 6000 (the six days); P10 − (−P10) = 6900, × 70/69 = 7000 (the Sabbath rest); 13800 = 2 × 6900 and × 70/69 = 14000 = 2 × 7000 (index-mimicry confirmation). Conquest mirror across AD 1 (cross-axis `BC + AD − 1`): LXX Year 7 (5495 BC) to AD 1406 = 6900; MT Year 7 (4115 BC) to AD 1406 = 5520.
 
-**Central 360, holographic principle, three rails, mod-7:** P4 − (−P4) = 360 (the "Year of the Lord"; omitting it collapses 288360 to 288000 = 2 × 144000 — the 288360 total is a lattice sum, not independently reverified here). Each major block (270, 360, 1260/1290, 1440, 490) recurs across scales (holographic, structural inference). Every prime carries Grid / Prophetic / Priestly readings, the ±30 toggling 360-based and 7-based systems (structural inference / typological reading). Mod-7 filter (arithmetic fact): a quadruplet start cannot be ≡ 5 (mod 7); the article's separate "Residue 0 and 2 dominance" claim is about chronology outputs, not File_50a's own columns, and routes to the chronology files and Capsule §1.5 (see Audit).
+**Central 360, holographic principle, three rails, mod-7:** P4 − (−P4) = 360 (the "Year of the Lord"; omitting it collapses 288360 to 288000 = 2 × 144000 — the 288360 total is a lattice sum, not independently reverified here). Each major block (270, 360, 1260/1290, 1440, 490) recurs across scales (holographic, structural inference). Every prime carries Grid / Prophetic / Priestly readings, the ±30 toggling 360-based and 7-based systems (structural inference / typological reading). Mod-7 filter (arithmetic fact): a quadruplet start above 5 cannot be ≡ 5 (mod 7); the article's separate "Residue 0 and 2 dominance" claim is about chronology outputs, not File_50a's own columns, and routes to the chronology files and Capsule §1.5 (see Audit).
 
-## 4. The Danielic precession (Scale 3; raw Part IV)
+### 4. The Danielic precession (Scale 3; raw Part IV)
 
-The article translates the foundational blocks to the precession scale (× 72). Arithmetic facts: 30 × 72 = 2160 (one zodiacal age; 2886 BC − 726 BC = 2160); 90 × 72 = 6480 (one precession quarter; 268566 − 262086 = 6480); 720 × 72 = 51840 (the SKL measuring rod); 262086 BC (SKL-1 Adam) − 2886 BC = 259200 = 5 × 51840; P13 grid 12960 = 180 × 72 and −P13→P13 = 25920 (the Great Year); the Scale-3 transmission gear P47 + (−P35) = 248400, × 70/69 = 252000 = 2 × 126000 (the Key of 23 stepping the 2300-structure to the 1260-structure). The constants 25920 and 51840, and the SKL-2 variant Adam 268566, are not Capsule tokens and route to File_39 / File_40 (precession) and File_34 (SKL); see Audit.
+The article translates the foundational blocks to the precession scale (× 72). Arithmetic facts: 30 × 72 = 2160 (one zodiacal age; 2886 BC − 726 BC = 2160); 90 × 72 = 6480 (one precession quarter; 268566 − 262086 = 6480); 720 × 72 = 51840 (the SKL measuring rod); 262086 BC (SKL-1 Adam) − 2886 BC = 259200 = 5 × 51840; P13 grid 12960 = 180 × 72 and −P13→P13 = 25920 (the Great Year); the Scale-3 transmission gear P47 − (−P35) = 165690 − (−82710) = 248400, × 70/69 = 252000 = 2 × 126000 (the Key of 23 stepping the 2300-structure to the 1260-structure). For 25920 see Capsule §1.20.7. Section 8.2 lists 268566 BC as the Long Alulim date. Here 51840 follows from 720 × 72. File_34 controls the SKL dates.
 
-## 5. The micro scale (Christological ground zero; raw Part VI)
+### 5. The micro scale (Christological ground zero; raw Part VI)
 
 The holographic claim runs downward as well: the macro blocks appear as literal day-counts in the Nativity window (typological reading on verified arithmetic). 5.75 years (6 BC April 1 to AD 1 January 1, the P2→P1 clutch) × 360 = 2070 days (P8 at the micro scale); 2070 + 90 (P3) = 2160 = 6 × 360 (the six-year / six-day clutch; the foundational anchors differ by 11 − 5 = 6). The mod-30 gear is lived in both days and years: 30 days (firstborn redemption / Levitical census, Numbers 3:15, 18:16) and 30 years (Jesus begins his ministry — Luke 3:23 reads "about thirty"; see Audit). The 720-day block appears as Herod's "two years and under" (Matthew 2); the 1260-day block as the woman's wilderness flight (Revelation 12). The primordial coordinates 0 / 90 / 180 (P2 / P3 / P4) read as gestation days (conception / first / second trimester).
 
-## 6. Epistemic status and permitted claims
+### 6. Epistemic status and permitted claims
 
 File_50b is the interpretive layer; it is not proof of a causal or historical relationship between prime-quadruplet structure and biblical or Sumerian chronology. Bounded claims: (a) for the tested indices, the span identities of §§2–6 hold exactly as arithmetic on the naturalized / grid / polarity coordinates — verified; (b) the resulting civil landings and the harmonic-key conversions coincide with named chronology nodes (Exodus 1446, Conquest 1406, the Millennial 6000 / 7000 frames, the 9890 = 23 × 430 Regular↔Cumulative separation) — coincidence with chronology controlled elsewhere, not derivation of it.
 
@@ -451,45 +467,39 @@ File_50b is the interpretive layer; it is not proof of a causal or historical re
 - Range bound: the three-state regularity and the index identities are verified for the indices used (P1–P24, with §3.2 / §4 reaching P19 / P35 / P47); they are not asserted for all `n`.
 - Interpretive layers (three scales, three rails, holographic principle, "primes generate chronology") are structural inference and do not carry chronological burden on their own (§0.1).
 
-## 7. Cross-file relationships and dependency boundaries
+### 7. Cross-file relationships and dependency boundaries
 
 - **File_50a** is the geometric data layer this file reads; operators and the verified state distribution are inherited from it. File_50a §1.1a now carries the full 100-row master table; File_50b carries only the P1–P24 subset (§2) and points to File_50a for the rest.
 - **File_50c** controls every transmission and deep-time mechanic: the Bipartite Grid Landing operator (Mod720 Funnel), the Dual-Polarity 0-Strike, the Sparsity Proof, and Cluster Compression. All Mod720 strike statuses in the raw route there and are not File_50b claims. Exact-token correction after File_50c pressure testing: `Bipartite Grid Landing` and `0-Strike` were already control-attested before File_50c registration, while the composite `Dual-Polarity 0-Strike`, `Sparsity Proof`, and `Cluster Compression` route through File_50c and State Vocabulary Register v1.17 §D.10. File_50a input vocabulary now routes through State Vocabulary Register v1.17 §D.16. Restart Capsule v11.15 §7.1a / §7.2 now carries the File_50a route, Bipartite Grid Landing operator, and half-step tie convention. Preserve the File_50c routing; do not repeat the older blanket absence statement.
-- **Capsule** controls the chronology this file lands on: §1.2 (Universal Four-Position Matrix, the +60 Terah variant), §1.3 (Creation baselines MT 3899 / SP 4199 / LXX 5279 and Year-6 anchors 4116 / 4416 / 5496), §1.4 (Entry Duality; the 1876 BC super-anchor), §1.14 (Key of 23 ratios), §1.16 (Three-Gear Protocol; 2456 / 2458 / 2460), §4 (SKL / Berossus tiers 20886 / 21606, 27366 / 28086, 33846 / 34566), and Appendix A (Core constants; the prime-to-civil "Appendix A Target" map via locked spans). `A_Right = 4176 BC` is the Capsule MT Year-6 +60 / Gear-3 state.
+- **Capsule** controls the chronology this file lands on: §1.2 (Universal Four-Position Matrix, the +60 Terah variant), §1.3 (Creation baselines MT 3899 / SP 4199 / LXX 5279 and Year-6 anchors 4116 / 4416 / 5496), §1.4 (Entry Duality; the 1876 BC super-anchor), §1.14 (Key of 23 ratios), §1.16 (Three-Gear Protocol; 2456 / 2458 / 2460), §1.18 (prime anchors and locked spans), §7.1a (grid and bypass), §8 (SKL and Berossus), and Appendix A (core constants). File_50c Appendix A gives the SKL and Berossus pairs 20886 / 21606, 27366 / 28086 and 33846 / 34566 BC. `A_Right = 4176 BC` is the MT Year 6 opening with Terah +60. The G3 application to the endpoint is conditional under Capsule §1.3a.
 - **File_34** controls full SKL / Berossus derivation (the deep-time epoch mechanics, the SKL-2 variant Adam 268566). **File_39 / File_40** carry the precessional machinery and constants (6480, 25920, 51840; the sextuplet). **File_22** controls the Cumulative-Regular Decimal Bridge (the 9890 = 23 × 430 separation). **File_33** consumes File_50a output. **File_21 / File_41** carry the Jachin / Boaz Pillar and AD 29515. **File_11** carries the Three-Gear Protocol (Capsule §1.16). The **Cumulative Prime Table** (Interim Cum Sum column; referenced at the File_49 page) is the home of the raw §2.4 "P5 Interim" value.
-- **File_00** carries the File_50b publication URL in its source-history table.
-- **Register**: File_50a Naturalized Master Table / Base-90 Grid vocabulary routes to State Vocabulary Register v1.17 §D.16. File_50c vocabulary routes to State Vocabulary Register v1.17 §D.10 when active. File_50b still has no separate File_50b modal-state entry; the Naturalized Grid extends File_32 but must not be retrojected into File_32's ordinary operators.
+- **Register**: File_50a Naturalized Master Table / Base-90 Grid vocabulary routes to State Vocabulary Register §D.16. File_50c vocabulary routes to State Vocabulary Register §D.10 when active. File_50b still has no separate File_50b modal-state entry; the Naturalized Grid extends File_32 but must not be retrojected into File_32's ordinary operators.
 
 Dependency note: all civil dates are chronology outputs controlled in the Capsule / chronology files; File_50b lands on them, it does not derive them. The naturalization, grid, and Civil-clutch operators are File_50a-local; the +30 / +60 bridge mixes File_50a (naturalized) and File_32 (mod-210) coordinates and must be cited as such if reused.
 
-## 8. Pointer to the full raw article
+### 8. Pointer to the full raw article
 
 Full raw File_50b — Parts I–VI in full prose, all worked examples, and the article's framing — is held at:
 
 https://490d.com/file_50b-the-prime-quadruplet-chronology-unified-harmonic-system-v2-1/
 
-Source of record for all detail not reproduced here. Per the repository link-normalization plan, this conformed file points to the current publication URL; update the link only if the page is divided or relocated, without altering content.
+This article is the source of record for details omitted here.
 
 ## Audit notes
 
-- Verification scope and method: this summary regenerated the full P1–100 table from the §1.1 operators (sieve quadruplet starts, apply the four operators) and machine-checked every span identity in §§2–6 against it, plus the cumulative-framework anchors against the File_18 MT Cumulative (Long) Chronology Table. All P1–24 index values reproduce; every span identity above verifies except the §3.2 rail-selection item below. The raw's prose, the Appendix A target values, the Mod720 strike statuses, and the SKL deep-time mechanics were not re-derived here; they route to the raw, the Capsule, and File_50c / File_34 respectively.
-- §3.2 P5→P19 rail switch: the article's claim that "every span between the mimicked indices resolves to the 690 harmonic" uses P19's grid value (19440) for P5→P19 = 18630 = 690 × 27 while using P19's naturalized value (19410) for the adjacent P11→P19 = 13770. P5→P19 on the naturalized rail is 18600, not a multiple of 690. The individual numbers are each correct; the universal claim and the undisclosed nat↔grid switch are the issue. Author-decision item.
-- §2.16 P16 "shares the 14610 Exodus constant with P6": the computed P6↔P16 span is 14580 on every rail (grid, naturalized, mod-210); 14610 (= 40 × 365.25) differs by 30. Either a label slip (14580) or an unstated +30 gear step. Author-decision item.
-- §2.17 P17 "430 × 42 Stations of Sojourn" resolving to 6 BC: 430 × 42 = 18060, but the P17→6 BC span is 18000 (grid); off by 60. Author-decision item.
-- §2.20 P20 → Cumulative Creation "= 7000": against File_18's verified Creation 14006 BC, the span is 6994 (21000 − 14006). Exactly 7000 requires the round 14000 or P20 = 21006 (the +6 clutch); the text states 7000 as exact. Author-decision item.
+- Verification scope and method: this summary regenerated the full P1–100 table from the §1.1 operators (sieve quadruplet starts, apply the four operators) and machine-checked every span identity in §§2–6 against it, plus the cumulative-framework anchors against the File_18 MT Cumulative (Long) Chronology Table. All P1–24 index values reproduce. The six differences in the index comparison use the signed coordinates specified in §3. The raw's prose, the Appendix A target values, the Mod720 strike statuses, and the SKL deep-time mechanics were not re-derived here; they route to the raw, the Capsule, and File_50c / File_34 respectively.
+- **§3.2 · P19 and the 690 harmonic.** The author permits selection by comparison. The naturalized P19 value `19410` shows why a `30` adjustment is needed. The grid value `19440` gives both `27 × 690` from P5 and `20 × 690` from naturalized P11. Section 3 shows all six differences for the selected coordinates.
+- **§2.16 · P16 and the Exodus.** The difference between P16 and P6 on the same grid is `16026 − 1446 = 14580`. The naturalized values and the ordinary base dates give the same difference. The 14610 years in File_36 §11.3 run from the P16 base date to the P6 grid date, `16056 − 1446 = 14610 = 40 × 365.25`.
+- **§2.17 · P17 and the 42 Stations of Sojourn.** The author confirms the apparent P17 date in File_32 §6 Part V. The `18060` years to `6 BC` belong to `18066 BC`. The grid date `18006 BC` gives the separate `18000` years of the `25/23` calculation above.
+- **§2.20 · P20 and Cumulative Creation.** P20 has naturalized value `21000`. Adding 6 gives the base date 21006 BC in File_32 §6 Part V. Thus `21006 − 14006 = 7000`. Subtracting the BC date from the naturalized value gives 6994 by mixing units.
 - §2.21 / +30-bridge "×10 basis (21660)" for P20 + (−P21) = 43200 = 21600 + 21600: 21660 ≠ 21600 (off by 60). Loose ×10 analogy.
-- P1 / P2 clutch: the raw labels the P1↔P2 gap "6 years" yet states "AD 6 (True Zero): 6 BC + 6 = AD 6"; under no-year-0, 6 BC + 6 years = AD 1 and 6 BC → AD 6 is an 11-year cross-axis span. Same tension recorded for File_50a; carried as the open item, not resolved here.
-- Stale internal version line: the raw's Status reads "Verified against … Restart Capsule (v10.1)"; the public-clean source now routes to Restart Capsule v11.15 and State Vocabulary Register v1.17. Raw-side; mechanical to refresh in any raw rewrite.
-- Capsule-token gaps (route, do not treat as repository anchors): 268566 (SKL-2 variant Adam) → File_34; 51840 and 25920 (precession constants) → File_39 / File_40; the three-gear gate is Capsule §1.16-governed under Shem Superposition but the raw's "Genesis 11:10" verse citation is not in the Capsule (Gen 11:10 is the Shem genealogy verse — plausible, not asserted). Luke 3:23 reads "about thirty," softening the raw's "the exact age."
-- Appendix A targets: "Appendix A Target" is a confirmed Capsule term (Appendix A = Core constants; locked spans S, TargetRules). The specific per-prime target values (3606, 2066, 6 BC, 946, 2456, 2856, 536, AD 25 / 4116, etc.) were not individually re-verified against Appendix A's contents here; route to Capsule Appendix A.
+- **P1 and P2.** The article says “6 BC + 6 = AD 6” under its “AD 6 (True Zero)” label. Six elapsed civil years from 6 BC reach AD 1. AD 6 is eleven years from 6 BC. See Part A §1.3 and File_77 Appendix A.1. The 5.75 years in Part B §5 use specific calendar dates (Capsule §7.4).
+- **Source references.** File_34 and Capsule §8.2 give 268566 BC. Files 39 and 40 carry the precession comparison of 51840 and 25920. Capsule §1.5 cites Genesis 11:10 for Shem’s age at Arphaxad’s birth. Section 1.16 controls the Gears. Luke 3:23 reads “about thirty”, qualifying the article’s “the exact age”.
+- **Appendix A targets.** Capsule §1.18 uses the term “Appendix A Target” and distinguishes it from the list of permitted prime-vector anchors. Its Appendix A supplies core constants. The article supplies the individual assignments in Part B §2, including 3606, 2066, 6 BC, 946, 2456, 2856, 536, AD 25 and 4116. They have not all been independently checked here.
 - Mod-7 "Residue 0 and 2 dominance": File_50a established this is not supported by the prime columns (dominant naturalized residues are 0 and 5) and ties it to chronology outputs and Capsule §1.5; carried as the article's claim, routed there, not adopted as a File_50b result.
 - §7 distribution (File_50a item): the File_50a raw §7 prints 37 / 31 / 31 ("perfectly balanced"); the verified Diff-column count is 35 / 34 / 30. File_50b does not carry the distribution; noted for context only.
 - Raw §2.4 Revelation-12 chiasm (270–1290–270): not reproduced in this summary, by author direction. Its "P5 Interim" value is sourced to the Cumulative Prime Table's Interim Cum Sum column (File_50a §8); the two reproducible legs (Joshua 1476 → P4 186 = 1290; P3 gap 90 → −P4 gap −180 = 270) verify. Recorded for traceability only; see the raw.
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
+Independent enumeration confirms all 100 starts, all transformed columns and the 24 repeated entries with the bypass applied. Differences among P2–P100 number 35 at zero, 34 at +30 and 30 at −30. Part B §3 uses grid P19 with P5, naturalized P11 and reflected naturalized P13 for the six multiples of 690. Part B §2 uses the apparent P17 date for the 42 × 430 comparison. The P16 and P20 results can each be reproduced using a named date from the earlier prime studies. These reconstructions leave the external article’s intended choices for those two examples uncertain.

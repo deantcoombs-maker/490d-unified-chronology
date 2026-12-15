@@ -1,24 +1,34 @@
 File: File_27
-Title: The Cosmic Gestation
-Legacy source title: FILE 27: THE COSMIC GESTATION (The Great Year)
-Entity: Cosmic Gestation / Great-Year Birth Coordinate
-Classification: Grand Unification / Precessional Abridgment
-Status: Revised; abridgment/consolidation pass complete; pressure tested; File_34 post-final citation-control update applied and focused pressure tested June 3 2026
-Pressure-test status: Current; publication-clean verification complete; post-revision pressure test and File_34 focused citation-control test retained.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Primary domain: SKL; Prophetic; Calendar; Comparative; Theological
-Traditions: SKL; MT; Exodus / Mosaic; Creation bookend by dependency
-Canonical source: Markdown
-Primary anchors: 27366 BC; 20886 BC; 1446 BC; 6480; 19440; 25920; 270; 90; 72; 360; 3 months; 3.5 days; 3.5 years
-Related files: File_00; File_02; File_05; File_16; File_21; File_23; File_24; File_25; File_26 by dependency; File_34; File_51a; File_54; Restart Capsule v11.15; 490d Repository Style Guide v2.5; Project Procedures v3.2
-Major operators: same-side BC subtraction; precessional-day display `72`; schematic 30-day month register; `270 × 72 = 19440`; `90 × 72 = 6480`; `360 × 72 = 25920`; `270 = 9 × 30`; `90 = 3 × 30`; `19440 + 6480 = 25920`; `27366 − 20886 = 6480`; `20886 − 1446 = 19440`; `27366 − 1446 = 25920`
-Major modal states: File_27 abridgment state; Sumerian A / SKL Short physical state; Sumerian B / SKL Long physical state; primary `1446 BC` Exodus state; precessional nine-month Exodus state; hidden three-month scale state; Great-Year / Platonic-Year display state; Mosaic hiding state; Aaron/Moses `L = 3.5` phase-resolved branch; Creation bookend by File_21 dependency; File_23 SKL fractional-payload dependency; File_24 SKL Short / Long complementary-variant dependency; File_25 / File_26 Decimal Invariance dependency not locally opened; File_34 post-final citation-control state
-Major claim-status labels: textual datum; arithmetic fact; structural inference; typological reading; theological note; providential synchronization; dependency-controlled; audit note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; prior finalized File_27 source; File_02; File_05; File_21; File_23; File_24; File_25; File_26; File_34; File_51a; File_54; Repository_Change_Archive (non-controlling history).
 
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
+Title: The Cosmic Gestation
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
+Primary domain: SKL; Prophetic; Calendar; Comparative; Theological
+
+Traditions: SKL; MT; Exodus / Mosaic; Creation bookend by dependency
+
+Canonical source: Markdown
+
+Revision basis: Repository_Change_Archive · File_27
+
 # File_27 — The Cosmic Gestation
+
+**Reading the study.** File_27 §§1–2 condenses the interval between the two SKL Flood dates and the interval from the Short Flood to the Exodus into one schematic Great Year.
+
+The full cycle begins at the Long Flood date of 27366 BC. The nine months of §1 begin at the Short Flood date of 20886 BC. Both counts end at 1446 BC, with each schematic month representing 30 × 72 or 2160 years. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -70,15 +80,13 @@ A shared value such as `3`, `3.5`, `90`, `270`, `6480`, `19440`, `25920`, or `14
 Abridgment rule:
 Because this file is a deliberate abridgment of the preceding File_23 through File_26 chain, it may restate values and claims already developed elsewhere. Repetition is not a defect unless it collapses state, operator, or dependency boundaries.
 
-Publication-cleanup note:
-This public-clean source preserves the Revised, pressure-tested, and File_34 focused-pressure-tested status in the header. Detailed pass logs, pressure-test records, bounded update records, and replacement-workflow notes are archived rather than repeated in the public body.
 ## 0.1 Working state register
 
 The following states are active in `File_27`. They are simultaneous, non-competing states unless a local section explicitly narrows the working state.
 
 | State | Primary values / forms | Node-class / function | Handling in `File_27` |
 |---|---:|---|---|
-| File identity state | `File_27`; The Cosmic Gestation | Grand Unification / Precessional Abridgment | Revised as a compact Markdown source file. Pressure tested after the abridgment/consolidation pass. |
+| File identity state | `File_27`; The Cosmic Gestation | Grand Unification / Precessional Abridgment | See the current header. |
 | Abridgment state | File_23 through File_26 chain | compressed bridge / retrieval index | Treat as a summary and cross-reference file. Do not require it to re-prove the preceding four files. |
 | File_34 post-final citation-control state | `File_34 Final; post-final pressure tested` | full SKL / Berossus derivation and Appendix B dependency boundary | `File_27` uses File_34 for source-control behind the visible Great-Year display, but it does not open File_34 Appendix B corridor, Pillar, or Sanctuary Fractal machinery locally. |
 | Sumerian A / SKL Short physical state | `20886 BC` | SKL Short Flood / Kish beginning rail | Gestation-phase opening coordinate. Controlled by `File_02`, `File_21`, `File_24`, and `File_34`. |
@@ -102,7 +110,7 @@ The following states are active in `File_27`. They are simultaneous, non-competi
 | §2 | Records the Hidden Phase and Great-Year completion | Sumerian B / SKL Long; `90 × 72`; `360 × 72` |
 | §3 | Records the Creation Bookend addendum | File_21 Theorem 35.5 dependency; Creation Alpha / Exodus Omega |
 | §4 | Gives the AI cross-reference vector and system checks | File_00; File_02; File_05; File_16; File_21; File_23; File_24 |
-| §5 | Records audit notes, unresolved issues, and archive-routing note | dependency control; audit retention; archive routing |
+| §5 | Records audit notes and unresolved issues | Dependency control and audit notes |
 
 ## 0.3 Claim-status note
 
@@ -224,6 +232,8 @@ The span and factorization are arithmetic facts. The link to Moses' hidden `3` m
 
 The source originally labels this as “Pre-Flood.” In the revised state language, it is the Sumerian B / SKL Long to Sumerian A / SKL Short Flood-rail separation. It is hidden relative to the visible gestation phase because the File_27 gestation phase begins at `20886 BC`, while the full Great-Year cycle begins at `27366 BC`.
 
+File_34 §4.2 distinguishes the 6480 years between the Flood dates from the 6530 years between the two reign totals. The totals are 24510 and 17980. Their difference includes the additional 50 years at the other end of the lists.
+
 Audit note:
 The phrase “Pre-Flood” is retained as source-language orientation but should not be treated as a generic pre-Flood chronology. The executable state is the SKL Short / Long separation `27366 − 20886 = 6480`.
 
@@ -284,6 +294,8 @@ Aaron/Moses phase-resolved branch = 3.5 years
 
 Claim-status:
 The `90`-year Creation-side value is dependency-controlled by `File_21`. The `3.5`-day Creation midpoint is a typological / theological reading tied to the creation of the heavenly lights and the activation of the time system. The Exodus-side `3` months and `3.5` years are dependency-controlled by `File_23`, `File_22`, and related Aaron/Moses phase-state files.
+
+The two columns pair quantities with different units. At Creation, 90 counts years and 3.5 counts days. In the Mosaic comparison, the three months give 90 schematic days and the interval from 1530t BC to 1526n BC gives 3.5 years.
 
 Structural inference:
 The end of the Pentateuchal timeline in the Exodus field mathematically mirrors the beginning in the Creation field. This supports the Fractal Self-Constraint Principle without requiring `File_27` to rederive the full Creation Bookend theorem.
@@ -353,17 +365,7 @@ No formal Mirror, inverse-number, Residue Protocol, Rounded Scaffold, or Decimal
 |---|---|
 | Full SKL / Berossus derivation | Dependency-controlled by `File_34`; not rederived in `File_27`. |
 | File_26 direct execution | Dependency-controlled; `File_27` acknowledges File_26 adjacency but does not execute File_26's extended circuits. |
-| Pressure testing | Resolved in this version. Post-revision pressure testing is complete; no local arithmetic, modal-state, dependency-boundary, or Style Guide blocker was identified. |
-| Publication status | Revised Markdown source produced. Final publication state remains author-controlled. |
 
-No local arithmetic blocker is identified in the visible `File_27` arithmetic.
+## Scope of the argument
 
-## Revision and archive note
-
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
+At 72 years per precessional day, the first interval gives 90 days and the second gives 270. Dividing by 30 gives three and nine months. Their sum and the direct 25920 years in §2.2 are two checks of the same endpoints. The connection with Moses’ hiding and Israel’s birth is typological. In §3 the midpoint of seven days and the interval between Aaron and Moses use different units.

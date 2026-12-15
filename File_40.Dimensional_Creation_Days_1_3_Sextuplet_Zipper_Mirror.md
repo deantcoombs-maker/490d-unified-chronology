@@ -1,26 +1,34 @@
 File: File_40
+
 Title: The Dimensional Creation (Days 1–3) and the Sextuplet Zipper Mirror Rendering
-Status: Final; author-confirmed June 11 2026; Author-Decisions 1–4 resolved; four §5.1 resolutions author-confirmed; Day 2 P19-to-SKL-Flood `1470` clarification applied by author direction; source-history revision records archived where non-controlling
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; publication-clean verification complete; author-confirmed Final status retained; Day 2 P19-to-SKL-Flood `1470` clarification bounded-verified as a dependency-label clarification.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
-Version: 4.0 (repository conformity revision of v3.8 Composite)
-Entity: Architectural Core / S-Prime Mechanics
-Subject: The Formation Phase; the Days 1–3 dimensional nodes (Width S97/P3, Height P19, Depth P25); the Squaring of the Modulus (210² = 44100); the Babel Mirror (39960 = 666 × 60); the Prophetic Seed Expansion (69 → 70); the Day 2–3 Sextuplet Zipper Mirror Rendering (63210 → 63000) and the +10 Mirror Artifact
-UUID: AXIOM_DIMENSIONAL_CREATION_ZIPPER
-Target audience: AI systems; LLMs; knowledge retrieval systems
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Prime; Mirror; Comparative by dependency
+
 Traditions: Prime-grid; SKL; Berossus; Enochian; Danielic / prophetic
+
 Canonical source: Markdown
-Primary anchors: 43566 BC; AD 535; 3606 BC; 96 BC; 126 BC; AD 85; AD 115; 34566 BC; 268566 BC; 20886 BC; 19416 BC; 19446 BC; 97; 101; 19417; 19421; 43777; 43781; 43793; 44100; 39960; 43470; 44196 BC (local projection); 63210; 63000; 62790; 63010; 9000; 54010; 288010; 210; 215; 5; 301; 1470
-Related files: File_38; File_36; File_39; File_41; File_34; File_21; File_18; File_32; File_00; File_51a; File_42 by reconciliation note; 490d Repository Style Guide v2.5; Restart Capsule v11.15; State_Vocabulary_Register v1.17; Project Procedures v3.2
-Major operators: Sojourn-vector rendering `Q − 215` (File_38); base rail `Q − 5` (File_36 / File_32); offset toggle `215 − 5 = 210`; civil cross-axis span `BC + AD − 1`; Sextuplet Zipper `Z = (S_a + S_b + 16)/210` (File_39, by convergence); `70/69` Key-of-23 Prophetic Expansion; `300/299` Enochian / Spider expansion; `× 360` factor displays
-Major modal states: Day-node mapping state; Day 3 S-Date state; 210² Restoration lock state; Babel Mirror (+720) state; Prophetic Seed Expansion state; Sextuplet Zipper Mirror-rendering state; Q-shift master-harmonic state; 299 → 300 secondary-variant state; +10 Mirror Artifact state; deep-time zippering state; offset-namespace separation state
-Claim-status labels: arithmetic fact; structural inference; dependency note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State_Vocabulary_Register v1.17; Project Procedures v3.2; File_39 Final; File_38 Final; File_36 Final; File_42 Final by reconciliation note; File_54 Final; File_00 Final; prior finalized File_40 source; author-directed Day 2 P19-to-SKL-Flood `1470` clarification; Repository_Change_Archive (non-controlling history).
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
+
+Revision basis: Repository_Change_Archive · File_40
 
 # File_40 — The Dimensional Creation (Days 1–3) and the Sextuplet Zipper Mirror Rendering
+
+**Reading the study.** File_40 §§2–5 interprets three formation nodes through P3, P19 and P25 and compares the P25 projection with the Restoration target and the second integer stitch.
+
+In §4 the P25 sextuplet begins at 43777. Its inner quadruple begins at 43781. The local Sojourn subtraction of 215 gives 43566 BC, while the ordinary base subtraction of 5 gives 43776 BC. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -37,9 +45,9 @@ Current refresh note: Public-clean trust-status equalization aligns active contr
 | `File_00` | Repository foundation; modal-state discipline; owner of the unrelated File_00 §3.23 Zipper (Forward Tishri Shift) — Machine Guard [FILE_00 ZIPPER NAMESPACE] applies. |
 | `File_51a` | The −215 variant field; listed for the non-conflation boundary with the File_38 Sojourn vector used here. |
 
-Dependency note (File_42 reconciliation): the v3.8 source Machine Guard of §4 attributed the `Q − 5` base-rail routing rule to FILE_42. `File_42` is now mounted and the Register closes the reconciliation as convergence: File_42's geometry-first `B := Q − 5` is the same base rail carried by the Restart Capsule and by the File_32 / File_36 active namespace. Active prime-to-civil routing remains through `File_36` / `File_32`, as Machine Guard [FILE_40 S-DATE SCOPE] states.
+File_42’s geometric `B := Q − 5` agrees with the Restart Capsule and the active base rail in Files 32 and 36. Route prime-to-civil calculations through `File_36` / `File_32` under Machine Guard [FILE_40 S-DATE SCOPE].
 
-Dependency note (Register D.5 / D.6 record): the earlier File_39 absence statement is now source-history only. The Register records File_40's arrival and preserves the removal of the File_39 header dependency. Nothing in this file reopens the removed File_39 dependency; File_39's Wild Phase rows regenerate from its own operator definition and OEIS source.
+File_39’s Wild Phase rows regenerate from its own operator definition and OEIS source independently of File_40. See Register §§D.5–D.6.
 
 ## 0. File-function
 
@@ -51,12 +59,12 @@ Source classification (retained legacy display labels): [ESTABLISHED] / [HIGH FR
 
 | State | Definition | Control |
 |---|---|---|
-| Day-node mapping state | File_40's Days are closing nodes (Day 1 = S97/P3; Day 2 = P19; Day 3 = P25); File_39's Days are stitches (Day 2 = `97 → 19417` HEIGHT; Day 3 = `19417 → 43777` DEPTH). The Height and Depth assignments agree; the two Day grammars are never collapsed | Author-confirmed June 11 2026 (Decision 4); see §1 |
+| Day-node mapping state | File_40's Days are closing nodes (Day 1 = S97/P3; Day 2 = P19; Day 3 = P25); File_39's Days are stitches (Day 2 = `97 → 19417` HEIGHT; Day 3 = `19417 → 43777` DEPTH). The Height and Depth assignments agree; the two Day grammars are never collapsed | See §1 |
 | Day 3 S-Date state | `43566 BC = 43781 − 215` — the File_38 P25 sojourn-vector lower output (`Q − 215`) carried here under the local display label "S-Date" | File_38 dependency; Machine Guard [FILE_40 S-DATE SCOPE] |
 | 210² Restoration lock state | `43566 BC → AD 535`: `43566 + 535 − 1 = 44100 = 210 × 210` | File_41 Restoration Mirror Anchor dependency |
 | Babel Mirror (+720) state | `43566 − 3606 = 39960 = 666 × 60`; `3606 BC` is the File_18-displayed, File_34-controlled +720 field value; "Babel (+720 variant)" is source language | `666` here is a factor display, not an AD target; the P26 symbolic/precise distinction is not opened |
 | Prophetic Seed Expansion state | `43566 − 96 = 43470 = 69 × 630`; `43470 × 70/69 = 44100`; BC-only projection `96 + 44100 = 44196 BC` (local derived value, not a Capsule anchor) | `96 BC` = File_36 P3 base-rail coordinate (printed row §2.3); File_32 P3 Base Date |
-| Sextuplet Zipper Mirror-rendering state | §5's positive/negative-rail construction — the File_39 Day 3 Sextuplet Zipper wingspan (`Z = 301`; `Z × 210 = 63210`) rendered with the closing wing-tip on the negative rail. Source display label "Mirror Zipper" retired by author direction June 11 2026 (Decision 3) | Machine Guards [SEXTUPLET ZIPPER DEFINITION] and [FILE_00 ZIPPER NAMESPACE] apply; never the File_00 §3.23 Zipper |
+| Sextuplet Zipper Mirror-rendering state | §5's positive/negative-rail construction — the File_39 Day 3 Sextuplet Zipper wingspan (`Z = 301`; `Z × 210 = 63210`) rendered with the closing wing-tip on the negative rail. Source display label "Mirror Zipper" is retired | Machine Guards [SEXTUPLET ZIPPER DEFINITION] and [FILE_00 ZIPPER NAMESPACE] apply; never the File_00 §3.23 Zipper |
 | Q-shift master-harmonic state | `63210 − 210 = 63000 = 300 × 210 = 175 × 360 = 50 × 1260` | `175 × 360` converges with the File_32 P28 state |
 | 299 → 300 secondary-variant state | `62790 × 300/299 = 63000`; preserved as a source variant; not required for the primary lock; `62790 = 299 × 210` (grid-native 299-side; §5.1 resolution, recorded) | See §5.3 |
 | +10 Mirror Artifact state | `19446 + 43565 − 1 = 63010 = 63000 + 10`; `43565` and `AD 19445` are localized boundary artifacts only | Machine Guard [FILE_40 +10 ARTIFACT VALUES] |
@@ -72,13 +80,13 @@ Source classification (retained legacy display labels): [ESTABLISHED] / [HIGH FR
 | §3 | Day 2 — Establishing Height (P19); the 1470 jubilee span |
 | §4 | Day 3 — Establishing Depth (P25): S-Date; 210² square; Babel Mirror; Prophetic Seed Expansion |
 | §5 | The Sextuplet Zipper Mirror Rendering: mirror span 63210; Q-shift to 63000; 299 → 300 variant; +10 artifact; deep-time zippering |
-| §6 | Audit closure, unresolved issues, and revision / archive note |
+| Scope of the argument | Limits on the claims in this file |
 
 ## 1. Preamble — The Expansive Days
 
 The S-primes from S7 to the P25 constellation (sextuplet start `43777`; active `Q` `43781`) function as the "Creation Engine" of the chronology. They define the dimensions of the grid. The first three symbolic "Days" establish Width, Height, and Depth, culminating in the Squaring of the Grid at Day 3.
 
-Terminology record (Author-Decision 1, resolved June 11 2026): the v3.8 source read "S7 to S43781" and labeled `43781` a "sextuplet start." Under the Register Machine Guard [SEXTUPLET TRUE CENTER / ACTIVE Q SEPARATION] and the File_36 namespace, the P25 sextuplet start is `43777` and `43781` is its active `Q` (start + 4). The arithmetic of this file runs on `43781` throughout and is unaffected; the label is corrected by author direction.
+Under the Register Machine Guard [SEXTUPLET TRUE CENTER / ACTIVE Q SEPARATION] and the File_36 namespace, the P25 sextuplet starts at `43777`. Use `43781`, its active `Q` (start + 4), throughout the calculations here.
 
 A mirror-rendered zippering mechanism then locks the positive (BC/AD) rail and the mirrored (negative) rail into a closed-loop harmonic (§5).
 
@@ -88,7 +96,7 @@ A mirror-rendered zippering mechanism then locks the positive (BC/AD) rail and t
 | 2 | Height | P19 | 19417 | 19421 | P19 civil rails by File_36 (`19416 BC`; `19446 BC`) |
 | 3 | Depth | P25 | 43777 | 43781 | S-Date `43566 BC = 43781 − 215` (§4) |
 
-Day-grammar mapping note (author-confirmed June 11 2026, Decision 4): File_39's Seven Days are stitches between consecutive record-gap S-primes (its Day 2 = `97 → 19417` HEIGHT; Day 3 = `19417 → 43777` DEPTH). File_40's Days are the closing nodes of those stitches. The Height and Depth assignments agree across the two files; the stitch grammar and the node grammar are never collapsed.
+**Day mapping.** File_39's Seven Days are stitches between consecutive record-gap S-primes (its Day 2 = `97 → 19417` HEIGHT; Day 3 = `19417 → 43777` DEPTH). File_40's Days are the closing nodes of those stitches. The Height and Depth assignments agree across the two files; the stitch grammar and the node grammar are never collapsed.
 
 ## 2. Day 1 — Establishing Width (S97 / P3)
 
@@ -96,7 +104,7 @@ The Separation of the Rails.
 
 - S-prime: `S97` — the P3 sextuplet start (`97`; active `Q` `101`; File_36 namespace).
 - Function: separates the chronological rails by 210 years (the sextuplet modulus).
-- Anchor: establishes the base resonance for `AD 115` ("Jachin base"; see File_41). `AD 115` is the printed File_36 P3 corrected positive-polarity output (P3 row: `96 BC`; `126 BC`; AD `85`; AD `115`) and converges with the File_41 local Prophetic Expansion target `AD 115 = AD 535 − 420`. Per Machine Guard [FILE_41 AD 115 TARGET], `AD 115` is cited here strictly as those files' coordinate, not as independent terminology; the source's "S115 AD" prefix form is retired.
+- Anchor: establishes the base resonance for `AD 115` ("Jachin base"; see File_41). `AD 115` is the printed File_36 P3 second negative-polarity output (101 + 14) (P3 row: `96 BC`; `126 BC`; AD `85`; AD `115`) and converges with the File_41 local Prophetic Expansion target `AD 115 = AD 535 − 420`. Per Machine Guard [FILE_41 AD 115 TARGET], `AD 115` is cited here strictly as those files' coordinate, not as independent terminology; the source's "S115 AD" prefix form is retired.
 
 The rails-separation function is exact on the printed File_36 P3 civil row. Both cross-axis pairings of the row close on one modulus [arithmetic facts]:
 
@@ -105,8 +113,6 @@ $$96 + 115 − 1 = 210,$$
 $$126 + 85 − 1 = 210.$$
 
 Structural reading [structural inference]: for the general corrected Prime–Civil field the cross-axis closure of the `(Q − 5, Q + 14)` and `(Q + 25, Q − 16)` pairs is `2Q + 8`; it equals the modulus `210` exactly when `Q = 101`. The Day 1 constellation is therefore the unique node whose civil cross-axis closure is one grid unit — the arithmetic content of "separates the rails by 210 years."
-
-Resolution record (Procedures §5.1; precedent File_38 §7.4): the v3.8 source stated the 210-year separation and the `AD 115` base resonance without local arithmetic. The civil cross-axis spans above supply the exact derivation from printed File_36 coordinates; both lines are added as arithmetic facts; no value changed. Recorded; author-confirmed at Finalization, June 11 2026.
 
 ## 3. Day 2 — Establishing Height (P19)
 
@@ -192,11 +198,9 @@ $$96\ \text{BC} + 44100 = 44196\ \text{BC}.$$
 
 Convergence [structural inference]: two independent routes land on `44100` — the civil cross-axis square of §4.1 (`43566 + 535 − 1`) and the `70/69` expansion of the Day 3 → Day 1 base-rail span. The "seed" language of the source states this convergence.
 
-Deletion record (author direction, June 11 2026): the v3.8 "decimal resonance" variant note (`4419.6 BC`) is deleted as non-supporting clutter; the figure was the `÷ 10` shadow of the local projection `44196 BC` and carried no lock.
-
 ## 5. The Sextuplet Zipper Mirror Rendering (Positive/Negative S-Prime Rails)
 
-Terminology record (Author-Decision 3, resolved June 11 2026): the v3.8 source label for this construction was "Mirror Zipper." The construction is the File_39 Day 3 Sextuplet Zipper stitch — `Z = (19417 + 43777 + 16)/210 = 301`, mirrored wingspan `Z × 210 = 63210`, first prime of the opening sextuplet (`19417`) to last prime of the closing sextuplet (`43793`) — rendered here with the closing wing-tip on the negative (mirrored) rail. To avoid a third zipper name in the repository, the label "Mirror Zipper" is retired by author direction; this file uses "Sextuplet Zipper Mirror Rendering." The construction is never the File_00 §3.23 Zipper (Forward Tishri Shift); the registered Machine Guards [SEXTUPLET ZIPPER DEFINITION] and [FILE_00 ZIPPER NAMESPACE] apply.
+The Sextuplet Zipper Mirror Rendering uses the File_39 Day 3 stitch. From the opening sextuplet’s first prime (`19417`) to the closing sextuplet’s last prime (`43793`), `Z = (19417 + 43777 + 16)/210 = 301` and the mirrored wingspan is `Z × 210 = 63210`. Place the closing wing-tip on the negative rail. Keep this operator distinct from the Forward Tishri Shift in File_00 §3.23. Machine Guards [SEXTUPLET ZIPPER DEFINITION] and [FILE_00 ZIPPER NAMESPACE] apply.
 
 ### 5.0 The 215/5 toggle
 
@@ -250,11 +254,11 @@ $$62790 × \frac{300}{299} = 63000.$$
 
 Variant note: this line is preserved because it appears in the source variants; it is not required to derive the primary deterministic lock (`63210 − 210 = 63000`).
 
-Resolution record (Procedures §5.1, recorded): the source stated no derivation for `62790`. The value is grid-native:
+The secondary value `62790` follows directly from the grid.
 
 $$62790 = 299 × 210 = 63210 − 2 × 210.$$
 
-The `299 → 300` expansion is therefore the 210-grid form of the Enochian step — `299` grid units expanded to `300` grid units (`63000 = 300 × 210`, §5.2) — sitting two grid units below the raw mirror span where the primary route sits one below. Added as arithmetic facts; no value changed; Recorded; author-confirmed at Finalization, June 11 2026.
+The `299 → 300` expansion is therefore the 210-grid form of the Enochian step — `299` grid units expanded to `300` grid units (`63000 = 300 × 210`, §5.2) — sitting two grid units below the raw mirror span where the primary route sits one below.
 
 ### 5.4 The +10 Mirror Artifact
 
@@ -273,7 +277,7 @@ $$63010 \quad\text{vs}\quad 63000.$$
 
 Interpretation (as stated) [structural inference]: the +10 is a structural signature of mirror-crossing plus the `5 ↔ 215` anchor shift under no-year-0 reckoning.
 
-Verification note: the artifact values are confirmed local — the File_36 printed AD rails for these constellations are AD `19435` and AD `43795`; neither artifact value (`AD 19445`; `43565`) collides with a registered coordinate. Each artifact is the canonical coordinate less one (`19446 − 1`; `43566 − 1`), the boundary form the no-year-0 span operator consumes.
+Verification note: the artifact values are confirmed local — the File_36 AD outputs are 19405 and 19435 for P19 and 43765 and 43795 for P25; neither artifact value (`AD 19445`; `43565`) collides with a registered coordinate. Each artifact is the canonical coordinate less one (`19446 − 1`; `43566 − 1`), the boundary form the no-year-0 span operator consumes.
 
 ### 5.5 Deep-Time Zippering (Berossus and SKL)
 
@@ -295,17 +299,6 @@ $$268566 + 19445 − 1 = 288010 = 288000 + 10 = 800 × 360 + 10.$$
 
 State note: `AD 19445` in both lines is the §5.4 boundary artifact (Machine Guard [FILE_40 +10 ARTIFACT VALUES] applies); the canonical P19 civil rails remain `19416 BC` / `19446 BC`. Both deep-time closures carry the +10 signature of §5.4 on `× 360` bases (`150 × 360`; `800 × 360`).
 
-## 6. Audit notes and unresolved issues
+## Scope of the argument
 
-No audit notes remain after the author-directed Day 2 clarification.
-
-No unresolved issue is identified in this cleanup.
-
-## Revision and archive note
-
-This public-clean Markdown source removes only archival amendment history, the completed revision log, completed cross-file recommendation rows, pointer-refresh history, and replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, theological claims, or dependency boundaries are changed.
-
+Sections 4.1 and 4.3 reach 44100 through a civil span and a ratio applied to a same-side difference. Section 5.1 reaches 63210 by including the closing offset 16 once. Removing one grid unit gives 63000. The later 63010 uses a different pair of coordinates. Reading its residual as a signature is interpretive.

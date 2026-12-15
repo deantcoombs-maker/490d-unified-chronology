@@ -1,22 +1,34 @@
 File: File_52f
-Edition: v1.0 — October 7 2026
-Research-stage alias: File_52c.Rounded_Whole_Span_Inverse_Detailed_Study_Combined.md; tentative research identifier only; distinct from the existing File_52c second-order study
+
 Title: Rounded Whole-Span Inversions — Narrative Correspondences, the 529 Family, the 6 BC Concentration, and the 12026 BC Actual Chronology Key; LXX Comparative Spines and the Accepted SP Fall Solution
-Status: Revised; canonical integration edition; source, arithmetic, state, and cross-file verification completed October 7 2026; not separately marked Final
-Pressure-test status: September 26 2026 report pressure test retained as historical Appendix C; later additions retain their bounded verification scopes; no new formal full Pressure Test claimed
-Register Agreement: Aligned with State_Vocabulary_Register v1.57 §D.46 and Restart Capsule v11.56 §10.33 for this integration; prior source registrations remain controlling within their declared domains
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Rounded; Actual; Regular; Cumulative; Mirror; Statistical; Methodological
+
 Traditions: MT; bounded restored second-Cainan companion; bounded LXX / SP offset and SKL comparisons; Septuagint textual comparison; biblical and Enochic narrative comparisons; LXX native-Cainan regular/cumulative inverse spines; accepted SP regular/cumulative Fall construction
+
 Canonical source: Markdown
-Primary anchors: 6 BC; 1 BC; AD 6; AD 25 (civil comparison); 966 BC (reference only); 1406 BC; 1401 BC; 1400 BC; 1446 BC; 1846 BC; 1876 BC; 2458 BC; 3056 BC; 3654 BC; 4106 BC; 4114 BC; 8066 BC; 12026 BC; 14004 BC; 14006 BC; 14726 BC
-Related files: File_00; File_01; File_05; File_06; File_11; File_16; File_18; File_21; File_22; File_34; File_46; File_51a; File_51b; File_52a; File_52b; File_54; File_61; existing File_52c second-order-closure reference; File_12; File_20; File_29; Rounded MT-SP-LXX Report IV
-Major operators: placeholder-preserving decimal reversal; declared segmentwise reversal and summation; source-ending anchor selection; signed anchor offset for the uncounted Temple reference; same-side subtraction; Rounded coordinate width; explicitly selected civil cross-axis count; 25/23; 70/69; 300/299; SP Creation-to-Fall forward-five-year selection; legacy 1496/1495 comparison in Appendix D only
-Major modal states: Rounded regular whole-span birth/event inversion; separately referenced Temple construction at 966 BC; bounded cumulative trunk comparison; admitted segmented backbone extension at 12026 and 14726 BC; self-inverse source; bounded restored second-Cainan companion; provisional inverse terminal-date reconstruction; Rounded Mirror coordinate-completion; exploratory target-frequency scan; original-Flood-held 8066 BC construction; Actual Creation 1:4 bridge at 12026 BC; selected Jared / Noah Gear 1 / Flood Gear 2 comparison; partially explored 598-multiple anchor structure; LXX secondary inverse-spine comparison; LXX 13636 BC expansion key; accepted SP Fall nodes 4406 / 13396 BC; SP inverse heads 11606 / 14306 and 11416 / 14116 BC; possible LXX–SP reciprocal relation in Appendix D
-Revision basis: 490d Repository Style Guide v2.5; Project Procedures v3.5; live October 7 retrieval of Restart Capsule v11.55 and State_Vocabulary_Register v1.56; September 25 author-directed Rounded amendments already present in live Files 51a, 51b, 52a, and 52b; integration successors Register v1.57 §D.46 and Capsule v11.56 §10.33; complete September 25–29 combined study, including accepted LXX/SP Appendix D
-Source provenance: https://research.490d.com/study-documents/files/File_52c.Rounded_Whole_Span_Inverse_Detailed_Study_Combined.md
-Source SHA-256: 8a44894d5006de09e2116236ff95e73803d1ded8cf32c9b273f185aa47b4bf59
+
+Revision basis: Repository_Change_Archive · File_52f
 
 # File_52f — Rounded Whole-Span Inverse Detailed Study, with LXX/SP Appendix D
+
+**Reading the study.** Sections 2 and 8 test 32 Rounded source dates by two whole-span reversals each, then add the two stages of the segmented Creation path. Appendix D compares the LXX and SP paths separately.
+
+The AD 6 target in §§1.4 and 8.6 has coordinate +5. Its distance from the coordinate 1 − B of a date B BC is B + 4. The 64 routes include both Jacob results at 2006 BC. Only the two segmented results 12026 and 14726 BC enter the expanded set. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## 0. File-function
 
@@ -309,6 +321,8 @@ The four supplementary nodes considered earlier were reduced by excluding Sarah,
 The direct date 3121 BC follows from $3486-365=3121$. Enoch's 365 years and being taken by God are textual data (Genesis 5:23–24). The uncertainty in this study concerns the operation to be applied to that terminal event.
 
 Direct inversion of 3121 BC produces 2131 BC from the 1 BC anchor and 4111 BC from the 1401 BC anchor. A reconstruction from an inverted birth and an inverted or retained lifespan is a different operation. The present scan uses only the direct-date version, by my explicit provisional inclusion. Both routes miss all five targets.
+
+File_52b §5.2.2 instead starts with the Regular begetting chain at 4541 BC. Its lifespan calculation gives 4541 − 565 = 3976 BC. Neither that chain nor its endpoint enters this survey.
 
 ### 2.4 Routes, source dates, and unique endpoints
 
@@ -1451,8 +1465,6 @@ Within the adopted 6 BC Nativity chronology, $6+25-1=30$, so AD 25 supplies the 
 
 I consider this a cursory exploration of a more complex pattern. The exact 14 / 15 / 16 multiples of 598, the coherent 600 / 650 expansions, the Noah–Jared convergence, the Actual Creation bridge, and the earlier cumulative relations support my strong assessment of 12026 BC as a major key. A comprehensive explanation of all the generated blocks and all the chart's other 23-multiple dates has not yet been worked out.
 
-The Moses comparison was intentionally left to the end of the proposed investigation. The retained contextual suggestions are his small ark on the Nile (Exodus 2:3), his 120-year lifespan (Deuteronomy 34:7), its placeholder-preserving inverse $I(120)=210$, and my broader reading of Revelation through Mosaic, Babylonian, 1260, and 666 themes. No additional Moses-date construction is supplied by this amendment.
-
 The date calculations above are verified; their fuller narrative interpretation remains partially explored. My confidence in the anchor itself is preserved as an explicit structural judgment. No new source rows, target cells, independence claims, or probability estimates are added to the existing statistical study.
 
 
@@ -1887,6 +1899,8 @@ The count is close to the approximate expectation of 2.78. Seth's internal `15 �
 
 For the AD 6 target, $q_T=+5$ and the Rounded width is $D'+4$. Three routes qualify.
 
+A check on the counting convention is especially useful here. The civil calculation B + 5 would also give three hits, but at 8436, 5216 and 1996 BC. The three below use B + 4, as required by §1.4.
+
 | Source | Held inversion anchor | Inverse date | Rounded width to AD 6 |
 |---|---|---|---|
 | Enoch's birth, 3486 BC | 1406 BC | 9426 BC | 9430 = 410 × 23 = 82 × 115 |
@@ -2036,7 +2050,7 @@ Structural inference becomes more informative when the same stated rules account
 
 The September 27 continuation gives my proposed counterpart relation a concrete form: 14726 BC organizes the Rounded inverse field associated with 6 BC, while 12026 BC organizes the examined Actual MT field associated with 1446 BC. Its primary examples are the cumulative / regular Creation bridge and the consecutive 14 / 15 / 16 multiples of 598 to Jared, Noah, and the Flood. The 8066 BC midpoint, 1260 / 666 relations, and selected SKL / AD 25 continuations supply further context.
 
-I consider the evidence for 12026 BC's major anchor role strong and do not regard the incomplete interpretation as casting doubt on that central role. The report preserves that assessment as his structural judgment. “Partially explored” describes the limited examination of the detailed network, including the chart's remaining dates and the deferred Moses comparison. The full pairwise interval inventory is preparatory, not a claim that every block has already been explained.
+I consider the evidence for 12026 BC's major anchor role strong and do not regard the incomplete interpretation as casting doubt on that central role. This is my structural judgment. “Partially explored” describes the limited examination of the detailed network, including the chart's remaining dates. The full pairwise interval inventory is preparatory, not a claim that every block has already been explained.
 
 ### 10.5 The LXX comparison and accepted SP solution
 
@@ -2094,15 +2108,13 @@ The open questions concern the general terminal-date operator, the justification
 
 The report pressure test verifies the declared arithmetic and identifies these remaining proof burdens. It does not resolve them or establish a formal combined probability for the narrative and 529 examples. The 115 count by itself identifies a residue class. The contextual role of a particular date within that class is examined through the separately stated structural relations.
 
-The Actual 12026 BC continuation adds an explicitly partial interpretive task: explain the remaining chart nodes and the wider relations among the generated dates, including the deferred Moses comparison. I have expressed strong confidence in the anchor itself. The 500 + 100 + 350 + 150 life-pattern comparison remains incomplete in the displayed interval table, which has no direct 350-year pair.
+The Actual 12026 BC continuation adds an explicitly partial interpretive task: explain the remaining chart nodes and the wider relations among the generated dates. I have expressed strong confidence in the anchor itself. The 500 + 100 + 350 + 150 life-pattern comparison remains incomplete in the displayed interval table, which has no direct 350-year pair.
 
 ### 11.4 Editorial identity and cross-file routing
 
-The October 7 2026 integration admits the complete study as File_52f. This resolves the collision between the research draft's tentative File_52c label and the already published second-order File_52c. Historical C-series citations to the supplied draft remain traceable through the research-stage alias and source checksum; no historical source edition is overwritten or retrospectively renamed.
+Cite this whole-span study as File_52f. Its research draft bore the label File_52c, which in the repository identifies the separate second-order study. See State_Vocabulary_Register §D.46 and Restart Capsule §10.33.
 
-The repository source is Revised. The inherited September 26 pressure-test appendix and later bounded checks keep their original scopes. Formal Finalization and a new full Pressure Test are not claimed. The accepted SP Fall construction in Appendix D retains its accepted local status, while the statistical null model, general inverse terminal-date procedure, proposed third-axis interpretation, possible LXX–SP reciprocal mapping, and fuller Actual-anchor interpretation remain qualified as stated.
-
-State_Vocabulary_Register §D.46 and Restart Capsule §10.33 register this file's operators, states, guards, and distinct identity. The integration also reconciles central Rounded-display wording with the September 25 author-directed amendments already present in Files 51a–52b, and supplies bounded reciprocal references from the affected source files. Publication and archive records describe the prepared release without claiming that an unperformed live deployment or preservation deposit has occurred.
+The accepted SP Fall construction in Appendix D retains its accepted local status, while the statistical null model, general inverse terminal-date procedure, proposed third-axis interpretation, possible LXX–SP reciprocal mapping, and fuller Actual-anchor interpretation remain qualified as stated.
 
 ## 12. Source and verification register
 
@@ -2138,10 +2150,9 @@ The following register preserves the source responsibilities of the original stu
 | Author amendments and clarifications | 1846 BC structural hub; Abram–Moses symmetry and Terah's 1380; Entry inverse / Mirror bridge; 966 BC Temple withheld from statistics; Shem / Flood / Creation backbone; admission of 14726 BC as the tenth incident and recalculation with both backbone stages; prior pressure test retained. |
 | File_18 §3.1.4 and §4A.3–4; File_22 §5.1 | Selected Noah 3056 / Flood 2458 BC comparison, 1656-year Creation–Flood interval, and Actual completion endpoints; MT / LXX / SP Flood offset controls. |
 | File_21 / File_34, SKL Long and macro-gear controls | Selected 2886 BC Long +30 rail; ±720 macro-scale comparison, distinct from ordinary two-year gears. |
-| Author-supplied chart, “Covenantal thread of multiples of 23-years to 1446 BC (Exodus)” | Ordinal year 1 at 4114 BC; selected Jared / Noah / Flood / Exodus / conquest-rest chart nodes; my explicit Noah Gear-1 selection. Image supplied as Covenantal-theme-of-23-year-cycles-to-Exodus.bmp. |
+| Author-supplied chart, “Covenantal thread of multiples of 23-years to 1446 BC (Exodus)” | Ordinal year 1 at 4114 BC; selected Jared / Noah / Flood / Exodus / conquest-rest chart nodes; my explicit Noah Gear-1 selection. Image supplied as [Original Exodus chart](Covenantal-theme-of-23-year-cycles-to-Exodus.bmp). |
 | Genesis 25:26 and 35:28; Revelation 11:2–3 and 13:5, 18 | Isaac's sixty-year begetting and 180-year lifespan; forty-two months, 1260 days, and 666 textual context. Links in §3.13. |
 | 1 Enoch 6:6; 13:4–7; 72:32; 2 Peter 3:8 | Jared / Watcher descent, Enoch's petition, 364-day calendar, and thousand-year-day analogy. Textual units remain distinct from chronological year-span interpretations. |
-| Exodus 2:3; Deuteronomy 34:7 | My deferred Moses comparison: the Nile ark and 120-year lifespan. No new Moses-date construction is asserted. |
 | September 27 author discussion and update authorization | 12026 BC counterpart-key assessment; three starting levels; Actual Creation bridge; complete selected expansion and interval tables; cursory status; strong confidence in the anchor; permission to incorporate the previously held discussion. |
 | September 28 LXX/SP supplement, latest amendment | Complete comparative report now in Appendix D, including the accepted SP solution and the LXX–SP 8820/6120/1700 addition. Appendix D.10 preserves its full local source register and bounded verification history. |
 | Rounded Inverse Three-Target Full Table, September 25 2026 | Prior 64-route ledger against 6, 1406, and 1446 BC; reproduced without changing its count rules. |
@@ -2176,30 +2187,19 @@ My subsequent scope clarification identifies §3.12 as a cursory exploration foc
 
 The September 27 addition receives a bounded verification of §§3.13–3.15: the three starting levels and 8066 BC construction; 3960 / 6660 / 6666 relations; 23 × 1260 and the 43000-year Exodus expansion; ordinal chart recovery; the Actual 1:4 Creation bridge; all eight expansion rows; all twenty-one distinct-date pairwise intervals; the shared 2926 BC output; the 540 + 720 + 540 partition; and the civil AD 25 continuations. Separate exact-rational assertions follow the existing code in Appendix B. A focused diff checks that the original source manifest, statistical sections, all 330 target outcomes, original reproduction code, and prior pressure-test appendix remain intact. This is arithmetic and editorial verification of the authorized addition, not a new full pressure test or exhaustive search of the Actual chart.
 
-The report's Markdown checks cover its single H1, numbered section structure, required metadata, framed tables, standardized Machine Guards, and absence of thousands separators in numbers. The runnable code in Appendix B reproduces the full target ledger and the stated simple probability calculation.
+The runnable code in Appendix B reproduces the full target ledger and the stated simple probability calculation.
 
 The September 26 author-requested pressure test extends those checks to the complete 23-class census, source-list sensitivity, original-versus-inverse counts, coordinate boundaries, and claim dependencies. Appendix C records the evidence and remaining limitations. This is a pressure test of the present report and its opened dependencies, not a claim that every file in the wider repository has been pressure-tested or that the model has received an independent statistical calibration.
 
-### 12.3 September 28 comparative-supplement integration
+### 12.3 Comparative supplement
 
-Historical verification record: the exact-recovery and byte-identity statements in this subsection concern the September 28 merge, before the present canonical normalization. The October 7 integration has its own source diff and verification record in §12.4.
+Appendix D contains the supplement. Its internal references use D.1–D.10. References to external sources and the MT main study retain their own numbering. Appendix D.10 documents the 155 plus 9 grouped arithmetic checks.
 
-The supplied original and the latest saved supplement were compared before integration. Their source SHA256 values are:
+### 12.4 Source of the combined study
 
-- Supplied MT study: `a5ea84562101158b60d0cf296765d6eff38e7a2abda4e74ad1b353dfd13b9530`.
-- Comparative supplement including its latest §7.7: `3083e334c2834b5b53aa2acab6aa957c1e21bd28ccb404eb91ec2158d859acdb`.
+The [combined research study](https://research.490d.com/study-documents/files/File_52c.Rounded_Whole_Span_Inverse_Detailed_Study_Combined.md) includes Appendix D and all additions through September 29. The source has 300965 bytes and SHA-256 `8a44894d5006de09e2116236ff95e73803d1ded8cf32c9b273f185aa47b4bf59`. This checksum identifies the research source.
 
-The entire supplement is retained as Appendix D, with its headings and local cross-references renumbered D.1–D.10. External source references and references back to the MT main study keep their original numbering. The file-function, state register, file map, comparison guard, interpretation, source register, and revision history identify the integration.
-
-A reversible-edit comparison confirms that the original material can be recovered exactly after removing only the declared integration additions and header extensions. Sections 1–9 and Appendices A–C are byte-identical to the supplied original, including the source manifest, the target tables, the executable reproduction code, and the September 26 pressure test. The full supplement can likewise be recovered exactly after reversing its numbering and integration-context edits. The inherited 155 plus 9 grouped arithmetic checks are documented in Appendix D.10; this merge performs content-preservation and reference checks without rerunning those calculations or the MT statistical scan.
-
-### 12.4 October 7 canonical integration and verification
-
-The exact combined source was retrieved from the research site's Study documents collection, including all additions through September 29 and the complete Appendix D. Its 300965-byte source has SHA-256 `8a44894d5006de09e2116236ff95e73803d1ded8cf32c9b273f185aa47b4bf59`, matching the site's published checksum. The attached shorter draft was not substituted for this source.
-
-The integration preserves all original numerical constructions, 32 source dates, 64 whole-span routes, two admitted backbone extensions, five targets, 330 outcome cells, both executable code blocks, all Appendix D spine results, and the historical pressure-test findings. Current verification reruns the inspected arithmetic code and independently checks the printed target tables and comparative paths. The package's verification report records the exact scope and results; the current work does not reopen the sample or claim a new statistical calibration.
-
-Changes comprise the distinct File_52f identity and provenance, current-control pointers and Register Agreement, active author voice, standard Markdown math delimiters, explicit comparative-seam / SP-Fall / land-rest / legacy-ratio guards, current source routing, and narrowly recorded reciprocal updates. Existing File_52c second-order material remains separately identified. All unchanged live sources and exact predecessor copies of replaced files are preserved in the integration package; future release status must be set from actual deployment evidence.
+The study covers 32 source dates and 64 whole-span routes. Two admitted backbone extensions bring the count to 66 routes, each tested against five targets for 330 outcome cells. See Appendix A for the tables, Appendix B for reproduction and Appendix C for the scope of the pressure test.
 
 ## Appendix A. All inverse routes, including misses
 
@@ -2944,7 +2944,7 @@ print("Bounded 12026 BC checks passed: eight expansion rows and 21 pairwise inte
 
 ## Appendix C. Author-requested pressure test — September 26 2026
 
-Historical audit record: Appendix C preserves the September 26 pressure-test findings and later scope annotations from the research draft. Its tentative File_52c identity and statements that controls were unchanged describe that earlier stage. The October 7 integration resolves the study's identity as File_52f (§11.4); it does not repeat or upgrade the historical formal pressure test.
+Appendix C reports the September 26 pressure test of the research draft, with later scope annotations. Read its File_52c references under §11.4. The findings apply to the tested material only.
 
 ### C.1 Verdict and scope
 
@@ -3090,7 +3090,7 @@ No unresolved arithmetic discrepancy remains in the displayed source manifest, i
 | Third-axis interpretation | Exploratory analogy. | A defined mapping and preserved properties, routed to the existing second-order / closure work. |
 | File identity and registration | Tentative File_52c retained as requested. | Eventual authorial integration or renumbering before registration alongside the existing File_52c. |
 
-The appropriate resulting status is a pressure-tested Draft with qualified statistical and interpretive claims. No repository control file or external source file is changed by this report amendment.
+The September 26 assessment described the research copy as a pressure-tested Draft with qualified statistical and interpretive claims. That report amendment changed no repository control file or external source file. See §11.4 for the current designation.
 
 ## Appendix D. LXX comparison and the accepted SP solution
 
@@ -3385,7 +3385,7 @@ The other apparent-age boundary gives **14926 − 13636 = 1290**. The 1288-to-14
 | 10936 → 536 BC | 10400 = 130 × 80 | Cumulative LXX inverse and the 130 register |
 | 13136 → 1866 BC | 11270 = 23 × 490 | The explicitly selected −215 Covenant-of-Pieces target: 2081 − 215 |
 | 13136 → MT regular Shem 2556 BC | 10580 = 23 × 460 = 20 × 529 | Repeats 12026 → Exodus 1446 BC |
-| MT cumulative Shem 5436 → 606/536 BC | 4830 / 4900 = 69 × 70 / 70 × 70 | My 606–536 BC Babylonian comparison |
+| MT cumulative Shem 5436 → 606/536 BC | 4830 = 69 × 70 and 4900 = 70 × 70 | My 606–536 BC Babylonian comparison |
 
 The Shem repetition is especially direct:
 
@@ -3797,192 +3797,6 @@ For reference, the preceding normalization routes gave regular **13536/16236 BC*
 
 The standalone comparative supplement passed **155 grouped exact-arithmetic checks**, including the cumulative source totals, declared source subtractions, placeholder-preserving reversals, intermediate and final spine coordinates, exact-rational expansions, civil BC-to-AD dates, and the correction ledger. The September 28 addition in §D.7.7 passed **9 further grouped checks** of the LXX–SP spans and their partitions. The subsequent §D.7.5 addition was checked for the common 2700 translation, both 7700 separations, the 4830/4900 and 12600/9900 target spans, and the 2730/2150 comparisons. The September 29 §D.7.8 addition was checked for both inverse Flood intermediates, the civil AD 65 counts, and the three span-preserving Rounded translations to AD 2166. The unchanged original calculations were retained without rerunning them. All **20 Markdown tables in this appendix** have consistent column counts, the display-math delimiters are balanced, and the section headings are unique. This is a bounded arithmetic and editorial verification of this report, not a new repository-wide pressure test or statistical analysis. The supplement is now integrated as Appendix D. Its inclusion preserves the MT source manifest, statistical sections, target outcomes, reproduction code, and prior pressure-test appendix; other source files remain unchanged.
 
-## Revision Log
+## Scope of the argument
 
-### Canonical integration as File_52f — October 7 2026
-
-- File: File_52f; distinct canonical whole-span study, with former tentative File_52c draft filename retained as a provenance alias.
-- Revision date: October 7 2026.
-- Style Guide version: v2.5; Project Procedures v3.5.
-- Restart Capsule version: v11.56; State_Vocabulary_Register v1.57 §D.46; frozen live parents v11.55 / v1.56.
-- Passes completed: intake and mechanical lint; unified structural, terminology, modal-state, arithmetic, and argument review; diff-based verification and bounded arithmetic recheck.
-- Authorial-direction handling: repository admission and affected-file updates were requested. The distinct File_52f identifier preserves the existing File_52c study and prior research citations. Formal Finalization remains separate.
-- Numerical preservation: original construction inputs, both reproduction-code blocks, 330 target outcome cells, all six comparative spine pairs, and the accepted SP Fall solution retained. Clarifications distinguish node-class, scope, phase, and source responsibility.
-- Cross-file integration: Register §D.46 and Capsule §10.33; pointer-only Style Guide / Procedures maintenance; affected reciprocal source routes; change archive, manifests, source index, and a new-file landing-page handoff. Exact changed-file inventory and prior-source hashes are in the release report.
-- Unresolved issues: the statistical null model with dependencies preserved; general inverse terminal-date rule; proposed third axis and complete reciprocal mapping; fuller Actual 12026 BC interpretation. These are retained research qualifications, not newly claimed results.
-- Status: Revised; canonical source integration prepared and verified; not marked Final; no new formal full Pressure Test; public publication status is recorded separately from source status.
-
-Historical log: the following entries are retained verbatim from the September 25–29 research draft. Their File_52c references identify that draft, except where they expressly name the separate second-order work. Their earlier non-integration and non-mutation statements are historical.
-
-
-### Initial synthesis — September 25 2026
-
-- File: File_52c, tentative identifier; separate detailed-study draft.
-- Revision date: September 25 2026, author-local discussion date.
-- Style Guide version: v2.5.
-- Restart Capsule version: supplied v11.54; Register v1.55; September 25 local author clarifications control the stated Rounded operations.
-- Passes completed: new-draft intake and composition; structural, terminology, modal-state, arithmetic, and argument checks; bounded table and reproduction-code verification. No claim of a completed formal revision cycle for the existing File_52c.
-- Unresolved issues: final identifier / integration; general inverse terminal-date procedure; mixed civil / Rounded construction interpretation; third-axis proposal; statistically calibrated null model.
-- Author decisions made: fixed 32-date manifest; two source-ending-selected anchor families; five comparison targets; positive spans only; provisional direct Enoch ascension; exclusion of supplementary nodes, Joseph's elevation, and post-Exodus sources; preservation of the broader non-115 narrative study.
-- Authorial-direction handling: proceeded with the requested new report; resolved routine presentation choices under the control files; preserved substantive uncertainty as audit notes.
-- Cross-file updates required: identifier and registration review only if this draft is adopted; no existing source or control file was changed.
-- Status at initial synthesis: Draft for author review; not Final; pressure test not yet requested for that revision.
-
-### Initial 1846 BC amendment and pressure test — September 26 2026 UTC
-
-Audit history: the target-scope treatment in this revision was subsequently corrected by the author. The following entry records what was done, not the active scope.
-
-- Author request: add the 1846 BC shared-grid relation, then pressure-test the report.
-- Changes: six target labels in five distinct classes; 1846 BC table and all 64 additional outcomes; shared-grid Machine Guard; complete residue census; source-list sensitivities; descriptive before-and-after counts; arithmetic and interpretive pressure-test ledger.
-- Counting decision: preserve the author's nine-intersection observation as grid membership; distinguish eight positive spans and one exact overlap at 1846 BC; retain nine positive spans at 6 BC.
-- Verification: independent arithmetic reversal; all 384 target cells and direction markers; 40 narrative / coordinate / expansion checks; exact-rational binomial calculation; executed reproduction code; Markdown and scope diff audit. The original manifest and five-target tables remain unchanged.
-- Pressure-test findings: shared class uniquely largest with nine members, next largest six; late-settled Enoch ascension and call do not affect positive counts; twelve self-inverse routes include two of the nine 6 BC hits; 1846 BC adds no independent statistical evidence; civil 529 examples require their explicitly selected width convention.
-- Remaining issues: calibrated null model, absolute-date interpretation, mixed-width justification, general terminal operator, third-axis proposal, and tentative file identity; see C.6.
-- Cross-file updates: none applied. Identifier resolution and registration remain recommendations if this draft is adopted.
-- Status at that revision: Draft; author-requested report pressure test completed with qualifications; not marked Final.
-
-### Authorial clarification: structural hub — September 25 2026 local / September 26 UTC
-
-- Author correction: 1846 BC was mentioned because it is an important hub secondary to 1876 BC, with a proposed expansion role comparable to 6 BC; it was not requested as an additional statistical target.
-- Scope correction: removed the extra 1846 BC target row, its full miss table, its sensitivity column, and its target-code entry. The study returns to five targets and 320 comparisons: 16 positive hits, two overlaps, and 302 misses. The 32-source / 64-route manifest and nine 6 BC hits are unchanged.
-- Structural addition: §5.6 records Abram's Conquest-family inverse at 2076 BC, Moses' at 1616 BC, their 230 + 230 center at 1846 BC, and Terah's Nativity-family inverse at 3226 BC, 1380 = 6 × 230 before the hub. The shared nine-route 115-year grid is retained in that structural context.
-- Bounded illustration: holding 1846 BC during 25/23 expansion converts the centered 230 + 230 into 250 + 250 and Terah's 1380 into 1500. Resulting labels illustrate the operation and are not assigned new event identities.
-- Verification: executed the five-target reproduction code; checked the new inverse routes, centered spans, signed expansion placements, and unchanged statistical tables; checked Markdown structure and active scope references. Prior completed pressure-test findings are retained without claiming a new full pressure test.
-- Current status: Draft; authorial structural interpretation preserved; statistical scope corrected; existing source and control files unchanged.
-
-### Entry inverse / Mirror bridge — September 25 2026 local / September 26 UTC
-
-- Author addition: pair the 1876 BC Entry with the 1846 BC hub through the Entry inverse at 7816 BC and its Rounded Mirror at AD 7816.
-- New section: §5.7 records the Rounded width 9660 = 140 × 69 and the Prophetic conversion 9660 × 70/69 = 9800 = 4900 + 4900; each original half 4830 converts to 4900 = 70².
-- Verification: checked the inverse, Mirror coordinates, Rounded / civil distinction, exact ratio, and equal-half decomposition; bounded addition check only. Existing statistical sections, tables, and reproduction code are unchanged.
-- Current status: Draft; structural addition integrated with the paired Egypt hubs; prior pressure-test findings retained; no new statistical target or event identity introduced.
-
-### Temple construction reference — September 26 2026
-
-- Author addition: reference the beginning of Temple construction at 966 BC because 1 Kings 6:1 explicitly connects it to the Exodus through the 480-year synchronism. The author had been unsure about admitting this later event and expressly excludes it from the statistics.
-- Added §2.5: the adopted 1446 − 480 = 966 placement; preservation of the later-than-Conquest signed offset −440; self-inverse return to 966 BC; and the Nativity route 960 → 690, rebuilding 696 BC.
-- Structural relation: 1846 − 1406 = 1406 − 966 = 440. The 1846 BC source remains admitted under its self-inverse exception; the Temple reference does not change that decision.
-- Verification: checked both directional inverse routes and the 480 / 440 / 960 spans; confirmed the counted manifest, statistical discussion, complete target tables, and reproduction code are unchanged. No new full pressure test or statistical computation is claimed.
-- Current status: Draft; Temple referenced outside the sample; 32 sources, 64 routes, five targets, and nine 6 BC hits retained.
-
-### Major backbone admission and recalculation — September 26 2026
-
-- Author addition: explain the prior importance of 6 BC through the Shem / Flood / Creation backbone and admit the completed 14726 BC construction as the tenth incident. File_52a §7 already records 14726 BC and its 14720 = 640 × 23 span.
-- Construction: 6 → 1406 → 2456 → 4106 BC gives 1400 + 1050 + 1650; segmentwise inversion gives 4100 + 5010 + 5610 = 14720, rebuilt as 14726 BC. The stated regular Noah alternatives and cumulative primary Flood path reproduce it. The 12026 BC Conquest stage retains the 10580 = 5290 + 5290 Exodus relation.
-- Counting convention: preserve the 32-source / 64-route whole-span baseline and add both backbone anchor stages once each. Expanded total: 66 constructions, with positive counts 10 / 2 / 1 / 2 / 3 to 6 BC / 1406 BC / 1446 BC / 1 BC / AD 6. All 330 comparisons are represented, including 310 misses and two overlaps. Repeated derivations are not extra entries.
-- Recalculation: conditional 10-of-66 upper tail ≈ 0.0005453274, or one in 1834. The narrower one-stage 10-of-65 convention gives ≈ 0.0004813051, or one in 2078. Original 9-of-64 benchmark retained; no calibrated significance claim or multiplication of these dependent benchmarks.
-- Earlier references: cumulative Shem 5436 → 4836 BC across 600 years; the self-inverse Flood span 3430; Shem's 5430 → 3450 span rebuilding 3456 BC; and 14006 → 64406 BC through inversion followed by 70/69 expansion. Literal double reversal restores the original span. Secondary cumulative Noah / Shem branches remain distinguished from the primary repeat.
-- Verification: executed the updated reproduction code; checked the original manifest and 320 outcome cells for preservation; verified the four backbone paths, ten additional target cells, expanded residue census, and exact-rational probability calculations; checked Markdown structure and numerical notation. This is a bounded amendment following the recorded pressure test.
-- Current status: Draft; ten 6 BC incidents in the declared expanded tally; 1846 BC remains a structural hub outside the statistical target list; the 966 BC Temple and other referenced constructions remain outside the sample; source and control files unchanged.
-
-### Third-partition source trace and shared-backbone relations — September 26 2026
-
-- Author clarification: identify the earlier 1406 BC → 6 BC third partition and develop why 14726 BC, together with 12026 BC, forms the backbone of the primary regular and cumulative Rounded inverse constructions.
-- Source trace: File_52a §7 explicitly contains the 1400 → 4100 leg, 14726 BC endpoint, 14720 → 16000 conversion, and 9890 span to the cumulative Flood. The author also stated the three-part equation in the preceding amendment. The chronological third partition is processed first when rebuilding from 6 BC.
-- Added §3.6: 14726 − 3456 = 11270 = 23 × 490; 14726 − 4836 = 9890 = 23 × 430; 14726 − 5526 = 9200 = 23 × 400; and 64406 − 14726 = 49680 = 23 × 6 × 360. The 11270 label belongs to inverse cumulative Shem, while the Flood supplies 9890.
-- Earlier-file distinction: the exact 11270, 9200, and 49680 pairings with 14726 BC were not located in the available earlier inverse copies. They are made explicit here without implying earlier textual documentation. File_52a §16.3 already supplies the expanded 64406 BC endpoint.
-- Cross-state comparison: the recovered 9890 matches File_22's Actual Creation bridge in both endpoint and Year-6 forms. The original Rounded Creation gap remains 9900. All companion dates retain their own construction anchors and operators.
-- Verification: checked the added spans, factors, conversion, source references, and Markdown structure. Existing statistical sections and all 330 outcome cells were preserved; no repeated probability calculation or additional statistical hit was introduced.
-- Current status: Draft; shared-backbone significance expanded; ten hits to 6 BC among 66 constructions retained; earlier source and control files unchanged.
-
-### Creation-pillar interpretation of the original nine hits — September 26 2026
-
-- Author observation: 14726 BC represents Creation at the end of the inverted backbone and may function as a pillar, paired with 6 BC, for interpreting the original nine incidents.
-- Added §3.7: with 14726 BC held, Terah's inverse 3226 BC has span 11500 → 12500 and moves to 2226 BC; the affliction node 1846 BC has span 12880 → 14000 and moves to 726 BC, 720 before 6 BC.
-- Source states: 2226 BC is the firstborn threshold of Terah's +60 state, as explicitly recorded in File_18 §4A.5; 726 BC is the schematic Samaria siege / collapse label under File_00 and File_16 §7.1. Original source states and SKL rail controls remain intact.
-- Common rule: 14726 − 6 = 128 × 115 gives complementary spans for all nine original hits. The full table records every resulting expansion. The two held-anchor expansions differ uniformly by 1280, and the Abram–Moses pair retains 250 + 250 symmetry around the transformed 726 BC hub.
-- Interpretation: Creation pillar is a proposed structural role; the seven other generated endpoints are not assigned new event identities. Named SKL Projective Boundary Pillars retain their existing meaning.
-- Bounded verification: exact arithmetic and local source-state checks passed; existing source manifest, statistical sections, and all 330 outcome cells preserved. The tally remains ten hits to 6 BC among 66 constructions, with no new probability calculation.
-- Current status: Draft; author-directed structural addition only; no source or control-file revision.
-
-### Entry Mirror, Shem partition, and Temple convergence — September 26 2026
-
-- Added §3.8 for the author's three further examples of the 14726 BC key: 22540 → 24500 and 14700 + 9800; the Nativity-held 16006 → 6006 → 6 BC arrangement with 10000 + 6000; and the two routes to Rounded AD 526.
-- Arithmetic notation: 4830 + 4830 equals 9660 before its 70/69 expansion to 9800. The author's AD 7815 civil-style count gives the same intended durations as the draft's AD 7816 symmetric Rounded display. These labels retain their respective counting rules.
-- Operator distinction: 24500 uses 25/23 and the earlier 9800 uses 70/69. A uniform 25/23 partition would give 14000 + 10500; the stated 14700 + 9800 compares the two separately converted durations.
-- Shem example: hold 6 BC throughout. The 6000 span is the author's 10 × 600 lifespan echo; the 10000 comparison is grounded specifically in 1 Enoch 18:16 and 21:6, with the seventy-generation Watcher sentence kept distinct. File_11's SP 9200 → 10000 precedent has different endpoints.
-- Temple example: 14726 BC to inverse Temple 696 BC expands from 14030 to 15250, ending at q = +525 / Rounded AD 526. The reflected 12026-to-1446 interval expands from 10580 to 11500 and reaches the same coordinate. The gains 1220 + 920 close the original 2140 gap. The sanctuary-restoration reading uses 11500 = 5 × 2300 as a typological comparison.
-- Bounded verification: added exact-rational arithmetic and coordinate checks passed; source references checked; the source manifest, statistical sections, and all 330 outcome cells preserved. The Temple remains excluded from the statistics, and no probability recalculation was introduced.
-- Current status: Draft; structural companion examples added; ten hits to 6 BC among 66 constructions retained; source and control files unchanged.
-
-### Moses–Temple second expansion and reflected birth — September 26 2026
-
-- Added §3.9: repeat 25/23 with AD 12026 held, giving 10580 → 11500 → 12500 and Rounded endpoints AD 1446 → AD 526 → 476 BC.
-- Era clarification: the author's opening references to 1446 BC and 526 BC are understood as AD 1446 and AD 526 in the already established reflected stage. The second expansion genuinely crosses to 476 BC. This follows the supplied arithmetic and preceding construction.
-- Common endpoint: the Creation-held expansion of inverse Moses, 1616 BC, also reaches 476 BC. The inverse Moses–Temple interval is 1616 − 696 = 920, which expands to the 1000 Rounded width from 476 BC to AD 526.
-- Forward counterpart: hold AD 526 and expand its 920 interval to reflected Exodus AD 1446; the result is AD 1526, Moses' reflected birth. The expansion gain is 80, and AD 526 is the exact Rounded midpoint of 476 BC and AD 1526 at 1000 + 1000.
-- Interpretation: the connected person / Temple / backbone relations supply structural corroboration. Their algebraic dependence is stated, and no independent coincidence probability is assigned.
-- Bounded verification: exact-rational and coordinate assertions passed; existing source manifest, target tables, statistical sections, and prior pressure-test appendix preserved. Current status remains Draft; the Temple remains outside the ten-of-66 statistical tally.
-
-### Abraham's 976 BC endpoint and paired symmetries — September 26 2026
-
-- Added §3.10: the original Abraham route 2166 BC → 2076 BC remains one of the nine whole-span hits. Holding 14726 BC expands 12650 to 13750, moving inverse Abraham forward by 1100 years to 976 BC.
-- Forward-time notation is rendered by subtraction of BC labels: 2076 − 1100 = 976. No source value or operator is changed.
-- Entry symmetry: 1876 → 1446 → 976 BC gives 430 + 470; 1876 → 1406 → 976 BC gives 470 + 430. The combined sequence is 430 + 40 + 430, centered arithmetically at 1426 BC.
-- Moses midpoint: 2076 → 1526 → 976 BC gives 550 + 550, with the adopted birth of Moses at the center of the 1100-year movement.
-- Jerusalem extension: 976 − 586 = 390, completing the existing 1876 − 586 = 1290 relation as 900 + 390.
-- Interpretation: the author connects the symmetry with Abraham's foretelling of his descendants' sojourn and return. The 400 and 430 source registers remain distinct, and 976 BC receives no new historical event identity.
-- Bounded verification: all added arithmetic passed; statistical sections, manifest, and all 330 target outcomes preserved. The linked structural descriptions add no independent statistical entries. Current status remains Draft.
-
-### Flood countdown, paired ratios, and ten-member interpretation inventory — September 26 2026
-
-- Added §3.11: the inverse Abraham–Moses endpoints are 460 apart; countdown inverse 8516 BC is 15 × 460 before inverse Moses and 14 × 460 before inverse Abraham.
-- Common input: 14726 − 8516 = 6210 = 90 × 69 = 270 × 23. With Creation held, 70/69 gives 6300 and endpoint 8426 BC; 25/23 gives 6750 and endpoint 7976 BC.
-- Audit correction: supplied 7926 BC is corrected to 7976 BC, as required by the multiplication, the existing pillar table, and the author's intended 6450 interval. Literal 7926 would give 6400 to Moses' birth.
-- Connections: 8426 − 1526 = 6900 = 15 × 460; 7976 − 1526 = 6450 = 15 × 430 = 10 × (2091 − 1446). The Prophetic route and inverse-to-birth Moses comparison both shift forward by 90.
-- Source count: File_61 explicitly supplies Abraham, Isaac, Jacob, Levi, Kohath, Amram, Moses as seven named generations counted inclusively, with six parent–child links.
-- Interpretation inventory: recorded the author's proposal to explain all ten incidents individually through the Creation–Nativity framework. Six original source members have developed contextual examples, the tenth backbone has its anchor / Nativity-span interpretation, and Mahalalel, Shelah, and Eber remain individually unresolved. The pillar's own span to 6 BC is distinguished from a zero self-span.
-- Bounded verification: exact arithmetic and inventory checks passed; existing statistical sections, source manifest, target tables, and prior pressure-test appendix preserved. No statistical recalculation or new count entry. Current status remains Draft.
-
-### Mahalalel–Shelah–Eber and restored-Cainan completion — September 26 2026
-
-- Added §3.12: the remaining three original source members receive one joint interpretation through self-inverse Shelah and a separately opened restored-Cainan companion.
-- Common expansion: Creation-held spans 5405 / 12305 / 12995 become 5875 / 13375 / 14125, yielding Eber 8851 BC, Shelah 1351 BC, and Mahalalel 601 BC. Among the three admitted ratios, only 25/23 gives integral outputs for these spans.
-- Structure: Shelah divides the inverse gaps 690 / 6900 in a 1:10 ratio; the expanded gaps are 750 / 7500. The total converts from 7590 = 23 × 330 to 8250 = 25 × 330. “Centered” is recorded as an internal junction, not a midpoint.
-- Cainan companion: 2551 → 2421 → 2091 BC supplies 130 + 330 = 460. Its 1 BC inverse is 5521 BC, expanding to 6001 BC and a Rounded Mirror width of 12000. The 1150 / 690 spans to 1401 BC preserve the 460 lifespan. The source manifest remains Cainan-excluded.
-- Counting control: 8880 / 1380 / 630 to AD 30 are civil counts; the other tabulated Mirror widths are Rounded. The supplied 31 BC reflection of AD 30 uses an expressly local ordinary astronomical map. Both numerical columns are shown, with no global date-label shift.
-- Connected intervals: 601 BC is the Rounded midpoint of 2551 BC and AD 1351 at 1950 + 1950; the 130-year multiples, 1200 same-side span, 11270 = 23 × 490, 3440 = 8 × 430, and 2795 = 13 × 215 are checked.
-- Local continuation: hold 1406 BC for 805 → 875, moving 601 → 531 BC by 70. The Babylonian-duration and new-creation readings retain interpretive status. The textual Cainan difference is distinguished from the author's historical expunction hypothesis.
-- Inventory update: all nine original source members and the tenth backbone now have stated contextual interpretations. The final three form one connected case; completion of the inventory does not establish independent statistical witnesses or prove intention.
-- Bounded verification: exact-rational, Mirror, civil-count, and inventory checks passed; original manifest, §§8–9, all 330 target outcomes, existing reproduction code, and prior pressure-test appendix preserved. New assertions appended; no statistical recalculation. Current status remains Draft.
-
-### Author clarification: cursory trio scope — September 26 2026
-
-- The Mahalalel–Shelah–Eber discussion is expressly a cursory exploration of selected observations. Its wider complexity has not received a thorough examination; the main point is the connection to Cainan omitted from MT, understood as expunged under the author's restoration hypothesis.
-- Added illustrative branches in §3.12.7: with 1401 BC held, 2091 → 2151 BC leaves 400 to the retained 2551 BC birth; 2551 → 2651 BC changes the Rounded span to AD 1351 from 3900 to 4000. With 1 BC held, inverse 5521 BC expands to 5601 by 70/69 or 6001 by 25/23.
-- Qualified the opening, ten-member inventory, and interpretation summary: inventory coverage is complete at an initial level, while the trio remains cursory. Only the supplied additional arithmetic was checked; no broader exploration or statistical recalculation was undertaken.
-
-### Actual 12026 BC key: author-authorized partial exploration — September 27 2026
-
-- Incorporated the discussion held since the author's no-update instruction, following explicit authorization to update the file. This is a bounded addition to the existing draft, not a new full-file revision or Finalization.
-- Preserved the author's strong assessment that 12026 BC is a major anchor key comparable to 14726 BC. Marked the detailed investigation partially explored / cursory; broader interpretation, remaining chart nodes, and the Moses continuation remain open.
-- Added the three starting levels, original-Flood-held 8066 BC node, 3960 + 3960 midpoint, 6660 / 6666 and Isaac comparisons, 23 × 1260 expansion, 43000-year Exodus result, and 5 × 8888 relation.
-- Added the Actual 14004–4114 BC Creation bridge, its 1:4 division at 12026 BC, and the expanded 2150 + 8600 total; retained the 3426 BC Creation asterisk.
-- Added the 14 / 15 / 16 × 598 Jared–Noah–Flood structure, all eight declared expansion rows, Noah's three ratios and 30 + 100 + 650 increments, the shared 2926 BC result, and all twenty-one distinct-date intervals.
-- Preserved the selected two-year / two-day, Noah–Shem, curse, Creation / Abraham / SKL, and AD 25 interpretations with their source-state and counting qualifications. Recorded the arithmetic and label corrections explicitly.
-- Updated the file-function, working states, file map, guard, interpretation, audit, source register, and bounded reproduction code. The original statistical ledger, probability discussion, and September 26 pressure test remain unchanged.
-
-### LXX comparative supplement and accepted SP solution integrated — September 28 2026
-
-- Incorporated the complete latest LXX/SP report as Appendix D, preserving the original MT study as primary and all original section and appendix numbering.
-- Retained the LXX two-/three-stage regular and cumulative heads, their 500-year separation, the 13636 BC key, the Exodus–Babylon comparisons, and the separately declared AD 30/37/65 construction.
-- Recorded the author's accepted SP solution: regular Fall 4406 BC gives 11606/14306 BC; cumulative Fall 13396 BC gives 11416/14116 BC through 2736 BC. The prior provisional designation is superseded for this construction.
-- Included the latest LXX–SP addition: 14306 − 5486 = 8820 = 180 × 49; 11606 − 5486 = 6120 = 17 × 360; 13306 − 5486 = 7820 = 170 × 46; and 13306 − 11606 = 1700. The possible reciprocal relationship remains explicitly interpretive.
-- Preserved all resolved corrections, including 11606 − 4406 = 7200 and 11606 − 4106 = 7500, 9890 = 23 × 430, and the corrected SP three-stage head 14306 BC.
-- Updated the navigation, state and source registers, scope controls, and verification record. The original source manifest, Sections 1–9, Appendices A–C, statistical outcomes, code, and prior pressure test are unchanged. No new statistical calculation or repository-wide pressure test was performed.
-
-### MT Creation–SP inverted Flood note — September 28 2026
-
-- Added the verified relation 14006 − 2736 = 11270 = 23 × 490 in §D.7.5, identifying 14006 BC in both the rounded and actual MT cumulative Creation states.
-
-### SP inverse Flood, MT Shem, and LXX 7700 correspondences — September 28 2026
-
-- Expanded §D.7.5 with 2736 + 2700 = 5436 BC, coinciding with MT cumulative Shem's birth; retained 4830/4900 to 606/536 BC.
-- Added the translated pairs 13136 − 5436 = 10436 − 2736 = 7700, and the LXX spans 12600/9900 to 536 BC with their respective 7700 + 4900 and 7700 + 2200 partitions.
-- Added 2736 − 6 = 2730 = 7.5 × 364 and 2736 − 586 = 2150 = 5 × 430; corrected the two transcription slips in the discussion.
-
-### Inverse Flood spans and Abram's Rounded mirror — September 29 2026
-
-- Added §D.7.8: SP inverse Flood 11206 BC is 9800 = 20 × 490 to 1406 BC and, by the civil count, 11270 = 23 × 490 to AD 65; MT cumulative inverse Flood 7536 BC is 7000 to 536 BC.
-- Recorded the forward-2700 Rounded translation of both endpoints: LXX 13136 → 536 becomes 10436 BC → AD 2166 at 12600 years; MT 7536 → 536 becomes 4836 BC → AD 2166 at 7000; SP 5436 → 536 becomes 2736 BC → AD 2166 at 4900.
-- Identified AD 2166 as Abram's reflected birth, retained the existing Rounded-versus-civil convention, and deferred deeper mirror analysis.
+The 23 Rounded births in File_51a §3.1 and nine further entries reproduce every width, remainder, hit and overlap in Appendix A. There are 63 distinct endpoints in 64 routes and 65 in 66 constructions. Only the 6 BC and 1446 BC counts rise. I checked all 23 residue classes and the reported sensitivities. The binomial tails in §9 agree under the stated assumptions. Reused dates, paired routes and retrospective selection limit that model. In §3.15 all 21 pairwise intervals check, with no direct 350-year pair. Appendix D reproduces all twelve heads from the selected seams.

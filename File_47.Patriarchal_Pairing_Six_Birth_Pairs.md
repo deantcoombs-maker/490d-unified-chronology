@@ -1,22 +1,34 @@
 File: File_47
+
 Title: Patriarchal Pairing System — Six Birth-Pairs from Noah to Jacob
-Entity: PATRIARCHAL PAIRING SYSTEM
-Classification: Structural System / Machine Reference
-Status: Final; bounded September 13 2026 Shem role-state / cross-state-overlap clarification applied; marked Final by author direction June 10 2026; Passes 0–2 complete
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; publication-clean verification complete after author-Final marking and Passes 0–2 completion; no argument-bearing content changed in trust-status equalization.
-Register Agreement status: Historical File_47 registration checked against State_Vocabulary_Register v1.17; September 13 Shem role-state / cross-state-overlap clarification registered at current State Vocabulary Register v1.55 §D.44 and Restart Capsule v11.54 §10.31; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Regular; Comparative; Cumulative; Theological
+
 Traditions: MT; SP; LXX
+
 Canonical source: Markdown
-Primary anchors: 3058/3056 BC; 2558/2556 BC; 2458/2456 BC; 2236 BC; 2166 BC; 2081 BC; 2066 BC; 2006 BC; 1929 BC; 1919 BC; 1915 BC; 1876 BC; 1859 BC; 1805 BC; 1782 BC; 1446 BC; 1406 BC; 2366 BC; 2736 BC
-Related files: `File_00`; `File_02`; `File_04`; `File_07`; `File_16`; `File_18`; `File_51a`; `File_54`; Restart Capsule v11.15; State Vocabulary Register v1.17; 490d Repository Style Guide v2.5; Project Procedures v3.2
-Major operators: Key of 23; `25/23`; `70/69`; Column-walk (A-walk / B-walk); Compression (pair-skip); mod 10 decadal display; Shem ±2; SP inclusive +1 Noah/Shem toggle (local); `+60 Terah`; `+215 Sojourn`; restored 2nd Cainan `+130` / `460` by dependency; same-side BC subtraction
-Major modal states: `+215` position with ±2; MT S0 / S2 (Shem ±2 regular-localized); S2 co-shift reading; S2 502-bracket reading; SP S0 / S1 local inclusive toggle; T0 / T60 (`+60 Terah`); J0 / J215 (`+215 Sojourn`); ENC encoded-coordinate state; LXX restored 2nd Cainan insertion state; cumulative dependency state; pair node-class register P0–P6
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; `File_00 Final`; `File_16 Final`; `File_18 Final`; `File_51a Final`; `File_54 Final`; author direction June 10 2026 retaining the S0/S2 mode-flag system; Repository_Change_Archive (non-controlling history)
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
+
+Revision basis: Repository_Change_Archive · File_47
 
 # File_47 — Patriarchal Pairing System: Six Birth-Pairs from Noah to Jacob
+
+**Reading the study.** File_47 divides the twelve births from Shem through Jacob into six pairs, then tests gaps within and between them in MT and SP (§§3–6), the Cainan extension (§9) and the walk from Jacob (§10).
+
+In §6.2 the SP comparison uses 3207 BC for Shem in Column A and 3206 BC in Column B. The resulting 621 + 1081 = 1702 counts one year twice, so elapsed time from 3707 to 2006 BC is 1701 years. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## 0. File-function
 
@@ -42,7 +54,8 @@ The following states are active in `File_47`. They are simultaneous, non-competi
 | J0 / J215 | — / +215 Sojourn position | `+215 Sojourn` OFF / ON | All tables in this file run J215. |
 | Pair register P0–P6 | Noah anchor; six pairs | pair node-classes | Defined §2. |
 | Column A / Column B | within-pair / between-pair gaps | gap-column states | Defined §3. |
-| ENC encoded-coordinate state | encoded Cainan 2366 BC; B-walk terminal 2736 BC (= LXX Gear 1 Noah death, author identification) | encoded / compressed coordinates, not literal anchors | Defined §10; never replace literal nodes. |
+| ENC encoded-coordinate state | encoded Cainan 2366 BC | encoded / compressed coordinates | Keep literal birth and death rows separate (§§9.5 and 10.1). |
+| MT B-walk terminal | 2006 + 730 = 2736 BC | cross-tradition match with the death of Shem in LXX Gear 1 | Count this match only in the extended comparison (§§10.2–3 and 14.1). |
 | LXX restored 2nd Cainan insertion | +130 begetting; 460 lifespan | restored-Cainan state by dependency | `File_07` / `File_18` control the restored-Cainan operators. |
 | Cumulative dependency state | 3498; 3500; 5436 BC; 4836 BC; 1936 BC | cumulative-chronology values | Dependency-controlled by `File_18` cumulative architecture and `File_51a`; not locally re-proved. |
 | `1876 BC` convergence year-label | 1876 BC | shared year-label / Super-Anchor | Dependency-controlled by `File_16`; appears in this file only as the fixed Egypt-entry anchor (§15.1) and in the Joseph route 2 derivation (§15.3). |
@@ -61,7 +74,7 @@ The following states are active in `File_47`. They are simultaneous, non-competi
 | §7 | Death-date decadal analysis; 8-column ladder; Serug 7th-node outlier |
 | §8 | Abraham-centered locks |
 | §9 | LXX 2nd Cainan insertion; 460 + 460 chain to Exodus |
-| §10 | Column-walk operator definition; verified MT B-walk (LXX Noah-death terminal); closure property |
+| §10 | Column-walk operator and closure property. The MT B-walk ends at the death of Shem in LXX Gear 1. |
 | §11 | Compression operator (pair-skip encoding); Reu crossroads |
 | §12 | Cumulative chronology lock (dependency-controlled) |
 | §13 | Cross-tradition verification (2300/1150; triple-600 corridor; toggle behavior) |
@@ -74,14 +87,14 @@ The following states are active in `File_47`. They are simultaneous, non-competi
 
 ### 0.3 Mode-flag notation and repository operator mapping
 
-`File_47` uses a compact mode-flag system in table captions and walk logic. By author decision (June 10 2026), the flag system is retained as the local notation of this file. Each flag is bound to its repository operator or state below; the repository term carries the state, and the flag is its bound shorthand.
+`File_47` uses local mode flags in table captions and walk logic. Each flag is shorthand for the repository operator or state specified below.
 
 | Flag | Tradition scope | Repository operator / state | Effect |
 |---|---|---|---|
 | S0 | MT | Shem ±2 regular-localized state — lower/elected-lineage member | Baseline positional state; Noah 3056 BC; Shem `2556` is the elected-lineage station, not a second biological birth |
 | S2 | MT | Shem ±2 regular-localized state — upper member (+2) | +2 pivot at Noah/Shem; Noah 3058 BC |
 | S0 | SP | SP inclusive Noah/Shem toggle OFF (local) | Baseline; Noah 3706 BC |
-| S1 | SP | SP inclusive Noah/Shem toggle ON (+1) (local) | +1 at Noah/Shem; Noah 3707 BC |
+| S1 | SP | SP inclusive Noah/Shem toggle ON (+1) (local) | Noah 3707 BC and Shem 3207 BC are each +1 from SP S0. Column B ends its 501 at G1 Shem 3206 BC (§6.2). |
 | T0 | All | `+60 Terah` OFF | No 60-year adjustment |
 | T60 | All | `+60 Terah` ON | +60 applied to the Shem→Nahor segment |
 | J0 | All | `+215 Sojourn` OFF | No sojourn-variant adjustment |
@@ -93,14 +106,11 @@ The flags S0/S2, S0/S1, T0/T60, and J0/J215 are `File_47`-local shorthand bound 
 Machine Guard [FILE_47 POSITION STATE]:
 All `File_47` MT tables operate in the `+215` position with ±2: Noah 3058/3056 BC; Shem 2558/2556 BC; Flood 2458/2456 BC (see `File_16` §4.3.3). The MT Minimum-Regular tables of `File_02` (Noah 2843/2841 BC) occupy a different matrix position. The two positions do not contradict; they are distinct position states of the same chain.
 
-Author clarification — Shem role-state distinction (September 2026): `2558 BC` is Shem's Gear-2 triad/biological birth reference. `2556 BC` is the elected/covenant-line Gear-1 station by which Shem may occupy the elder/firstborn structural role; it is **not** another biological birth. Accordingly, the S2 cross-state construction intentionally combines Column A `2558→2456=102` with Column B bracket `3058→2556=502`, giving `322+732=1054` against literal `3058→2006=1052`. The extra `2` is exactly the `2558→2556` state overlap and is not added historical time. The co-shift `322/730` reading remains a separate valid sub-state; neither corrects the other.
+Author clarification — Shem role-state distinction: `2558 BC` is Shem's Gear-2 triad/biological birth reference. `2556 BC` is the elected/covenant-line Gear-1 station by which Shem may occupy the elder/firstborn structural role; it is **not** another biological birth. Accordingly, the S2 cross-state construction intentionally combines Column A `2558→2456=102` with Column B bracket `3058→2556=502`, giving `322+732=1054` against literal `3058→2006=1052`. The extra `2` is exactly the `2558→2556` state overlap and is not added historical time. The co-shift `322/730` reading remains a separate valid sub-state; neither corrects the other.
 
-Dependency note (author clarification, June 10 2026; Register Agreement Sweep refresh):
-The SP toggle refers, in the author's terms, to the SP's inclusive reckoning of Noah in his "600th year" (the ordinal parsing of Gen 7:11 / 8:13 described in §1.4). `File_47`'s SP S1 is the pairing-file expression of that mechanism: a +1 at the Noah/Shem pivot. The current Register records File_47 SP S1 as a local label that shares mechanism-description territory with the SP Normal / Toggle ON family but is not merged with it. Formal identification still requires a dedicated cross-file check.
+**Samaritan inclusive reckoning**
+The SP toggle refers, in the author's terms, to the SP's inclusive reckoning of Noah in his "600th year" (the ordinal parsing of Gen 7:11 / 8:13 described in §1.4). `File_47`'s SP S1 is the pairing-file expression of that mechanism: a +1 at the Noah/Shem pivot. The current Register records File_47 SP S1 as a local label that shares mechanism-description territory with the SP Normal / Toggle ON family but is not merged with it. Keep the local flags separate. At J215, S0 uses the G1 primary dates for Noah and Shem. The two S1 dates are one year higher in BC numbers than S0, and one year lower than the corresponding G2 primary dates. They are the G2 companions under `File_18` §3.2.1. Selecting the one-year companion by itself leaves the Flood and Arphaxad fixed (§15.2). A matched Regular change moves Noah, Shem and the associated Flood row together.
 
-
-Publication-cleanup note:
-This public-clean source preserves the Final status and the Passes 0–2 completion status in the header. Detailed arithmetic-verification records, author-ruling ledgers, pass logs, and finalization records are archived rather than repeated in the public body. Active Machine Guards, state registers, dependency notes, and claim-status controls remain in the public source.
 
 ## 1. Scope Locks and Mode Conventions
 
@@ -127,7 +137,7 @@ See §0.3 for the binding of each flag to its repository operator.
 
 - MT tables: S0 or S2 / T0 / J215
 - SP tables: S0 or S1 / T0 / J215
-- Post-Terah anchors (Abraham, Isaac, Jacob) remain fixed across all modes
+- Post-Terah anchors (Abraham, Isaac, Jacob) remain fixed across the S choices at J215 used in these tables
 
 ### 1.4 Mixed Semantics Principle
 
@@ -140,13 +150,10 @@ The biblical text employs three age-counting methodologies:
 Key example (Noah/Shem tension):
 
 - Gen 5:32: "Noah was 500 years old" (threshold/headline for triad)
-- Gen 11:10: "Shem was 100… two years after the Flood" (forces Shem born when Noah ~502)
-- Gen 7:11 vs Gen 8:13: "600 years old" vs "in the 601st year" (ordinal vs cardinal ambiguity)
+- Gen 11:10: "Shem was 100… two years after the Flood" (G2 Noah 3058 BC to the G1 elected Shem station 2556 BC gives 502. The Noah-bound G2 station 2558 BC gives 500. See File_11 §1.3 and File_18 §1.3.5.)
+- Genesis 7:6 gives Noah’s age as 600. Genesis 7:11 places the Flood opening in his 600th year. Genesis 8:13 names his 601st year.
 
-Resolution: MT/LXX permit mixed semantics (completed-years for age; ordinal for year-labels). SP applies strict ordinal parsing, using Gen 8:13 to retroactively force ordinal interpretation at Gen 7:11. This creates the S0/S2 fork.
-
-Modal-state note:
-The mixed-semantics fork is the same state-producing ambiguity registered repository-wide as the Shem ±2 anomaly (`File_02` §6). It is a state-producing ambiguity, not a scribal error to be removed.
+MT/LXX allow completed years for ages and ordinal counts for year labels. The MT S0/S2 distinction uses the two-year Shem comparison (`File_02` §6). The SP S0/S1 comparison uses the ordinal reading of Noah’s year in Genesis 7:11 and 8:13 at the local pivot. Distinguish that one-year difference from the ordinary two-year Gear step and from the duration of the Flood (`File_18` §§3.1.4 and 3.2.1).
 
 Terah analogy pointer (bounded): the later author-approved Terah `+60 / 0 / −33` sibling-slot field is structurally analogous in that Abram, like Shem, is the elected middle son who may occupy qualified sibling positions without acquiring multiple biological births. `File_60` and `File_00` control that Terah extension; `File_47` does not rederive it or propagate `−33` into Noah/Shem.
 
@@ -176,7 +183,7 @@ Terminology note:
 
 ### 2.3 Decadal Pairing Lock
 
-Within each pair, birth years share the same terminal digit (mod 10 clustering). This holds in MT and SP. In LXX (with 2nd Cainan inserted), a triple cluster forms in the P1/P2 region.
+In the MT and SP S0 tables, the two birth years of each pair share the same terminal digit (mod 10 clustering). In MT S2 and SP S1, the change in Shem’s displayed date affects P1 alone. Pairs P2–P6 still match. In LXX (with 2nd Cainan inserted), a triple cluster forms in the P1/P2 region.
 
 Display-state note:
 mod 10 clustering is a decadal display/diagnostic on birth-year coordinates. It is not an arithmetic operator and does not generate dates.
@@ -206,7 +213,7 @@ Including Noah provides 6 gaps in each column, maintaining structural symmetry:
 - Column B: 6 between-pair gaps (including Noah→Shem)
 
 Node-class note:
-The Noah→Shem term (500; 501 under SP S1; 502 under the S2 502-bracket reading) is the P0 bracket term of Column B. It is a between-pair gap by definition even though it spans an anchor-to-pair1 interval.
+The Noah→Shem term (500; 501 under SP S1; 502 under the S2 502-bracket reading) is the P0 bracket term of Column B. It is a between-pair gap by definition even though it spans an anchor-to-pair1 interval. For the SP S1 bracket of 501 and the MT S2 bracket of 502, take the G1 Shem endpoint named in §§6.2 and 5.2 respectively. Column A keeps its own Shem date.
 
 ## 4. Key of 23 Framework
 
@@ -244,7 +251,7 @@ The block sums and factorizations are arithmetic facts. The significance of the 
 | SP S0 | 620 | 1080 | 1080 = 3 × 360 (calendar) |
 | SP S1 | 621 | 1081 | 621 = 27 × 23; 1081 = 47 × 23 |
 
-The S0→S1 toggle (single +1 at Noah→Shem) flips Column B from calendar-lock (3 × 360) to Key-23 lock (47 × 23).
+From SP S0 to S1, the Shem→Arphaxad gap increases by one in Column A. The Noah→Shem gap increases by one in Column B, taking it from the calendar lock (3 × 360) to the Key-23 lock (47 × 23). Section 6.2 identifies the year common to both increases.
 
 ### 4.4 The 230/460 Module
 
@@ -388,6 +395,8 @@ Column B: 502 + 35 + 34 + 32 + 29 + 100 = 732
 Arithmetic note:
 Both sub-state totals check: the co-shift reading gives 730 and the 502-bracket reading gives 732 = 4 × 183. The S2 table rows verify (3058 − 950 = 2108; 2558 − 600 = 1958; P1 within-pair gap 2558 − 2456 = 102).
 
+For elapsed MT time the displayed positions give 3058 − 2006 = 1052, equal to 322 + 730. The mixed comparison 322 + 732 = 1054 counts the two years from 2558 to 2556 BC in both columns (§13.4).
+
 ## 6. SP Tables
 
 ### 6.1 SP Table — Mode: S0 / T0 / J215
@@ -423,7 +432,7 @@ Active state: SP; local inclusive toggle ON (S1); `+60 Terah` OFF (T0); `+215 So
 
 | Person | Birth (BC) | Death (BC) | Birth mod10 | Death mod10 | Pair-ID | Within-pair gap | Between-pair gap |
 |---|---:|---:|---:|---:|---|---:|---:|
-| Noah | 3707 | 2757 | 7 | 7 | P0 | — | 501 (Noah→Shem) |
+| Noah | 3707 | 2757 | 7 | 7 | P0 | — | 501 (Noah→G1 Shem at 3206) |
 | Shem | 3207 | 2607 | 7 | 7 | P1 | 101 | — |
 | Arphaxad | 3106 | 2668 | 6 | 8 | P1 | — | 135 |
 | Shelah | 2971 | 2538 | 1 | 8 | P2 | 130 | — |
@@ -437,17 +446,24 @@ Active state: SP; local inclusive toggle ON (S1); `+60 Terah` OFF (T0); `+215 So
 | Isaac | 2066 | 1886 | 6 | 6 | P6 | 60 | — |
 | Jacob | 2006 | 1859 | 6 | 9 | P6 | — | — |
 
-SP S1 gap totals:
+**Noah’s 600th year.** At the fixed G2 opening, `3707 − 3108 = 599`. Count both endpoint years and this is year 600. From primary Noah at 3708 BC the opening gives 600 by subtraction. The companion’s full 600 reaches the close at 3107 BC. The 501 below is a separate cross-Gear comparison (File_11 §1.3.1).
+
+**Which Shem date supplies the 501?** Restart Capsule §1.12 gives the native comparison from G2 companion Noah to G1 primary Shem, `3492 − 2991 = 501`. Adding 215 to both dates gives the same interval in this table. Column A begins at G2 companion Shem. Column B ends its Noah→Shem interval at G1 primary Shem.
+
+| SP S1 comparison at J215 | BC subtraction | Years |
+|---|---:|---:|
+| Column A, G2 companion Shem to fixed Arphaxad | 3207 − 3106 | 101 |
+| Column B, G2 companion Noah to G1 primary Shem | 3707 − 3206 | 501 |
+| Check on the two displayed G2 companions, Noah to Shem | 3707 − 3207 | 500 |
+
+**SP S1 gap totals**
 
 ```markdown
 Column A (within-pair): 101 + 130 + 130 + 130 + 70 + 60 = 621 (= 27 × 23)
 Column B (between-pair): 501 + 135 + 134 + 132 + 79 + 100 = 1081 (= 47 × 23)
 ```
 
-Arithmetic note:
-Both SP tables verify row by row (birth − death = lifespan; mod 10 columns; gap extractions; totals 620/1080 and 621/1081; 621 = 27 × 23; 1081 = 47 × 23).
-
-Key observation: the S0→S1 toggle changes only the Noah→Shem term (500→501), flipping the Column B total from 3 × 360 to 47 × 23.
+**Elapsed time.** In S0 the two columns sum to `620 + 1080 = 1700`, equal to `3706 − 2006`. In S1 the comparison totals give `621 + 1081 = 1702`. The two intervals overlap for one year from 3207 to 3206 BC. Count it once for elapsed time from Noah to Jacob, `3707 − 2006 = 1701`. Both Key-of-23 totals stand. The same distinction between a comparison total and elapsed time governs the two-year MT overlap in §5.2.
 
 ## 7. Death Date Decadal Analysis
 
@@ -572,6 +588,8 @@ The restored 2nd Cainan operators (`+130` begetting; `460` lifespan) are control
 
 ### 9.3 Adjusted Gap Totals
 
+The three printed dates in §9.2 give 3236 − 3106 = 130 and 3106 − 2971 = 135. For the actual LXX genealogy in File_78 §6.1, the order is 135 then 130, with 3101 BC between them after adding 215 (File_18 §4.2). Either sequence spans 265. In §6.1 the original 135 belongs to Column B. Leaving it there and assigning the extra 130 to Column A gives 1080 and 620 + 130 = 750. They total 1830. Two gaps of 130 alone would omit five years. The earlier breakdown below is retained for comparison.
+
 Column A with Cainan:
 
 - The original Arphaxad→Shelah gap (135) splits into:
@@ -593,7 +611,7 @@ Reinserting 2nd Cainan does not destroy the pairing structure; it produces a rob
 
 ### 9.5 The 460 + 460 Chain to Exodus
 
-Using the B-walk with Cainan inserted:
+Using the MT B-walk with a 130-year insertion before the Noah bracket gives the following encoded coordinate.
 
 ```markdown
 From Jacob 2006 BC: +100 +29 +32 +34 +(35+130) = 2366 BC (encoded Cainan coordinate)
@@ -633,7 +651,7 @@ B-walk: Y_B(k) = Y₀ + Σᵢ₌₁ᵏ Bᵢ (sum of between-pair gaps)
 ```
 
 Operator note (P0 bracket closure):
-Each walk runs the six gaps of its column in reverse chain order from Jacob and then closes with the P0 bracket term (+500 in MT/SP S0; +501 in SP S1). The closing step is the P0 bracket, a Column B term by definition (§3.2); its appearance as the final step of the A-walk is part of the operator definition, not column mixing.
+Read the gaps in reverse chain order from Jacob. For B, the P0 bracket is the sixth and last gap. For A, apply the bracket after the six within-pair gaps. The closing step is the P0 bracket, a Column B term by definition (§3.2); its appearance as the final step of the A-walk is part of the operator definition, not column mixing.
 
 Node-class note (ENC coordinates):
 A coordinate generated by a walk that does not coincide with a literal node is an ENC encoded coordinate (notation `ENC_*`). ENC coordinates are encoded/compressed coordinates, not literal anchors. They never replace, overwrite, or re-derive literal birth/death rows.
@@ -643,22 +661,26 @@ A coordinate generated by a walk that does not coincide with a literal node is a
 | Step | Increment | Cumulative sum | Year (BC) | Landing/Overlap |
 |---:|---:|---:|---:|---|
 | 0 | — | 0 | 2006 | Jacob birth |
-| 1 | +100 | 100 | 2106 | Noah death S0 (literal) |
+| 1 | +100 | 100 | 2106 | MT S0 Noah death (literal) |
 | 2 | +29 | 129 | 2135 | — |
 | 3 | +32 | 161 | 2167 | ±1 from Abraham birth |
 | 4 | +34 | 195 | 2201 | — |
 | 5 | +35 | 230 | 2236 | Terah birth (literal) |
-| 6 | +500 | 730 | 2736 | LXX Gear 1 Noah death (author identification) |
+| 6 | +500 | 730 | 2736 | LXX Gear 1 Shem death |
 
-Cross-tradition note (author identification, June 10 2026):
-2736 BC is the LXX Gear 1 Noah death; the remaining dates in this table are shared across MT, SP, and LXX. The B-walk from Jacob therefore lands on the MT Noah death (2106 BC) at step 1 and terminates on the LXX Noah death (2736 BC) at step 6. The implied LXX Gear 1 Noah birth is 2736 + 950 = 3686 BC.
+**Two deaths on the B-walk.** The six gaps come from MT S0 (§5.1). Step 1 reaches Noah’s death at 2106 BC. At step 6 the 500-year Noah→Shem bracket brings the walk from 2236 to 2736 BC.
 
-Revision note:
-By author decision (June 10 2026), the former MT A-walk, SP A-walk, SP B-walk, and Exodus-anchoring subsections were removed: their claimed ENC Noah/Shem terminal coordinates (2326; 2826; 2526; 2626; 3126; 3086) match no Gear 1 Noah or Shem date in MT, SP, or LXX, and the section had conflated restored-2nd-Cainan coordinates with Noah/Shem coordinates (the author identifies the former 2526 BC value as the SP −215 2nd Cainan birth, not a Flood coordinate). The Column-walk operator definition (§10.1) and the verified B-walk table above are retained.
+The last step matches Shem’s death in LXX Gear 1. At the `+215` position in §9.2 Shem was born in 3336 BC and lived 600 years. His death falls at `3336 − 600 = 2736 BC`. Noah’s 950 years give `3836 − 950 = 2886 BC` in the same comparison. See File_18 §4A.3 for Shem’s matched dates and File_16 §6.6 for the comparison with the Exodus.
+
+**Coordinate check**
+
+The values 2326, 2826, 2526, 2626, 3126 and 3086 match no Gear 1 Noah or Shem terminal date in the MT, SP or LXX. In the SP −215 comparison the author identifies 2526 BC as the birth of restored second Cainan. Keep it separate from the Flood coordinates. Apply the §10.1 operator to the verified B-walk above.
 
 ### 10.3 Closure Property
 
 The column-walk operator maps the timeline into itself (up to ±1 or ±2 tolerance matching S0/S2 pivots), not generating generically new coordinates. See §14.1 invariant 3 for the verified statistical statement on the retained B-walk.
+
+Using the §5.1 MT births and deaths, 84 of the 730 integer positions from 2007 through 2736 BC are within two years of a listed point. Three of the six steps qualify. Adding only 2736 as a comparison point brings the coverage to 87 and gives a fourth match. The two binomial tails are approximately 0.02329 and 0.00248 under independent uniform draws. The steps themselves accumulate related gaps, so this baseline does not by itself estimate the chance of the pattern arising in a genealogy.
 
 Claim-status note:
 The landings themselves are arithmetic facts. The conclusion that the system is designed for self-consistency is structural inference.
@@ -719,7 +741,7 @@ Reu's position relative to crossroads:
 2327 → 2167 = 160
 ```
 
-This mirrors the 160/161 block structure in Column A.
+This mirrors the 160 half in Column A and the 161 block in Column B.
 
 Arithmetic note:
 All crossroads sums check: 2006 + 160 = 2166; 2006 + 161 = 2167; 2327 − 2166 = 161; 2327 − 2167 = 160.
@@ -770,8 +792,10 @@ If the cumulative chain terminates at 1936 BC
 Then: 1936 − 1446 = 490 = 7 × 70 (Danielic covenant unit)
 ```
 
-Author identification (June 10 2026):
+**Levi’s cumulative date**
 The 1936 BC terminus is the cumulative-route Levi coordinate (route through Aaron, born 1529 BC; cumulative Levi band 1936–1933 BC; lifespan 137). The full cumulative derivation is controlled by the `File_18` cumulative architecture and `File_51a`.
+
+Corresponding Moses positions give 5431 − 1933 = 3498 and corresponding whole-year Aaron positions give 5434 − 1936 = 3498. Using the head of Shem’s week with Levi’s Aaron position gives 5436 − 1936 = 3500. The additional two years come from selecting unlike positions. Each individual life keeps its stated length.
 
 Implication: the same +2 that closes the regular birth-span lock (552 → 600/560) also closes the cumulative lock (3498 → 3500 → 490 to Exodus).
 
@@ -779,7 +803,7 @@ Claim-status note:
 The sums are arithmetic facts conditional on the 1936 BC terminus. The "double-lock" reading — that the convergence supports S2 as intentional — is structural inference.
 
 Cross-file note:
-The 1936/1933 BC pair carried in the cumulative architecture is the same cumulative Levi band identified above (author confirmation, June 10 2026).
+The 1936/1933 BC pair carried in the cumulative architecture is the same cumulative Levi band identified above.
 
 ### 12.3 Extended Cumulative (with Aaron)
 
@@ -807,7 +831,7 @@ MT is the primary demonstration. SP and LXX serve as cross-tradition polarizatio
 SP composite (extending beyond the 6 pairs):
 
 ```markdown
-Noah→Shem "500-marker" + Shem lifespan (600) + Shem→Jacob (600) + Jacob→Conquest (600)
+Noah→Shem "500-marker" + Shem lifespan (600) + Shem death→Jacob birth (600) + Jacob→Conquest (600)
 Total: 500 + 600 + 600 + 600 = 2300 = 23 × 100
 ```
 
@@ -848,7 +872,7 @@ Shem's 600-year lifespan functions as the unit measure, creating a triple-600 co
 | LXX (Cainan) | 750 | 1080 | 750 + 1080 = 1830 |
 
 Modal-state note:
-The MT S2 row uses the S2 502-bracket reading (Column B = 732). The §5.2 table uses the S2 co-shift reading (Column B = 730). Both sub-states are registered in §5.2; neither corrects the other.
+The MT S2 row uses the S2 502-bracket reading (Column B = 732). The §5.2 table uses the S2 co-shift reading (Column B = 730). Both sub-states are registered in §5.2. The SP S1 row uses the 501 bracket of §6.2. Adding the columns includes two years of overlap for MT S2 in this table and one year for SP S1.
 
 ### 13.5 Key-23 Patterns Across Traditions
 
@@ -875,14 +899,14 @@ This demonstrates the Key of 23 conversion preserving spans across anchor choice
 
 ### 13.7 Toggle Behavior
 
-The only structural change under S0↔S2 (MT) or S0↔S1 (SP) is the Noah→Shem term:
+In Column B only the Noah→Shem term changes under S0↔S2 (MT, 502-bracket reading) or S0↔S1 (SP).
 
 ```markdown
 MT: 500 → 502
 SP: 500 → 501
 ```
 
-Everything else remains invariant, isolating the toggle as a single-bit flip.
+In Column A only the Shem→Arphaxad term changes, from 100 to 102 in MT and from 100 to 101 in SP. The five remaining gaps in each column stay fixed.
 
 Modal-state note:
 The MT line describes the S2 502-bracket reading. Under the S2 co-shift reading the bracket remains 500 (see §5.2 dual-reading register).
@@ -894,13 +918,12 @@ The following assertions must hold under correctly-implemented mode toggles.
 
 ### 14.1 Structural Invariants
 
-1. Decadal clustering: within each pair, birth_mod10(pair1) = birth_mod10(pair2)
+1. In the MT and SP S0 tables, check equal birth-year residues modulo 10 for P1–P6. For MT S2 and SP S1, check P2–P6. In P1 compare the printed Shem and Arphaxad dates separately, 2558 and 2456 BC in MT S2, 3207 and 3106 BC in SP S1 (§2.3).
 2. Column A symmetry (MT S0): first 3 within-gaps sum = last 3 within-gaps sum = 160
-3. Closure property (statistical, under the stated test): with the MT birth and death coordinates as the node universe and ±2 tolerance, 3 of the 6 retained B-walk steps land on or within ±2 of a literal coordinate (2106; 2167; 2236). A uniform baseline over the walked span 2007–2736 BC gives a per-step landing expectation of 84/730 ≈ 0.115; binomial P(X ≥ 3) ≈ 0.023. Counting the author-identified cross-tradition landing at 2736 BC (LXX Gear 1 Noah death) gives 4/6, with binomial P(X ≥ 4) ≈ 0.0025 under the correspondingly enlarged node universe. The landing rate is statistically notable under the stated test. This statistical result does not by itself prove authorial intent.
+3. Closure property (statistical, under the stated test): with the MT birth and death coordinates as the node universe and ±2 tolerance, 3 of the 6 retained B-walk steps land on or within ±2 of a literal coordinate (2106; 2167; 2236). A uniform baseline over the walked span 2007–2736 BC gives a per-step landing expectation of 84/730 ≈ 0.115; binomial P(X ≥ 3) ≈ 0.023. Adding only Shem’s death in LXX Gear 1 at 2736 BC gives 4/6 matches and a baseline of 87/730 (§10.3). The binomial probability is P(X ≥ 4) ≈ 0.0025. The landing rate is statistically notable under the stated test. This statistical result does not by itself prove authorial intent.
 4. Central crossroads: both column walks from Jacob converge at 2166/2167 BC (±1 tolerance) — the Column A partial sum 2006 + 60 + 70 + 30 = 2166 and the Column B partial sum 2006 + 100 + 29 + 32 = 2167 (§11.3)
 
-Revision note:
-Invariant 3 formerly asserted landings "at ≥50% of steps" across both walks; the threshold form was inaccurate, and the A-walk example table was removed by author decision (June 10 2026). The invariant is restated in the verified statistical form above, recomputed for the retained B-walk.
+Invariant 3 applies to the verified B-walk only. The evidence does not establish a ≥50% threshold across both walks.
 
 ### 14.2 Calendar Lock Invariants
 
@@ -919,7 +942,7 @@ Invariant 3 formerly asserted landings "at ≥50% of steps" across both walks; t
 
 ## 15. Dependencies and Anchors
 
-### 15.1 Fixed Anchors (Invariant Across Modes)
+### 15.1 Fixed Anchors in the J215 Tables
 
 | Anchor | Date |
 |---|---:|
@@ -934,7 +957,7 @@ Invariant 3 formerly asserted landings "at ≥50% of steps" across both walks; t
 
 - Noah birth/death: shifts under S0/S2 (MT) or S0/S1 (SP)
 - Shem birth/death: shifts with Noah
-- Flood: derived from Arphaxad birth (2 years post-Flood)
+- In these J215 comparisons the G2 Flood starts two years before fixed Arphaxad. The MT dates are 2458 and 2456 BC, the SP dates 3108 and 3106 BC. The one-year SP companion adjustment acts only on Noah and Shem. See `File_18` §§3.1.4 and 3.2.1 for the distinct Flood starts and closes in each Gear.
 
 ### 15.3 Joseph Anchors
 
@@ -1076,10 +1099,6 @@ In the summary below, items 1, 2, and the numeric content of items 4–7 are ari
 6. Cross-tradition locks (2300/1150; triple-600 corridor; 1656 distribution across LXX/MT/SP) demonstrate shared numeric architecture, not coincidence.
 7. Text speaks for itself: multiple independent, text-driven derivation routes converge on the same anchors (e.g., Joseph 1805 BC via two methods), indicating overdetermination rather than arbitrary curve-fitting.
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
+All 52 regular birth and death rows in §§5–6 preserve the stated lifespan differences. With the printed dates alone the S1 opening gap is 500. The selected 501 compares different Shem positions. In §14.1 three of the six steps match MT dates within the stated tolerance. Including Shem’s death in LXX Gear 1 at 2736 BC gives a fourth match. The binomial figures assume independent uniform draws. The walk accumulates selected genealogical gaps. Those figures describe the stated baseline and cannot establish design.

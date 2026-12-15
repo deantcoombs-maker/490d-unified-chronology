@@ -1,23 +1,34 @@
 File: File_02
+
 Title: The Flood and Sumerian Integration
-Entity: THE FLOOD / SUMERIAN INTEGRATION
-Classification: Cosmic Reset / Chronological Anchor
-UUID: EVENT_FLOOD_GEN6
-Status: Final; File_11 Flood-Gear cross-file update applied; File_18 cumulative-table citation-control update applied; File_34 post-final citation-control update applied and focused pressure tested under current Register Agreement; bounded File_53 / File_62 BJ Fall–Flood reciprocal clarification applied (July 2026)
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; focused pressure test complete for the later File_34 citation-control update and public-clean refresh; earlier SKL textual-datum, Enochian 1260/1274 Pre-Creation, and prior File_34 citation-control patches remain retained. Focused verification complete for the bounded BJ internal Fall–Flood and File_53 / File_62 routing addition; no new full pressure test is claimed.
-Register Agreement status: Checked against State_Vocabulary_Register v1.31 and Restart Capsule v11.30; bounded BJ internal Fall–Flood arithmetic, two dependency states, one Machine Guard, and reciprocal routing only; no pre-existing arithmetic, Primary anchor, modal-state logic, node-class, operator, sign convention, slash-pair, range, envelope, Mirror protocol, prior Machine Guard, claim-status label, theological claim, or dependency boundary changed.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Regular; Cumulative; Comparative; SKL; Calendar; Theological
+
 Traditions: MT; SP; LXX; BJ; SKL
+
 Canonical source: Markdown
-Primary anchors: 3899 BC; 3959 BC; 4114 BC; 4174 BC; 2243 BC; 2303 BC; 2458 BC; 2518 BC; 2892 BC; 2893 BC; 3023 BC; 3242 BC; 4836–4829 BC; 5296–5289 BC; 20886 BC; 27366 BC; 2906 BC; 2856 BC; 452886 BC; 453606 BC; 458646 BC; 459366 BC; 6 BC; 36 BC; AD 65–72; AD 70
-Related files: `File_00`; `File_11`; `File_18`; `File_22`; `File_34`; `File_51a`; `File_53`; `File_54`; `File_62`; Restart Capsule v11.30; State Vocabulary Register v1.31; Project Procedures v3.5
-Major operators: `+60 Terah`; `+215 Sojourn`; `+275`; SP Toggle ON; SP Ideal / Exclusive; restored cumulative `+460` 2nd Cainan; `1656`; `130`; `25/23`; `300/299`; `1260 × 360`; `1274 × 360`; `1260 × 364`; `365 × 720`; `364 × 720`; civil cross-axis span `BC + AD − 1`; same-side BC subtraction; Shem ±2; Aaron/Moses `3` and `3.5`; SKL `+30`; SKL `+2`; SKL `+720`; SKL `6480`; File_34 SKL-to-Berossus `2370` corridor by dependency; File_34 `30 + 20 + 30` restoration corridor by dependency; paired slash-display arithmetic by dependency; phase-chain arithmetic by dependency; BJ/Jubilees external `343`; BJ internal `7 + 1300 = 1307` by File_53 dependency
-Major modal states: MT Minimum-Regular Creation endpoint; MT Minimum-Regular +60 Creation endpoint; MT Standard-Normal Creation endpoint; MT Standard-Normal +60 Creation endpoint; MT Minimum-Regular; MT Minimum-Regular +60; MT Standard-Normal; MT Standard-Normal +60; SP Normal / Toggle ON; SP Ideal / Exclusive; LXX Regular-Minimum; LXX Long Count; cumulative MT Flood Week; restored cumulative 2nd Cainan Flood Week; Sumerian A / SKL Short; Sumerian B / SKL Long; SKL +30 Apparent Mode; SKL +2 local rail; SKL +720 scale-state; File_34 SKL-to-Berossus `2370` corridor dependency state; File_34 `30 + 20 + 30` restoration corridor dependency state; paired slash-display arithmetic by dependency; phase-chain arithmetic by dependency; Pre-Creation Short base rail; Pre-Creation Short backward +720 rail; Pre-Creation Long base rail; Pre-Creation Long forward −720 rail; Solar rail; Enochian rail; BJ / Jubilees antediluvian transfer state; BJ internal Creation–Fall–Flood anniversary state; BJ explicit-hermeneutic dependency state; EnvNorm; EnvSpread; 6 BC hinge; 36 BC rail
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.30; State Vocabulary Register v1.31; Project Procedures v3.5; `File_00`; `File_11`; `File_18`; `File_34`; `File_51a`; current `File_53`; `File_54`; Final post-final pressure-tested `File_62`; prior finalized source; Repository_Change_Archive (non-controlling history)
-Current refresh note: Bounded reciprocal routing aligns active controls to 490d Repository Style Guide v2.5, Restart Capsule v11.30, State_Vocabulary_Register v1.31, and Project Procedures v3.5. The BJ addition distinguishes the existing external SP–BJ `343` comparison from BJ's internal `7 + 1300 = 1307` Creation–Fall–Flood construction and adds only a concise File_53 / File_62 hermeneutical pointer. No pre-existing proof-bearing arithmetic, Primary anchor, SKL state, Flood state, or dependency boundary is changed. Detailed pass logs, focused verification, and replacement-workflow notes are preserved in Repository_Change_Archive.
+
+Revision basis: Repository_Change_Archive · File_02
 
 # The Flood and Sumerian Integration
+
+**Reading the study.** File_02 compares the Flood in the Regular traditions (§§1–2), the Cumulative weeks (§§3 and 5), the two Sumerian lists (§4) and Jubilees (§7).
+
+In §5, 4836 BC is the Actual Cumulative MT head and independently the Rounded Moses date. The Actual Moses member at 4831 BC pairs with AD 70, while its restored counterpart at 5291 BC belongs to the 5296–5289 BC week in §3. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -25,26 +36,23 @@ Current refresh note: Bounded reciprocal routing aligns active controls to 490d 
 |---|---|
 | `File_00` | Foundational source-map, civil-span operator, modal-state guards, SKL/Berossus dependency discipline, Shem Superposition, and Flood-Gear field |
 | `File_11` | Defines the Three-Gear Protocol, Flood-Gear rail state `2456 BC`; `2458 BC`; `2460 BC`, source-history handling for `Noah 504?`, and Filling Protocol scope. |
-| `File_18` | Four-position matrix and cumulative data verification; §6A controls the MT cumulative trunk, §6B controls MT cumulative + 2nd Cainan, §6C controls SP cumulative comparison, and §6D controls LXX cumulative comparison. |
+| `File_18` | Regular Flood boundaries and SP personal dates in §§3.1.4 and 3.2.1. For the cumulative tables, §6A controls the MT cumulative trunk, §6B controls MT cumulative + 2nd Cainan, §6C controls SP cumulative comparison, and §6D controls LXX cumulative comparison. |
 | `File_22` | Decimal Bridge and Aaron/Moses 3.5-year straddle |
 | `File_34` | Full SKL/Berossus derivation, current post-final section map, month/day textual variants, Precessional Envelope, Cosmic Pixel, Appendix B phase-chain handling, SKL-to-Berossus `2370` corridor, `30 + 20 + 30` restoration corridor, and deep-time synchronization. |
 | `File_51a` | Rounded Scaffold precedent, cumulative rounded states, pass structure, and Machine Guard style |
 | `File_53` | Controls BJ's internal Creation–Fall–Flood architecture and the explicit Jubilees birth-law hermeneutic. File_02 uses only the Flood-centered arithmetic and a concise methodological pointer. |
 | `File_54` | Later-file claim-status control, comparative synthesis style, and dependency-boundary discipline |
 | `File_62` | Downstream application of the Jubilees hermeneutical warrant. File_02 does not import File_62's clutch, Joseph, Mosaic-phase, or Joshua arithmetic. |
-| Restart Capsule v11.30 | Repository-wide chronology locks, operators, modal states, civil-span convention, and current File_53 / File_62 routing |
+| Restart Capsule | §1.16 identifies the two boundaries of the native SP G2 Flood. The Capsule also supplies the chronology controls, civil-span convention and File_53 / File_62 routing. |
 
 Dependency note:
-`File_02` may state the local Flood and SKL arithmetic needed for its argument, but full SKL/Berossus derivation remains controlled by `File_34`. After the `File_34` Post-final Pressure Test, `File_34` also controls the `2370` SKL-to-Berossus corridor, the `30 + 20 + 30` restoration corridor, phase-chain arithmetic, and paired slash-display logic wherever those states are referenced by SKL files. `File_53` controls BJ's internal Fall–Flood and explicit-hermeneutic argument; Final `File_62` controls its downstream year-scale application.
+`File_02` may state the local Flood and SKL arithmetic needed for its argument, but full SKL/Berossus derivation remains controlled by `File_34`. `File_34` also controls the `2370` SKL-to-Berossus corridor, the `30 + 20 + 30` restoration corridor, phase-chain arithmetic, and paired slash-display logic wherever those states are referenced by SKL files. `File_53` controls BJ's internal Fall–Flood and explicit-hermeneutic argument; Final `File_62` controls its downstream year-scale application.
 
 ## 0. File-function
 
 `File_02` defines the Flood as a multi-tradition chronological anchor and cosmic reset. It gathers MT, SP, LXX, cumulative MT, BJ/Jubilees comparison, and SKL/Sumerian synchronization into one controlled Flood file.
 
 This file does not replace the detailed data tables in `File_18`, the Decimal Bridge in `File_22`, or the full SKL/Berossus derivation in `File_34`. It functions as a Flood-anchor and Sumerian-integration file.
-
-Publication-cleanup note:
-This public-clean source preserves the Final and post-final pressure-tested file status, with the later File_34 citation-control caution closed by current focused pressure testing. Detailed pass logs, pressure-test repetition, refresh notes, and replacement-workflow history are archived rather than repeated in the public body.
 
 ### 0.1 Thesis
 
@@ -64,7 +72,6 @@ The Flood functions as a repository-wide chronological hinge. In regular chronol
 | §6 | Shem ±2 anomaly | regular-localized state; cumulative-propagated state; `EnvNorm`; `EnvSpread` |
 | §7 | BJ / Jubilees alignment | external SP–BJ `343`; internal BJ `7 + 1300 = 1307`; bounded hermeneutical routing |
 | §8 | Dependency and audit ledger | active dependency and audit notes |
-| Revision and archive note | Public-clean archive routing and preservation controls | publication cleanup |
 
 ### 0.3 Claim-status note
 
@@ -99,13 +106,12 @@ The following states are simultaneous, non-competing states unless a local secti
 | MT Standard-Normal Flood, Gear 2 / Shem-axis | 2458 BC | normative operating MT Flood state | Full 430 years in Egypt; no `+60 Terah`; the default MT Flood date in this file |
 | Flood-Gear rail state | 2456 BC; 2458 BC; 2460 BC | Three-Gear rail field by `File_00` / `File_11` dependency | Treat as Gear 1 / Japheth, Gear 2 / Shem, and Gear 3 / Ham rail states. Do not collapse into MT Minimum-Regular, MT Standard-Normal, or one generic Flood date. |
 | MT Standard-Normal +60 Flood | 2518 BC | Terah variant of the normative MT state | MT Standard-Normal plus `+60 Terah` |
-| SP Normal / Toggle ON | 2892 BC | transmitted / inclusive SP Flood state | Used for SP-to-BJ/Jubilees comparison by 343 years |
-| SP Ideal / Exclusive | 2893 BC | exclusive / harmonic SP Flood state | Used for the exact `650 = 5 × 130` comparison to MT Minimum-Regular |
+| SP native G2 Flood start | 2893 BC | Opening of the Flood year | Compare with the MT Minimum-Regular start for `650 = 5 × 130` (§2.2). |
+| SP native G2 Flood close | 2892 BC | Close of the same Flood year | Compare with the BJ / Jubilees Flood for `343 = 7 × 49` (§7.1). |
 | LXX Regular-Minimum Flood | 3023 BC | LXX regular comparison state | Used for the exact `780 = 6 × 130` comparison to MT Minimum-Regular |
-| LXX Long Count Flood | 3242 BC | LXX Long Count display state | Preserved as a distinct state from the LXX Regular-Minimum row |
-| Cumulative MT Flood Week | 4836–4829 BC | week-of-years envelope | Base rounded cumulative Flood Week without restored 2nd Cainan |
+| Cumulative MT Flood Week | 4836–4829 BC | week-of-years envelope | Actual MT seven-year envelope without restored 2nd Cainan |
 | Restored cumulative 2nd Cainan Flood Week | 5296–5289 BC | restored cumulative week-of-years envelope | Cumulative Flood Week shifted by `+460` from restored 2nd Cainan lifespan |
-| Interior cumulative Flood anchor | 4831 BC | event-target correspondence inside the Flood Week | Pairs with AD 70 under the 4900-year judgment-week envelope |
+| Interior cumulative Flood anchor | 4831 BC | Actual Moses member inside the Flood Week | Pairs with AD 70 under the 4900-year judgment-week envelope |
 | Sumerian A / SKL Short, Physical | 20886 BC | normative SKL Short beginning | 23 kings = 17980 whole years, anchored to 2906 BC |
 | Sumerian A / SKL Short, +30 Apparent Mode | 20916 BC | SKL Short +30 mode rail | Same 17980 whole-year span, anchored to 2936 BC |
 | Sumerian A / SKL Short, +2 local rail | 20888 BC | SKL Short local +2 rail | Same 17980 whole-year span, anchored to 2908 BC |
@@ -123,7 +129,7 @@ The following states are simultaneous, non-competing states unless a local secti
 | Alulim / Adam +720 rail | 262806 BC | Solar SKL rail | Generates `262800 = 365 × 720` to 6 BC |
 | Alulim / Adam +30 Base rail | 262116 BC | +30 Apparent Mode form of the Enochian rail | Pairs with 36 BC, not 6 BC, when preserving the same span |
 | Alulim / Adam +30 +720 rail | 262836 BC | +30 Apparent Mode form of the Solar rail | Pairs with 36 BC, not 6 BC, when preserving the same span |
-| BJ / Jubilees Flood | 2549 BC | antediluvian transfer comparison state | Compared with SP Normal / Toggle ON by 343 years |
+| BJ / Jubilees Flood | 2549 BC | antediluvian transfer comparison state | 343 years from the native SP G2 Flood close |
 | BJ internal Creation–Fall–Flood anniversary state | `3856 → 3849 → 2549 BC` | internal BJ sacred-history construction | `7 + 1300 = 1307`; dependency-controlled by File_53 and distinct from the external SP–BJ `343`. |
 | BJ explicit-hermeneutic dependency state | `7+33=40`; `14+66=80` | ancient interpretive precedent | File_53 controls the explicit Jubilees chronology; File_62 controls downstream year-scale application. No File_61/File_62 dates enter File_02. |
 | Shem ±2, regular-localized | local Noah/Shem pivot | regular chronology anomaly state | Applies only to Noah and Shem |
@@ -147,10 +153,9 @@ A shared date-label, number, or span does not create identity unless state, node
 | Week-of-years envelope | `4836–4829 BC`, `5296–5289 BC`, and `AD 65–72` | Treat range as an envelope; do not collapse to one endpoint |
 | Event-target inside envelope | AD 70 | Treat as a target inside the AD-side envelope, not as the whole envelope |
 | Four-position matrix | MT Minimum-Regular through MT Standard-Normal +60 | Use `+0`, `+60`, `+215`, `+275` from the minimum state |
-| SP Toggle ON | SP Normal `2892 BC` | Do not collapse with SP Ideal `2893 BC` |
-| SP Ideal / Exclusive | SP `2893 BC` | Use for `650 = 5 × 130`; do not replace SP Normal |
-| LXX Regular-Minimum | LXX `3023 BC` | Use for `780 = 6 × 130`; do not replace LXX Long Count |
-| LXX Long Count | LXX `3242 BC` | Preserve as separate display state |
+| SP native G2 Flood year | Start `2893 BC` → close `2892 BC` | The event lasts one year. Use the start in §2.2 and the close in §7.1. |
+| SP Noah/Shem companion | Subtract one from the primary BC numeral for a personal date of Noah or Shem | Keep the Flood boundaries and all other biographies fixed when selecting a companion. |
+| LXX Regular-Minimum | LXX `3023 BC` | Compare with the MT minimum G2 start at `2243 BC` for `780 = 6 × 130`. |
 | SKL local +2 rail | Direct two-year shift of SKL beginning-and-anchor pair | Related to, but not interchangeable with, `+720` scale-state |
 | SKL +720 scale-state | Fractal / cosmic-scale expression of the local +2 pattern | Declare explicitly before using |
 | Key of 23 whole-year conversion | `25/23` and `300/299` conversions in this file | Residue Protocol is not active unless explicitly stated |
@@ -161,7 +166,15 @@ A shared date-label, number, or span does not create identity unless state, node
 
 Machine Guard [FLOOD STATE IDENTITY]:
 
-A shared Flood label does not create identity unless tradition, state, node-class, and operator agree. MT Minimum-Regular, MT Standard-Normal, SP Normal, SP Ideal, LXX Regular-Minimum, LXX Long Count, cumulative MT, restored cumulative 2nd Cainan, and SKL states must remain distinct.
+A shared Flood label does not create identity unless tradition, state, node-class, and operator agree. MT Minimum-Regular, MT Standard-Normal, the native SP G2 Flood start and close, LXX Regular-Minimum, cumulative MT, restored cumulative 2nd Cainan, and SKL states must remain distinct.
+
+For the Samaritan Pentateuch (SP), identify the Gear and the event boundary. In the native G2 frame the Flood begins in 2893 BC and closes in 2892 BC. Arphaxad is born in 2891 BC. Add 215 for the full-430 comparison to obtain 3108, 3107 and 3106 BC respectively. At fixed variant settings, changing Gear moves both Flood boundaries together and leaves Arphaxad fixed.
+
+**Noah’s 600th year.** From primary Noah at 3493 BC the G2 start gives `3493 − 2893 = 600` (Genesis 7:6). From companion Noah at 3492 BC the same start gives `3492 − 2893 = 599`, placing him in the 600th year (Genesis 7:11). Count both endpoint years for `599 + 1 = 600`. The 601st year in Genesis 8:13 belongs to the following year. The full 600 from companion Noah reaches the closing boundary, `3492 − 2892 = 600`. Use the one-year distinction once per path from Lamech (File_11 §1.3.1).
+
+Only Noah and Shem have the SP companion one year later. Each Gear has its own one-year Flood span in MT, LXX and SP. See `File_18` §§3.1–3.2.1, State Vocabulary Register §D.50 and Restart Capsule §§1.12, 1.16.
+
+For SP Creation, retain 4199 BC as the preferred head and 4200 BC as the separate Ideal comparison. Neither value is generated by shifting the Noah/Shem companion back to Adam.
 
 Machine Guard [MT MINIMUM / STANDARD-NORMAL]:
 
@@ -187,7 +200,7 @@ Machine Guard [CUMULATIVE FLOOD WEEK]:
 
 The cumulative Flood may appear as a week-of-years envelope, not only as a single-year anchor.
 
-The base rounded cumulative MT Flood Week is:
+The base Actual cumulative MT Flood week in File_18 §6A has the following boundaries. Its head also occurs as the Mod5 Moses-line date by a separate calculation.
 
 $$4836\text{–}4829\text{ BC}.$$
 
@@ -232,13 +245,7 @@ Machine Guard [CIVIL / MIRROR / INVERSE FIREWALL]:
 
 Machine Guard [FILE_02 BJ INTERNAL / EXTERNAL NON-COLLAPSE]:
 
-The external SP Normal / BJ Flood comparison `2892 − 2549 = 343`, BJ's internal Fall-to-Flood span `3849 − 2549 = 1300`, and BJ's internal Creation-to-Flood trunk `3856 − 2549 = 1307 = 7 + 1300` are distinct operations. The Jubilees `7+33=40` / `14+66=80` birth-law chronology may be cited only as explicit hermeneutical precedent by File_53 dependency. Do not import File_61/File_62 clutch dates, Joseph rails, proposed Mosaic phase coordinates, Joshua `216`, or the Noah lattice into File_02 as Flood data.
-
-### 0.7 Public-clean status control
-
-Final and pressure-test status is preserved in the file header. Detailed pass-scope records, pressure-test repetitions, pointer-refresh records, and post-final update ledgers are archived rather than repeated in the public file body.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, ranges, slash-pairs, theological claims, or dependency boundaries are changed in this cleanup.
+The external comparison from the native SP G2 Flood close to the BJ Flood `2892 − 2549 = 343`, BJ's internal Fall-to-Flood span `3849 − 2549 = 1300`, and BJ's internal Creation-to-Flood trunk `3856 − 2549 = 1307 = 7 + 1300` are distinct operations. The Jubilees `7+33=40` / `14+66=80` birth-law chronology may be cited only as explicit hermeneutical precedent by File_53 dependency. Do not import File_61/File_62 clutch dates, Joseph rails, proposed Mosaic phase coordinates, Joshua `216`, or the Noah lattice into File_02 as Flood data.
 
 ## 1. The Chronological Matrix
 
@@ -257,17 +264,16 @@ The matrix is evidentially foundational because later sections depend on its sta
 | MT Minimum-Regular +60 Flood | regular MT Terah variant | 2303 BC | `2243 + 60` in BC upstream direction | MT Minimum-Regular plus `+60 Terah` |
 | MT Standard-Normal Flood, Gear 2 / Shem-axis | normative MT operating state | 2458 BC | `2243 + 215` in BC upstream direction | Full 430 years in Egypt; no `+60 Terah` |
 | MT Standard-Normal +60 Flood | normative MT Terah variant | 2518 BC | `2243 + 275` in BC upstream direction | MT Standard-Normal plus `+60 Terah` |
-| SP Normal / Toggle ON | transmitted / inclusive SP Flood state | 2892 BC | SP Toggle ON | Aligns with BJ / Jubilees by 343 years |
-| SP Ideal / Exclusive | exclusive / harmonic SP Flood state | 2893 BC | SP Ideal / Exclusive | Noah’s “600 years old” literal; used for `650 = 5 × 130` |
+| SP native G2 | Flood start | 2893 BC | 600 from primary Noah or the 600th year from companion Noah | `2893 − 2243 = 650 = 5 × 130` to the MT Minimum-Regular start |
+| SP native G2 | Flood close | 2892 BC | One event year after the start | `2892 − 2549 = 343 = 7 × 49` to the BJ / Jubilees Flood |
 | LXX Regular-Minimum Flood | LXX regular comparison state | 3023 BC | LXX regular-minimum comparison | Reference state for `780 = 6 × 130` |
-| LXX Long Count Flood | LXX Long Count state | 3242 BC | Long Count display state | Preserved from the source matrix; not the `780` reference row |
-| Cumulative MT Flood Week | cumulative week-of-years envelope | 4836–4829 BC | cumulative rounded state | Base rounded cumulative Flood Week without restored 2nd Cainan |
+| Cumulative MT Flood Week | cumulative week-of-years envelope | 4836–4829 BC | cumulative envelope | Actual MT seven-year envelope without restored 2nd Cainan |
 | Restored cumulative 2nd Cainan Flood Week | restored cumulative week-of-years envelope | 5296–5289 BC | cumulative `+460` 2nd Cainan | Restored cumulative 2nd Cainan Flood Week |
 | Sumerian A / SKL Short, Physical | normative SKL Short beginning | 20886 BC | `20886 − 2906 = 17980` | 23 kings = 17980 whole years, anchored to 2906 BC |
 | Sumerian B / SKL Long, Physical | alternate SKL Long beginning | 27366 BC | `27366 − 2856 = 24510` | 23 kings = 24510 whole years, anchored to 2856 BC |
 
 State note:
-The LXX Long Count row at `3242 BC` is preserved as a distinct state. The LXX Regular-Minimum row at `3023 BC` is used for the `780 = 6 × 130` reference calculation and does not replace the Long Count row.
+With native second Cainan included and Terah +60 off, the LXX G2 Flood starts at `3238 BC` in the full-430 frame. The shorter stay gives `3238 − 215 = 3023 BC` (`File_18` §3.1.4). Section 2.2 compares that opening with the MT minimum.
 
 Arithmetic note:
 The locally stated matrix shifts check under their stated operators.
@@ -346,7 +352,7 @@ Active state: MT Standard-Normal +60.
 $$4174-2518=1656.$$
 
 Dependency note:
-The LXX and SP 1656 relations remain valid cross-tradition endpoint relations, but they are not executed from the local LXX Long Count or SP Flood rows unless the exact endpoint node-class is opened in a later file or dependency section.
+For the LXX and SP endpoints see `File_72` §B.4. The comparison there holds G2 fixed and omits second Cainan in all three traditions. It reaches Noah’s birth in the LXX and his primary death in the SP.
 
 Claim-status note:
 The 1656-year span is retained as a structural Flood constant. It is an arithmetic fact when endpoints are named and a structural inference when discussed as a cross-tradition bridge.
@@ -364,13 +370,13 @@ The SP and LXX calculations below use specific comparison states. They do not us
 
 | Shift | Reference calculation | Result | Active states |
 |---|---:|---:|---|
-| SP structural shift | `2893 − 2243` | `650 = 5 × 130` | SP Ideal / Exclusive compared with MT Minimum-Regular |
+| SP structural shift | `2893 − 2243` | `650 = 5 × 130` | Native SP G2 start compared with the MT Minimum-Regular start |
 | LXX regular-minimum shift | `3023 − 2243` | `780 = 6 × 130` | LXX Regular-Minimum compared with MT Minimum-Regular |
 
 State note:
-The SP shift uses SP Ideal / Exclusive Flood `2893 BC`, not SP Normal / Toggle ON `2892 BC`.
+Both endpoints in the SP–MT calculation are Flood starts. The native SP G2 start at `2893 BC` gives 650 years to the MT Minimum-Regular start. The SP close at `2892 BC` supplies the separate comparison in §7.1.
 
-The LXX shift uses LXX Regular-Minimum Flood `3023 BC`, not the LXX Long Count row at `3242 BC`.
+The LXX shift likewise compares G2 Flood openings, with native second Cainan included in the LXX.
 
 Arithmetic note:
 Both harmonic rows check.
@@ -452,7 +458,7 @@ The SKL Short / Long register is retained in the main body because it defines th
 | Sumerian B / SKL Long, +30 +2 | +30 +2 | 24510 | 2888 BC | 27398 BC | `27398 − 2888 = 24510` |
 
 Arithmetic note:
-The Long state shifts the pre-Flood beginning back by 6480 years relative to the Short state.
+At corresponding source positions the Long dates stand 6480 years earlier than the Short dates from Pre-Creation through the Flood inclusive. After the Flood, use each list’s own reigns, total and end anchor. See File_11 §1.5, File_21 Table 6.4 and File_79 §§1.1–1.2.
 
 $$24510-17980=6530.$$
 
@@ -617,7 +623,7 @@ Civil cross-axis span.
 Node-class note:
 This section operates on paired week-of-years envelopes. A range endpoint is not a correction of the interior AD 70 event-target.
 
-The base rounded cumulative MT Flood Week is:
+The base Actual cumulative MT Flood week in File_18 §6A has the following boundaries. Its head also occurs as the Mod5 Moses-line date by a separate calculation.
 
 $$4836\text{–}4829\text{ BC}.$$
 
@@ -639,6 +645,8 @@ Range note:
 
 Arithmetic note:
 The endpoint pairings check by civil cross-axis arithmetic. The same-side envelope span also checks as a 7-year span by subtraction: `4836 − 4829 = 7` and `72 − 65 = 7`. The display convention remains a modal-state label and must not be replaced by an inclusive ordinal count.
+
+The eight boundaries follow one rule. After k whole years, from 0 through 7, pair (4836 − k) BC with AD (65 + k). At k = 5 the civil span is 4831 + 70 − 1 = 4900. Pairing the head with AD 70 instead gives 4905. Restoring second Cainan moves each BC date 460 years earlier, so the same AD dates would then give 5360 years.
 
 Claim-status note:
 As arithmetic fact, the 4900-year relation is carried by the paired Flood Week / judgment-week envelope. As historical-theological interpretation, the fall of Jerusalem in AD 70 is treated as the primary event-target inside the AD-side envelope. The single AD 70 point does not carry the whole envelope by itself.
@@ -713,7 +721,7 @@ To transfer the table into the other MT regular positions, apply the Universal F
 | Standard-Normal +60 | +275 |
 
 Machine-processing rule:
-Regular dates apply the ±2 ambiguity only to Noah and Shem.
+Only Noah and Shem participate in this local binding comparison. A coordinated Regular Gear change is a separate operation. In ordinary use it moves Noah, Shem and the associated Flood row together, holding Arphaxad and the later Regular line fixed at the same variant settings (File_18 §3.1.4, File_11 §1.3).
 
 ### 6.3 The 598 ↔ 600 gear shift
 
@@ -738,10 +746,10 @@ Cumulative chronology.
 Node-class note:
 Cumulative chronology adds lifespans end-to-end. Therefore a local ambiguity at Shem becomes a chain-wide propagated state.
 
-In cumulative chronology, the Shem ±2 effect is not localized. It propagates throughout the chain from Adam to Moses because cumulative chronology adds lifespans end-to-end. The ambiguity at Shem shifts every subsequent cumulative date by ±2.
+In cumulative chronology, the Shem ±2 effect is not localized. It propagates throughout the chain from Adam to Moses because cumulative chronology adds lifespans end-to-end. Carry one selected displacement along the linked boundaries in either direction. A change of two years in one column leaves each intervening lifespan intact. On the MT Moses line the consecutive Noah, Shem and Flood positions are 6381, 5431 and 4831 BC. At the corresponding week heads they are 6386, 5436 and 4836 BC. Both sets give 950 + 600. File_11 §1.4 shows the whole-year and seasonal cases.
 
 Machine-processing rule:
-Cumulative dates apply the ±2 ambiguity to all patriarchs because the effect propagates through the cumulative chain.
+In Cumulative chronology the selected position carries through the chain once. Never add a fresh ±2 at each patriarch. Match corresponding members of each week.
 
 ### 6.5 EnvNorm and EnvSpread
 
@@ -790,7 +798,7 @@ The 3.5-year harmonic gap depends on the Decimal Bridge and 3.5-year straddle ma
 
 | Chronology | ±2 scope | Result |
 |---|---|---|
-| Regular | Noah and Shem only | 2-year pair at the Flood pivot |
+| Regular local binding | Noah and Shem only | Two ways to count Shem’s 100 at the Flood pivot. Section 6.2 separately moves Noah and Shem with their matched Flood row. Extending the change to earlier lives requires an explicit side comparison. |
 | Cumulative | Adam through Moses | EnvNorm = 7 or EnvSpread = 7.5 when combined with the Aaron/Moses gap |
 
 Processing rule:
@@ -812,17 +820,17 @@ Axiom Definition: `File_00`, §3.4.9, Shem ±2, and §3.6.1, ±2 native to Noah/
 ### 7.1 External SP–BJ Flood offset
 
 Active state:
-SP Normal / Toggle ON compared with BJ / Jubilees antediluvian transfer state.
+Native SP G2 Flood close compared with the BJ / Jubilees antediluvian transfer state.
 
 Operator:
 Same-side BC subtraction.
 
 Node-class note:
-The `343`-year value is a comparative offset between two Flood states. It is not a correction to either Flood date.
+The `343`-year offset runs from the close of the native SP G2 Flood year to the BJ Flood. Both dates retain their own roles.
 
 | State | Flood date | Node-class |
 |---|---:|---|
-| SP Normal / Toggle ON | 2892 BC | transmitted / inclusive SP Flood state |
+| SP native G2 | 2892 BC | Close of the Flood year that began in 2893 BC |
 | BJ / Jubilees Flood | 2549 BC | BJ/Jubilees antediluvian transfer state |
 
 The same-side comparative offset is:
@@ -832,7 +840,7 @@ $$2892-2549=343.$$
 $$343=7\times49.$$
 
 Claim-status note:
-The `343 = 7 × 49` relation is shared-tradition evidence. It supports comparison between SP Normal / Toggle ON and BJ / Jubilees chronology, but it does not claim direct dependence or alter either Flood state.
+The `343 = 7 × 49` relation is shared-tradition evidence. It supports comparison of the SP Flood close with the BJ / Jubilees chronology. Direct dependence remains unproved.
 
 ### 7.2 BJ internal Creation–Fall–Flood construction
 
@@ -861,19 +869,19 @@ The external `343`, internal `1300`, and internal `1307` therefore remain distin
 
 | Dependency | Current function |
 |---|---|
-| `File_18` | Four-position matrix; Noah/Shem table verification; cumulative 7-year spans, with §6A–§6D distinguished by active tradition and restored-Cainan state. |
+| `File_18` | Four-position matrix, SP Flood boundaries (§3.1.4), Noah/Shem personal dates (§3.2.1) and cumulative seven-year spans by tradition and Cainan setting (§§6A–6D). |
 | `File_22` | Decimal Bridge; Aaron/Moses 3.5-year straddle |
 | `File_34` | Full SKL/Berossus derivation; SKL month/day textual variants; cosmic-scale `+720` treatment |
 | `File_51a` | Rounded Scaffold precedent; cumulative rounded states; pass and Machine Guard style |
 | `File_53` | BJ internal Creation–Fall–Flood arithmetic and explicit birth-law hermeneutical warrant |
 | `File_54` | Later-file claim-status model and comparative dependency discipline |
 | `File_62` | Downstream year-scale use of the BJ hermeneutical warrant; no local File_02 proof imported |
-| Restart Capsule v11.30 | Repository-wide operators, modal states, civil-span convention, cumulative / SKL locks, and current BJ routing |
+| Restart Capsule | Repository-wide operators, modal states, SP event boundaries (§1.16), civil-span convention, cumulative / SKL locks and current BJ routing |
 
 ### 8.2 Active dependency and audit notes
 
 Audit note:
-The LXX Long Count Flood at `3242 BC` and the LXX Regular-Minimum Flood at `3023 BC` are both retained as distinct states. The `3023 BC` row is executable in the `780 = 6 × 130` comparison. The `3242 BC` Long Count row remains dependency-controlled because no local derivation is supplied in `File_02`.
+The LXX Regular-Minimum Flood at `3023 BC` supplies the `780 = 6 × 130` comparison in §2.2. Use `File_18` §3.1.4 for the full-430 and minimum Flood rows.
 
 Audit note:
 Both SKL Short and SKL Long include the appended textual datum `3 months and 3.5 days`. The whole-year states use `17980` and `24510`; the month/day datum remains `File_34`-controlled. The new §4.2a Pre-Creation outer-bound relation preserves the local arithmetic of the 1260 / 1274 pair but does not derive the full SKL/Berossus month/day function inside `File_02`.
@@ -887,15 +895,6 @@ The 1656-year fractal checks locally for all four MT regular-family positions. S
 Audit note:
 The external `343` SP–BJ offset and the internal BJ `1300/1307` spans are separately classified and machine-guarded. The `7+33/14+66` material is a File_53 hermeneutical dependency only and does not add File_61/File_62 chronological states to File_02.
 
-Author-decision status:
-No author-decision issues remain open after Finalization. Remaining notes are dependency-control notes, not blockers to Final status.
+## Scope of the argument
 
-## Revision and archive note
-
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
-
-This bounded update adds only the BJ internal `7 + 1300 = 1307` arithmetic, two dependency states, one Machine Guard, and reciprocal pointers to Files 53 and 62. No pre-existing arithmetic, Primary anchor, SKL/Flood state, node-class, sign convention, operator, slash-pair, range, envelope, Mirror protocol, prior Machine Guard, claim-status label, theological claim, or dependency boundary is changed.
+At §5 the eight pairs of boundaries span seven years on each side. Each civil interval equals 4900 because one numeral decreases by the same amount the other increases. The selection of Jerusalem as the historical target is interpretive. Section 4.2a likewise establishes the 5040 difference using opposite 720-year moves, leaving the proposed theological relation a separate inference. In §7 the native SP close is required for 343, while the BJ internal 1307 begins at Creation.

@@ -1,35 +1,38 @@
 File: File_51a
+
 Title: The Rounded Scaffold — Mod-5 Architecture Underlying Biblical Chronology
-Status: Final; prior focused pressure-tested status retained; bounded Rounded United-Monarchy companion-rail update applied July 24 2026; File_63 routing added; bounded File_67 reciprocal pointer applied August 10 2026
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive; File_51b handoff guard and bounded Rounded-monarchy amendment applied.
-Pressure-test status: Current for the prior Final source; bounded July 24 2026 Rounded monarchy companion update independently focused-verified; no new full pressure test claimed; focused reciprocal-routing verification complete August 10 2026 for the bounded File_67 pointer; no new full pressure test claimed
-Focused correction verification status: Complete July 24 2026 — included in the File_63 Finalization package-level `176/176` verification PASS; no new full pressure test claimed
-Register Agreement status: Checked against State_Vocabulary_Register v1.31 and Restart Capsule v11.30; bounded Rounded United-Monarchy state, `560` Aaron/Moses checks, literal/Rounded firewall, shared-`966` state, and File_63 routing only; no pre-existing Rounded Scaffold base arithmetic, Mirror protocol, inverse dependency, or other anchor altered; File_67 reciprocal guard registered at State_Vocabulary_Register v1.39 §D.31 and routed through Restart Capsule v11.38; no pre-existing proof-bearing state or Primary anchor changed
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Rounded; Regular; Cumulative; Mirror; Comparative; Statistical; Theological
+
 Traditions: MT; SP; LXX; SOR; SKL; Berossus
+
 Canonical source: Markdown
-Primary anchors: 4106 BC; 4112 BC; 4114 BC; 4116 BC; 4136 BC; 4166 BC; 2456 BC; 2166 BC; 2006 BC; 1876 BC; 1531n BC; 1526n BC; 1446 BC; 1406 BC; Rounded United Monarchy `1051n→1011n→971n→931n BC`; Rounded Temple comparison `966n BC`; 14006 BC; AD 1405; AD 1406
-Related files: `File_02`; `File_08`; `File_18`; `File_50a`–`File_50e`; `File_51b`; `File_51c`; `File_52a`; `File_52b`; `File_52c`; `File_52e`; `File_53`; `File_54`; `File_63`; `File_51_Supplement_A`; `File_51_Supplement_B`; `File_12`; Restart Capsule v11.30; State Vocabulary Register v1.31; 490d Repository Style Guide v2.5; Project Procedures v3.5; File_67; `File_52f`
-Display-state labels: The September 25 2026 author clarification opens symmetric Rounded BC/AD labels throughout the pure Rounded display layer: -1405 ↔ +1405 displays as 1406 BC ↔ AD 1406. Earlier strict astronomical/civil Protocol 1 rendering uses AD 1405 for +1405; retain that rendering only where its civil equation is explicitly being executed. The distinction applies analogously to the AD 1401 / legacy AD 1400 Conquest-week companion.
-Major operators: mod-5 rounding; Scaffold → Actual MT; Shift = Rounded BC − Actual BC; remaining-years rounding; +60 Terah; +30 Apparent Age; −215 Sojourn; +460 2nd Cainan; Rounded United-Monarchy one-year label shift; `1531n−971n=560`; `1526n−966n=560`; A-space; Protocol 1; Protocol 2; civil-span identity; Key of 23; Priestly 336-day Ledger; `1680 = 5 × 336`; `24 × 7 = 168`; `168 + 168 = 336`
-Major modal states: Actual MT; Rounded Scaffold; Rounded United-Monarchy companion state; literal/Rounded monarchy non-collapse state; shared-`966` state; strict regular comparison base; standard MT regular base; MT Year-6 anchor; localized +30 Apparent Age; +60 Terah; −215 Sojourn; rounded death-date layer; cumulative rounded layer; transmitted SP; alternate SP local option; LXX rounded state; SOR / low-bound MT state; Protocol 1 Mirror; Protocol 2 Mirror; Mirror coordinate-completion; Mirror corroboration; Mirror appendix-only; inverse-number appendix-only; Priestly service-cycle state; File_12-controlled Priestly 336-day Ledger dependency; conquest-week rounded-block display convention
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.30; State Vocabulary Register v1.31; Project Procedures v3.5; prior File_51a Final; File_08 Kings controller; corrected File_18 table source; Final File_63; prior File_12 and File_51b updates; bounded Rounded United-Monarchy amendment; Repository_Change_Archive (non-controlling history); Final post-final pressure-tested File_67; State Vocabulary Register v1.39; Restart Capsule v11.38
-Current refresh note: Bounded July 24 2026 update assigns `1051n/1011n/971n/931n BC` to the Rounded Scaffold monarchy rail and preserves `1050t/n/1010t/n/970t/n/930t/n BC` as the literal/precise rail controlled by Files 08 and 18. Existing Rounded Scaffold base, statistical, Mirror, inverse, SKL, and cumulative arguments remain unchanged.
 
-September 8 2026 bounded Lamech routing: the former §17.4 MT/LXX five-before-Flood comparison moves to Appendix A.5, with the LXX member explicitly `777`-overlay-only. All Rounded Scaffold arithmetic and dates remain unchanged. Register v1.53 §D.43 / Capsule v11.52 §10.30; focused verification only; no new full pressure test.
-
-Rounded-coordinate clarification: Author-directed September 25 2026; signed mod-5 calculations and symmetric BC/AD display labels are distinguished from literal civil counts; amendment examples and bounded diffs verified; no new full-file pressure test or central-register update claimed.
-Rounded whole-span anchor clarification: Author-directed September 25 2026; 6/1406 BC for Rounded birth/event sources ending in 6 and 1/1401 BC for those ending in 1; segmented chains retain their stated rules; bounded amendment verification only, with no new full-file pressure test or central-register update claimed.
-
-October 7 2026 bounded File_52f integration: Added the File_52f whole-span route and its distinct SP Fall subtype; corrected the inherited claim that Methuselah is the sole MT regular/cumulative rounding divergence. Inherited Final and pressure-test status applies to the prior source; this amendment receives focused verification only, with no new full-file pressure test or deployment claimed.
-
-November 22, 2026 — Bibliographic update. Section 22 now points to the published Constants synthesis in `File_00` and to the Enoch bisection in `File_51b` §8.1.
+Revision basis: Repository_Change_Archive · File_51a
 
 # The Rounded Scaffold — Mod-5 Architecture Underlying Biblical Chronology
 
+**Reading the study.** File_51a §§2–4 and 16 test whether rounding begetting ages and then, separately, complete lifespans preserves the MT structure at Mod5.
+
+Table 3.1 reaches 4112 BC only by extending the strict Gear 1 comparison back to Adam. Choosing Gear 1 for Noah alone leaves the traditional 4114 BC in place, while rounding ages from Jacob at 2006 BC gives 4106 BC. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
+
 ## Author clarification — Rounded coordinates and civil spans (20260925)
 
-Author clarification: Dean, September 25 2026. Scope: the pure Rounded coordinate and display convention in Files 51a, 51b, 52a, and 52b. The choice to use a civil count as an input to a particular mixed inverse/expansion construction remains explicit and provisional.
+This clarification applies to the pure Rounded coordinate and display convention in Files 51a, 51b, 52a, and 52b. The choice to use a civil count as an input to a particular mixed inverse/expansion construction remains explicit and provisional.
 
 The Rounded calculation takes place on signed multiples of five. Write its coordinate as $q$:
 
@@ -89,25 +92,22 @@ The selector applies in both regular and cumulative Rounded states. It does not 
 File_52a §2.1 defines the operation; File_52b §1.1 supplies the six regular dates ending in 1 and both sets of results. This author-directed rule controls whole-span birth/event inversion; it does not settle the separate experimental inverse death-date procedure or increase the evidential status of proposed patterns.
 
 ## Related Repository Files
-- Part 1: https://490d.com/the-490d-unified-chronology-knowledge-graph-repository/
-- For Part 2a: `Files_31-33` about Pi, Primes and Berossus +50 are found in a separate document due to length constraints.
+- `File_31`, `File_32` and `File_33` cover Pi, primes and the Berossus +50 comparison.
 - `File_02`: current Flood/SKL terminology and envelope-control exemplar where Flood/SKL states are active.
 - `File_08`: controls the literal/precise United Monarchy, David exact/rounded reign states, Temple foundation, and Kings chronology.
 - `File_18`: table source for the corrected literal/precise versus Rounded monarchy split.
 - `File_63`: downstream Final carrier synthesis using this file’s Rounded monarchy companion rail and `560`-year checks.
 - `File_12`: Calendrical Physics control for the Priestly 336-day Ledger, source-controlled 24-course roster, festival-week corollary, and Priestly-Enochian half-week projection where `1680 = 5 × 336` is cited.
 - Part 2b: https://490d.com/knowledge-repository-files-34-to-46/
-- Part 3: `Files_47` Forward — Machine Reference Document
 - `File_49`: https://490d.com/file_49-prime-quadruplet-cycle-alignment-axiom-and-test-protocol-ai-reference/
 - `File_50b`: https://490d.com/file_50b-the-prime-quadruplet-chronology-unified-harmonic-system-v2-1/
-- `File_51b`: https://490d.com/file-51b-the-cross-polarity-mirror-and-deep-time-translation-engines/
+- `File_51b` controls the Cross-Polarity Mirror and deep-time translation.
 - `File_51c`: https://490d.com/file_51c-the-book-of-jubilees-as-a-macro-rounded-witness-the-49-50-dual-register/
-- `File_52a`: https://490d.com/file_52a-inverse-number-architecture-of-the-rounded-chronology/
-- `File_52b`: https://490d.com/file_52b-technical-tables-for-inverse-number-architecture/
+- `File_52a` and `File_52b` supply the inverse-number architecture and technical tables.
 - `File_52c`: https://490d.com/file_52c-the-inverse-of-the-inverse-second-order-closure-of-the-main-trunk/
 - [File_52f — Rounded Whole-Span Inverse Detailed Study](https://490d.com/source/490d-unified-chronology/File_52f.Rounded_Whole_Span_Inverse_Detailed_Study.md): downstream whole-span and segmented-spine study, including the bounded target diagnostic and accepted local SP Fall construction in Appendix D.
 - `File_52e`: https://490d.com/file_52e-the-subordinate-lxx-inverse/
-- `File_53`: https://490d.com/file_53-the-book-of-jubilees-as-a-22-fold-creation-genealogy-witness/
+- `File_53` treats the Book of Jubilees as a 22-fold Creation genealogy witness.
 - `File_54`: Luke’s 70-Year Genealogical Lattice, the Rounded Scaffold, and the Book of Jubilees — dependent comparative synthesis file.
 
 ### File_67 Rounded co-registration reciprocal note
@@ -146,9 +146,9 @@ The following states are active in `File_51a`. They are simultaneous, non-compet
 | Transmitted SP rounded state | 4416/4411 BC | ordered SP Creation block | working SP state where SP comparison is active |
 | Alternate SP local option | 4406 BC where noted | local comparison state | not adopted as transmitted SP |
 | LXX rounded state | 5486 BC and related boundaries | cross-tradition comparison state | used only where LXX comparison is active |
-| SOR / low-bound MT state | 3891/3886 BC | low-bound comparison block | local comparison state. Extended July 2026: the SOR whole-system shift `−220 = −(215 + 5)` (`File_20` §7A.0, MT sub-variant classification) is absorbed on the mod-5 rail — its `−5` component one rail-step below the MT Minimum (§23.7). Existing block values unchanged. |
-| Protocol 1 Mirror | n BC → AD (n−1) | pure rounded A-space integer mirror | used for pure rounded integer mirror targets; local role classified as Mirror coordinate-completion, Mirror corroboration, or Mirror appendix-only |
-| Protocol 2 Mirror | phase-resolved midpoint-pivot | Tishri/Nisan phase mirror | reserved for phase or mixed actual/rounded structures; not a separate cross-axis span operator |
+| SOR / low-bound MT state | 3891/3886 BC | low-bound comparison block | local comparison state. The SOR whole-system shift `−220 = −(215 + 5)` (`File_20` §7A.0, MT sub-variant classification) is absorbed on the mod-5 rail — its `−5` component one rail-step below the MT Minimum (§23.7). Existing block values unchanged. |
+| Protocol 1 Mirror | Signed Mod5 coordinates `q` | Rounded integer reflection | Display `+q` as AD `q + 1` for positive `q`. The earlier civil rendering prints AD `q`. A hybrid may also be measured on the grid. |
+| Protocol 2 Mirror | Seasonal reflection about January 1, AD 1 | Tishri/Nisan | Use for literal reflection. In a dated hybrid specify both seasons. For the two readings of Year 6 see File_51b §2. |
 | Mirror coordinate-completion | cross-axis counterpart of a node, block, rail, or state | role-classification | may appear in the main body where it completes the active coordinate identity |
 | Mirror corroboration | cross-axis stress-test of an already established structure | role-classification | may appear in the main body if concise; otherwise belongs in appendix material |
 | Mirror appendix-only | useful Mirror result not needed for local proof or coordinate-completion | role-classification | appendix or retained secondary material |
@@ -163,22 +163,25 @@ Modal-state rule: a date-label shared by more than one state is not automaticall
 | §0 | File-function, working-state register, File map, and claim-status control | file-level modal states |
 | §1 | Overview, thesis, coordinate convention, File_50/File_54 relation, and inverse firewall | Rounded Scaffold; A-space; civil-span identity |
 | §§2–3 | Rounded begetting ages, MT scaffold tables, and Rounded United-Monarchy companion rail | mod-5 rounding; literal/Rounded firewall; Scaffold → Actual MT; Shift = Rounded BC − Actual BC |
-| §§4–4A | Major spans from 4106 BC and cycle-frequency diagnostics | Rounded Scaffold; +30 Apparent Age; +60 Terah; statistical result |
+| §§4–4A | Major spans from 4106 BC and cycle-frequency diagnostics | Rounded Scaffold; +30 Apparent Age; +60 Terah; observed counts and exploratory comparisons |
 | §§5–13 | Node studies from Peleg through the 2100 span | rounded nodes; local comparison states; typological reading |
 | §§14–16 | Mirror reference stub, hidden generations, and cumulative 12600 invariance | `File_51b` dependency; cumulative rounded layer; Protocol 1 display controls |
 | §§17–18 | Cross-tradition comparison and mod-30 relationship | MT/SP/LXX/SOR/SKL/Berossus; `File_50-series` dependency |
 | §§19–20 | Pedagogical use and main synthesis | Rounded Scaffold argument summary |
 | §§21–24 | Deep-time, macro-scalar, and cumulative Shem extensions | SKL/Berossus interface; 10x macro-scalar; cumulative comparison states |
 | Appendix A | Manuscript compatibility and cross-tradition Mirror material | Mirror appendix-only; cross-tradition corroboration |
-| Closing controls | Transition, Rounded-SKL interface note, and Revision and archive note | publication cleanup and dependency tracking |
+| Closing controls | Transition and Rounded-SKL interface note | Dependency boundaries |
 
 ### 0.3 Claim-status control
 
-Claim-status note: `File_51a` rests first on arithmetic facts generated from stated dates, rounded begetting ages, and explicitly defined operators. Structural inferences are drawn from repeated alignments among those facts. Typological and theological readings are retained where they are textually anchored, but they function as interpretive support rather than as the primary proof of the Rounded Scaffold. Statistical material is treated as a diagnostic result unless `File_51_Supplement_A` is invoked directly. Mirror material outside the Mirror-focused `File_51b` framework is classified by local function: Mirror coordinate-completion when it supplies the cross-axis counterpart needed to understand the full coordinate identity of a node, block, rail, or state; Mirror corroboration when it stress-tests a structure already established by same-side or source-defined evidence; Mirror appendix-only when useful but not locally load-bearing. Deep-time material is retained as corroborative interface material unless a later file promotes it explicitly. Inverse-number material remains appendix-only or dependency-only unless a file narrows itself to inverse-number mechanics.
+Claim-status note: `File_51a` rests first on arithmetic facts generated from stated dates, rounded begetting ages, and explicitly defined operators. Structural inferences are drawn from repeated alignments among those facts. Typological and theological readings are retained where they are textually anchored, but they function as interpretive support rather than as the primary proof of the Rounded Scaffold. Section 4A gives reproducible counts of spans and identifies the limits of the statistical evidence. Mirror material outside the Mirror-focused `File_51b` framework is classified by local function: Mirror coordinate-completion when it supplies the cross-axis counterpart needed to understand the full coordinate identity of a node, block, rail, or state; Mirror corroboration when it stress-tests a structure already established by same-side or source-defined evidence; Mirror appendix-only when useful but not locally load-bearing. Deep-time material is retained as corroborative interface material unless a later file promotes it explicitly. Inverse-number material remains appendix-only or dependency-only unless a file narrows itself to inverse-number mechanics.
 
-Modal-state guard: The Mirror is not identical to inverse-number reversal. Protocol 1 and Protocol 2 are Mirror-generation protocols; the civil cross-axis span operator remains `BC + AD − 1`. Inverse-number architecture is a derived base-10 transformation defined in `File_52a` and must not be treated as a Mirror protocol in `File_51a`.
+Modal-state guard: The Mirror is not identical to inverse-number reversal. Protocol 1 and Protocol 2 are Mirror-generation protocols; the civil cross-axis span operator remains `BC + AD − 1`. Inverse-number architecture is a derived base-10 transformation defined in `File_52a` and must not be treated as a Mirror protocol in `File_51a`. A hybrid can be measured on the Mod5 grid or between exact seasonal boundaries. Identify the method at the start of each calculation.
 
 ## 1. Overview and Thesis
+
+Here “Rounded Scaffold” means Mod5. For Mod50 and Mod500 follow the current Book 3 rules in `File_78` §§1–4 and `File_79` §1. Start Mod50 afresh from the original ages in the biblical genealogy. Project each Mod50 event date separately at Mod500. The death calculation in §3.4 belongs to this file’s Regular MT Mod5 comparison.
+
 This file documents the structural observation that the Masoretic Text (MT) begetting ages, when rounded to the nearest multiple of 5, form a foundational chronological scaffold that:
 
 - produces cleaner prophetic multiples than the Actual MT;
@@ -297,11 +300,12 @@ Total net adjustment from the 6 explicit formula-based patriarchs (Epochs 1–2)
 
 Joseph’s −1 adjustment belongs to the narrative-derived Epoch 3 boundary (§2.7) and does not participate in the generative total. He completes the count of 7 adjusted patriarchs but, as the “Rest” patriarch, his adjustment is quarantined from the “work” of Days 1–6. Including Joseph would yield +5, not +6.
 
-The +6 corresponds to:
+The net adjustment of +6 has three correspondences.
 
-The 6 days of Creation
-The 6-year chronological shift between rounded Adam (4106 BC) and Actual MT Adam (4112 BC)
-The factor in 6 × 360 = 2160 (Adam to Jacob with Terah’s +60)
+- The 6 days of Creation.
+- The 6-year chronological shift between rounded Adam (4106 BC) and Adam at 4112 BC in Table 3.1’s strict comparison. This comparison extends Gear 1 back to Adam. Ordinary Regular MT retains 4114 BC.
+- The factor in 6 × 360 = 2160 (Adam to Jacob with Terah’s +60).
+
 ### 2.6 The Joseph Anchor: The 1886 BC Convergence
 The objection: Joseph’s begetting age (91) is derived from narrative chronology, not stated in a “begot” formula. Combining it with the six explicit adjustments to reach a Creation-week total of 7 could be seen as categorical mixing.
 
@@ -325,7 +329,7 @@ This supplies the middle segment of a contiguous 360-year chain already partiall
 
 Conclusion: Joseph’s inclusion as the 7th adjusted patriarch is not merely an interpretive imposition. It is supported by the 1886 BC convergence and the 360-year chain, both of which depend on the rounded value of 90.
 
-Footnote (Firstborn Convention): Jacob’s firstborn, Reuben, is born at age 85 (77 + 7 + 1), a clean multiple of 5. This parallels the Terah bifurcation: as Terah begets at 70 or 130 (70 + 60), Abraham’s death (1991 BC) to Reuben’s birth (1921 BC) = 70, and Reuben (1921 BC) to Jacob’s rounded death (1861 BC) = 60. Further, the firstborn/Joseph pair (1921/1916 BC) each span 130 × 3 = 390 to rounded Levi/Moses births (1531/1526 BC). Levi’s own lifespan of 137 (born 1919 BC actual) intersects this grid. These connections are secondary to the main scaffold argument but structurally relevant if the rounding premise is accepted.
+Footnote (Firstborn Convention): Jacob’s firstborn, Reuben, is born at age 85 (77 + 7 + 1), a clean multiple of 5. This parallels the Terah bifurcation: as Terah begets at 70 or 130 (70 + 60), Abraham’s death (1991 BC) to Reuben’s birth (1921 BC) = 70, and Reuben (1921 BC) to Jacob’s rounded death (1861 BC) = 60. Further, the firstborn/Joseph pair (1921/1916 BC) each span 130 × 3 = 390 to rounded Aaron/Moses births (1531/1526 BC). Levi’s own lifespan of 137 (born 1919 BC actual) intersects this grid. These connections are secondary to the main scaffold argument but structurally relevant if the rounding premise is accepted.
 
 ### 2.6A Rounded United-Monarchy companion rail
 
@@ -387,6 +391,7 @@ The shift in recording style at Joseph corresponds to a broader literary pattern
 The first truncation occurs at the Flood boundary; the second at the descent into Egypt. Joseph’s begetting age (91) must be derived from narrative data rather than a genealogical formula, which marks the structural boundary between Epoch 2 and Epoch 3. The transition from explicit begetting ages to lifespan-only records (§15: Levi, Kohath, Amram) is a textual feature of the source, not an artifact of the scaffold analysis.
 
 ## 3. The Rounded MT Chronology
+
 ### 3.1 Full Table (without Shem’s +2, anchored to Jacob at 2006 BC)
 Modal-state note: This table uses the strict regular comparison base, not the standard MT regular base. Shem’s +2 is excluded here by design. The Rounded BC column is the mod-5 scaffold state; the Actual BC column is the comparison state.
 
@@ -422,10 +427,10 @@ A-space column: A-space values are provided for reference. A = 1 − BC for BC d
 
 *Joseph is the 23rd patriarch from Adam. His begetting age (Jacob’s age at Joseph’s birth) is derived from narrative chronology (Jacob is 130 at the Entry, Joseph is 39, so 130 − 39 = 91), not stated in a “begot” formula. Joseph’s death: 1805 BC (actual) / 1806 BC (rounded), aged 110. The rounded birth and death dates (1916, 1806) both end in ‘6’, maintaining the pattern.
 
-Key property: Every rounded date ends in either ‘1’ or ‘6’. This is mathematically guaranteed since all rounded begetting ages are divisible by 5 and the anchor (2006) ends in 6. In A-space, all rounded dates end in ‘0’ or ‘5’ — i.e., all A-space values are divisible by 5.
+Every BC date in this Mod5 table ends in either ‘1’ or ‘6’. This is mathematically guaranteed since all rounded begetting ages are divisible by 5 and the anchor (2006) ends in 6. In A-space, all rounded dates end in ‘0’ or ‘5’ — i.e., all A-space values are divisible by 5.
 
 ### 3.2 The Shem +2 Question
-The +2 at Shem (age 100 vs. 102 when Arphaxad is born) is excluded to provide an even comparison. Without +2, all dates from Adam to Noah shift by −2 relative to the standard MT. All dates from Arphaxad onward remain unchanged. The +2 option exists as a further flex point for all three chronologies.
+The +2 at Shem (age 100 vs. 102 when Arphaxad is born) is excluded to provide an even comparison. In this strict backward extension alone, all dates from Adam to Noah shift by −2 relative to the standard MT. All dates from Arphaxad onward remain unchanged. The +2 option exists as a further flex point for all three chronologies.
 
 Machine Guard [MODAL STATE]: The Rounded Scaffold baseline (4106 BC) and the MT Regular baselines (4112/4114 BC) are simultaneous, non-competing modal states. The Logic Engine must preserve both layers. The 4106 BC scaffold state must not overwrite the MT Regular baselines, and vice versa. Both are valid computational entry points for their respective domains.
 
@@ -448,9 +453,9 @@ Modal-state note: The rounded death-date layer is secondary and theoretical. Lat
 
 Methodology: To avoid chronological absurdities (e.g., Methuselah dying after the Flood), the rounded lifespan is computed by rounding the remaining years after begetting rather than the total lifespan. For example, Methuselah: rounded begetting (185) + rounded remaining (782 → 780) = 965, placing his death at the Flood (2456 BC), not 5 years after it. The MT does not provide remaining years from Arphaxad onward, so those are calculated as: lifespan − begetting age.
 
-Machine Guard [MOD-5 THEORETICAL]: All death dates in this table are derived from a secondary rounding operation (rounding the remaining-years value). They must not overwrite the primary baseline death-date nodes in the repository. All rounded death dates carry the tag [MOD-5 THEORETICAL] and exist as a distinct modal layer alongside the Actual MT death dates.
+Machine Guard [MOD-5 THEORETICAL]: All death dates in this table are derived from a secondary rounding operation (rounding the remaining-years value). They must not overwrite the primary baseline death-date nodes in the repository. The tag [MOD-5 THEORETICAL] applies to the Regular MT Mod5 deaths in this comparison. For Regular Mod50 subtract the rounded whole life from the Mod50 birth in BC. At Mod500 project that Mod50 end date independently.
 
-Machine Guard [METHUSELAH BIFURCATION]: Regular chronology: round begetting and remaining independently, then sum. Cumulative chronology: round the total lifespan directly. The two MT divergences in this file are Methuselah, regular `185 + 780 = 965` versus cumulative `969 → 970`, and Reu, regular `30 + 205 = 235` versus cumulative `239 → 240`. Both rules are applied uniformly to the MT rows; preserve the distinct regular and cumulative results without reconciling them into one value.
+Machine Guard [METHUSELAH BIFURCATION]: Within Mod5 only. Regular chronology: round begetting and remaining independently, then sum. Cumulative chronology: round the total lifespan directly. The two MT divergences in this file are Methuselah, regular `185 + 780 = 965` versus cumulative `969 → 970`, and Reu, regular `30 + 205 = 235` versus cumulative `239 → 240`. Both rules are applied uniformly to the MT rows; preserve the distinct regular and cumulative results without reconciling them into one value.
 
 Note: Actual MT dates (columns 1–2) include Shem’s +2 as per the Actual MT. Rounded dates (columns 3–4) exclude Shem’s +2 as per the Rounded Scaffold convention. Accordingly, the difference between the actual and rounded columns is not reducible to a single uniform offset: it reflects both (1) the propagated Shem +2 and (2) the independent mod-5 rounding adjustments. The +2 component affects the pre-Flood side only; from Arphaxad onward, the comparison is governed only by the Rounded-vs-Actual lifespan/begetting adjustments within the shared post-Flood baseline. This is why Shem’s own rounded and actual row remains 2556 / 1956 in both columns: once Arphaxad is fixed as the post-Flood baseline comparator, the Shem +2 functions as a pre-Flood propagation rule rather than as a new shift applied to Shem’s displayed row itself.
 
@@ -497,12 +502,13 @@ Sarah’s Rounded Death (2031 BC): Sarah, born 2156 BC (Abraham aged 10), has a 
 
 Ishmael (2081–1946 BC rounded): Born when Abraham was 86 (rounded 85), Ishmael’s birth = 2081 BC; lifespan 137 rounds to 135, death = 1946 BC. Adam (4106) to Ishmael’s death (1946) = 2160 = 6 × 360. Ishmael’s death sits on a 60-year corridor: Isaac’s birth (2066) → Jacob’s birth (2006) → Ishmael’s death (1946) → Isaac’s death (1886), each step 60 years. From Isaac’s death (1886): 360 to Moses’ birth (1526), 480 to the Conquest (1406). Ishmael therefore functions as a secondary rounded death-date observation along the +60 Terah corridor, and his rounded lifespan (135) matches Levi’s (§15.1).
 
-Cycle frequency note: When all 23 patriarch death dates are added to the 28 birth/event endpoints (yielding 48 unique positions and 1128 pairwise spans), the 430-year sojourn cycle is among the cycles occurring more frequently than expected (see §4A.9). Its triple multiple, the 1290-year Daniel 12:11 cycle, shows the highest frequency elevation on the value test in the births+deaths analysis. These results suggest that the death-date alignments documented above participate in a systematic cycle architecture. The 430-year sojourn number — the span from Abraham’s call to the Exodus (Exodus 12:40; Galatians 3:17) — recurs in the patriarch death chronology through spans such as Shem’s death (1956 BC) to Moses’ birth (1526 BC) = 430 (§7A.3) and Lamech’s death +60 (2521 BC) to Abraham’s call (2091 BC) = 430 (§11.3). The cycle most consistently present across both the 378-span and 1128-span analyses is 440 (the Joseph–Joshua lifespan module, §7.6).
+**Cycle frequency.** Adding the 23 theoretical deaths to the 28 birth and event dates gives 48 distinct positions and 1128 pairs (§4A.9). Twenty spans are multiples of 430, including seven multiples of 1290 (Daniel 12:11). One example is the 430 years from Shem’s death to Moses’ birth, `1956 − 1526 = 430` (§7A.3). The comparison of Lamech’s death at `2521 BC` with Abraham’s call at `2091 BC` also gives 430 (§11.3). That example uses Terah +60 and lies outside the baseline count.
 
 ## 4. Major Spans from the Rounded Creation (4106 BC)
 Modal-state note: Unless explicitly marked otherwise, §4 operates from the Rounded Scaffold base at 4106 BC. The +60 Terah and +30 Apparent Age frameworks are modal comparison states and must not overwrite the base scaffold.
 
 ### 4.1 Summary of Clean Multiples
+
 | From Adam (4106 BC) To | Years | Factorization | Significance |
 | --- | --- | --- | --- |
 | Noah’s birth (3056) | 1050 | ½ of 2100 | Exact midpoint to Jacob |
@@ -529,7 +535,7 @@ Total: Adam to Joseph’s death = 2300 = 5 × 460 = Daniel 8:14.
 
 There are exactly 23 patriarchs from Adam to Joseph (Adam, Seth, Enosh, Kenan, Mahalalel, Jared, Enoch, Methuselah, Lamech, Noah, Shem, Arphaxad, Shelah, Eber, Peleg, Reu, Serug, Nahor, Terah, Abraham, Isaac, Jacob, Joseph). The Key of 23 aligns with both the count and the span.
 
-Cycle frequency note: The 460-year cycle occurs more frequently than expected when the Terah = 130 variant is used, where the grand total 2760 = 6 × 460 contributes to the signal. Its half-cycle (230) also shows elevation under anchor-weighting. Full results in §4A.
+**Cycle frequency.** Moving from Terah at 70 to Terah at 130 increases the count of multiples of 460 from five to nine, including the full `2760 = 6 × 460` (§4A.3). For the separate weighting of 230-year spans see §4A.4.
 
 ### 4.3 The 350-Year Grid Dividing the 2100
 2100 ÷ 350 = 6 units:
@@ -546,9 +552,10 @@ Cycle frequency note: The 460-year cycle occurs more frequently than expected wh
 
 Noah bisects Adam-to-Jacob. Peleg — the patriarch of Earth’s division — divides the chronology at the 5th marker.
 
-Cycle frequency note: The 350/1050/2100 harmonic family shows notably frequent occurrence in the scaffold. The 1050-year cycle has one of the highest frequency counts on the value test, suggesting that the Adam-to-Noah midpoint is a non-trivial structural feature. The intermediate 700-year harmonic is not elevated, suggesting that the architecture favors the tripartite 1050-year division over the simpler 700-year doubling. These results are invariant to the Terah ±60 flex point — both the Terah = 70 and Terah = 130 readings produce nearly identical 350-family results. Moreover, the total cumulative lifespans Adam to Moses = 12600 = 6 × 2100 = 12 × 1050 = 36 × 350 (§16.1), meaning the same harmonic family flagged by the frequency scan also structures the macro-invariant of the entire lifespan architecture. See §4A.7 for full results.
+**Cycle frequency.** In both Terah readings eleven spans are multiples of 350 and two are multiples of 2100. The counts for 700 and 1050 differ by one between readings (§4A.7). The cumulative lifespan total of 12600 also belongs to this family (§16.1).
 
 ### 4.4 The Adam +60 Terah Framework (4166 BC)
+
 | From 4166 BC To | Years | Factorization |
 | --- | --- | --- |
 | Abraham’s birth (2166) | 2000 | 2 millennia |
@@ -614,102 +621,90 @@ Three states of the Creation date:
 | +60 Terah | 4166 | Millennial (2000 to Abraham) and 460-module (2760 = 6 × 460) |
 
 ## 4A. Cycle Frequency Analysis
-Claim-status note: §4A reports statistical results and exploratory diagnostics. The scan identifies cycles that occur more frequently than expected under the stated null models; it does not by itself prove deliberate design.
 
-Modal-state note: The statistical scan operates on the specified endpoint universe for each test. These scan states are diagnostic and do not convert exploratory statistical results into primary chronological anchors.
+**What is counted.** A cycle of length `C` occurs in a span when the elapsed years are an exact positive multiple of `C`. The question is how often this happens and which events contribute. These counts describe the dates in the Rounded Scaffold. An interpretation of the pattern requires separate evidence.
 
 ### 4A.1 Methodology
-The cycle patterns documented in §§4.2–4.5 were tested against two null models to determine whether the observed density of clean multiples exceeds chance expectation. The test universe consists of all 378 contiguous spans formed by 28 endpoints (Adam through Conquest) in the Terah = 70 scaffold (grand total 2700 years, 27 intervals).
 
-Critical constraint: Because all 27 intervals are multiples of 5, every contiguous span is also a multiple of 5. This means any cycle not divisible by 5 trivially produces zero hits. The corrected analytical expectation for a cycle C (where 5 | C) is 378 × 5/C, not the naive 378/C.
+For Terah at 70, take the 23 Rounded births from Adam to Joseph in §§3.1 and 3.4. Complete the list with the Entry in 1876 BC, Moses’ birth in 1526 BC, Joshua’s birth in 1476 BC, the Exodus in 1446 BC and the Conquest in 1406 BC. This gives 28 dates over `4106 − 1406 = 2700` years. Each pair defines one contiguous span through the intervening intervals. Count all `28 × 27 ÷ 2 = 378` pairs. Equal lengths between different pairs count separately.
 
-Two null models were employed:
+For example, Joseph’s birth at 1916 BC and Joshua’s at 1476 BC give one 440-year span. A pair 880 years apart also counts once for the 440-year cycle. The same pair can qualify under several cycles.
 
-Permutation (order test): Shuffles the 27 actual interval values, preserving the multiset but randomizing arrangement. Tests whether the specific ordering of intervals produces unusual cycle alignment.
-Random mod-5 (value test): Generates random compositions of 27 positive multiples of 5 summing to 2700. Tests whether the specific values chosen (not just their order) produce unusual structure.
-Both models preserve the mod-5 constraint. Results are reported from 100000 iterations each.
+Every span is a multiple of five. For cycles divisible by five, an even distribution over the `C/5` possible residues would give a **uniform reference** of `378 × 5/C` matches. The reference is shown to two decimal places where used. The actual spans share endpoints, and their residues need not be uniformly distributed.
 
-Because both null models preserve the mod-5 constraint, any cycle that exceeds expectation does so relative to a baseline that already accounts for the rounding operation. The scan cannot “discover” mod-5 structure as a tautological artifact of the rounding; it can only detect which specific multiples of 5 occur more frequently than other multiples of 5.
+Two different questions motivated the earlier simulations. Shuffling the 27 intervals tests their ordering. Drawing 27 positive multiples of five with the same total tests the interval values. The combined birth and death calculation also has to specify which lifespan travels with each interval. The original simulation records and complete scan tables were unavailable for verification. The tables below report the reproducible counts. They support no claim about statistical significance.
 
-Interpretive note (important caveat): The tables below report raw Z-scores and p-values from permutation and mod-5 null tests. With 81 cycles scanned, individual p-values cannot be treated as conclusive after multiple-comparison correction. The value of these results lies in identifying which cycles occur more frequently than expected, directing attention to patterns worth investigating. Future work with formal multiple-comparison procedures (e.g., false discovery rate control) may sharpen these findings. The frequently occurring cycles should be understood as “appearing more often than expected under the null” rather than “proven non-random.”
+The accompanying verification program (`review/reproduce_51a.py`) checks the tables directly against the dates in this file.
 
 ### 4A.2 Key Results (Terah = 70, Full Adam → Conquest)
-| Cycle | Observed | Expected | Perm Z | Perm p | Mod-5 Z | Mod-5 p |
-| --- | --- | --- | --- | --- | --- | --- |
-| 440 | 11 | 4.30 | +3.65 | 0.004 | +4.00 | 0.002 |
-| 330 | 10 | 5.73 | +2.16 | 0.041 | +2.28 | 0.033 |
-| 350 | 11 | 5.40 | +2.12 | 0.045 | +3.05 | 0.010 |
-| 230 | 13 | 8.22 | +1.91 | 0.056 | +2.09 | 0.042 |
-| 460 | 5 | 4.11 | +1.05 | 0.198 | +1.03 | 0.207 |
-| 490 | 5 | 3.86 | +1.11 | 0.189 | +1.03 | 0.207 |
 
-The 440, 330, 350, and 230-year cycles all occur more frequently than expected on at least one null model. The 440-year cycle (= 4 × 110, the Joseph–Joshua lifespan module) shows the highest frequency elevation.
+| Cycle | Observed spans | Uniform reference |
+| ---: | ---: | ---: |
+| 440 | 11 | 4.30 |
+| 330 | 10 | 5.73 |
+| 350 | 11 | 5.40 |
+| 230 | 13 | 8.22 |
+| 460 | 5 | 4.11 |
+| 490 | 5 | 3.86 |
+
+The largest number of matches among these six cycles is 13 for the 230-year cycle. Relative to the uniform reference, the largest ratio here is for 440 years (`4 × 110`), the Joseph–Joshua lifespan comparison of §7.6.
 
 ### 4A.3 The Terah = 130 Variant (Grand Total 2760)
-With Terah at 130 (the LXX/Acts 7:4 reading), the grand total becomes 2760 = 6 × 460, and the 460-year cycle rises to the top tier:
 
-| Cycle | Observed | Perm Z | Perm p |
-| --- | --- | --- | --- |
-| 460 | 9 | +2.64 | 0.022 |
-| 440 | 8 | +2.22 | 0.040 |
-| 350 | 11 | +2.14 | 0.043 |
+For the Terah +60 comparison (§4.4), move the 19 dates from Adam through Terah 60 years earlier. Hold Abraham through the Conquest fixed. This changes the span from Terah to Abraham from 70 to 130 and the full span to `4166 − 1406 = 2760 = 6 × 460`. There are still 378 pairs.
 
-The 460-year module documented in §4.2 shows the highest frequency elevation under the Terah = 130 reading, where the grand total itself is a clean multiple of 460.
+| Cycle | Observed spans |
+| ---: | ---: |
+| 460 | 9 |
+| 440 | 8 |
+| 350 | 11 |
+
+Only spans crossing from the earlier group to Abraham or a later event change length. The 460-year count rises from five to nine. The 440-year count falls from eleven to eight.
 
 ### 4A.4 Anchor-Weighted Test
-When four historically anchored positions — Creation/Adam (4106 BC), Arphaxad/Flood (2456 BC), Exodus (1446 BC), and Conquest (1406 BC) — are double-weighted (spans touching an anchor count twice; spans between two anchors count four times), the ranking shifts:
 
-| Cycle | Observed | Perm Z | Perm p |
-| --- | --- | --- | --- |
-| 350 | 17 | +2.69 | 0.019 |
-| 440 | 13 | +2.58 | 0.023 |
-| 330 | 15 | +2.52 | 0.025 |
-| 230 | 19 | +2.36 | 0.028 |
-| 460 | 8 | +1.61 | 0.090 |
+Give a weight of two to Adam (4106 BC), Arphaxad/Flood (2456 BC), Exodus (1446 BC) and Conquest (1406 BC). Give all other dates weight one. Multiply the weights of the two endpoints of each qualifying span. Thus one anchor contributes a score of two for that pair and two anchors contribute four.
 
-The rationale: spans terminating at dates that are independently fixed by external evidence (Flood, Exodus, Conquest) carry greater evidential weight than spans landing on interior patriarchs whose dates are derived solely from the begetting sequence.
+| Cycle | Weighted score |
+| ---: | ---: |
+| 350 | 17 |
+| 440 | 13 |
+| 330 | 15 |
+| 230 | 19 |
+| 460 | 8 |
+
+This test emphasizes the four selected dates. Its scores depend on the weighting choice. For example, the thirteen 230-year spans in §4A.8 give a weighted score of nineteen.
 
 ### 4A.5 Endpoint Dependence
-When the sequence is trimmed to Seth → Moses (dropping Adam, Joshua, Exodus, and Conquest — total 2450 years, 276 spans), the 230 and 460 signals collapse entirely (Z ≈ 0, p ≈ 0.4–0.7). This indicates that the 230/460 frequency elevation is anchored to the endpoints — specifically to Creation and the Conquest-side events — not to the interior begetting ages alone.
+
+Restrict the Terah = 70 sequence to Seth through Moses’ birth. Removing Adam, Joshua, Exodus and Conquest leaves `3976 − 1526 = 2450` years and `24 × 23 ÷ 2 = 276` pairs. Six of these spans are multiples of 230 and two are multiples of 460. Thus seven of the original thirteen 230-year matches and three of the original five 460-year matches involve at least one of the four omitted dates. Section 4A.8 identifies the pairs.
 
 ### 4A.6 Interpretive Summary
-No single cycle is individually decisive after accounting for the 81 cycles scanned (see interpretive note at §4A.1). The frequency analysis serves as an exploratory diagnostic tool — a structural map highlighting which harmonic families carry the most weight within the Rounded Scaffold and suggesting patterns worth investigating.
 
-The primary observation is the convergence of independently flagged cycles (230, 330, 350, 440, 460) at the specific narrative nodes documented throughout this file: the 460-year grid (§4.2), the 350-year grid (§4.3), the Joseph–Joshua 440-year parallel (§7.6), and the 230-cycle weave (§8.4–8.5). The scan does not independently prove deliberate design; it identifies which cycles occur more frequently than expected under the null, directing attention to structures that warrant detailed investigation. Formal multiple-comparison analysis remains to be done.
-
-Cross-reference: Full methodology, all null model specifications, and complete scan tables are documented in `File_51_Supplement_A` (Statistical Report).
+The examples are exploratory. Their value lies in connecting counts to named events, particularly the 460-year grid (§4.2), the 350-year grid (§4.3), the Joseph–Joshua parallel (§7.6) and the 230-year comparisons (§§8.4–8.5). Comparing many cycles in the same chronology calls for caution about chance alignments. The tables alone cannot establish deliberate design.
 
 ### 4A.7 The 350-Family Backbone (350 / 700 / 1050 / 2100)
-The 350-year grid documented in §4.3 invites testing of the full harmonic family: 350, 700 (= 2 × 350), 1050 (= 3 × 350), and 2100 (= 6 × 350). A distinctive feature of this family is that it is invariant to the Terah ±60 flex point: because 60 is not divisible by 350, the Terah variant redistributes spans without altering their mod-350 residues systematically. The results confirm this invariance empirically.
 
-Terah = 70 (Grand total 2700):
+Use the same 378 pairs in each column. The uniform reference in §4A.1 depends only on the cycle and the number of pairs.
 
-| Cycle | Obs | Expected | Perm Z | Perm p | Mod-5 Z | Mod-5 p |
-| --- | --- | --- | --- | --- | --- | --- |
-| 350 | 11 | 5.40 | +2.12 | 0.044 | +3.03 | 0.009 |
-| 700 | 3 | 2.70 | +0.59 | 0.348 | +0.71 | 0.322 |
-| 1050 | 5 | 1.80 | +3.37 | 0.010 | +3.64 | 0.006 |
-| 2100 | 2 | 0.90 | +2.51 | 0.062 | +2.82 | 0.046 |
+| Cycle | Terah at 70 | Terah at 130 | Uniform reference |
+|---:|---:|---:|---:|
+| 350 | 11 | 11 | 5.40 |
+| 700 | 3 | 4 | 2.70 |
+| 1050 | 5 | 4 | 1.80 |
+| 2100 | 2 | 2 | 0.90 |
 
-Terah = 130 (Grand total 2760):
+For Terah at 70, Adam to Noah and Noah to Jacob each span 1050 years. Arphaxad to the Conquest gives another 1050. The two spans of 2100 years, Adam to Jacob and Seth to the Entry, also count as multiples of 1050. This explains the five matches in that column.
 
-| Cycle | Obs | Expected | Perm Z | Perm p | Mod-5 Z | Mod-5 p |
-| --- | --- | --- | --- | --- | --- | --- |
-| 350 | 11 | 5.40 | +2.14 | 0.043 | +3.04 | 0.010 |
-| 700 | 4 | 2.70 | +1.29 | 0.158 | +1.45 | 0.135 |
-| 1050 | 4 | 1.80 | +2.49 | 0.038 | +2.67 | 0.027 |
-| 2100 | 2 | 0.90 | +2.51 | 0.063 | +2.72 | 0.050 |
+The change in Terah’s age moves only the dates from Adam through Terah. The totals for 350 and 2100 each stay the same across the two readings even though individual pairs can change. The 700 and 1050 totals change by one each.
 
-Key observations:
+The separate Cumulative comparison reaches the same family through the total lifespans from Adam to Moses (§16.1), `12600 = 6 × 2100 = 12 × 1050 = 36 × 350`.
 
-The 1050-year cycle shows the highest frequency elevation within the family. This is structurally relevant: 1050 = 3 × 350 = 1.5 × 700 = ½ × 2100 — it is the span from Adam to Noah (4106 − 3056 = 1050) documented in §4.1 as “½ of 2100.”
-The 700-year cycle is not elevated. While 350 and 1050 both show frequent occurrence, the intermediate harmonic (700) sits near baseline in both Terah variants. The scaffold appears to favor the tripling (3 × 350 = 1050) and the full sextupling (6 × 350 = 2100) over the simple doubling (2 × 350 = 700).
-Terah-invariance. The 350-family results are virtually identical across both Terah variants. The 350-family is the most Terah-robust cycle-family in the scaffold.
-The 12600-year macro-connection. The total cumulative lifespans from Adam to Moses = exactly 12600 years (§16.1). This decomposes as: 12600 = 6 × 2100 = 12 × 1050 = 36 × 350. The same cycle-family flagged by the frequency scan also governs the macro-total that is invariant under rounding (§16.1).
-### 4A.8 The 230/460 Anchoring Pattern: Creation-to-Exodus, Not Flood
-The endpoint-dependence finding (§4A.5) can be sharpened: the 230/460 signal is anchored specifically to Creation on one end and to Exodus/Conquest on the other. The Flood, though central to the patriarchal narrative, is absent from the 230-grid. The Flood position (cumul 1650) satisfies 1650 mod 230 = 30, and 1650 mod 460 = 270 — neither is zero. The Flood does not sit on the 230 or 460 lattice.
+### 4A.8 The 230/460 Pattern from Creation to the Exodus and Conquest
 
-The hitting spans for cycle 230 in the Terah = 70 scaffold are:
+In the Terah = 70 birth and event sequence the Flood falls `4106 − 2456 = 1650` years from Adam. Dividing 1650 by 230 leaves 40, and dividing by 460 leaves 270. The Flood shares neither of Adam’s residues. The list of all qualifying pairs also shows that no other date in this particular sequence makes a 230-year multiple with the Flood.
+
+These are all thirteen multiples of 230 for Terah at 70, with “In Egypt” marking the Entry.
 
 | Span | Multiple | From → To |
 | --- | --- | --- |
@@ -727,39 +722,57 @@ The hitting spans for cycle 230 in the Terah = 70 scaffold are:
 | 1840 | 8×230 | Adam → Nahor |
 | 2530 | 11×230 | Seth → Exodus |
 
-The structural pattern: the larger multiples consistently involve either Adam/Seth (Creation-side) or Exodus/Conquest (terminal-side) or both. The 230-weave radiates from the Creation epoch and terminates at the Exodus/Conquest epoch, bypassing the Flood entirely.
+Seven pairs involve Adam, Seth, the Exodus or the Conquest. The six remaining pairs include Jared to Nahor and Enoch to the Entry. The 230-year pattern therefore reaches well into the interior of the sequence.
 
-Cross-tradition continuity: The LXX adds exactly 1380 = 3 × 460 = 6 × 230 to the MT Creation (§4.4a). This means the LXX Creation sits on the same 230-grid as the MT Creation — displaced by an integer number of cycles, not by an arbitrary offset. The 230/460 lattice is a cross-tradition invariant anchored to Creation on the BC side and to the Exodus/Conquest on the terminal side.
+The LXX displacement from MT Creation in §4.4a is `1380 = 3 × 460 = 6 × 230`. The two Creation dates therefore occupy the same position modulo 230 and modulo 460.
 
-This contrasts with the 350-family (§4A.7), which does mark the Flood: Adam → Noah = 1050 = 3 × 350 anchors the 350-grid to the patriarch. The two major cycle families thus partition the chronological architecture: 350/1050 marks the patriarchal nodes (Adam–Noah–Peleg–Jacob), while 230/460 marks the epoch-to-epoch span (Creation–Exodus/Conquest), and each bypasses the other’s anchors.
+The 350-year family adds another comparison. Adam, Noah, Peleg and Jacob lie on the 350-year sequence of §4.3. The Flood itself stands 1050 years from the Conquest (`2456 − 1406 = 1050`). These are distinct observations. Sections 16.2–16.5 return to the Flood using Cumulative lifespans and the Mirror.
 
-### 4A.9 Robustness Check: Births + Deaths (1128 Spans)
-The preceding tests use only the 28 birth/event endpoints (378 contiguous spans). An expanded test asks whether the cycle signals survive when all 23 patriarch death dates from §3.4 are added as endpoints. The rounded death dates are computed as rounded begetting age + rounded remaining years (§3.4 methodology), and all are multiples of 5, preserving the mod-5 structure. Merging births and deaths yields 48 unique chronological positions and 1128 pairwise spans — triple the original pool. The permutation null shuffles (interval, lifespan) pairs together, preserving each patriarch’s identity.
+### 4A.9 Births, Events and Theoretical Deaths (1128 Spans)
 
-Results (48 positions, 1128 pairwise spans, 50000 to 100000 permutations): because this births+deaths extension works on a merged endpoint set and pairwise-span geometry rather than the simpler births-only contiguous-span set of §4A.1, the operative expectations here are taken from the simulation nulls themselves rather than from the births-only corrected rule 378 × 5/C.
+Start with the 28 dates for Terah at 70. Add just the 23 theoretical Mod5 deaths in the table of §3.4. Count each date once, even when several events share it. Three dates occur twice.
 
-| Cycle | Obs | Perm Z | Perm p | Mod-5 Z | Mod-5 p | Births-only Z (§4A.2) |
-| --- | --- | --- | --- | --- | --- | --- |
-| 440 | 20 | +2.30 | 0.026 | +2.74 | 0.012 | +3.65 |
-| 430 | 20 | +2.41 | 0.021 | +2.88 | 0.009 | +1.34 |
-| 1290 | 7 | +2.63 | 0.020 | +3.44 | 0.004 | +2.28 |
-| 350 | 21 | +1.30 | 0.125 | +2.00 | 0.042 | +2.12 |
-| 330 | 18 | +0.27 | 0.417 | +0.80 | 0.237 | +2.16 |
-| 230 | 25 | −0.02 | 0.522 | +0.37 | 0.368 | +1.91 |
-| 460 | 12 | +0.36 | 0.398 | +0.64 | 0.297 | +1.05 |
+| BC | First event | Second event |
+|---:|---|---|
+| 2456 | Methuselah’s death | Arphaxad’s birth at the Flood |
+| 2116 | Peleg’s death | Nahor’s death |
+| 2066 | Serug’s death | Isaac’s birth |
 
-Key findings:
+The result is `28 + 23 − 3 = 48` distinct dates and `48 × 47 ÷ 2 = 1128` spans. The rightmost column counts pairs that enter the calculation only when death dates are included. Because the two sets differ in size, an increase in the raw count alone does not establish a higher relative frequency.
 
-The 440-year cycle is the most consistently present cycle in the scaffold. It is the only cycle that shows frequent occurrence under both the births-only test (378 spans) and the births+deaths test (1128 spans). The Joseph–Joshua 440-year parallel (§7.6) appears embedded in the combined birth-and-death architecture, not merely in the begetting sequence.
-The 430-year sojourn cycle emerges when deaths are included. It was not among the frequently occurring cycles in the births-only analysis, but rises when patriarch death dates enter the endpoint pool. The 430-year cycle is carried by lifespan-derived spans — Shem’s death (1956 BC) to Moses’ birth (1526 BC) = 430 (§7A.3), Lamech’s death to Terah’s death = 430, and Terah’s birth to Joseph’s death = 430. Under Terah = 130, the 430 signal drops notably, suggesting that the 430/1290 family is calibrated to the Terah = 70 reading.
-The 1290-year Daniel 12:11 cycle is the highest-elevation new cycle indicated by the births+deaths extension. With only 7 observed hits against an expected 2.2–2.8, it shows the highest frequency elevation on the value test in the births+deaths analysis. All 7 hits are structurally meaningful: Adam → Mahalalel’s death (1290), Adam’s death → Isaac’s death (1290), Seth → Jared’s death (1290), Jared → Peleg (1290), Mahalalel → Shelah (1290), Mahalalel’s death → Moses’ birth (1290), and Adam → Moses’ birth (2580 = 2 × 1290). Every 1290-year hit is simultaneously a 430-year hit (since 1290 = 3 × 430), suggesting that 430 and 1290 form a nested harmonic pair.
-The 230/330 dilution confirms endpoint dependence. Both cycles collapse to baseline when death dates are included. This is consistent with §4A.5 and §4A.8: the 230/460 family remains a valid architectural feature of the full-frame chronology, but it is not carried by the intermediate death-date structure.
+| Cycle | Births and events (378 pairs) | Including deaths (1128 pairs) | Additional pairs |
+|---:|---:|---:|---:|
+| 440 | 11 | 20 | 9 |
+| 430 | 6 | 20 | 14 |
+| 1290 | 3 | 7 | 4 |
+| 350 | 11 | 21 | 10 |
+| 330 | 10 | 18 | 8 |
+| 230 | 13 | 25 | 12 |
+| 460 | 5 | 12 | 7 |
+
+The 430-year sojourn comparison includes Shem’s death to Moses’ birth (`1956 − 1526 = 430`), Lamech’s death to Terah’s death (`2461 − 2031 = 430`) and Terah’s birth to Joseph’s death (`2236 − 1806 = 430`). The 440-year comparison includes Joseph’s birth to Joshua’s birth (§7.6). Joshua’s death lies outside the 23 deaths in this count.
+
+**The seven multiples of 1290.** Each of these also counts toward the twenty multiples of 430 because `1290 = 3 × 430`. The two counts overlap.
+
+| From | To | Years |
+|---|---|---:|
+| Adam | Mahalalel’s death | 1290 |
+| Adam | Moses’ birth | 2580 |
+| Seth | Jared’s death | 1290 |
+| Mahalalel | Shelah | 1290 |
+| Jared | Peleg | 1290 |
+| Adam’s death | Isaac’s death | 1290 |
+| Mahalalel’s death | Moses’ birth | 1290 |
+
+In this table a name alone indicates the Rounded birth. The author reads the recurrence of 1290 in connection with Daniel 12:11. The death dates retain the theoretical status of §3.4.
+
 ## 5. The Peleg Node (2356 BC)
 Modal-state note: Peleg at 2356 BC is a Rounded Scaffold node. The −215 material in §5.2 is a modal comparison state, not a replacement for the rounded base.
 
 Peleg’s adjustment from 2357 to 2356 BC activates an entire network:
 
 ### 5.1 Clean Spans from Peleg
+
 | From/To | Years | Significance |
 | --- | --- | --- |
 | Flood/Arphaxad (2456) to Peleg | 100 | Clean century |
@@ -788,6 +801,7 @@ Enoch, born 3486 BC, ascends at 3486 − 365 = 3121 BC.
 35 jubilees from Enoch’s ascension to the Conquest — the man who revealed the jubilee calendar (Book of Jubilees) to the event of Israel entering their rest. This result is only available in the Rounded Scaffold (the Actual MT gives 1719 = 3 × 573).
 
 ### 6.2 The −215 Variant with Enoch
+
 | From/To | Years | Factorization |
 | --- | --- | --- |
 | Enoch’s ascension (3121) − 215 = 2906 to Exodus (1446) | 1460 | 365 × 4 |
@@ -829,6 +843,7 @@ Adam’s death (3176) to Joseph’s birth (1916) = 1260.
 1916 − 1526 = 390 = Ezekiel 4:5 (the years of Israel’s iniquity).
 
 ### 7.5 The 360–360 Mirror at Joseph’s Death
+
 | From | To | Years |
 | --- | --- | --- |
 | Abraham’s birth (2166) | Joseph’s death (1806) | 360 |
@@ -837,6 +852,7 @@ Adam’s death (3176) to Joseph’s birth (1916) = 1260.
 Joseph’s death sits at the exact midpoint — one prophetic year on each side. Abraham to Exodus = 720 = 2 × 360.
 
 ### 7.6 The Joseph–Joshua Parallel
+
 | Figure | Born | Died | Lifespan |
 | --- | --- | --- | --- |
 | Joseph | 1916 | 1806 | 110 |
@@ -844,14 +860,14 @@ Joseph’s death sits at the exact midpoint — one prophetic year on each side.
 
 Birth-to-birth and death-to-death: both 440 = 4 × 110. Four generations of 110, fulfilling Genesis 15:16.
 
-Cycle frequency note: The 440-year cycle (4 × 110) is the most consistently present cycle in the frequency scan. The births-only analysis (28 endpoints, 378 contiguous spans) shows the highest frequency elevation. When all 23 patriarch death dates are added (48 positions, 1128 pairwise spans), 440 is the only cycle that retains notable elevation, suggesting that the Joseph–Joshua parallel is embedded in the combined birth-and-death architecture. The related cycle 330 = 3 × 110 also shows elevation in the births-only test. See §4A.2 and §4A.9.
+**Cycle frequency.** The 440-year interval between the births of Joseph and Joshua is one of eleven spans divisible by 440 in the 28-date count. That count also includes ten multiples of 330 (`3 × 110`). Adding the 23 deaths of §3.4 gives twenty multiples of 440 and eighteen of 330 (§4A.9).
 
 ## 7A. The Moses Node (1526 BC)
 Claim-status note: §7A combines arithmetic facts, structural inference, and typological reading. Moses’ cumulative position is arithmetic; the “second Adam” reading of Arphaxad is typological and should not carry the primary computational burden.
 
 Modal-state note: Moses’ birth at 1526 BC is fixed in the rounded scaffold and also functions as a cross-tradition terminus in this section. Cumulative position language such as 2580 is a positional measure within the rounded sequence, not a separate civil-date node.
 
-Moses’ birth at cumulative position 2580 (= 1526 BC in the Terah = 70 scaffold) is the unique convergence point where multiple cycle families, manuscript traditions, and typological structures simultaneously intersect. This node was identified through the cycle frequency work of §4A and represents one of the densest alignment clusters in the Rounded Scaffold.
+The count in §4A draws attention to Moses’ birth at cumulative position 2580 (1526 BC in the Terah = 70 scaffold), where several cycle families, manuscript traditions and typological readings meet.
 
 ### 7A.1 Dual Cycle-Family Convergence
 From Adam (cumul 0):
@@ -938,8 +954,8 @@ Moses’ birth at cumulative 2580 is simultaneously:
 4 × 490 from Enoch — the seventy-weeks cycle
 930 from the Flood — Adam’s lifespan, decomposing as 130 + 800 via Arphaxad→Reu→Moses
 430 from Shem’s death — the sojourn cycle closing the antediluvian era
-9 × 440 from LXX Creation — the most frequently occurring cycle in the scan
-12 × 330 from LXX Creation — also flagged in the scan
+9 × 440 from LXX Creation — the Joseph–Joshua interval (§7.6)
+12 × 330 from LXX Creation — a second division of the same 3960 years
 Cross-reference: Full documentation in `File_51_Supplement_B` (Moses Convergence Report).
 
 ## 8. The Jared Node (3646 BC)
@@ -948,6 +964,7 @@ Claim-status note: §8 combines arithmetic facts with Enochic and typological re
 Modal-state note: §8 begins with regular rounded Jared at 3646 BC and later shifts to cumulative Jared. Each shift is tagged locally and must not be collapsed into one Jared state.
 
 ### 8.1 The 460 Module
+
 | Span | Years | Significance |
 | --- | --- | --- |
 | Adam (4106) to Jared’s birth (3646) | 460 | 1 × 460 |
@@ -957,6 +974,7 @@ Modal-state note: §8 begins with regular rounded Jared at 3646 BC and later shi
 230 = 10 × 23, the Key of 23 in the span connecting Jared to the Flood judgment.
 
 ### 8.2 The 960-Jared Cross-Tradition Connection
+
 | Source | 960 Connection |
 | --- | --- |
 | MT (rounded) | 160 begetting + 800 remaining = 960 lifespan |
@@ -991,6 +1009,8 @@ The Rounded Cumulative Jared (9456 BC, from §16.2) locks into the regular chron
 The cumulative and regular Jared are separated by 1150 × 5, while the full span to the Conquest completes 1150 × 7 — the 5-to-7 ratio (Creation days to completion) governing the relationship between the two chronological systems at Jared’s node.
 
 The 460-weave from cumulative Jared extends further through the Flood boundary:
+
+The 4600 here compares Jared without restoration at 9456 BC to restored second Cainan at 4856 BC. Holding restoration on for both gives 9916 − 4856 = 5060 in §§16.4–5.
 
 | From Cum. Jared (9456) To | Years | Factorization |
 | --- | --- | --- |
@@ -1064,6 +1084,7 @@ Methuselah (3421 BC) to Shelah (2421 BC) = 1000 years.
 The man who lived 969 years — closest to 1000 yet falling short — is separated from his etymological counterpart by exactly the 1000 he never reached in life.
 
 ### 9.2 Shared Name Theology
+
 | Name | Hebrew | Meaning |
 | --- | --- | --- |
 | Methuselah | מְתוּשֶׁלַח | “When he dies, it shall be sent” (judgment) |
@@ -1072,6 +1093,7 @@ The man who lived 969 years — closest to 1000 yet falling short — is separat
 Typological reading: the shared root שׁלח moves from judgment to salvation across the 1000-year Flood divide.
 
 ### 9.3 The Christological Connection
+
 | From Methuselah (3421) To | Years | Factorization |
 | --- | --- | --- |
 | Christ (1 BC) | 3420 | 9.5 × 360 |
@@ -1111,12 +1133,14 @@ Of the 23 patriarchs (Adam to Joseph), six have rounded birth dates ending in �
 The remaining 17 end in ‘6’. (In A-space, these correspond to endings ‘0’ and ‘5’ respectively.)
 
 ### 10.2 Connections to Christ (1 BC)
+
 | Patriarch | BC | To 1 BC | Factorization |
 | --- | --- | --- | --- |
 | Enosh | 3871 | 3870 | 1290 × 3 (Daniel 12:11) |
 | Kenan | 3781 | 3780 | 1260 × 3 (Daniel/Revelation) |
 
 ### 10.3 Connections to Abraham (430 Multiples)
+
 | From | To | Years | Factorization |
 | --- | --- | --- | --- |
 | Shelah (2421) | Abraham’s death (1991) | 430 | 1 × 430 |
@@ -1159,12 +1183,14 @@ Claim-status note: §11 uses arithmetic facts and calendar translation as the pr
 Modal-state note: Lamech and Noah references in this section use rounded nodes unless explicitly marked Actual MT, SP, or +60 Terah. The +60 Terah material is a comparison state.
 
 ### 11.1 Noah at 3056 BC
+
 | From Noah (3056) To | Years | Factorization |
 | --- | --- | --- |
 | Start of Captivity (606) | 2450 | 5 × 490 |
 | End of Captivity (536) | 2520 | 1260 + 1260 = 7 × 360 |
 
 ### 11.2 Lamech at 3236 BC (Rounded)
+
 | From Lamech (3236) To | Years | Factorization |
 | --- | --- | --- |
 | End of Captivity (536) | 2700 | 7.5 × 360 |
@@ -1187,6 +1213,7 @@ The 430-year span from Lamech’s death (+60) to Terah’s death (+60, also 2091
 Had Lamech died at the Flood (as in the SP), none of these spans would factorize as shown. The 5-year margin is the condition that permits the mirror lock at 1 BC (2520 = 1260 + 1260) and the 430-year Lamech–Terah bookend.
 
 ### 11.4 The 182/180 Calendar Translation
+
 | Value | Meaning |
 | --- | --- |
 | 182 (Actual) | ½ × 364 — half an Enochian year |
@@ -1216,7 +1243,9 @@ This pattern holds consistently across every departure from the Rounded Scaffold
 No adjustment moves from order to disorder within the examples listed here. Each translates from one ordered system to a different ordered system. This is consistent with a design in which multiple calendrical layers coexist, with the Rounded Scaffold preserving one of them.
 
 ## 12. The Adam–Jacob Inclusio
+
 ### 12.1 The 130 Bookend
+
 | Event | Age | BC |
 | --- | --- | --- |
 | Adam begets Seth | 130 | 3976 |
@@ -1270,7 +1299,7 @@ Mirror coordinate-completion: The +60 Terah flex generates a double bracket acro
 
 The outer bracket resolves to 4300 = 10 × 430, while the inner bracket resolves to 4320 = 12 × 360. Sarah is the only woman in Genesis assigned a birth date, death date, and lifespan, and so she stands structurally parallel to the patriarchs. This places the Abraham/Sarah pair at the center of the bracket as a distinct ancestral pair within the covenantal line. The 12 × 360 at the center also aligns naturally with the later emergence of the 12 tribes from this line at Jacob.
 
-The relationship between 4300 and 4320 mirrors the 430/432 translation already documented at the sojourn level (§11.5). In the ancient precessional framework, one Great Year = 25920 years (sidereal) or 25800 years (anomalistic), with each of its 360 “days” lasting 72 or 71.667 years respectively. At the sojourn scale, 432 = 6 × 72 and 430 = 6 × 71.667 — six days of the Great Year spanning the first two years of the famine (1878/1876 BC) to the Exodus (1446 BC). At the mirror-bracket scale, 4320 = 60 × 72 and 4300 = 60 × 71.667 — sixty days of the Great Year, one-sixth of the full precessional circle. The 10× scaling from 430/432 to 4300/4320 thus produces exactly 60 precessional days at the very nexus where the +60 of Terah is introduced.
+The relationship between 4300 and 4320 mirrors the 430/432 translation already documented at the sojourn level (§11.5). In the ancient precessional framework, one Great Year = 25920 years (sidereal) or 25800 years (anomalistic), with each of its 360 “days” lasting 72 or 71.667 years respectively. At the sojourn scale, 432 = 6 × 72 and 430 = 6 × (215/3) — six days of the Great Year spanning the first two years of the famine (1878/1876 BC) to the Exodus (1446 BC). At the mirror-bracket scale, 4320 = 60 × 72 and 4300 = 60 × (215/3) — sixty days of the Great Year, one-sixth of the full precessional circle. The 10× scaling from 430/432 to 4300/4320 thus produces exactly 60 precessional days at the very nexus where the +60 of Terah is introduced.
 
 Mirror corroboration: The same 4300 reappears in the Flood-to-mirror corridor, together with its companion multiples:
 
@@ -1278,7 +1307,7 @@ Mirror corroboration: The same 4300 reappears in the Flood-to-mirror corridor, t
 | --- | --- | --- | --- |
 | Flood (2456 BC) | mirror of Exodus (AD 1445) | 3900 | 390 |
 | Shem (2556 BC) | mirror of Exodus (AD 1445) | 4000 | 400 |
-| Flood (2456 BC) | Mirror of 1846 BC (AD 1845) | 4300 | Mirror of Exodus (AD 1445) |
+| Flood (2456 BC) | Mirror of 1846 BC (AD 1845) | 4300 | 430 |
 
 Here, 1846 BC is the 400-year pre-Exodus node, since 1846 − 400 = 1446 BC. The trio 390/400/430 governs the Egyptian sojourn directly: Entry into Egypt (1876 BC) + 390 = Moses’ attempted deliverance at age 40 (1486 BC); + 400 = the Genesis 15:13 “four hundred years in a land not their own” (1476 BC); + 430 = the Exodus (1446 BC; Exod 12:40). The same trio therefore reappears at 10× scale in the Flood-to-mirror spans, which suggests that the 4300 in the Terah bracket is not an isolated result but part of the same sojourn architecture.
 
@@ -1286,7 +1315,9 @@ The −215 sojourn variant is equally compatible with the 4300 pattern. Under �
 
 Separately, the −215 variant with +60 Terah produces the Flood at 2301 BC (2456 − 215 + 60). Its self-mirror span = 2301 + 2300 − 1 = 4600 = 10 × 460, linking the Flood to the 460-year cycle associated with the Nephilim (§4.2). This confirms the observation from §13.3 that multiples of 230 flow naturally across the A-space mirror at these nodes.
 
-Footnote (Seder Olam Rabbah): The Seder Olam Rabbah (SOR) is best treated here not as an external exception, but as a low-bound variant of the Actual MT backbone under the −215 lens. Using the same MT source material, SOR places 210 years in Egypt rather than 215, so that Abraham stands 5 years earlier than in the standard −215 variant (1946 BC rather than 1951 BC). Working backward from the Exodus anchor (1446 BC) yields: Entry = 1656 BC, Abraham = 1946 BC, Flood = 2236 BC, and, with the rounded pre-Flood total of 1650, Creation = 3886 BC. The companion −215 MT low-bound state gives 3891 BC. Together, these form a rounded SOR / low-bound MT Creation block (3891/3886 BC).
+Footnote (Seder Olam Rabbah): The Seder Olam Rabbah (SOR) is best treated here not as an external exception, but as a low-bound variant of the Actual MT backbone under the −215 lens. Using the same MT source material, SOR places 210 years in Egypt rather than 215, so that Abraham stands 5 years later than in the standard −215 variant (1946 BC rather than 1951 BC). Working backward from the Exodus anchor (1446 BC) yields: Entry = 1656 BC, Abraham = 1946 BC, Flood = 2236 BC, and, with the rounded pre-Flood total of 1650, Creation = 3886 BC. The companion −215 MT low-bound state gives 3891 BC. Together, these form a rounded SOR / low-bound MT Creation block (3891/3886 BC).
+
+In the Actual SOR count, 3901 BC opens Year 1, 3896 BC opens Year 6 and 3894 BC dates the literal week. The 3896 BC boundary also opens the −215 Rounded MT block. It precedes BJ AM 1 at 3856 BC by 40 years, while 3894 BC precedes it by 38.
 
 Mirror coordinate-completion: Under the Protocol 1 Mirror, this block maps to the rounded Conquest mirror block (AD 1400/1405) through exactly 5290 = 23² × 10. Its Jared nodes preserve the same structure: 3886 − 460 = 3426 BC, and 3891 − 460 = 3431 BC. Thus 3426 BC → AD 1405 = 4830 = 23 × 210, while the companion low-bound Jared (3431 BC) stands 3430 = 70 × 7² years before 1 BC. The same 5290-year mirror span expands by the Key of 23 (× 25/23) to 5750 = 5 × 1150, an expansion of exactly 460.
 
@@ -1299,7 +1330,7 @@ The pair 350 and 430 is also internally balanced at the Entry anchor. From the E
 A further clue appears in the proportional relation between the SOR block and the MT rounded block. The rounded SOR / low-bound block (3891/3886 BC) stands exactly 220 years below the regular MT rounded block (4111/4106 BC). The same displacement scales upward from cumulative Creation as 10120 = 220 × 2 × 23. Since SOR retains the MT lifespan backbone, the cumulative Creation states remain the same MT-derived rounded states (14011/14006 BC). From these cumulative Creation states to the corresponding Jared states, the same higher-order product appears on both branches: 14011 BC → 3431 BC = 10580 = 23 × 460, and 14006 BC → 3426 BC = 10580 = 23 × 460. The Key-of-23 expansion confirms the same register: 10580 × 25/23 = 11500 = 5 × 2300. Thus, the same Jared node that generates 4830 = 23 × 210 to the Conquest mirror also generates 23 × 460 back to cumulative Creation. This is structurally notable because 460 is already Jared’s primary regular-chronology module. On this reading, the SOR variation operates as a local regular-side contraction against a stable cumulative framework, while preserving the same larger proportional architecture. These relations are noted here as markers for further investigation.
 
 ## 14. Cross-Polarity Mirror Reference Stub
-Structural note: The section previously located here, Section 14: The Cross-Polarity Mirror and Deep-Time Translation Engines, has been structurally isolated into its own dedicated treatise: `File_51b`. The present file establishes the internal mod-5 rounding scaffold, the patriarchal +60 variance, and the biological apparent-age overlay. The former Section 14 shifts into BC/AD Mirror and deep-time boundary mechanics, which require a Mirror-focused framework.
+`File_51a` establishes the internal mod-5 scaffold, the patriarchal +60 variance and the biological apparent-age overlay. `File_51b` controls the BC/AD Cross-Polarity Mirror and deep-time translation engines.
 
 Modal-state note: This stub does not demote the Mirror as a repository-wide coordinate field. It only preserves local burden-of-proof order inside `File_51a`: the Rounded Scaffold is established first by internal same-side arithmetic and modal-state control, while full Mirror mechanics belong to `File_51b`.
 
@@ -1311,6 +1342,7 @@ Inverse-number firewall: Readers should consult `File_51b` for Mirror boundary m
 Modal-state note: This section uses rounded lifespan comparison states for Levi, Kohath, and Amram. These do not overwrite the textual lifespan data.
 
 ### 15.1 Convergence on 135
+
 | Patriarch | Actual | Rounded | Begetting Age |
 | --- | --- | --- | --- |
 | Levi | 137 | 135 | Unknown |
@@ -1322,6 +1354,7 @@ Three patriarchs with withheld begetting ages — structurally interchangeable i
 135 = 5 × 27 = 5 × 3³
 135 × 3 = 405 (vs. actual 407, difference of 2)
 135 × 2 = 270 (gestational period in days — fitting for patriarchs who “gestate” Israel)
+
 ## 16. Invariance of the 12600 Total
 Claim-status note: §16 is primarily an arithmetic and structural section. The invariant 12600 total and the +12/−12 cancellation are arithmetic facts; the explanatory language about dual systems and jubilee idiom is structural inference.
 
@@ -1364,7 +1397,7 @@ Positive adjustments: +12. Negative adjustments: −12. Exact cancellation.
 
 Machine Guard [LIFESPAN VS. CHRONOLOGY FIREWALL]: The 12600 total is a cumulative lifespan sum — biographical volumes stacked end-to-end. For the Egypt-era patriarchs (Levi, Kohath, Amram), these lifespans overlap in narrative time (father, son, and grandson alive simultaneously). The 12600 must not be conflated with sequential chronological spans (e.g., the 430-year sojourn). They are two distinct measuring systems applied to the same data.
 
-Note: A formal probability calculation for this exact cancellation under plausible null models remains to be computed. Preliminary assessment: for 26 values where 14 are already multiples of 5, and the remaining 12 are not, the probability that their rounding residuals cancel exactly is considerably below random expectation, but the precise figure depends on the assumed distribution. This calculation is flagged for future work.
+Of the 26 lifespans, 12 are multiples of five and 14 require rounding. The exact cancellation above is arithmetic. Estimating how often it would occur by chance would require a stated distribution for the rounding residuals. That question remains open.
 
 ### 16.2 Cumulative Lifespan Propagation: Actual vs. Rounded
 Modal-state note: The Actual and Rounded cumulative columns are parallel cumulative states. The Rounded cumulative state must not overwrite the Actual cumulative state, and neither cumulative state should be treated as a regular chronological birth-date table.
@@ -1406,7 +1439,7 @@ Methodology: Each patriarch’s cumulative date = previous cumulative date + lif
 | — | Moses (death) | — | — | — | 1406 | 1406 | 0 |
 | Total | 12600 | 12600 | 0 |  |  |  |  |
 
-Aaron variant: If the cumulative line is calculated through Aaron (lifespan 123, rounded to 125) rather than Moses (120), the additional 5 years push all dates back uniformly. This yields an Aaron (+5 rounded) Creation state of 14011 BC (14041 BC with +30 Apparent Age) and an Aaron (+5 rounded) Flood state of 4841 BC. By contrast, the Moses-line rounded Flood state remains 4836 BC, while the Moses-line actual Flood state remains 4831 BC. The mod-5 foundation thus rests on either 120 — perhaps the quintessential composite number (2³ × 3 × 5 = 5!, the LCM of 1–5, the sexagesimal base × 2, and the biblical limit of human years in Genesis 6:3) — or 125 = 5³, the pure cube of the rounding modulus itself.
+Aaron variant: If the cumulative line is calculated through Aaron (lifespan 123, rounded to 125) rather than Moses (120), the additional 5 years push all dates back uniformly. This yields an Aaron (+5 rounded) Creation state of 14011 BC (14041 BC with +30 Apparent Age) and an Aaron (+5 rounded) Flood state of 4841 BC. By contrast, the Moses-line rounded Flood state remains 4836 BC, while the Moses-line actual Flood state remains 4831 BC. The mod-5 foundation thus rests on either 120 — perhaps the quintessential composite number (2³ × 3 × 5 = 5!, twice the LCM of 1–5, the sexagesimal base × 2, and the biblical limit of human years in Genesis 6:3) — or 125 = 5³, the pure cube of the rounding modulus itself.
 
 Adam’s apparent age (960): With the +30 of apparent age, Adam’s cumulative lifespan becomes 930 + 30 = 960 = 120 × 8. From Adam’s apparent age (14036 BC) to the Rounded Flood (4836 BC) = 9200 = 2300 × 4 = 23 × 400.
 
@@ -1416,10 +1449,10 @@ Observations:
 
 Endpoint convergence: Both chronologies converge at exactly 14006 BC for Adam, showing that the 12600-year invariance governs the propagated timeline.
 The shift wanders but self-corrects: The intermediate shift ranges from −4 to +5, but always returns to 0 at both endpoints. The +12/−12 adjustments are distributed so that their cumulative effect cancels exactly.
-Maximum displacement at the Flood boundary: The shift reaches +5 at Arphaxad, Shem, and Noah. The Rounded Scaffold compresses the post-Flood segment by 5 years relative to the Actual MT and expands the pre-Flood segment by the same 5 years.
+Maximum displacement at the Flood boundary: The shift reaches +5 at Arphaxad, Shem, and Noah. The Rounded Scaffold expands the post-Flood segment by 5 years relative to the Actual MT and compresses the pre-Flood segment by the same 5 years.
 Zero-crossing at Peleg: The shift passes through zero at Peleg (3496 BC in both), the patriarch whose name means “division.” The chronological divider is also the rounding divider.
 The patriarchal era (Jacob–Abraham) holds steady at −4: This numerically echoes the 4-year separation between the strict regular comparison base (4112 BC) and the MT Year-6 anchor (4116 BC), without collapsing the two node-classes.
-The 9900-year bridge: Cumulative Adam (14006 BC) to Regular Adam (4106 BC) = 9900 = 330 × 30. Additional factorization: 9900 = 30 × 330. The 330-year cycle is independently flagged in the contiguous-span frequency analysis (see §4A). This same cycle connects the LXX rounded Creation (5486 BC) to Moses’ birth (1526 BC): 3960 = 12 × 330 (see §7A.5). Since 330 = 3 × 110, all three manifestations trace back to the Joseph–Joshua lifespan signature (§7.6).
+The 9900-year bridge: Cumulative Adam (14006 BC) to Regular Adam (4106 BC) = 9900 = 330 × 30. Additional factorization: 9900 = 30 × 330. Ten of the 378 spans from the birth and event dates are multiples of 330 (§4A.2). This same cycle connects the LXX rounded Creation (5486 BC) to Moses’ birth (1526 BC): 3960 = 12 × 330 (see §7A.5). Since 330 = 3 × 110, all three manifestations trace back to the Joseph–Joshua lifespan signature (§7.6).
 Noah and Shem generate dense multiples of 23: The +5 shift at the Flood boundary activates a rich network. With Aaron’s +5 variant, the Flood = 4841 BC, Shem = 5441 BC, Noah = 6391 BC.
 
 | From Noah (6391) To | Years | Factorization |
@@ -1447,7 +1480,7 @@ Enoch supplies the clearest secondary witness. File 51 already shows that rounde
 
 Enosh provides a lighter tertiary witness. He belongs to the rounded prophetic sub-grid and stands among the patriarchs whose rounded placements participate in the file’s larger invariant architecture. He need not carry the argument, but he confirms that the Jacob–Enoch pattern is not isolated to one or two special cases.
 
-At the macro level the same contrast appears in the backbone itself. The Rounded Scaffold is not merely capable of occasional 50-based results; its principal rails repeatedly fall into Jubilee blocks of 50. Regular rounded Creation to Conquest is 2700 = 54 × 50, and the internal Adam–Noah–Flood–Conquest trunk resolves as 1050 + 600 + 1050 = 21 + 12 + 21 jubilees. Likewise the main rounded cumulative-to-regular bridge is 9900 = 198 × 50, while the cumulative trunk to Moses remains 12600 = 252 × 50. Even the heptadic extension appears as a partner form: the same cumulative architecture extended to Joshua’s death yields 12740 = 260 × 49. Thus the rounded system repeatedly resolves into 50-based structuring, even when it remains compatible with 49-based expansions.
+At the macro level the same contrast appears in the backbone itself. The Rounded Scaffold is not merely capable of occasional 50-based results; its principal rails repeatedly fall into Jubilee blocks of 50. Regular rounded Creation to Conquest is 2700 = 54 × 50, and the internal Adam–Noah–Flood–Conquest trunk resolves as 1050 + 600 + 1050 = (21 + 12 + 21) × 50 years. Likewise the main rounded cumulative-to-regular bridge is 9900 = 198 × 50, while the cumulative trunk to Moses remains 12600 = 252 × 50. Even the heptadic extension appears as a partner form: the same cumulative architecture extended to Joshua’s death yields 12740 = 260 × 49. Thus the rounded system repeatedly resolves into 50-based structuring, even when it remains compatible with 49-based expansions.
 
 By contrast, the actual cumulative chronology repeatedly partitions its major epochs by significant multiples of 49. Abraham to Conquest is 2435 → 1406 = 1029 = 21 × 49, Flood to Abraham is 4836 → 2435 = 2401 = 49 × 49, and Flood to Conquest is 4836 → 1406 = 3430 = 70 × 49 = 7 × 490. Likewise the actual cumulative Adam-to-Shem span 14011 → 5436 = 8575 = 175 × 49. The actual cumulative backbone therefore displays the sabbatical form of jubilee at the largest scale, just as the rounded backbone displays the quinquennial form.
 
@@ -1475,7 +1508,7 @@ The LXX’s 2nd Cainan has a lifespan of 460 years — already an exact multiple
 | Adam (+30) | 14036 | 14036 | 14496 | 14496 |
 | Adam | 14006 | 14006 | 14466 | 14466 |
 | Arphaxad / Flood | 4831 | 4836 | 5291 | 5296 |
-| 2nd Cainan | — | — | 4856 | 4856 |
+| 2nd Cainan | — | — | 4853 | 4856 |
 | Shelah | 4393 | 4396 | 4393 | 4396 |
 
 Key spans with 2nd Cainan reinserted — regular chronology absorbs Cainan’s begetting age of 130, pushing rounded regular Adam from 4106 to 4236 BC:
@@ -1488,6 +1521,7 @@ Important caveat: If Cainan were inserted into the regular chronology, his death
 Section §4A.8 showed that in the ordinary rounded begetting scaffold the 230/460 pattern is anchored primarily to Creation on one side and to Exodus/Conquest on the other, so that the Flood does not function there as a principal 230-lattice node. The rounded cumulative lifespan table of §16.2 yields a second and distinct result. When the rounded lifespans are stacked backward from Moses’ death at 1406 BC, a local 230-weave emerges in the Jared–Shelah–Serug–Nahor complex. This is therefore a cumulative-lifespan phenomenon, not a correction of the births-only scaffold.
 
 Selected rounded cumulative nodes from the 1406 BC anchor
+
 | Node | Rounded cumulative date | With 2nd Cainan enabled | Span from 1406 BC | Factorization |
 | --- | --- | --- | --- | --- |
 | Nahor | 2786 BC | 2786 BC | 1380 | 6 × 230 |
@@ -1531,7 +1565,7 @@ Thus the insertion of 2nd Cainan does not alter the Adam–Jared macro-block; it
 Within the Enochic/Jubilees interpretive frame, this cumulative 230-weave is thematically appropriate. Jared is the generation of the Watchers’ descent; 2nd Cainan is associated with renewed transmission of their illicit teaching; and Joshua’s conquest at 1406 BC marks the final purge of the giant residue in the land. The conquest therefore functions naturally as the terminal anchor of this particular 230-array.
 
 Machine Guard [230-LATTICE DOMAIN SPLIT]:
-§4A.8 concerns the births-only rounded scaffold.
+§4A.8 concerns the Rounded births and events before the addition of death dates.
 §16.3 concerns the rounded cumulative lifespan propagation of §16.2.
 The two domains are related, but they must not be collapsed into a single lattice.
 
@@ -1539,6 +1573,7 @@ The two domains are related, but they must not be collapsed into a single lattic
 The preceding subsection does not bypass the Flood. Rather, it shifts the center of attention from the Flood to the conquest-side completion of the same dramatic complex. The Flood remains structurally present in the rounded cumulative line in several distinct ways.
 
 Flood-side spans inside the rounded cumulative system
+
 | Span | Years | Factorization | Note |
 | --- | --- | --- | --- |
 | Mahalalel 10351 → Flood 4831 | 5520 | 24 × 230 = 4 × 1380 | unrounded Flood side |
@@ -1601,11 +1636,14 @@ Claim-status note: §16.7 is Mirror coordinate-completion and Mirror corroborati
 
 Modal-state note: This subsection shifts from cumulative rounded BC nodes to Protocol 1 Mirror targets. The Mirror targets are generated as pure rounded A-space integer mirrors unless a local exception is stated. The conquest-week rounded-block display convention is a display layer only; it does not create a second cross-axis operator. Arithmetic Pass result: strict Protocol 1 targets such as AD 1405/AD 1400 remain computational, while displayed block labels such as AD 1406/AD 1401 function only as conquest-week rounded-block display conversions.
 
+**Reading the earlier convention.** In §§16.7–8 the name “strict Protocol 1” refers to the earlier civil rendering. Under the September 25 clarification the same signed positions +1405 and +1400 carry the symmetric labels AD 1406 and AD 1401. Read the displayed totals as coordinate widths. For example, 14006 BC to AD 1406 has width `1405 − (−14005) = 15410`. The civil count with those same printed labels is 15411. The earlier calculation `14006 + 1405 − 1 = 15410` retains its original meaning.
+
 The 230-weave isolated in §§16.3–16.4 is not confined to the historical BC line. Under the Protocol 1 Mirror framework isolated for full treatment in `File_51b`, the same rounded cumulative nodes generate a second lattice on the opposite side of the axis. This is Mirror coordinate-completion where it supplies the opposite-side counterpart of the rounded cumulative block, and Mirror corroboration where it tests whether the rounded cumulative system remains coherent on the opposite side of the axis.
 
 For readability, the tables below retain the conquest-week rounded-block display labels 1406/1401 on the opposite side of the axis. This display pair represents the seven-year Conquest/rest block 1406–1399 BC after compression to the mod-5 rounded block 1406/1401. In strict Protocol 1 terms, the corresponding A-space mirror targets are AD 1405/AD 1400. Therefore the computational span still uses the repository-standard operator `BC + AD − 1` against the strict Protocol 1 target. If the displayed block labels AD 1406/AD 1401 are used instead, the same total is obtained by subtracting one additional display year. This is a conquest-week block-display conversion, not a second cross-axis operator.
 
 Rounded cumulative Creation block across the mirror
+
 | Creation-side rounded state | Opposite rounded state | Mirror total | Factorization |
 | --- | --- | --- | --- |
 | 14011 BC | AD 1401 | 15410 | — |
@@ -1616,6 +1654,7 @@ Rounded cumulative Creation block across the mirror
 Thus the Cainan-inclusive rounded cumulative Creation block yields a stable mirror total of 15870 = 23 × 690. This is already a 230-family value, since 690 = 3 × 230. The no-Cainan block yields 15410, exactly 460 lower, so the same Creation-side +460 of 2nd Cainan remains visible across the mirror as a structural increment.
 
 Key expansions of the 15870 mirror total
+
 | Seed | Operator | Result | Increase |
 | --- | --- | --- | --- |
 | 15870 | × 25/23 | 17250 | 1380 |
@@ -1642,6 +1681,7 @@ so the increase is:
 That 230-year increase is decisive, because it advances the conquest-side mirror coordinate from 1406 to 1636, thereby allowing the same 1380 that originally landed on Nahor 2786 to land instead on Serug 3016, whose own rounded lifespan is 230. Thus Serug is accessible both by a direct 230-shift and by the 1380 interval. This is precisely the kind of dual accessibility one would expect if the rounded cumulative lattice had been tuned intentionally.
 
 Mirror-return landings from the rounded Creation side
+
 | Starting rounded Creation state | Expanded mirror total | Landing on opposite side | Meaning |
 | --- | --- | --- | --- |
 | 14466 BC | 17250 | AD 2786 | mirror of Nahor 2786 BC |
@@ -1672,9 +1712,10 @@ Claim-status note: §16.8 is Mirror coordinate-completion, Mirror corroboration,
 
 Modal-state note: This subsection remains within the rounded cumulative / Protocol 1 mirror field, except where the Peleg example is marked as an exception. The exception is a local comparison state and does not redefine the cumulative mirror rule.
 
-These mirror results do not overturn §4A.8. Section §4A.8 was explicitly about the births-only Rounded Scaffold, where the 230/460 lattice is anchored to Creation on one side and to Exodus/Conquest on the other, while the Flood is not itself a principal 230-node. The present subsection belongs instead to the rounded cumulative and mirror domain of §16.2–16.5. Within that domain, the Flood does re-enter the architecture through a parallel stream.
+These mirror results do not overturn §4A.8. Section 4A.8 concerned the Rounded births and events before the addition of death dates, where the 230/460 lattice is anchored to Creation on one side and to Exodus/Conquest on the other, while the Flood is not itself a principal 230-node. The present subsection belongs instead to the rounded cumulative and mirror domain of §16.2–16.5. Within that domain, the Flood does re-enter the architecture through a parallel stream.
 
 The Flood-side mirror stream
+
 | Rounded cumulative / mirror pair | Total | Factorization |
 | --- | --- | --- |
 | Kenan 11261 BC ↔ AD 4841 | 16100 | 7 × 2300 |
@@ -1694,6 +1735,7 @@ Thus the one-sided Cainan insertion yields the exact tenfold analogue of the ord
 Mahalalel repeats the same logic in a different form. As a self-mirror, 10351 BC ↔ AD 10351 = 20700 = 9 × 2300. At the same time, 10356 BC → 4836 BC = 5520 = 4 × 1380 = 24 × 230. So the Flood-side stream is not merely a mirror curiosity; it also reproduces the same 5520 interval already seen in the Jared–Shelah complex. The rounded cumulative Flood therefore participates in the same 230/1380 language, but from its own side of the structure.
 
 Peleg as the deliberate non-230 exception
+
 | Rounded Peleg state | Opposite conquest-side state | Total |
 | --- | --- | --- |
 | 3501 BC | AD 1401 | 4900 |
@@ -1748,7 +1790,14 @@ In the Rounded Scaffold, Adam to the Flood = 1650 years. The three spans between
 
 #### 16.10.2 The Actual Backbone: 1656 and the 23 × 360 Mirror
 
-The cross-polarity mirror lock (the relocated `File_51b` cross-polarity mirror lock) yields 8280 = 23 × 360 = 5 × 1656.
+File_51b §2 gives `8280 = 23 × 360 = 5 × 1656`. The same number appears in two settings. Nisan (`n`) is the default for all chronologies unless otherwise stated. The autumn comparisons explicitly designate Tishri (`t`).
+
+- **Rounded boundaries.** Take the upper ends of the two Creation blocks in §23.7. From 4171 BC to AD 4111 the Mod5 width is `4110 − (−4170) = 8280`. Appendix A.2 retains the earlier civil rendering of the positive coordinate as AD 4110.
+- **Rounded and Actual.** The Mod5 width from the Actual Year 6 opening at 4116 BC to Rounded AD 4166 is `4165 − (−4115) = 8280`. To measure elapsed years, put Rounded +60 on the BC side and the end of Actual Year 6 without +60 on the AD side. From 4166n BC to AD 4115n the elapsed span is 8280 years. Taking both preceding autumns, 4167t BC to AD 4114t, preserves the span.
+
+File_76 Appendix A.1 also gives the companion at the Actual +60 Year 7 close. Match 4175t BC to AD 4106t or 4174n BC to AD 4107n. Each pair spans 8280 elapsed years.
+
+The +30 Apparent Age comparison in the following table uses a different pair of boundaries. Its `5 × 1650 = 8250` remains distinct from the upper-boundary calculation above.
 
 #### 16.10.3 The Translation Between Backbones
 
@@ -1769,6 +1818,8 @@ Translation: 1656 − 1650 = 6 (the net rounding adjustment). 6 × 5 = 30 (the a
 | 5 × 1650 | 8250 | Rounded mirror (+30 Apparent Age) | Regular mirror |
 | 6 × 1650 | 9900 | Cum Adam → Reg Adam (rounded) | Cross-system |
 | 7 × 1650 | 11550 | Cum Adam → Reg Flood (rounded) | Cross-system |
+
+**The P5 comparison.** In File_42 §5D, AD 805 and AD 835 have whole-year counterparts at 806 and 836 BC. The first gives `806 + 1650 = 2456 BC`, the Rounded Flood. Adding `2 × 1650` to those two BC dates gives 4106 and 4136 BC. File_42 §5A.5 treats the opening instant at midnight separately for P1.
 
 #### 16.10.5 Summary: The Backbone as Unifying Principle
 
@@ -1807,6 +1858,7 @@ The LXX includes a 2nd Cainan with a begetting age of 130, itself a clean multip
 This 130 / 650 / 780 pattern is stated here specifically for the Shem-side post-Flood placement, where the traditions fall into clean 130-based steps. It must not be generalized without qualification to every node in the Noah/Flood sector, because the transmitted Flood-side values are affected by the localized Shem/Flood anomaly and therefore do not always resolve to the same exact intermediate differences. Thus, the Rounded Scaffold does not create the Shem-side pattern; it preserves a structure already present in the manuscript traditions themselves. The same holds more broadly from the Flood to Abraham: the LXX-MT differential resolves as 650 + 130 = 780 = 6 × 130. At the rounded layer, the same figures remain in force apart from the localized Shem anomaly, which must be handled separately as a modal adjustment.
 
 ### 17.3 The LXX Adam at 5486 BC (Rounded)
+
 | From LXX Adam (5486) To | Years | Factorization |
 | --- | --- | --- |
 | Joseph’s death (1806) | 3680 | 8 × 460 |
@@ -1834,6 +1886,7 @@ Thus, the transmitted SP rounded block stands 305 years above the corresponding 
 The same transmitted SP rounded block also yields a clean terminal relation to the Rounded Conquest block:
 
 Rounded Conquest block: 1406/1401 BC
+
 | Comparison | Span | Factorization |
 | --- | --- | --- |
 | 4416 → 1406 | 3010 | 7 × 430 |
@@ -1963,9 +2016,10 @@ The ±215, ±60, and ±30 flex points correspond to harmonics of the mod-30 and 
 The fine-tuning layer (Key of 23) represents secondary encoding, translating between calendar systems (prophetic ↔ Enochian ↔ precessional) without introducing disorder.
 Invariant patterns (e.g., Mahalalel’s 360/1290) hold across both the Rounded Scaffold and the Actual MT, representing the deepest structural layer.
 Enoch’s 365 propagates through the Rounded Scaffold as a 365-year chain (Methuselah → Noah → Reu).
-The Cross-Polarity Mirror Lock supports the inference that the fine-tuning adjustments are compatible with the BC/AD axis: crossing Scaffold with Actual MT produces 8280 = 23 × 360, expanding to 9000 = 25 × 360; the LXX-to-LXX mirror produces 11040 = 23 × 480, expanding to 12000.
-All cross-axis arithmetic uses the single span formula BC + AD − 1. A-space restores mod-5 continuity for pure rounded mirrors (Protocol 1), while phase-resolved Tishri/Nisan mirrors (Protocol 2) preserve the same formula through midpoint-pivot rendering. Thus, the system uses one span operator and two admissible mirror-generation protocols.
-The cycles most frequently occurring in the frequency analysis (440, 430, 1290, 350, 1050) converge at structural nodes documented throughout this file; the scan serves as an exploratory diagnostic tool and formal multiple-comparison analysis remains to be done.
+The Cross-Polarity Mirror Lock supports the inference that the fine-tuning adjustments are compatible with the BC/AD axis. Both the upper Rounded boundaries and the dated Scaffold-to-Actual comparison yield 8280 = 23 × 360. This expands to 9000 = 25 × 360. The LXX-to-LXX mirror yields 11040 = 23 × 480, expanding to 12000.
+Use `BC + AD − 1` for civil years between corresponding seasons. For the symmetric Mod5 display subtract the signed coordinates (`BC + AD − 2`). A hybrid admits either reading when it is identified. File_51b §§1.1a and 2 distinguish a seasonal reflection from an elapsed span between two dates.
+Section 4A counts the pairs of dates separated by multiples of 440, 430, 1290, 350, 1050 and other selected cycles. The named examples illustrate how these spans recur. Their frequency alone does not determine their meaning.
+
 ## 21. Deep-Time Integration: The SKL & Berossus Interface
 Claim-status note: §21 is retained as corroborative interface material. It does not govern the `File_51a` Rounded Scaffold and should be treated as appendix-level unless the author later promotes this interface into the main thesis.
 
@@ -1991,7 +2045,8 @@ SKL-2 Enoch Apparent (66996 BC) to Rounded Enoch Death (3121 BC) = 63875 = 175 �
 The cumulative Flood modal node at 4836 BC is a dual-access state: it is the Moses-rounded Flood value in the rounded cumulative line, and it is also the upper Actual cumulative Arphaxad/Flood state when computed through Aaron’s 123-year line (4834 BC if Shem’s +2 is excluded; 4836 BC if it is retained). Thus, the span from this cumulative Flood modal node at 4836 BC to Lamech’s birth in the Rounded Scaffold (3236 BC) = 1600 = 40 × 40.
 
 ## 22. Cross-References
-File 11: The modular gear logic, Shem ±2 toggle, Gear 3 (+2) producing 4116 BC
+File_11 gives the Gear logic for Noah and Shem. Here 4116 BC is the ordinary opening of MT Year 6. In the separate backward-extension hypothesis, Gear 3 from 4114 BC would reach the same 4116 BC. Count the two years only once.
+
 File 31 (The Rod of Enoch): Lamech’s 182 as ½ × 364; File 51 identifies the scaffold layer beneath as 180 (½ × 360)
 `File_50-series`: The mod-30 architecture and naturalized prime system, including `File_50e` appended at the end of the `File_50d` page (separate hypothesis; File 51 does not depend on it)
 Repository passim: Key of 23 ratios; 1876 BC super-anchor; ±720 bracket; 430/215 sojourn variants; Terah +60; SKL 360:1 scaling
@@ -2013,6 +2068,7 @@ This 990-year module is 1/10th of the 9900-year bridge. From Cumulative Adam’s
 ### 23.2 The Prophetic and Redemptive 10× Macro-Scales
 The Prophetic 1260 Lock: Total lifespans = 12600 = 10 × 1260.
 The Redemptive 1400 Lock: Cumulative Adam to Christ (6 BC) = 14000 = 10 × 1400. Conquest to Christ = 1400.
+
 ### 23.3 The 10× Creation Envelope
 Crossing the MT Year-6 +60 envelope states against the Rounded Scaffold base anchor yields:
 
@@ -2026,7 +2082,9 @@ Here, 4176 BC and 4181 BC are not the ordinary Actual MT +60 Adam nodes. They ar
 6 × 10 = 60 — the +60 Terah variant (complete 6-day active Creation)
 3 × 10 = 30 — the +30 Apparent Age (forming stage)
 1 × 10 = 10 — the Year-6 to rounded-base variance (4116 BC → 4106 BC), functioning here as the rest-state remainder
+
 ### 23.5 The Leap-Month Grid and the “Adam” Inclusio
+
 | State | From (BC) | To Conquest (1406) | Years | Calendar |
 | --- | --- | --- | --- | --- |
 | Base | 4106 | 1406 | 2700 | 7.5 × 360 (prophetic) |
@@ -2043,6 +2101,7 @@ Note: The standard position of this repository is 430 years in Egypt. The −215
 Actual +60 Terah, −215: 3966–3959 BC to 1446–1439 BC = 2520 = 7 × 360 = 1260 + 1260
 Actual base, −215: 3906–3899 BC to 1406–1399 BC = 2500 = 50 × 50 (Jubilee squared)
 Rounded −215 with flex points: 2490 + 30 = 2520; 2490 + 60 = 2550 = 1260 + 1290; 2490 + 90 = 2580 = 1290 + 1290
+
 ### 23.7 The 5-Year Mod-5 Blocks
 In actual and phase-resolved form, the Creation-side structure is a 7-year / 7.5-year boundary-state envelope (the relocated `File_51b` boundary-state envelope discussion). In pure mod-5 space, however, this same envelope compresses to a 5-year block. Thus, the 5-year blocks used here are not ordinary Adam-node spans and not replacements for the actual Creation-week structure; they are the rounded mod-5 rendering of the same boundary-state logic.
 
@@ -2061,6 +2120,8 @@ At the 10× scale, the 5-year difference between the Moses-120 and Aaron-125 var
 | Cumulative Rounded Creation block (base) | 14011–14006 | rounded compression of the cumulative base Creation-side envelope |
 | Cumulative Rounded Creation block (+60 Terah) | 14071–14066 | rounded compression of the cumulative +60 Creation-side envelope |
 
+Read the last row as a translation of the displayed pair. Adding 60 to 14011 and 14006 gives 14071 and 14066 BC. Terah still lives 205 years. Changing his age at fatherhood leaves the 26 rounded lifespans at 12600 years (§16 and File_78 §4.1). File_63 §7.7 separately derives 14066 BC from Isaac.
+
 Accordingly, the “5-year Mod-5 blocks” are best understood as compressed boundary-state presentations of the underlying 7-year / 7.5-year Creation envelopes. They preserve the architecture in rounded form; they do not replace it.
 
 ## 24. The Cumulative Shem Tribulation Bridges and the 720-Year Anomaly
@@ -2071,6 +2132,7 @@ Modal-state note: §24 operates in the cumulative rounded field and then compare
 The Cumulative chronology places Shem’s birth across a range of states: 5441–5431 BC (birth) and 4841–4831 BC (death at the Flood). These nodes are locked to the Regular Creation epoch using Daniel 12 spans (1260, 1290, 1335) and the 720-year Sumerian/Berossus constant.
 
 ### 24.1 The 1260-Year Tribulation Bridge
+
 | Shem Variant | Birth (BC) | − 1260 | Creation-Side Target Class |
 | --- | --- | --- | --- |
 | Aaron (+5 rounded) | 5441 | 4181 BC | Upper boundary of the MT Year-6 +60 spread envelope |
@@ -2117,7 +2179,7 @@ Tri-Calendar Synthesis:
 | Calendar | Base Unit | Span | Source |
 | --- | --- | --- | --- |
 | Prophetic (360-day) | 1260 years | Actual/mixed Shem → Actual Creation | §24.1 |
-| Solar/Enochian (365-day) | 730 = 365 + 365 | Rounded Flood → Rounded Creation | §24.3 variant |
+| Solar (365 days, echoing Enoch’s lifespan) | 730 = 365 + 365 | Rounded Flood → Rounded Creation | §24.3 variant |
 | Lunar (620/21-day exact; 29.5-day rounded display) | 1270 years | Rounded Shem → Rounded +60 Creation | This section |
 
 ### 24.5 The Epistemological Safeguard: Over-Constrained Simultaneity
@@ -2139,7 +2201,7 @@ Modal-state note: Appendix A uses boundary-state and Mirror-target comparisons. 
 Scope note: File 51 is primarily a study of the Masoretic Text. The following sections demonstrate cross-tradition compatibility. The −215 Sojourn variant appears where noted for completeness only (see §23.6).
 
 ### A.1 The LXX Mirror
-All rows in this subsection use pure rounded / boundary states under Protocol 1 unless otherwise stated. Thus, the mirror of n BC is AD (n−1), and all spans are computed by:
+The pure Rounded boundaries here use Protocol 1. This appendix retains the earlier civil rendering AD `n − 1` for the positive coordinate of `n` BC. Its symmetric Rounded label is AD `n`. Use the earlier rendering in the civil equations below.
 
 Span = BC + AD − 1
 
@@ -2162,7 +2224,7 @@ Midpoint check:
 So the cumulative Flood anchor sits exactly halfway between the upper rounded LXX +60 Creation boundary and the upper rounded MT base boundary.
 
 ### A.2 The SP Mirror
-All rows in this subsection use pure rounded SP states under Protocol 1. Thus, the mirror of n BC is AD (n−1), and all spans are computed by:
+The pure Rounded SP rows also use the earlier civil rendering AD `n − 1` of the Protocol 1 result. The corresponding symmetric Rounded label is AD `n`.
 
 Span = BC + AD − 1
 
@@ -2176,9 +2238,11 @@ SP mixed (+60 Terah):
 
 4471 + 4410 − 1 = 8880 = 10 × 888
 
+For the MT row, `4171 + 4110 − 1 = 8280` gives the same value as the signed width from 4171 BC to AD 4111. If both symmetric labels are read as civil dates, `4171 + 4111 − 1 = 8281`. Keep the same distinction for the LXX and SP rows.
+
 Tri-manuscript summary (MT/LXX shown on upper rounded boundaries; SP sampled on the lower rounded boundary for compactness):
 
-| Tradition | BC Node | AD Mirror Target | Span (BC + AD − 1) | Factorization | × 25/23 |
+| Tradition | BC Node | AD target in the earlier civil rendering | Span (BC + AD − 1) | Factorization | × 25/23 |
 | --- | --- | --- | --- | --- | --- |
 | MT | Upper rounded MT +60 Creation boundary: 4171 BC | Mirror target of the upper rounded MT base boundary: AD 4110 | 8280 | 23 × 360 | 9000 |
 | LXX | Upper rounded LXX +60 Creation boundary: 5551 BC | Mirror target of the upper rounded LXX base boundary: AD 5490 | 11040 | 23 × 480 | 12000 |
@@ -2226,7 +2290,7 @@ This base span is then shifted by the standard File 51 flex points, cycling thro
 | Base | 10890 | 363 | boundary-state baseline |
 | +30 Apparent Age (one side) | 10920 | 364 | Enochian year |
 | +30 Apparent Age (both sides) | 10950 | 365 | solar year |
-| +30 + 7.5 spread | 10957.5 | 365.25 | true solar year |
+| +30 on both sides, then +7.5 spread | 10957.5 | 365.25 | Julian mean year |
 | −60 Terah (one side) | 10830 | 361 | SKL year |
 | −120 Terah + 30 Apparent Age | 10800 | 360 | prophetic year |
 
@@ -2241,8 +2305,6 @@ With the internal mod-5 scaffolding, the patriarchal +60 variance, and the biolo
 
 File_51b handoff guard:
 `File_51a` controls Rounded Scaffold mechanics. `File_51b` controls Cross-Polarity Mirror and deep-time translation mechanics. When `File_51b` reuses the §16.7–§16.8 labels `AD 1406 / AD 1401`, those labels remain rounded Conquest-week block display labels. Strict Protocol 1 remains `1406 BC → AD 1405` and `1401 BC → AD 1400`; the civil cross-axis span operator remains `BC + AD − 1`. The visible-label conversion must not be generalized as a second Mirror protocol or cross-axis span operator.
-
-https://490d.com/file-51b-the-cross-polarity-mirror-and-deep-time-translation-engines/
 
 ## End of Main Body of `File_51a`
 Cross-reference note: The relationship between the mod-5 scaffold and the mod-30 prime quadruplet architecture is documented in the `File_50-series`. `File_50e` is present as an appended continuation at the end of the `File_50d` page. `File_51a` is self-contained for the Rounded Scaffold argument. `File_54` is a dependent comparative synthesis file and does not replace this file’s scaffold mechanics.
@@ -2265,20 +2327,6 @@ A clean, mod-10, 10x, Mirror-like, SKL, or harmonically regular value is not aut
 Machine Guard [FILE_51A / FILE_51B HANDOFF]:
 `File_51a` supplies the Rounded Scaffold and its mod-5 mechanics. `File_51b` supplies Cross-Polarity Mirror and deep-time translation mechanics. Do not read `File_51b` Mirror mechanics back into `File_51a` as the scaffold's proof layer, and do not reduce `File_51a` scaffold states to Mirror states when `File_51b` cites them. Where `AD 1406 / AD 1401` are reused from §§16.7–16.8, they are rounded Conquest-week block display labels. Strict Protocol 1 remains `1406 BC → AD 1405` and `1401 BC → AD 1400`; `BC + AD − 1` remains the civil cross-axis span operator.
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source retains the prior Final and focused-pressure-tested baseline while applying the bounded July 24 2026 Rounded United-Monarchy amendment.
-
-The amendment adds:
-
-- the Rounded royal rail `1051n→1011n→971n→931n BC`;
-- the literal/Rounded firewall against `1050t/n→1010t/n→970t/n→930t/n BC`;
-- the `1531n→971n=560` and `1526n→966n=560` comparisons;
-- the shared-`966` Machine Guard;
-- bounded File_08, File_18, and File_63 routing.
-
-No pre-existing Rounded Scaffold base calculation, statistical scan, Mirror protocol, inverse-number dependency, SKL comparison, SOR state, or cumulative argument is altered. Detailed history belongs in the `Repository_Change_Archive`. The bounded amendment is independently focused-verified; no new full pressure test is claimed.
-
-## Revision note — October 7 2026 File_52f integration
-
-Added File_52f route and SP Fall role guard; corrected only the Methuselah uniqueness wording to include Reu. All pre-existing numeric table cells retained. The newly registered whole-span report is File_52f; the existing File_52c second-order study retains its identity. This bounded source amendment is verified by the integration diff and routing checks and does not claim a new full-file pressure test.
+All 25 successive lifespan differences in §16.2 agree in both columns. Fourteen changes totaling +12 and −12 preserve 12600 but move the Moses Flood from 4831 to 4836 BC. Rebuilding the 28 and 48 positions gives the reported hit counts in §§4A.2–4, 7 and 9, including 11 and 20 multiples of 440. Section 4A uses descriptive comparisons of verified counts. In §24.4 the monthly quotient uses 1240 after applying the 30-year adjustment.

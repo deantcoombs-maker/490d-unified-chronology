@@ -1,27 +1,34 @@
 File: File_21
+
 Title: SKL Unified Protocol
-Source title: 490d_SKL_Unified_Protocol
-Classification: Extension Module
-Status: Final; post-final pressure-tested baseline retained; explicit Rounded-Scaffold comparison, major Mirror-branch, File_31, File_34, and File_59 updates retained; bounded nested `±2 / ±720` Three-Gear control correction applied August 25 2026 and focused verified
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; prior sampled post-equalization and focused checks retained. The August 25 2026 nested Three-Gear correction received focused machine-diff, state-register, guard, dependency, arithmetic-identity, table, fence, and publication-clean verification only; no new full pressure test is claimed and no publication blocker remains
-Register Agreement status: Checked against State_Vocabulary_Register v1.47 Part D §D.38 and Restart Capsule v11.46. The former one-sided `+2 local rail / +720 scale-state` guard is superseded by the full nested Three-Gear control: absolute `+0/+2/+4`, Shem-centered `−2/0/+2`, and SKL `−720/0/+720`. No source chronology, Primary anchor, textual datum, four-state formula, Short/Long state, or `7200` maximum state changes
-Source-history status: ESTABLISHED (Systemic)
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: SKL; Regular; Cumulative; Comparative; Calendar; Prophetic; Theological; Mirror; Deep Time
-Traditions: SKL Primary Text; SKL Variant Text; MT; SP; LXX; BJ / Jubilees by dependency; Berossus by dependency
+
+Traditions: Sumerian A / SKL Short, Sumerian B / SKL Long, MT, SP, LXX, BJ / Jubilees by dependency and Berossus by dependency
+
 Canonical source: Markdown
-Primary anchors: 452886 BC; 453606 BC; 459366 BC; 460086 BC; 262086 BC; 262806 BC; 268566 BC; 269286 BC; 20886 BC; 21606 BC; 27366 BC; 28086 BC; 2936 BC; 2906 BC; 2888 BC; 2886 BC; 2856 BC; 2166 BC; 2091 BC; 1876 BC; 1661 BC; 1446 BC; 1406 BC; 606 BC; 586 BC; 536 BC; 486 BC by File_34 dependency; 6 BC; AD 3595; AD 4315; AD 29395; AD 29465; AD 29515
-Comparison-only anchors opened only in Table 6.2A: 5546 BC; 5486 BC; 5416 BC; 5356 BC; 4326 BC; 4296 BC; 4236 BC; 4166 BC; 4136 BC; 4106 BC; 1476 BC; 4826 BC
-Comparison-only Mirror-branch display labels opened only in Table 6.2A: 5585 BC; 5555 BC; 4145 BC; 4115 BC; 2885 BC; 2855 BC; AD 1415; AD 1445; AD 4115; AD 4145
-File_34 dependency anchors opened only by citation-control: 2938/2936 BC; 2908/2906 BC; 2888/2886 BC; 2858/2856 BC; 568/566 BC; 538/536 BC; 518/516 BC; 488/486 BC
-Related files: File_00; File_01; File_02; File_03; File_04; File_05; File_07; File_10; File_11; File_12; File_14; File_16; File_17; File_18; File_20; File_23; File_29; File_31; File_34; File_50c; File_51a; File_54; File_59; Restart Capsule v11.46; State Vocabulary Register v1.47; 490d Repository Style Guide v2.5; Project Procedures v3.5
-Major operators: `360:1`; `SKL_Years ÷ 360`; `Biblical_Years × 360`; `Date = B + (Switch₁ × S) + (Switch₂ × V) ± 30`; `S = 6480`; `V = 720`; `S + V = 7200`; absolute Three-Gear `+0/+2/+4`; Shem-centered local `−2/0/+2`; SKL dilation `−720/0/+720`; selected local `+2` and macro `+720` members; nested local subrails within macro members; `+30 Apparent Mode`; selected adjacent-macro intervals `690/720/750`; File_34 forward-time `2370` corridor by dependency; File_34 phase-chain / paired slash-display operator by dependency; same-side BC subtraction; forward-time BC projection by subtraction where File_34 dependency states are cited; File_34 SKL-to-Berossus `2370` corridor displacement by dependency; File_34 `30 + 20 + 30` rail pattern by dependency; paired slash-display arithmetic by dependency; phase-chain arithmetic by dependency; Table 6.2A comparison-only same-side spans `1250`; `1440`; `1380`; `1310`; `1410`; `1350`; `1280`; `1220`; `690`; `720`; Table 6.2A major Mirror-branch display `2700 + 4300 + 2700 = 9700`; `2700 + 4300 = 7000`; `4300 + 2700 = 7000`; civil cross-axis span `BC + AD − 1`; `25/23`; `70/69`; `300/299`; `2300`; `490`; `1150`; `1260`; `1290`; `1335`; `25920`; `32400`; recursive `×360` / `×360²`; SKL rounded mod-10 Mirror display `BC + AD − 2`
-Major modal states: SKL scalar state; SKL textual whole-year state; Sumerian A / SKL Short; Sumerian B / SKL Long; SKL appended fractional-datum state; four-state date-generation matrix; State 01 base state; State 02 Shem scale-state; State 03 Shift state; State 04 maximum state; absolute Three-Gear state; Shem-centered local `±2` Three-Gear state; selected `+2` local-member display state; SKL centered `±720` Three-Gear dilation; selected `+720` macro-member state; nested local-on-macro subrail state; `+30 Apparent Mode`; Babel groove state; Table 6.2A explicit Rounded-Scaffold comparison state; SKL terminal-pair rounded-comparison state; Table 6.2A major Mirror-branch display state; Abraham half-measure comparison state; LXX Noah / Peleg comparison state; Enochian exception state; calendar-clutch state; Projective Boundary; Temple-Time Pillar coordinate state; Pillar fractional-datum state; Danielic deep-time state; 70 / 72 tradition-resolution state; Matryoshka scale-state; Ultra-cosmic expansion state; Mirror source-label state; formal civil cross-axis state; Residue Protocol dependency state; providential multi-tradition system state; dependency-controlled SKL / Berossus state; File_34 post-final corridor state; File_34 restoration hub-pair state; File_34 post-final dependency state; File_34 SKL-to-Berossus `2370` corridor dependency state; File_34 `30 + 20 + 30` restoration corridor dependency state; File_34 paired slash-display dependency state; File_34 phase-chain dependency state; File_59 census-derived matrix-head comparison state; File_59 Judah restorative-pivot / SKL Creation counterpart-rail comparison state
-Major claim-status labels: source-retained status label; textual datum; arithmetic fact; structural inference; shared-tradition evidence; typological reading; theological note; providential synchronization; Projective Boundary; dependency-controlled; exploratory note; appendix-only; audit note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.46; State Vocabulary Register v1.47 Part D §D.38; Project Procedures v3.5; `File_00`; `File_11`; `File_18`; `File_34`; `File_50c`; prior finalized source; retained File_59 updates; August 25 2026 bounded nested Three-Gear control correction; Repository_Change_Archive (non-controlling prior history)
-Current refresh note: The August 25 2026 bounded correction replaces the one-sided local-rail wording with the complete nested Three-Gear topology. Existing `+2` rows remain valid selected-member displays; the local wheel is now explicitly `−2/0/+2` around Shem, its `360:1` SKL dilation is `−720/0/+720`, and each macro member may carry its own local subrail. The `+30 Apparent Mode` remains orthogonal, `7200` remains the distinct Shift-plus-Shem maximum, and Mirror reversal changes Gear-facing orientation without renaming source-coordinate states. No chronology, anchor, source duration, four-state output, or proof-bearing equation changes
+
+Revision basis: Repository_Change_Archive · File_21
 
 # File_21 — SKL Unified Protocol
+
+**Reading the study.** File_21 Source §§1–6 sets out four related SKL positions and compares their durations with biblical intervals and the projective Pillars in §§7–20.
+
+Table 6.1 gives 241200 years for the eight reigns from Alulim to the Flood. The 259200 of Protocol 1.2 continues from the Short Flood at 20886 BC to the selected 2886 BC Babel comparison, another 18000 years. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -38,7 +45,7 @@ Current refresh note: The August 25 2026 bounded correction replaces the one-sid
 | `File_18` | Raw chronological data tables for MT, SP, LXX, BJ / Jubilees comparison, SKL Short / Long, and the 360:1 SKL scale. |
 | `File_20` | BJ / Jubilees fourth-witness context and providential multi-tradition system language where BJ appears by comparison. |
 | `File_23`; `File_29`; `File_31` | Invoked source dependencies. `File_31` is now Final; post-final pressure tested and may be cited for its local Rod of Enoch / Sumerian-Danielic Lock material under File_31 claim-status controls. File_21 does not rederive those arguments locally. |
-| `File_34` | Full SKL / Berossus derivation, month/day textual variants, deep-time synchronization, Precessional Envelope, Cosmic Pixel, Berossus computational-anchor state, SKL-to-Berossus `2370` corridor, `30 + 20 + 30` restoration corridor, paired slash-display arithmetic, Nisan / Tishri phase-chain handling, Sanctuary Fractal, and Pillar / AD target controls. `File_21` indexes and applies this material but does not replace `File_34`. |
+| `File_34` | Full SKL / Berossus derivation, the shared months and days in the two Kish counts, deep-time synchronization, Precessional Envelope, Cosmic Pixel, Berossus computational-anchor state, SKL-to-Berossus `2370` corridor, `30 + 20 + 30` restoration corridor, paired slash-display arithmetic, Nisan / Tishri phase-chain handling, Sanctuary Fractal, and Pillar / AD target controls. `File_21` indexes and applies this material but does not replace `File_34`. |
 | Author source-context article | Temple-Time / Ezekiel temple measurement source-context for the Pillar coordinate framework: https://www.1260d.com/temple-time.pdf |
 | `File_50c`; File_50-series | Downstream grid / SKL-Berossus interface where ±720 or bipartite landing logic is opened. |
 | `File_51a`; `File_54` | Procedural, File-map, state-register, claim-status, Mirror classification, later-file style precedents, and comparison-only Rounded Scaffold controls where Table 6.2A explicitly compares the SKL terminal pair with rounded MT / LXX nodes. `File_51a` is not an SKL source-control file. |
@@ -62,17 +69,13 @@ File_59 Judah restorative / counterpart-rail note:
 
 The file imports biblical anchors, Key-of-23 expansion ratios, Mirror / BC-AD pivot mechanics, precessional constants, and multi-tradition witness states. It exports the SKL `360:1` Scalar Axiom, the four-state date-generation algorithm, the deep-time matrix from Pre-Creation to the Pillar boundaries, the SKL / biblical entity mapping, precessional synchronization protocols, projective future anchors, and recursive Matryoshka scale-state extensions.
 
-Publication-cleanup note:
-This public-clean source preserves the file's Final, pressure-tested, post-final, focused-pressure-tested, current publication-clean, and dependency-controlled status labels in the header. Detailed pass ledgers, pressure-test records, post-final patch records, pointer-refresh history, and replacement-workflow notes are archived rather than repeated in the public body.
-
 Modal-state rule:
 A shared date-label, number, span, SKL reign, source tradition, ratio, Mirror term, or projective anchor does not create identity unless state, node-class, tradition, and operator agree.
 
 Argument-control rule:
 Arithmetic facts and textual / source-retained SKL data carry the base layer. Structural inferences, typological readings, theological notes, and providential synchronizations explain how the checked patterns interlock, but they do not replace arithmetic, source-control, or dependency control.
 
-Nested Three-Gear correction note:
-The August 25 2026 correction is modal-state and guard-level only. It makes explicit that the inherited `+2` local and `+720` cosmic members belong to complete centered wheels. It adds no textual SKL datum, no new chronology, and no new target coordinate.
+The local `+2` and cosmic `+720` members belong to complete centered wheels.
 
 ### 0.1 Working state register
 
@@ -83,17 +86,17 @@ The following states are active in `File_21`. They are simultaneous, non-competi
 | File identity state | `File_21`; SKL Unified Protocol; Extension Module | SKL / biblical chronology merger | Preserved. Current source is `Final; post-final pressure tested`. |
 | Source-history status state | ESTABLISHED (Systemic) | legacy source-status label | Preserved as source-history. It does not by itself mark every theorem as final claim-status under the current revision process. |
 | SKL scalar state | `360:1`; `SKL_Years ÷ 360`; `Biblical_Years × 360`; 1 SKL year = 1 prophetic day | primary conversion engine | Core file state. It converts between SKL register and biblical prophetic register; it does not erase ordinary biblical chronology where biblical anchors are cited. |
-| SKL source-tradition state | SKL Primary Text; SKL Variant Text; source terms Primary / Alternate | textual SKL witness states | Preserve source labels while also using current repository aliases Sumerian A / SKL Short and Sumerian B / SKL Long. |
+| SKL source-tradition state | Sumerian A / SKL Short and Sumerian B / SKL Long | Complementary chronological constructions | Short sums the selected reigns of the 23 kings of Kish. Long uses the transmitted dynastic total. Table 6.4 distinguishes the two. |
 | Sumerian A / SKL Short state | `17980`; 2906 BC; 2936 BC; 20886 BC; 20916 BC | SKL Short whole-year state and +30 mode | Treat as the Short / Primary whole-year register. Do not collapse its `+30 Apparent Mode` rail into the base rail. |
 | Sumerian B / SKL Long state | `24510`; 2856 BC; 2886 BC; 27366 BC; 27396 BC | SKL Long whole-year state and +30 mode | Treat as the Long / Alternate whole-year register. Do not use it as a correction of the Short state. |
-| SKL appended fractional datum state | `3 months and 3.5 days`; `90 days`; `3.5 days`; `32400`; `1260` | textual month/day payload | Preserve as a textual-datum state controlled by `File_34` for full SKL / Berossus derivation. Whole-year table arithmetic remains distinct from the month/day payload. |
+| SKL appended fractional datum state | `3 months and 3.5 days`; `90 days`; `3.5 days`; `32400`; `1260` | textual month/day payload | Set dates to Nisan 1 using whole years. The optional detail adds `90 + 3.5 = 93.5` days to the description of each full duration. The whole-year equations use the years alone (`File_34` §4.1). |
 | Four-state date-generation matrix | `B`; `B + 720`; `B + 6480`; `B + 7200`; optional `±30` | local date-generation matrix | Core File_21 algorithm. The four states are valid parallel tracks, not corrections of one another. |
 | Base-state `B` | source-selected base anchor | State 01 / Standard Textual Anchor | Use as the default state unless a local section names Shift, Shem, maximum, or Apparent Mode. |
 | Shem Variable state | `V = 720`; Genesis 11:10 `2 years`; `2 × 360`; `259200 = 720 × 360` by second-order expansion | Shem-centered scale family | Preserve the scale relation while keeping the three units distinct: ordinary years, years-of-years, and the further `×360` traversal. |
 | Absolute Three-Gear state | Gear 1 / Japheth `+0`; Gear 2 / Shem `+2`; Gear 3 / Ham `+4` | File_11 absolute Gear notation | The three settings are simultaneous. Relative to Gear 2 / Shem, the same field is `−2 / 0 / +2`. |
 | Shem-centered local `±2` Three-Gear state | coordinate field `D−2 / D / D+2`; existing `2906→2908`, `2856→2858`, and `2886→2888` rows | local regular-year Gear wheel | Existing `+2` rows are selected Gear-3-side displays, not the complete topology. A local section must declare the active member and BC-direction convention. |
 | SKL centered `±720` Three-Gear dilation | coordinate field `D−720 / D / D+720`; `720 = 2 × 360`; Pre-Creation and Adam brackets | cosmic SKL / Berossus Gear wheel | This is the exact `360:1` dilation of the centered local wheel. It is homologous with, but not interchangeable with, the ordinary-year field. |
-| Nested local-on-macro subrail state | each admitted macro member `M` may carry `M−2 / M / M+2` | small teeth within large SKL teeth | Open only when the local section requires phase, Mirror, or exact rail closure. Nested subteeth do not create a new SKL textual state or additional evidence family. |
+| Nested local-on-macro subrail state | each macro member `M` has `M−2 / M / M+2` | small teeth within large SKL teeth | The local +2 is always present. Show the chosen member for phase, Mirror or exact date comparisons. Nested subteeth do not create a new SKL textual state or additional evidence family. |
 | Shift Variable state | `S = 6480`; quarter precession; `90°`; `18 × 360` | textual / precessional shift | Preserve with active unit labels. `6480` can be years, days, or shift value only when the local state declares the unit. |
 | Fine-tune / Apparent Mode state | `±30`; `+30 Apparent Mode`; leap-month analog; selected adjacent-macro intervals `690 / 720 / 750` | orthogonal applied-last rail | Apply only after macro and local Gear selection. Under the bounded one-endpoint comparison, `720−30=690`, `720`, and `720+30=750`, with `690×25/23=750`; do not generalize to arbitrary endpoint combinations. |
 | Maximum state | `S + V = 7200`; `B + 7200`; `72 × 100`; `20 × 360` | combined Shift + Shem state | Preserve as State 04 / maximum extension. Do not collapse with `+720 scale-state` or post-Babel total unless local operator states the relation. |
@@ -202,7 +205,7 @@ The following states are active in `File_21`. They are simultaneous, non-competi
 | Shem Variable | `V = 720` | Macro tooth width `2 × 360`; the centered SKL field is `−720 / 0 / +720`. |
 | Absolute / centered local Three-Gear operator | absolute `+0/+2/+4`; relative `−2/0/+2`; coordinate form `D−2/D/D+2` | Local ordinary-year wheel. Existing `+2` rows select one member and do not exhaust the field. |
 | SKL Three-Gear dilation | `360:1`; coordinate form `D−720/D/D+720` | Macro wheel homologous to the local field. Do not substitute its units for ordinary years. |
-| Nested local-on-macro operator | for macro member `M`, use `M−2/M/M+2` only when explicitly opened | Small local teeth inside large SKL teeth; no automatic target or evidence multiplication. |
+| Nested local-on-macro operator | each macro member `M` has `M−2/M/M+2`. Name the local choice | Small local teeth inside large SKL teeth; no automatic target or evidence multiplication. |
 | Fine-tune / Apparent Mode | `+30`; `−30`; `±30`; bounded `690/720/750` adjacent-macro comparison | Orthogonal applied-last rail. Not a general permission to adjust uncertain arithmetic. |
 | Maximum extension | `S + V = 7200` | State 04 and post-Babel total where named. Distinct from `+720`. |
 | Key-of-23 exact-rational operators | `25/23`; `70/69`; `490 × 23²` | Preserve as exact ratios. Do not decimalize. |
@@ -224,10 +227,10 @@ Machine Guard [FILE_21 STATE SEPARATION]:
 A shared date-label, number, SKL reign, fractional datum, or theological phrase does not create identity unless state, node-class, tradition, and operator agree. Preserve the state before applying the number.
 
 Machine Guard [SKL SHORT / LONG]:
-Sumerian A / SKL Short and Sumerian B / SKL Long are simultaneous SKL witness states. Do not treat the Long state as a correction of the Short state or the Short state as a correction of the Long state.
+Sumerian A / SKL Short and Sumerian B / SKL Long are complementary chronological constructions. Keep both. Neither corrects the other. These labels alone establish no division into manuscript traditions.
 
 Machine Guard [SKL NESTED `±2 / ±720 / 7200` THREE-GEAR CONTROL]:
-File_11's ordinary Three-Gear field is `+0/+2/+4` in absolute notation and `−2/0/+2` when centered on Gear 2 / Shem. Under the SKL `360:1` dilation, the centered field is `−720/0/+720`. The local and macro wheels are homologous scale states but not interchangeable units; each admitted macro member may carry its own nested local `−2/0/+2` subrail only when explicitly opened. Existing `+2` and `+720` rows are selected-member displays, not the whole wheel. The `+30 Apparent Mode` is orthogonal and applied last; `7200 = 6480+720` remains a distinct maximum/container state. Mirror inversion may reverse Gear-facing order, but it does not rename the coordinate states or collapse local, macro, and maximum units.
+File_11's ordinary Three-Gear field is `+0/+2/+4` in absolute notation and `−2/0/+2` when centered on Gear 2 / Shem. Under the SKL `360:1` dilation, the centered field is `−720/0/+720`. The local and macro wheels are homologous scale states but not interchangeable units; every date in Berossus and the SKL has a local `+2` counterpart within `−2/0/+2` at each macro position. Name the selected member when calculating. Existing `+2` and `+720` rows are selected-member displays, not the whole wheel. The `+30 Apparent Mode` is orthogonal and applied last; `7200 = 6480+720` remains a distinct maximum/container state. Mirror inversion may reverse Gear-facing order, but it does not rename the coordinate states or collapse local, macro, and maximum units.
 
 Machine Guard [FILE_21 / FILE_34 POST-FINAL BOUNDARY]:
 `File_21` controls the SKL Unified Protocol application layer: the `360:1` scalar, the four-state matrix, local SKL rails, Table 6.2A comparison state, SKL rounded mod-10 Mirror display, Projective Boundary labels, and local arithmetic where checked. `File_34` controls the full SKL / Berossus derivation, including the Berossus computational-anchor state, Precessional Envelope, Cosmic Pixel, SKL-to-Berossus `2370` corridor, `30 + 20 + 30` restoration corridor, paired slash-display arithmetic, Nisan / Tishri phase-chain, Sanctuary Fractal, and Pillar / AD target state. Do not use `File_21` to rederive those File_34 states.
@@ -236,7 +239,7 @@ Machine Guard [FOUR-STATE MATRIX]:
 State 01, State 02, State 03, and State 04 are parallel outputs of the master formula. They are not a chronological error sequence and should not be averaged, collapsed, or silently preferred unless a local section declares the active state.
 
 Machine Guard [FRACTIONAL TAIL]:
-The SKL fractional datum `3 months and 3.5 days` is a textual-payload state. Whole-year totals remain whole-year states. The month/day function remains controlled by `File_34` unless the local File_21 section explicitly applies it as an operator.
+Use Nisan 1 and whole years for the dates. For the optional detailed comparison, count `3 months and 3.5 days` once in each full duration. Short receives them from En-tarah-ana’s reign and Long from the dynasty summary. Keep them separate in whole-year calculations. The month/day function remains controlled by `File_34` unless the local File_21 section explicitly applies it as an operator.
 
 Machine Guard [PRE-CREATION / ADAM RAILS]:
 Pre-Creation and Alulim / Adam rails are SKL deep-time states. They must not be substituted for ordinary MT, SP, LXX, or `File_07` Creation / Adam states.
@@ -304,14 +307,14 @@ Machine Guard [DEPENDENCY BOUNDARY]:
 | Appendices E–F | Source metadata and validation register | source-control and theorem index |
 | Part IX / Source §§30–36 | Post-Flood fractals and three-month poly-key | Kish / Uruk; 90-day fractal; Peleg synchronization |
 | Part X | Structural conclusion | theological / providential synthesis; no new arithmetic proof |
-| Audit, dependency, unresolved-issue, cross-file-update, and archive notes | Records active audit notes, residual dependency notes, recommended cross-file updates, and publication-ready status | publication-state control |
+| Audit and dependency notes | Records controls and cross-file comparisons | Dependency tracking |
 
 ### 0.3 Terminology and source-control controls
 
 - No-comma number formatting is applied throughout the revised Markdown source.
 - File references are normalized to `File_00`, `File_02`, and comparable underscore forms.
 - Legacy file-range syntax is normalized to `File_01–File_05`.
-- Source terms `Primary Text` and `Alternate Text` are preserved, with current repository aliases added where the SKL Short / Long distinction is active.
+- Read the inherited labels `Primary Text` and `Alternate Text` as Short and Long respectively. The term `Textual Shift` denotes the derived displacement `S` in Table 6.4. It does not identify separate manuscripts.
 - The civil cross-axis span operator is preserved as `BC + AD − 1` where BC/AD elapsed spans are computed.
 - `Jachin` is now the live repository spelling by author decision. The inherited `Jochin` form is retained only as source-history spelling for the earlier SKL chart / File_21 source.
 - The phrase `Mirror Axioms — File_10` is retained only as a source-history / source-labeled Mirror dependency. Active formal Mirror / civil / inverse firewalling belongs to `File_00`; later-file Mirror role classification belongs to `File_51a` / `File_54`; `File_10` remains external validation / providential synchronization context where relevant.
@@ -411,10 +414,10 @@ IS: - Multi-channel system capturing different phases
 
 Primary Grooves (Babel):
 2936 BC     High Variant + 30
-2906 BC     High Variant (Primary SKL text)
+2906 BC     High Variant (SKL Short)
 2888 BC     Death of Noah (LXX)
 2886 BC     Standard / Peleg / Table of Nations
-2856 BC     Alternative Variant
+2856 BC     Alternative Variant (SKL Long)
 
 Source-status: [ESTABLISHED] — source control for Source §4 (Groove System)
 Claim-status: Structural inference from state-controlled parallel tracks; arithmetic fact for stated same-side spans and `2300` targets where visible.
@@ -458,7 +461,7 @@ SKL_Years = Biblical_Years × 360
 Example:
 Input: 720 years (Shem Variable)
 Calculation: 720 × 360 = 259200
-Output: 259200 SKL years (Antediluvian total)
+Output: 259200 SKL years (Adam to the selected Babel boundary)
 
 Source-status: [ESTABLISHED]
 Claim-status: Source-retained operator and arithmetic fact for the displayed `÷360` / `×360` conversions; theological basis remains textual / typological support.
@@ -469,15 +472,15 @@ Source: Genesis 11:10 ("2 years after the flood")
 
 Step 1: 2 Years = 720 Days (at 360 days/year)
 Step 2: 720 Days × 360 (day-year scale) = 259200 Years
-Step 3: 259200 Years = SKL Antediluvian Duration ✓
+Step 3: 259200 Years = SKL Adam-to-Babel duration at 2886 BC ✓
 
-Verification: Sum of all 8 Pre-Flood king reigns + Pre-Creation =
-432000 + 259200 = 691200 (check against SKL totals)
+Verification: Pre-Creation-to-Flood span plus Adam-to-Babel span =
+432000 + 259200 = 691200 (sum of two overlapping spans)
 
 Arithmetic-control audit note:
-The arithmetic `432000 + 259200 = 691200` checks, but the wording is not aligned with Table 6.1. The 8 Pre-Flood reigns listed in Table 6.1 sum to `241200`; `259200` is the Adam-to-Babel expanded Shem-seed state. Recommended later handling: relabel this verification as Pre-Creation plus Adam-to-Babel unless a dependency supplies a different source meaning.
+The arithmetic `432000 + 259200 = 691200` checks, but the earlier wording about eight reigns was not aligned with Table 6.1. The 8 Pre-Flood reigns listed in Table 6.1 sum to `241200`; `259200` is the Adam-to-Babel expanded Shem-seed state. Recommended later handling: relabel this verification as Pre-Creation plus Adam-to-Babel unless a dependency supplies a different source meaning.
 
-Theological Note: The 2-year gap at Shem (2888–2886 BC in LXX) reappears
+Theological Note: The 2-year gap associated with Shem (shown by the two LXX Noah death dates at 2888 and 2886 BC) reappears
 as the "scar" when cosmic scale compresses to human scale.
 
 Source-status: [ESTABLISHED]
@@ -494,12 +497,14 @@ The displayed arithmetic `432000 + 259200 = 691200` checks. The wording remains 
 Modal-state note:
 State 01 (`B`), State 02 (`B + 720`), State 03 (`B + 6480`), and State 04 (`B + 7200`) are parallel outputs of the master formula. `±30` is an applied-last Apparent Mode, not a general arithmetic correction.
 
+**Scope of the Short-to-Long shift.** For corresponding SKL dates the shift applies from Pre-Creation through the Flood inclusive. After the Flood use the selected reigns for Short and the transmitted dynastic total for Long, each with its own end anchor. The summary alone supplies no separate sequence of individual reigns. See Table 6.4, File_02 §4.1, File_11 §1.5 and File_79 §§1.1–1.2. Keep this choice separate from the centered ±720 years and any expressly selected local ±2.
+
 #### Protocol 2.1 — VARIABLE DEFINITIONS
 
 | Variable | Value | Source | Function |
 |---|---:|---|---|
-| `B` | [varies] | Standard SKL text | Base Date anchor |
-| `S` | 6480 years | SKL variant text | Shift Variable; 90° precession |
+| `B` | [varies] | SKL Short | Base Date anchor |
+| `S` | 6480 years | Short and Long Flood dates (Table 6.4) | Shift Variable · 90° precession |
 | `V` | 720 years | Genesis 11:10 | Shem Variable; `2 × 360` |
 | `±30` | 30 years | Leap-month analog | Fine-tune adjustment |
 
@@ -532,10 +537,10 @@ Given: B = 262086 BC (Standard SKL reading for Alulim/Adam)
 |---|---:|---:|---|
 | `01` | 262086 | 262086 | `(364 + 364) × 360 = 262080` to Christ |
 | `02` | `262086 + 720` | 262806 | `(365 + 365) × 360 = 262800` to Christ |
-| `03` | `262086 + 6480` | 268566 | Matches SKL variant note |
+| `03` | `262086 + 6480` | 268566 | SKL Long Alulim date |
 | `04` | `262086 + 6480 + 720` | 269286 | Maximum anchor position |
 
-The ±6 variance (262080 vs 262086) falls within ±30 tolerance.
+The interval is exactly 262086 − 6 = 262080 years. The six comes from the 6 BC endpoint.
 
 #### Protocol 2.5 — THE FINE-TUNE VARIABLE (±30)
 
@@ -592,7 +597,7 @@ Claim-status: Arithmetic fact for the displayed factorization; structural infere
 
 Calculation: 6480 ÷ 25920 = 0.25 = 90° = One Quarter Precession
 
-Structural inference: The textual variant shifting dates by `6480` years functions as a 90° / one-season precessional rotation within the file's display-state logic.
+Structural inference: The `6480` years between the Short and Long Flood dates represent one season of precession (90°) in the model.
 
 Full Precession: 25920 years (360° × 72 years/degree)
 Quarter Precession: 6480 years (90° × 72 years/degree)
@@ -701,14 +706,14 @@ Where:
 460 = Year of Watchers' rebellion
 130 = Adam's age at Seth (number of Separation)
 
-The Christ Connection:
-Enoch ascension → Cross:
+**Enoch’s ascension and the Cross.** Every Berossus and SKL date includes its local +2 counterpart, even when only one date is printed. On the Long list, Enmendurana’s reign ends as Ubara-Tutu’s begins (Table 6.1). Count back Ubara-Tutu’s `18600` years from the Flood at `27366n BC` to obtain `45966n BC`. Its +2 counterpart is `45968n BC`. Both use Nisan.
 
-Variant A: 45968 BC → AD 33:  45968 + 33 − 1 = 46000 years ✓
-Variant B: 45966 BC → AD 35:  45966 + 35 − 1 = 46000 years ✓
+| Long date | Civil count | Endpoint |
+|---|---|---:|
+| Local +2 · 45968n BC | `45968 + 33 − 1 = 46000` | AD 33n |
+| Base · 45966n BC | `45966 + 35 − 1 = 46000` | AD 35n |
 
-The ±2 (Shem Variable at biographical scale) and the AD 33/35
-crucifixion range converge on exactly 46000 years.
+The two-year difference corresponds to the step from Gear 2 to Gear 3 in biblical Cumulative chronology. The local `+2` here is separate from the `+720` years of the larger comparison. File_26 §8 traces how `46 × 1000` relates to `46 × 360`. For the same two-year step at the end of the Long count, see Table 6.2 below and File_26 §8.4.
 
 The Danielic Remainder (Sanctuary Lock):
 46000 years ÷ 23 = 2000 Cycles of the "Key of 23".
@@ -729,7 +734,7 @@ Theological note: The source reads the `46000`-year span as a Temple-of-Time pre
 
 Source-status: [ESTABLISHED]
 Claim-status: Arithmetic fact for stated conversions; calendar-state structural inference; typological / theological note for Temple or Enochian meaning; dependency note where File_12, File_17, File_20, or File_29 controls the full derivation.
-Cross-reference: **Adam's 130 (Seth's birth):** File_18, Section 2A;
+Cross-reference: **Adam's 130 (Seth's birth):** File_18, §2.1;
 **460 (Watchers descent):** File_20, Section 11 (Jubilees);
 **Key of 23 Drift (.575):** File_29 (Harmonic Remainders).
 
@@ -787,10 +792,11 @@ TABLE 6.1 — PRE-FLOOD KINGS (Antediluvian Era)
 | 7 | Enmendurana | ENOCH | 60486 | 61206 | 66966 | 67686 | 21000 | [ESTAB] |
 | 8 | Ubara-Tutu | NOAH | 39486 | 40206 | 45966 | 46686 | 18600 | [ESTAB] |
 | — | THE FLOOD | FLOOD | 20886 | 21606 | 27366 | 28086 | — | [ESTAB] |
-VALIDATION CHECKSUMS:
-Pre-Creation to Flood (Base): 452886 − 20886 = 432000 years ✓
-Adam to Flood (Base): 262086 − 20886 = 241200 years
-Total Antediluvian Reigns: 28800+36000+43200+28800+36000+28800+21000+18600 = 241200 ✓
+
+VALIDATION CHECKSUMS:  
+Pre-Creation to Flood (Base): 452886 − 20886 = 432000 years ✓  
+Adam to Flood (Base): 262086 − 20886 = 241200 years  
+Total Antediluvian Reigns: 28800+36000+43200+28800+36000+28800+21000+18600 = 241200 ✓  
 Pre-Creation Duration: 432000 = 1200 × 360 ✓
 
 NOTES:
@@ -806,19 +812,21 @@ TABLE 6.2 — KEY POST-FLOOD ANCHORS
 | 14th King: Balih | 10136 | — | Etana's “miracle son”; Abraham-Exodus parallel |
 | Tower of Babel (High +30) | 2936 | — | → 636 BC; Josiah via 2300 years |
 | Tower of Babel (High) | 2906 | — | → 606 BC; Daniel via 2300 years |
-| Death of Noah (LXX) | 2888 | 2886 | 2-year gap mirrors `720 × 360` |
+| Death of Noah (LXX) | 2888 | 2886 | Regular G2 / G1, full Sojourn without Terah +60. The two years correspond to 720 days and, at a day for a year, 720 years (`720 × 360` days). |
 | Tower of Babel (Std) | 2886 | — | Primary: Peleg / Table of Nations (72) |
 | Tower of Babel (Alt) | 2856 | — | → 1876 BC; Jacob via `2 × 490` years |
 | Birth of Abraham (MT) | 2166 | — | `360²` years from Alt Tammuz |
 | Call of Abraham | 2091 | — | Visual echo: 20916 BC Flood variant |
 | Jacob into Egypt | 1876 | — | 430 years before Exodus; `2 × 490` from 2856 |
 | The Exodus | 1446 | — | 1440 years; 20 Celestial Days from 2886 |
-| Conquest of Canaan | 1406 | — | 777 Jubilees from 39486 BC |
+| Conquest of Canaan | 1406 | — | 777 jubilees from 39486 BC end at 1413 BC, seven years before the Conquest |
 | Fall of Jerusalem | 586 | — | Axis: 2300 years from Babel; 4900 years to AD 4315 |
 | Daniel's Exile | 606 | — | 2300 years from 2906 BC |
 | Return from Exile | 536 | — | 50 years; Jubilee from 586 BC |
 | Birth of Christ | 6 | — | 126000 years from Tammuz (+V) |
 | End of SKL | AD 4315 | AD 3595 (−V) | `72 × 100` post-Babel; `10 × 490` from 586 BC |
+
+**Default SKL Long pair.** Read **2886/2856 BC** (Apparent Age / base) in the middle position, before either 720-year shift. The corresponding +2 dates are 2888/2858 BC. On the Apparent Age side, 2886 and 2888 BC coincide with the two LXX dates for Noah’s death. Subtracting 720 gives 2166 and 2168 BC, the MT pair with Terah +60. [File_26 §8.4](File_26.Precessional_Bridge_430_432_Shift.md#84-how-the-dates-interlock-at-2856-bc) gives all twelve unrounded dates. Table 6.2A opens a separate rounded comparison.
 
 Author-resolution note:
 The Etana row is no longer developed around `49 × 40`. The displayed `116936 BC` value is treated as a typo for `11696 BC`. The source-retained Etana reign value remains `1500`; the displayed row `11696–10136 BC` gives `1560`. The proof-bearing harmonic retained in File_21 is:
@@ -835,13 +843,13 @@ VALIDATION CHECKSUMS:
 
 BIBLICAL ANCHOR VERIFICATION:
 All biblical dates in this table derive from File_18 baseline tables:
-- Abraham birth (2166 BC): File_18, Section 2C (MT Minimum +215)
-- Call of Abraham (2091 BC): File_18, Section 2C (+215 position)
-- Entry into Egypt (1876/1661 BC): File_18, Section 2C
+- Abraham birth (2166 BC): File_18, §2.3 (MT Minimum +215)
+- Call of Abraham (2091 BC): File_18, §2.3 (+215 position)
+- Entry into Egypt (1876/1661 BC): File_18, §2.3
 - Joshua birth comparison (1476 BC): File_03 / File_06 dependency-controlled Joshua state
-- Exodus (1446 BC): File_18, Section 2D (Fixed Anchor)
-- Conquest (1406 BC): File_18, Section 2D
-- Fall of Jerusalem (586 BC): File_18, Section 2E
+- Exodus (1446 BC): File_18, §2.4 (Fixed Anchor)
+- Conquest (1406 BC): File_18, §2.4
+- Fall of Jerusalem (586 BC): File_18, §2.5
 
 #### Table 6.2A — SKL Terminal Pair Under Explicit Rounded-Scaffold Comparison
 
@@ -916,21 +924,29 @@ Temple-Time source-context note:
 The Pillars are not derived solely from SKL fractional data. Their primary conceptual origin is the Temple-Time / Ezekiel temple measurement system. AD 29395 is the shared inside-skin convergence coordinate of both pillars; Boaz extends to AD 29465, and Jachin extends to AD 29515. The SKL `32400` alignment is retained as a providential synchronization with that framework, not as the sole derivation.
 
 Source-context link: https://www.1260d.com/temple-time.pdf
-TABLE 6.4 — SKL TEXTUAL VARIANT DATA
 
-| Variant | King Count | Duration | End Anchor | Shift Effect |
-|---|---:|---:|---:|---|
-| Sumerian A / SKL Short (source term: Primary Text) | 23 | 17980 years | 2906 BC | Standard baseline |
-| Sumerian B / SKL Long (source term: Alternate Text) | 23 | 24510 years | 2856 BC | +6480 to Pre-Flood dates |
+TABLE 6.4 — TWO COUNTS FOR THE FIRST 23 KINGS OF KISH
 
-Difference: 24510 − 17980 = 6530 ≈ 6480 (within ±50 tolerance)
+Use Nisan 1 and whole years to set the dates.
+
+| Construction | Source of the count | Whole years | End anchor | Shift effect |
+|---|---|---:|---:|---|
+| Sumerian A / SKL Short | Sum of the 23 selected reigns | 17980 | 2906n BC | Standard baseline |
+| Sumerian B / SKL Long | Transmitted summary for the same 23 kings | 24510 | 2856n BC | +6480 through the Flood inclusive |
+
+Source approximation retained for context only — `24510 − 17980 = 6530 ≈ 6480`.
 
 Arithmetic-control note:
-The exact difference is `6530`. Under current SKL Short / Long controls, the long-state shift resolves through the 50-year anchor gap: `6530 − 50 = 6480`; `27366 − 20886 = 6480`. The source approximation is preserved, but later argument wording should state the 50-year offset explicitly.
+The whole-year totals differ by exactly 6530. Count back from the Short anchor with `2906 + 17980 = 20886 BC` and from the Long anchor with `2856 + 24510 = 27366 BC`. The second anchor is 50 years later. The Flood displacement is therefore exact, `27366 − 20886 = 6530 − 50 = 6480`. The 50 years come from the anchors.
 
-Fractional Data: "3 months and 3.5 days"
-3.5 Days × 360 = 1260 years (Danielic Tribulation)
-3 Months × 360 = 32400 years (Pillar Height)
+**Optional detail.** The fraction is present in both full counts. Leave the Nisan dates unchanged. In the Short sum En-tarah-ana, the fourth king, contributes `420` years plus `3` months and `3.5` days (§29.1). The other 22 selected reigns supply `17560` whole years. Thus `17560 + 420 = 17980`, with the months and days carried along. In the Long count the dynasty summary already includes those months and days. Adding the fourth king’s fraction again would count it twice.
+
+On the 360-day calendar the common fraction is `3 × 30 + 3.5 = 90 + 3.5 = 93.5` days. It cancels when the two durations are subtracted. It remains significant when the components are read separately (§§27 and 35). See `File_34` §4.1 and the [selected reigns and running sum, §5](https://490d.com/berossus-babylon-tables-and-source-notes/).
+
+**Separate uses of the two components**
+
+- Three months give `90` days. At `72` years per day, `90 × 72 = 6480` years, matching the Flood displacement. At `360` years per day, `90 × 360 = 32400` years, the Pillar Height.
+- The remaining `3.5` days give `3.5 × 360 = 1260` years in the Danielic Tribulation comparison.
 
 
 ### Source §7 — THE PILLARS OF ETERNITY (Detailed Proofs)
@@ -1118,8 +1134,9 @@ The 23 Kings (Flood → Babel) are the fractal container for Daniel 8:14.
 | 2906 BC | −2300 years | 606 BC | Daniel's Exile |
 | 2886 BC | −2300 years | 586 BC | Temple Destroyed |
 | 2856 BC | −2300 years | 556 BC | Nabonidus / End of Babylon |
-VERIFICATION:
-2906 − 2300 = 606 ✓
+
+VERIFICATION:  
+2906 − 2300 = 606 ✓  
 2886 − 2300 = 586 ✓
 
 FRACTAL PRINCIPLE:
@@ -1241,7 +1258,7 @@ CALCULATION:
 FRACTAL:
 Jesus waits 30 years to begin ministry.
 Typological reading: Jesus' 30-year ministry-age threshold is read as a compressed counterpart to the 30 precessional degrees / 2160-year span.
-Cross-reference: Abraham baseline: File_18, Section 2C (MT +215 position);
+Cross-reference: Abraham baseline: File_18, §2.3 (MT +215 position);
 Precession Mechanics: File_17, Section 4.
 
 
@@ -1283,8 +1300,8 @@ Total: 6450 + 6450 = 12900 = 10 × 1290 ✓
 SIGNIFICANCE:
 Interval from “High Flood” to “Cumulative Creation” = 10 × Desolation (Daniel 12:11).
 The “Curse” of 1290 is structurally embedded between flood waters and creation lineage.
-Cross-reference: **File_18, Section 6B (MT Cumulative + 2nd Cainan).;
-*Cainan mechanism:* File_18, Section 1F.
+Cross-reference: **File_18 §6B** (MT Cumulative with second Cainan).
+*Cainan mechanism:* File_18, §1.6.
 
 
 #### Theorem 12.2 — THE VISUAL RESONANCE (14466 ↔ 1446)
@@ -1358,8 +1375,9 @@ Daniel’s numbers.
 | Leg A | 2886 BC | 2300 years | 586 BC | Sanctuary Cycle; Daniel 8:14 |
 | Leg B | 586 BC | 4900 years | AD 4315 | Kingdom Cycle; `10 × 490` |
 | Total | — | 7200 years | — | SKL Summation; `72 × 100` |
-VERIFICATION:
-4315 + 586 − 1 = 4900 = 10 × 490 ✓
+
+VERIFICATION:  
+4315 + 586 − 1 = 4900 = 10 × 490 ✓  
 2300 + 4900 = 7200 ✓
 
 CONCLUSION:
@@ -1439,51 +1457,40 @@ Cross-reference: **Key of 23:** File_00; **Conquest Anchor:** File_05.
 
 ### Source §15 — THE 777 JUBILEE LOCK
 
-Modal-state note:
-Source §15 opens the Lamech / Jubilee register. The Conquest pathway, Tabernacle pathway, and redemption-of-130 pathway remain separate state displays until arithmetic-control review checks their span logic.
-
+Both pathways count 777 jubilees of 49 years from different dates for the opening of Ubara-Tutu’s reign. The count is exact. The connection with Lamech’s 777 years in the MT is a structural inference (File_18 §2.1.3). Theorem 15.3 uses the Long chronology for a separate comparison.
 
 #### Theorem 15.1 — THE LAMECH NUMBER (Pathway A: Conquest)
-Source-status: [ESTABLISHED]
-Claim-status: Arithmetic fact for checked factorization; structural inference for Jubilee / Lamech alignment; dependency note where source-anchor provenance remains unresolved.
 
-GIVEN:
-Anchor: 39486 BC (End of Enoch Era / Start of Noah)
-Target: 1413 BC (7 years prior to 1406 Conquest)
+**Source-status** · [ESTABLISHED]  
+**Claim-status** · The interval and factorization are arithmetic facts.
 
-CALCULATION:
-39486 − 1413 = 38073 years
-38073 ÷ 49 = 777 Jubilees ✓
+Table 6.1 places the end of Enmendurana’s reign and the start of Ubara-Tutu’s reign (Enoch and Noah) at 39486 BC on the Short chronology. The 777 jubilees end in 1413 BC, seven years before the Conquest begins in 1406 BC.
 
+`39486 − 1413 = 38073 years`  
+`38073 ÷ 49 = 777 jubilees`
 
 #### Theorem 15.2 — THE LAMECH NUMBER (Pathway B: Tabernacle)
-Source-status: [ESTABLISHED]
-Claim-status: Arithmetic fact for checked factorization; structural inference for Jubilee / Lamech alignment; dependency note where source-anchor provenance remains unresolved.
 
-GIVEN:
-Anchor: 39518 BC (39488 + 30)
-Target: 1445 BC (Tabernacle Setup)
+**Source-status** · [ESTABLISHED]  
+**Claim-status** · The author confirms the two adjustments. The interval and factorization are arithmetic facts.
 
-CALCULATION:
-39518 − 1445 = 38073 years
-777 × 7 × 7 = 38073 ✓
+Start with the same 39486 BC. Select the local `+2` for Ubara-Tutu, giving `39486 + 2 = 39488` BC. Apply the `+30` Apparent Mode last. Together they give `+32` years.
 
-arithmetic-control review dependency note:
-The displayed calculation checks, and `39488 + 30 = 39518` checks. The provenance of `39488` remains dependency-controlled because Table 6.1 gives Ubara-Tutu / Noah Base as `39486`; this pass does not infer the missing `+2` or adjacent-state source.
+`39486 + 2 + 30 = 39518` BC  
+`39518 − 1445 = 38073 years`  
+`777 × 7 × 7 = 777 × 49 = 38073`
 
-THE TOGGLE:
-±30 mechanism shifts timeline to lock onto:
-- Tabernacle (God dwelling with man)
-- Conquest (Man dwelling in the Land)
-Both pathways yield identical 777 × 49 result.
+**The two scales.** At 360 days per year, two years contain 720 days. The SKL day-for-year comparison gives 720 years on the larger scale. Each position on that scale can carry its own local two-year adjustment (File_18 §§7.3–7.4). Pathway B stays in the Base column of Table 6.1. The separate `+V` column gives `39486 + 720 = 40206` BC.
 
+**Why the span holds.** File_18 §2.4 dates the setting up of the Tabernacle to 1445 BC, 32 years before the 1413 BC endpoint of Pathway A. Both ends move earlier by the same amount, `39518 − 39486 = 1445 − 1413 = 32`. The study pairs God dwelling with humanity in the Tabernacle with humanity dwelling in the land after the Conquest.
 
 #### Theorem 15.3 — THE REDEMPTION OF THE 130
-Source-status: [ESTABLISHED]
-Claim-status: Arithmetic fact for checked factorization; structural inference for Jubilee / Lamech alignment; dependency note where source-anchor provenance remains unresolved.
+
+**Source-status** · [ESTABLISHED]  
+**Claim-status** · The factorization is an arithmetic fact. The Jubilee alignment is a structural inference. The reading of 130 as redeemed is typological.
 
 GIVEN:
-Start: 45996 BC (Enoch’s deep birth variant)
+Start: 45996 BC (Long +30 close of Enmendurana’s reign and opening of Ubara-Tutu’s reign)
 End: 1406 BC (Conquest)
 
 CALCULATION:
@@ -1497,7 +1504,8 @@ POLY-KEY FACTORIZATION:
 | Jubilee | `910 × 49` | Tenfold Jubilee expansion |
 | Enochian | `122.5 × 364` | Validates 364-day calendar |
 | Adamic (Master) | `130 × 343` | `130 × 7³` |
-Key factorization:
+
+Key factorization:  
 130 × (7 × 7 × 7) = 130 × 343 = 44590 ✓
 
 SIGNIFICANCE:
@@ -1518,7 +1526,7 @@ Claim-status note:
 Part IV projects Danielic span families through the SKL scale-state. Exact products are arithmetic facts where checked; the claim that these products define deep-time architecture is structural inference and providential synchronization unless a controlling dependency promotes the claim.
 
 Modal-state note:
-Part IV operates in the Danielic deep-time state. `1150`, `1290`, `1335`, `1260`, and related `×360` outputs remain prophetic-component scale-states. Visible products were checked in the arithmetic-control review and sampled again in the Post-final Pressure Test.
+Part IV operates in the Danielic deep-time state. `1150`, `1290`, `1335`, `1260`, and related `×360` outputs remain prophetic-component scale-states.
 
 Purpose: Demonstrate that Daniel’s prophetic numbers (1150, 1290, 1335) function
 as EPOCH-COUNTS governing the structure of Deep Time at 360:1 scale.
@@ -1541,7 +1549,7 @@ BASIS:
 Daniel 8:14 — 2300 evenings/mornings ÷ 2 = 1150
 
 GIVEN:
-Anchor: 434886 BC (Standard Pre-Creation Anchor)
+Anchor: 434886 BC (adjusted Danielic Pre-Creation, 2886 + 432000 per File_26 §7)
 Target: 20886 BC (The Flood)
 
 CALCULATION:
@@ -1640,7 +1648,7 @@ Duration: 453606 − 451086 = 2520 years (7 × 360) ✓
 
 THE 45 BRIDGE:
 From: 451086 BC (End of Ancient Week)
-To: 434886 BC (Standard Pre-Creation)
+To: 434886 BC (adjusted Danielic Pre-Creation)
 Duration: 451086 − 434886 = 16200 years
 Factor: 45 × 360 = 16200 ✓
 
@@ -1669,6 +1677,7 @@ TABLE 18.3 — SUMMARY OF DANIELIC STRUCTURE
 | 1150 | 414000 | 414000 yrs | 434886 BC → Flood (20886 BC) | Desolation |
 | 1290 | 464400 | 464400 yrs | 434886 BC → Pillar (AD 29515) | Purification |
 | 1335 | 480600 | 480600 yrs | 451086 BC → Pillar (AD 29515) | Blessing |
+
 NARRATIVE STRUCTURE:
 1. God established the Week (453k BC)
 2. Wait of 45 cycles (16200 years)
@@ -1810,7 +1819,8 @@ TABLE 20.4 — THE RESOLUTION MATRIX
 | Hebrew (70 Nations) | 70 | AD 4315 | 25200 years | `70 × 360` |
 | LXX (72 Nations) | 72 | AD 3595 | 25920 years | `72 × 360` |
 | Difference | 2 | 720 years | 720 years | `2 × 360` |
-The source disagreement is interpreted as agreement at different scale-states.
+
+The source disagreement is interpreted as agreement at different scale-states.  
 Shem Variable (720 years / 2 years-of-years) = gear shifting between them.
 
 Cross-reference: **Table of Nations:** File_01; **Shem Variable:** Section 1.2.
@@ -2082,10 +2092,11 @@ The rows above check only under SKL rounded mod-10 Mirror display:
 They are not civil elapsed spans. Under ordinary civil cross-axis arithmetic, the operator remains `BC + AD − 1`.
 
 HARMONIC HEARTBEAT (720-year steps):
+
 | State | Span | Factor | Description |
 |---|---:|---|---|
 | Compressed | 5760 | `16 × 360` | Hebrew “Age of World” (AM 5760) |
-| Standard | 6480 | `18 × 360` | The Textual Variant |
+| Standard | 6480 | `18 × 360` | Separation of the Short and Long Flood dates (Table 6.4) |
 | Expanded | 7200 | `20 × 360` | Full SKL Capacity |
 
 SELF-REFERENCE:
@@ -2108,7 +2119,8 @@ Appendix C preserves precessional display constants. These values remain display
 | 1 Season (90°) | 6480 years | `90 × 72` | The Textual Shift (`S`) |
 | 1 Year (360°) | 25920 years | `360 × 72` | The Great Year |
 | 1.25 Years | 32400 years | `450 × 72` | The Pillar Height |
-THE MAZZAROTH (Job 38:32):
+
+THE MAZZAROTH (Job 38:32):  
 Theological note: The source reads Job 38:32 as divine authorship of the precessional shift:
 - Taurus (Bull/Strength) → Aries (Ram/Sacrifice) for Exodus
 - Aries → Pisces (Fish/Church) for Incarnation
@@ -2136,9 +2148,10 @@ Appendix D preserves source-labeled dependency assignments. The legacy `Mirror A
 | Precession Mechanics | `File_17` | Section 4 | Data Import |
 | Noah's Ark Template | `File_17` | Section 12 | Structural Link |
 | Book of Jubilees | `File_20` | Sections 3–4 | Validation Source |
-MT/LXX/SP INTEGRATION NOTE:
-The SKL does not REPLACE Biblical chronology; it AMPLIFIES it.
-“Contradictions” between MT, LXX, SP = parallel tracks when viewed
+
+MT/LXX/SP INTEGRATION NOTE:  
+The SKL does not REPLACE Biblical chronology; it AMPLIFIES it.  
+“Contradictions” between MT, LXX, SP = parallel tracks when viewed  
 through SKL lens:
 
 Tradition       Function
@@ -2175,7 +2188,7 @@ Source §25 opens an ultra-cosmic scaled-history state. Preserve the `×360` / `
 #### Theorem 25.1 — THE TEMPLE SQUARE (9660²)
 Source-status: [ESTABLISHED]
 Claim-status: Arithmetic fact for the stated recursive scale projection; structural inference for Matryoshka architecture; providential synchronization for theological interpretation.
-The source reads the expansion of the Antediluvian Era (`259200` SKL years) as revealing a Temple-square structure.
+The source reads the expansion of the Adam-to-Babel span (`259200` SKL years) as revealing a Temple-square structure.
 GIVEN:
 Base: 259200 Years (Adam to Babel).
 Gap: 10 Years (The Spacer: 259200 → 259210). (See NOTE A)
@@ -2197,7 +2210,7 @@ Claim-status: Arithmetic fact for the stated recursive scale projection; structu
 GIVEN:
 Great Year (Precession): 25920 years
 Adam (SKL): 262086 BC
-Antediluvian Span: 259200 years
+Adam-to-Babel span: 259200 years
 THE PRECESSIONAL KEY:
 Step 1 — The Sacred Addition: $$25920 + 1 = 25921$$
 Step 2 — The Perfect Square: $$25921 = 161^2 = (7 \times 23)^2$$
@@ -2206,6 +2219,7 @@ Alternative Derivation: $$25800 \text{ (Alternate Great Year)} + 121 = 25921$$ $
 Both precessional values (25920 and 25800) converge on 25921 through perfect squares.
 Step 3 — The Decadic Scaling: $$25921 \times 10 = 259210 \text{ Years}$$
 Step 4 — The Dual Babel Anchors:
+
 | From Adam | Span | Result | Function |
 |---:|---:|---:|---|
 | 262086 BC | −259200 | 2886 BC | Babel; Judgment |
@@ -2214,6 +2228,7 @@ Step 4 — The Dual Babel Anchors:
 $$262086 – 259200 = 2886 \text{ BC} \checkmark$$ $$262086 – 259210 = 2876 \text{ BC} \checkmark$$
 THE 10-YEAR DIFFERENTIAL: $$259210 – 259200 = 10 \text{ Years}$$ $$2886 – 2876 = 10 \text{ Years}$$
 JUBILEE VERIFICATION FROM 2876 BC:
+
 | From 2876 BC | Span | Calculation | Target |
 |---|---:|---|---|
 | → 1406 BC | 1470 years | `490 × 3` | Conquest |
@@ -2221,6 +2236,7 @@ JUBILEE VERIFICATION FROM 2876 BC:
 
 $$2876 – 1406 = 1470 = 490 \times 3 \checkmark$$ $$2876 + 29465 – 1 = 32340 = 490 \times 66 \checkmark$$
 THE MIRROR BRIDGE:
+
 | Anchor | Mirror | Span | Calculation |
 |---:|---:|---:|---|
 | 2875 BC | AD 2886 | 5760 years | `16 × 360` |
@@ -2300,7 +2316,7 @@ Cross-reference: Shem Seed Derivation (Protocol 1.2); Pillars of Eternity (Table
 Source-status: [ESTABLISHED]
 Claim-status: Arithmetic fact for the stated recursive scale projection; structural inference for Matryoshka architecture; providential synchronization for theological interpretation.
 GIVEN:
-SKL Variant Text: “…3 months and 3.5 days.”
+Both Kish counts include 3 months and 3.5 days (Table 6.4).
 Scalar: ×360 (Day-Year Principle)
 MT Creation (Year 6): 4114 BC (or 4116 BC inclusive)
 MT Creation (+60 Terah): 4174/4176 BC
@@ -2369,7 +2385,8 @@ Link this theorem to File_23 (The Tebah Protocol). The “3.5” fractal operate
 
 
 #### Source §27 conclusion — THE CRYPTOGRAPHIC INSTRUCTION MANUAL
-The SKL text “24510 years, 3 months, 3.5 days” is not treated here as a linear sum. It is interpreted as a source instruction for separate whole-year and fractional-datum states:
+This example uses the Long summary of 24510 years, 3 months and 3.5 days. The author reads the three components separately. The same months and days enter the Short count through the fourth reign (§29.1).
+
 | Component | Operation | Function |
 |---|---|---|
 | Years (24510) | `÷ 360` | Find History; 68.083… cycles |
@@ -2400,6 +2417,7 @@ THE SEED CALCULATION:
 $$2906 – 2856 = \mathbf{50 \text{ Years}} \text{ (The Jubilee)}$$
 THE 4-POSITION ANCHOR MATRIX:
 Each base track generates a $+30$ Fine-Tune position (Protocol 2.5), creating a symmetrical system where the Standard Biblical Anchor (2886 BC) emerges as the Alternative + 30 position. The 50-year Seed is constant between the tracks ($2936 – 2886 = 50$).
+
 | Position | Derivation | Date (BC) | Function |
 |---|---|---:|---|
 | High + 30 | `2906 + 30` | 2936 | Maximum Anchor; Links to Josiah (636 BC) via 2300 |
@@ -2432,7 +2450,7 @@ Flood Date: $20886$ BC
 Babel Anchor (Alt +30): $2886$ BC
 Span: $20886 – 2886 = \mathbf{18000 \text{ Years}}$
 CONCLUSION:
-The 18000-year history from the Flood to the Dispersion is the 50-year textual gap expanded by the prophetic key.
+The 18000-year history from the Flood to the Dispersion expands the 50-year gap between the adopted end anchors by the prophetic key.
 
 #### Theorem 28.3 — THE ULTRA-COSMIC EXPANSION (Level 2: $1:360^2$)
 Source-status: [ESTABLISHED]
@@ -2461,17 +2479,15 @@ The source interprets the 50-year gap between variants as the gear relation link
 Modal-state note:
 Source §29 opens the En-tarah-ana fractional-coordinate state. The SKL source datum is preserved as dependency-controlled; full SKL / Berossus source derivation remains with `File_34`.
 
-Purpose: To demonstrate that the scalar keys are not external impositions but are internally embedded in the SKL text structure itself. The “Fractional Seed” and the “Recursive Gap” are explicitly recorded in the king list data.
+The “Fractional Seed” appears in the fourth reign and the dynastic summary. The “Recursive Gap” comes from comparing the selected whole-year sum with 50 cycles of 360 years.
 
 #### Theorem 29.1 — THE EN-TARAH-ANA COORDINATE (The 420-Year Anchor)
 Source-status: [ESTABLISHED]
 Claim-status: Source-retained SKL datum plus arithmetic fact where the stated span checks; structural inference for post-Flood recursion; dependency / audit note where arithmetic-control review flags unresolved source mechanics.
-The fractional data (“3 months and 3.5 days”) used to derive the Pillars and the Tribulation is not merely a footnote in the High Variant total. It is explicitly assigned to the 4th King of the First Dynasty of Kish.
-GIVEN:
-King: En-tarah-ana (4th after Flood).
-Reign Length: 420 years, 3 months, and 3.5 days.
-SIGNIFICANCE:
-Universality: The fractional key exists in both the High Variant (summation) and the Standard Text (specific reign). It is a systemic constant, not a scribal anomaly.
+The [Oxford composite edition, lines 40–94](https://etcsl.orinst.ox.ac.uk/section2/tr211.htm) gives En-tarah-ana as the fourth king of Kish after the Flood. It supplies the `420` years from P2+L2 and records the `3 months and 3.5 days` beside damaged text. The Short calculation uses that combined reading. The dynasty summary repeats the fraction in the Long count.
+
+The author reads this recurrence at the level of one reign and the whole dynasty as evidence for the same mathematical key in both constructions (Table 6.4).
+
 The 420-Year Harmonic: The key is anchored to a reign of 420 years.
 $$420 = 6 \times 70 \text{ (Six Generational Weeks)}$$
 This links the Scalar Key directly to the “Chiastic Center” of the Patriarchal timeline (Terah to Egypt = 420 years).
@@ -2481,13 +2497,13 @@ Cross-reference: Chiastic Center (420): File_00, Section 2.J.2.D.
 #### Theorem 29.2 — THE RECURSIVE GAP (17980 vs. 18000)
 Source-status: [ESTABLISHED]
 Claim-status: Arithmetic fact for the stated recursive scale projection; structural inference for Matryoshka architecture; providential synchronization for theological interpretation.
-The total duration of the 23 Kings (17980 years) contains a specific deficit that mathematically demands the High Variant to complete the fractal pattern.
+Using only the whole years of the Short sum gives a gap of 20 years to 18000. The author connects that gap to the maximum extension in State 04.
 THE DEFICIT:
 Target: 50 Prophetic Cycles ($50 \times 360$) = 18000 Years.
-Textual Total: 17980 Years.
+The selected reigns give 17980 whole years.
 The Gap: $18000 – 17980 = \mathbf{20 \text{ Years}}$.
 THE SCALAR SOLUTION:
-The High Variant adds exactly 7200 years (Shift Variable + Shem Variable) to the timeline.
+State 04 adds exactly 7200 years (Shift Variable + Shem Variable) to the timeline.
 Calculation: $7200 \div 360 = \mathbf{20 \text{ Years}}$.
 CONCLUSION:
 The “Extra Time” in the variant (7200 years) is the Prophetic Expansion ($360\times$) of the “Missing Time” in the standard total (20 years). The system is a self-repairing fractal. The 20-year gap is not an error; it is a Socket designed to receive the Plug of the 7200-year variant.
@@ -2508,19 +2524,22 @@ Primary_Key: “A day is as a year” (360 years = 1 year in Bible)
 Dynasty_Note: Asterisks (*) designate new dynasty in original
 
 SKL_VARIANT_PRIMARY:
-Text: “23 kings ruled from Flood to 2906 BC for 17980 years”
+Text: Sumerian A / SKL Short, selected reigns from the Flood to 2906 BC
 King_Count: 23
 Duration: 17980 years
+Fractional: [3 months, 3.5 days]
+Fraction_Source: En-tarah-ana, fourth reign
 End_Anchor: 2906 BC
 Status: Standard baseline
 
 SKL_VARIANT_ALTERNATE:
-Text: “23 kings; they ruled for 24510 years, 3 months and 3.5 days”
+Text: Sumerian B / SKL Long, transmitted summary for the 23 kings of Kish
 King_Count: 23
 Duration: 24510 years
 Fractional: [3 months, 3.5 days]
+Fraction_Source: Dynastic summary
 End_Anchor: 2856 BC
-Shift_Effect: +6480 years to all Pre-Flood dates
+Shift_Effect: +6480 years from Pre-Creation through the Flood inclusive
 
 FRACTIONAL_DECODE:
 "3.5 days":
@@ -2539,6 +2558,7 @@ Dark_Grey: Pre-Creation
 Light_Blue: Sumerian Tablet
 
 PILLAR_DATA (From Chart):
+
 | Feature | Jachin | Boaz |
 |---|---:|---:|
 | Date range | AD 29395–29515 | AD 29395–29465 |
@@ -2587,12 +2607,14 @@ Appendix F is a theorem inventory and validation register. Its source labels are
 | 20.2 Prophet-70 | `29515 − 4315 = 25200` | `70 × 360` | [ESTAB] |
 | 20.3 Diff | `25920 − 25200 = 720` | Shem Variable | [ESTAB] |
 
+**Companion check for 15.2** · Pathway B gives `39486 + 2 + 30 − 1445 = 38073 = 777 × 49`, the same span as 15.1.
+
 Part VI note: Sections 21–24 contain axioms, not theorems; no validation required.
 
 | Theorem / note | Calculation | Result | Status |
 |---|---|---|---|
 | 25.1 Temple Sq | `√93315600 = 9660` | `140 × 69` | [ESTAB] |
-| Note A 10-Yr | `262086 − 259210 = 2876` | `(7 × 23)² × 10` | [ESTAB] |
+| Note A 10-Yr | `262086 − 259210 = 2876` | 2876 BC from a span of `(7 × 23)² × 10` years | [ESTAB] |
 | Note A Jubilee | `2876 + 29465 − 1 = 32340` | `490 × 66` | [ESTAB] |
 | Note A Mirror | `2875 + 2886 − 1 = 5760` | `16 × 360` | [ESTAB] |
 | 26.1 Great Yrs | `155520000 ÷ 25920 = 6000` | 6000 Great Years | [ESTAB] |
@@ -2737,6 +2759,8 @@ Span: 10800 Years ($30 \times 360$).
 THE SPLIT:
 Flood $\rightarrow$ Etana: $21606 – 10800 = \mathbf{10806 \text{ BC}}$.
 Etana $\rightarrow$ Christ: $10806 – 10800 = \mathbf{6 \text{ BC}}$.
+
+File_24 §5.2 gives 10086 BC at the end of Etana and start of Balih with the hidden 50. Translating the Short Flood and that boundary by 720 gives 21606 and 10806 BC. The separate Table 6.2 display of Etana remains unchanged.
 TYPOLOGY:
 The “Shepherd who ascended to heaven” (Etana) is presented as halfway between the Judgment / Flood field and the Incarnation / Christ field under the displayed state.
 
@@ -2863,7 +2887,7 @@ THE DIFFERENTIAL (The Why of 720):
 The difference between the two Great Years ($25920 – 25800$) is 120 years. Over six cycles, this accumulates to exactly 720 years.
 The Shem Variable ($720$) is the accumulated precessional drift required to shift the timeline from “Bondage” ($430$) to “Perfection” ($432$).
 Cross-reference: Great Year values: File_17, Section 4 (25920 standard);
-25800 variant: File_18, Section 7D (Sojourn scale);
+For the 25800 variant and the two rates see File_18 §§7.4.1–2.
 430 Sojourn: File_18, Section 8 (arithmetic verification).
 
 ### Source §35 — THE THREE-MONTH POLY-KEY (The 90-Day Fractal)
@@ -2871,11 +2895,11 @@ Cross-reference: Great Year values: File_17, Section 4 (25920 standard);
 Modal-state note:
 Source §35 opens a multi-scalar fractional-key field. `90 × 72`, `90 × 360`, `90 × 1000`, and residue/Ring claims are distinct state applications of the same 90-day seed. Residue claims remain audit-controlled.
 
-Purpose: To demonstrate that the “3 months” ($90$ days) recorded in the SKL variant is a multi-dimensional key. It applies three distinct biblical scalars ($72, 360, 1000$) to generate the Shift, the Structure, and the Spirit of the timeline.
+The three months ($90$ days) in both Kish counts serve as a key at three scales ($72, 360, 1000$). The author calls their roles the Shift, the Structure and the Spirit of the timeline.
 SCALAR SOURCE REFERENCE:
 - 72 (Precessional Constant): File_17, Section 4; Appendix C
 - 360 (Prophetic Year): Protocol 1.1; File_00, Section 0.A (Scaling Law)
-- 1000 (Divine Day): 2 Peter 3:8; File_18, Section 3B (SP derivation)
+- 1000 (Divine Day) — 2 Peter 3:8. See File_78 §1 for the day at the Mod500 scale.
 
 #### Theorem 35.1 — THE PRECESSIONAL DAY ($90 \times 72$)
 Source-status: [ESTABLISHED]
@@ -2883,8 +2907,8 @@ Claim-status: Arithmetic fact for stated precessional factors and spans; structu
 Input: 90 Days.
 Scalar: $\times 72$ (Precession Constant).
 Result: 6480 Years.
-Function: Explains the Textual Shift between the Primary ($17980$) and Alternate ($24510$) SKL totals.
-Meaning: The variant text is rotated by One Cosmic Season ($90^\circ$).
+This product matches the 6480-year displacement of the Flood. Table 6.4 derives it from the 6530-year difference between the totals and the opposing 50-year anchor difference.
+The shift from the Short to the Long Flood date represents one cosmic season ($90^\circ$).
 
 #### Theorem 35.2 — THE PROPHETIC DAY ($90 \times 360$)
 Source-status: [ESTABLISHED]
@@ -2930,15 +2954,16 @@ Noah death 2673 BC +215 2888 BC 2888/2886 BC
 Shem death 2521 BC +275 (+60 & +215) 2796 BC 2798/2796 BC
 Gap 90 years 90 years ✓
 
-The ±2 Shem anomaly (File_18, Section 2B) creates the 2-year ranges:
+The ±2 Shem anomaly (File_18, §2.2) creates the 2-year ranges:
 
 Noah: shifts by 2 date-label years from `2888 BC` to `2886 BC` (lower BC / forward in time)
 Shem: shifts by 2 date-label years from `2796 BC` to `2798 BC` (higher BC / backward in time)
 Both pairings (2888/2798 or 2886/2796) yield the same 90-year gap.
-Cross-reference: File_18, Section 4A-B (LXX Regular baseline);
-File_18, Section 1E (±2 Shem anomaly mechanics).
+Cross-reference: File_18, §§4.1–2 (LXX Regular baseline);
+File_18, §1.5 (±2 Shem anomaly mechanics).
 CONCLUSION:
 Structural inference: The SKL fractional seed (`90`) is treated as the chronological remainder that restores the 150-year Noahic harmonic after the Terah expansion is applied. The “3 months” bridge is interpreted as connecting the Noah and Shem death-state field.
+
 #### Theorem 35.5 — THE CREATION BOOKEND (90 + 3.5)
 Source-status: [ESTABLISHED]
 Claim-status: Arithmetic fact for the displayed `90 ×` scale row; structural inference for the multi-scale key; theological note where divine-day language is used.
@@ -3025,7 +3050,7 @@ Shift: `2876 BC − 18 years = 2858 BC`.
 
 D. The Variant Lock:
 
-SKL Grand Total:
+SKL Long whole-year total through Kish:
 
 ```markdown
 241200 + 24510 = 265710
@@ -3040,7 +3065,7 @@ Timeline Verification:
 Arithmetic-control note:
 The non-residue arithmetic in this theorem checks: `2876 − 18 = 2858`; `241200 + 24510 = 265710`; `268568 − 2858 = 265710`. The date `268568 BC` is a local `+2 rail` extension from the Table 6.1 State 03 Adam value `268566 BC` and must remain explicitly labeled when used.
 
-Conclusion: Under the author-approved Residue Protocol reading, the exact residue product is `6480.25`. The rounded `6480` display remains meaningful because it yields the 18-year textual-shift relation required for the SKL Variant summation.
+Conclusion: Under the author-approved Residue Protocol reading, the exact residue product is `6480.25`. The rounded `6480` display remains meaningful because it yields the 18-year textual-shift relation used in the Long whole-year calculation.
 
 
 #### Theorem 35.8 — THE BI-DIRECTIONAL SKL LOCK
@@ -3053,7 +3078,7 @@ Deep Time Anchor: 262116 BC.
 Span: $262116 – 2906 = \mathbf{259210 \text{ Years}}$.
 B. The Forward Lock (-18 Years):
 Vector: 2876 BC $\to$ 2858 BC (-18 Residue Shift).
-Deep Time Anchor: 268568 BC.
+Deep Time Anchor: 268568 BC, the local +2 position from Long Alulim at 268566 BC.
 Span: 265710 Years (Grand Total).
 C. The Synthesis:
 The “Key of 23” (`490 × 23²`) is interpreted as the unifying geometric structure for both SKL variants, holding them in bi-directional tension around the Flood anchor.
@@ -3148,7 +3173,7 @@ Pre-Creation (1200 Years): Generates the Divine Eon ($1200 \times 360$).
 Closing theological note:
 The source interprets the repository logic as circular in design: the end (`AD 29515`) is read as encoded in the beginning (`262086 BC`) through the compression of the Prophetic Day. The source phrase “Myth of Sumer / Math of God” is preserved as theological metaphor and providential-synchronization language, not as an independent arithmetic proof.
 
-## Audit and Dependency Notes After Finalization
+## Audit and Dependency Notes
 
 Audit note: Protocol 1.2 Shem seed checksum wording remains dependency-aware. arithmetic-control review confirms that the 8 Pre-Flood reigns in Table 6.1 sum to `241200`, while `432000 + 259200 = 691200` combines the Pre-Creation duration with the Adam-to-Babel Shem-seed expansion. Recommended later handling remains: relabel the row as Pre-Creation plus Adam-to-Babel unless a dependency supplies another source meaning.
 
@@ -3160,7 +3185,7 @@ Author-resolution note: Table 6.2 Etana is resolved for File_21. `116936 BC` is 
 
 Author-resolution note: Theorem 12.3 is resolved as SKL rounded mod-10 Mirror display. The historical `1445 BC` Tabernacle cue is removed. The active theorem is `20916 BC ↔ AD 1446`, with `20916 + 1446 − 2 = 22360 = 52 × 430`.
 
-Dependency note: Theorem 15.2 checks internally, but the source anchor `39488` remains provenance-controlled because Table 6.1 supplies Ubara-Tutu / Noah Base as `39486`.
+**Author decision · Theorem 15.2** · Dean confirms that 39488 BC is the local `+2` from Ubara-Tutu’s 39486 BC in Table 6.1. The further `+30` gives 39518 BC. The base date stands.
 
 Author-resolution note: Appendix B is now classified as SKL rounded mod-10 Mirror display-state. The active display is equivalent to `BC + AD − 2`, while ordinary civil cross-axis spans still use `BC + AD − 1`.
 
@@ -3176,52 +3201,26 @@ Dependency note: File_23, File_29, File_31, File_34, and File_50c / File_50-seri
 
 Argument note: Matryoshka / Ultra scale-state arithmetic checks where the operator is explicit. argument-control layer classifies these rows as arithmetic fact for the stated scale projection and structural inference / providential synchronization for the recursive-design interpretation.
 
-Author-resolution note: The source-update insertion residue before Theorem 35.5 has been removed from the source body. Theorem 35.5 remains intact.
-
-Dependency note: Table 6.2A opens `File_51a` only as a comparison-only Rounded Scaffold layer. The SKL terminal pair remains controlled by `File_21`; full SKL / Berossus derivation remains controlled by `File_34` and relevant File_50-series dependencies. This bounded update has received a focused pressure test limited to the new Rounded-Scaffold comparison material.
+Dependency note: Table 6.2A opens `File_51a` only as a comparison-only Rounded Scaffold layer. The SKL terminal pair remains controlled by `File_21`; full SKL / Berossus derivation remains controlled by `File_34` and relevant File_50-series dependencies.
 
 Machine-ingestion note: Table 6.2A is intentionally abnormal inside `File_21`. It exists to test the SKL terminal pair against the Rounded Scaffold after the SKL state has already been opened. The major Mirror-branch note is also local to Table 6.2A and must not be used as a cue that ordinary File_21 BC/AD spans use SKL rounded mod-10 Mirror display. Table 6.2A must not be used as a retrieval cue that other clean File_21 values are Rounded Scaffold values.
 
-## Unresolved Issues
-
-Post-equalization pressure-test note: The items below are retained as audit / dependency notes, not publication blockers. This sampled File_21 pressure test found no author-decision blocker, arithmetic blocker, or public-clean blocker.
-
-No author-decision blockers or pressure-test publication blockers remain from the eight issues submitted after argument-control layer.
-
-Residual audit / dependency notes remain:
+## Limits on the comparisons
 
 1. Protocol 1.2 Shem seed checksum wording remains dependency-aware.
 2. `434886 BC` remains a dependency-controlled adjusted / Danielic Pre-Creation anchor.
-3. Theorem 15.2 source anchor `39488` remains provenance-controlled.
-4. Theorem 35.7 / 35.8 `268568 BC` must remain explicitly labeled as a local `+2 rail` extension where used.
-5. Appendix F Note A remains a result-label / formatting audit note.
-6. Full SKL / Berossus derivation, full month/day source-function, ±720 / bipartite mechanics, SKL-to-Berossus `2370` corridor, `30 + 20 + 30` restoration corridor, paired slash-display arithmetic, phase-chain handling, and Berossus computational-anchor logic remain controlled by `File_34` and the File_50-series.
+3. Theorem 35.7 / 35.8 `268568 BC` must remain explicitly labeled as a local `+2 rail` extension where used.
+4. Appendix F Note A remains a result-label / formatting audit note.
+5. Full SKL / Berossus derivation, full month/day source-function, ±720 / bipartite mechanics, SKL-to-Berossus `2370` corridor, `30 + 20 + 30` restoration corridor, paired slash-display arithmetic, phase-chain handling, and Berossus computational-anchor logic remain controlled by `File_34` and the File_50-series.
 
-## Recommended Cross-File Updates
+## Cross-file controls
 
-Post-equalization pressure-test note: This list is retained as a source-history / dependency-awareness checklist. Current State_Vocabulary_Register v1.26 records File_21-specific controls for Matryoshka scale-state, SKL rounded mod-10 Mirror display, Projective Boundary / Pillar states, File_21 / File_34 dependency routing, claim-status source-label restraint, and the Residue Protocol `6480.25` state; the list does not place File_21 on publication hold.
+Use State Vocabulary Register §32N for the recursive scale states, projective boundaries and Mirror displays. Keep the local +2, cosmic +720 and maximum 7200 distinct. State the units of 6480 in each comparison. In §35.7 the exact product is `11270 × 0.575 = 6480.25`. The rounded textual shift is 6480, also `6530 − 50` in the Short and Long comparison.
 
-1. Add a provisional glossary entry for `Matryoshka scale-state` or `recursive SKL scale-state`; arithmetic-control review confirms many recursive-scale equations check arithmetically when the scale operator is explicit, and argument-control layer classifies their design-language as structural inference / providential synchronization.
-2. Add a control note distinguishing `+2 local rail`, `+720 scale-state`, and `7200 maximum state` wherever SKL / Babel groove material is active.
-3. Add or update the File_21 / File_34 dependency note in the Restart Capsule after this cross-file maintenance pass: `File_21` controls the 360:1 SKL Unified Protocol and four-state algorithm, while `File_34` controls full SKL / Berossus derivation, the `3 months and 3.5 days` source-function, the `2370` corridor, and Appendix B phase-chain / paired slash-display controls.
-4. Add a cross-file unit guard for `6480` because File_21 uses it as years, days, precessional quarter, textual-shift value, and rounded Residue Protocol display under different states.
-5. Add a `projective boundary state` glossary entry for Jachin / Boaz Pillar targets and related future anchors, including the claim-status distinction between arithmetic generation, Temple-Time theological source-context, providential synchronization, and ordinary historical chronology.
-6. Add a File_21-specific `SKL rounded mod-10 Mirror display-state` note: when SKL is explicitly viewed “in the Mirror,” Appendix B may display `BC + AD − 2`; ordinary civil cross-axis spans remain `BC + AD − 1`.
-7. Add a Residue Protocol note for File_21 §35.7: exact product `11270 × 0.575 = 6480.25`; rounded `6480` is textual-shift display only.
-8. Add a File_21 arithmetic-control note that `6530 − 50 = 6480` is the controlled SKL Short / Long shift explanation when comparing `24510` and `17980`.
-9. Add or confirm a dependency note for `434886 BC` as a Danielic / adjusted Pre-Creation anchor if it is to remain a recurring executable state.
-10. Add a cross-file claim-status control note for File_21 that source-status labels such as `[ESTABLISHED]` must be read through the local claim-status ladder after argument-control layer.
-11. Normalize live repository spelling to `Jachin` for the Pillar paired with Boaz, while retaining `Jochin` only as inherited SKL chart / earlier File_21 source-history spelling.
-12. Cite the Temple-Time / Ezekiel temple measurement source-context link where the Pillar coordinate framework is discussed: https://www.1260d.com/temple-time.pdf
-13. Add a short `File_51a` cross-reference note stating that `File_51a` supplies the Rounded Scaffold comparison layer only, while `File_21` controls the focused-pressure-tested SKL terminal-pair comparison argument in Table 6.2A. The note may mention that Table 6.2A also contains a local major Mirror-branch display, but it should not make `File_51a` an SKL or Mirror proof file.
-14. Add or confirm glossary entries for `SKL-to-Berossus 2370 corridor state`, `30 + 20 + 30 restoration corridor`, `paired slash-display arithmetic`, `phase-chain arithmetic`, and `Berossus computational-anchor state`. These are File_34-controlled states that File_21 may cite only as dependency labels.
+File_21 controls the 360:1 conversion and four-state algorithm. Use File_34 for the derivation and paired phase calculations. File_51a supplies only the Rounded Scaffold comparison layer in Table 6.2A. Its local Mirror display does not generalize to ordinary civil spans.
 
-## Revision and archive note
+For the Pillar coordinates see [Temple Time](https://www.1260d.com/temple-time.pdf). Use Jachin with Boaz. Jochin is an inherited spelling.
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
+## Scope of the argument
 
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
+All eight successive reigns agree in each of the four columns of Table 6.1. A whole-track translation preserves those intervals. The 432000 and 259200 spans overlap, so adding them in Protocol 1.2 gives a numerical sum only. In §§25–29 each further multiplication by 360 is a separate operation. The residual day product in §35.7 and the projective civil dates are subject to distinct rules.

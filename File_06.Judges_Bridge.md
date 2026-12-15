@@ -1,30 +1,34 @@
 File: File_06
+
 Title: The Judges Bridge
-Legacy source title: ENTITY_THE_JUDGES.md
-Entity: THE JUDGES
-Classification: The Wilderness Bridge
-UUID: ERA_JUDGES
-Status: Final; pressure tested; File_15 Generational Axiom cross-file update applied; bounded File_64 reciprocal Jephthah / Judges–Sanctuary Nexus update applied July 26 2026; bounded Final File_69 reciprocal pointer applied August 17 2026; bounded Final File_69 August 18 thematic reciprocal extension applied and focused verified August 18 2026.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive; bounded File_69 reciprocal replacement incorporated into the Manifest v22 non-archive release package; no live deployment or external archival capture claimed; bounded File_69 August 18 reciprocal replacement incorporated into the Publication Manifest v23 release package; no live deployment or external archival capture claimed.
-Pressure-test status: Current; publication-clean verification complete; prior pressure-tested status retained; File_15 Generational Axiom cross-file update verified as dependency-label cleanup only; focused reciprocal-routing verification complete July 26 2026 for the File_64 update; no new full pressure test is claimed; focused reciprocal-routing verification complete August 17 2026 for the bounded File_69 pointer; no new full pressure test claimed; focused reciprocal-routing verification complete August 18 2026 for the bounded File_69 August 18 extension; no new full pressure test claimed.
-Reciprocal-routing verification status: Bounded File_64 update applied and focused machine-diff, arithmetic, state-firewall, dependency, Machine Guard, Markdown-structure, and publication-clean checks completed July 26 2026; no new full pressure test was performed for this bounded update; bounded Final File_69 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 17 2026; no new full pressure test; bounded Final File_69 August 18 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 18 2026; no new full pressure test.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; bounded File_64 dependency routing, Jephthah `1107/1106 BC` state clarification, and one File_06 non-collapse Machine Guard only. File_64-specific vocabulary remains pending its own control-document registration. No pre-existing File_06 arithmetic value, Primary anchor, Conquest or Ramesside state, operator definition, sign convention, slash-pair, range, envelope, Mirror protocol, prior Machine Guard, claim-status label, theological claim, or dependency boundary changed; File_69 reciprocal guard registered at State_Vocabulary_Register v1.41 Part D §D.33 and routed through Restart Capsule v11.40; no pre-existing proof-bearing state or Primary anchor changed; File_69 August 18 reciprocal guard registered at State_Vocabulary_Register v1.42 Part D §D.33 and routed through Restart Capsule v11.41; no pre-existing proof-bearing state or Primary anchor changed.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Regular; Cumulative; Rounded; Prophetic; Comparative; Calendar; Theological
+
 Traditions: MT; subordinate Ramesside lens
+
 Canonical source: Markdown
-Primary anchors: 1406n BC; 1400n BC; 1406 BC; 1106 BC; 4116 BC; 1476 BC; 1231 BC; 1261 BC; 1191 BC; AD 30; AD 70; 14011 BC; 1411 BC; 14471 BC; 1871 BC
-Control-comparison anchors: 1399 BC; 1399n BC; 14006 BC; 1406 BC; 1878–1871 BC
-File_64 dependency-controlled comparison anchors: 1407 BC; 1107 BC; 1016 BC; 996 BC; 956 BC
-Supplemental phase anchors: Aaron spring/Nisan birth-label about 1529 BC; Moses spring/Nisan birth-label about 1526 BC; optional Aaron autumn/Tishri retro-shift about 1530 BC; optional Moses autumn/Tishri retro-shift about 1527 BC; plague-period label-state 1447t/1446n BC; Aaron death 1407 BC; Moses death / Conquest begins 1406 BC
-Creation-week comparison anchors: 4122t–4115t BC; 4121n–4114n BC; 14012t–14005t BC; 14011n–14004n BC
-Related files: File_00; File_04; File_15; File_16; File_17; File_18; File_51a; File_54; File_61; File_64; Restart Capsule v11.15; 490d Repository Style Guide v2.5; Project Procedures v3.2; File_69
-Major operators: same-side BC span; civil cross-axis span `BC + AD − 1`; `299 → 300`; `300/299`; `7 × 430`; `1260`; `1290`; `12600 + 300 = 12900`; File_64 post-Jephthah tally `6 + 7 + 10 + 8 + 40 + 20 = 91`; File_64 direct `40 + 299 + 91 = 430`; File_64 explicit `450` and Joshua-extended `490` ledgers by dependency; Aaron/Moses `L = 3.5`; EnvNorm `7`; EnvSpread `7.5`; 10x scale; `0.5 → 5.0`; File_15 ordered endpoint-pair display; generational LCM `LCM(40, 70, 100) = 1400`
-Major modal states: file-identity bridge state; calendar-suffix state; Nisan/Tishri phase-state; Conquest process state; Land Division / Caleb 85 / Sabbath-rest onset state; land-rest envelope `1400n–1399n BC`; File_15 ordered endpoint-pair dependency state; Jephthah east-Jordan speech / accession state by File_64 dependency; west-Jordan `299` Key state by File_64 dependency; inherited `1106 BC` completed-boundary companion state; `299 → 300` component state; File_64 opening / joint / closure `1016 BC` convergence state by dependency; MT Creation Year-6 to Jephthah state; subordinate Ramesside Joshua birth-state; subordinate Ramesside Restoration / Judgment bifurcation; Aaron/Moses three-year birth-label branch; Aaron/Moses `L = 3.5` phase-resolved branch; EnvNorm / EnvSpread envelope state; Leader's Gap 10x scale-state; Creation-week / cumulative Creation-week straddle state; `12600` lock Track A / Track B; Famine Relief / famine-window endpoint state; Joshua-Jesus typological state
-Major claim-status labels: textual datum; source-retained chronology datum; arithmetic fact; structural inference; typological reading; theological note; dependency-controlled; audit note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; prior finalized source; Final post-final pressure-tested File_64; bounded File_64 reciprocal update July 26 2026; listed file dependencies; Repository_Change_Archive (non-controlling history); Final File_69; State Vocabulary Register v1.41; Restart Capsule v11.40; Publication Manifest v22 non-archive release package; Final File_69 August 18 thematic reopening; State Vocabulary Register v1.42; Restart Capsule v11.41; Repository Change Archive v1.51; Publication Manifest v23.
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. The July 26 2026 bounded File_64 update preserves the inherited `1406 BC → 1106 BC = 300`, `12600 + 300 = 12900`, and `4116 BC → 1106 BC = 3010 = 7 × 430` companion states while registering File_64's distinction between the `1107 BC` Jephthah speech / accession state and the `1106 BC` completed-boundary companion. It routes the full `430/450/490` Judges duration-ledger proof and lesser `1016 BC` Judges–Sanctuary Nexus interpretation to File_64. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive; Bounded File_69 reciprocal routing applied August 17 2026; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary; Bounded File_69 August 18 reciprocal routing applied; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary.
+
+Revision basis: Repository_Change_Archive · File_06
 
 # File_06 — The Judges Bridge
+
+**Reading the study.** File_06 §§1–3 compares the conquest and land-rest boundaries with Jephthah’s 300 years, then identifies which boundary yields the Cumulative and MT Year 6 spans.
+
+In §2.1 Jephthah’s speech in 1107 BC comes 300 years after occupation east of the Jordan in 1407 BC and 299 years after the western crossing in 1406 BC, using whole-year labels. The 1106 BC used in §§2.2 and 3 marks the following boundary. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -152,7 +156,6 @@ Arithmetic facts and source-retained chronology data carry the base layer of `Fi
 | §6 | Records the Leader's Gap scale rule | Aaron/Moses three-year branch; `L = 3.5`; EnvNorm / EnvSpread; `0.5 → 5.0`; 10x scale-state |
 | §7 | Records the `12600`-year locks | Track A / Track B cumulative states; corrected Creation-week / cumulative-week straddle; famine-window endpoint dependency |
 | §8 | Lists cross-reference index | dependency tracking |
-| Revision and archive note | Records public-clean archive routing and preservation controls | publication cleanup |
 
 ### 0.3 Terminology controls
 
@@ -275,7 +278,7 @@ Track A, `14011 BC → 1411 BC`, and Track B, `14471 BC → 1871 BC`, are source
 
 Machine Guard [FILE_06 1411 CONQUEST-SIDE TARGET]:
 
-The Track A arithmetic checks only with `1411 BC`: `14011 − 1411 = 12600`. The standard Conquest anchor `1406 BC` produces `14011 − 1406 = 12605` and is therefore not the active endpoint in Track A. Treat `1411 BC` as a source-retained Conquest-side target pending dependency review.
+The Track A arithmetic checks only with `1411 BC`: `14011 − 1411 = 12600`. The standard Conquest anchor `1406 BC` produces `14011 − 1406 = 12605` and is therefore not the active endpoint in Track A. File_56 §0.4 and the State Vocabulary Register §D.17.3 preserve `1411 BC` as the source-retained Track A target. The parallel Day-10 comparison in File_56 uses a different pair, `14001 − 1401 = 12600`. These references identify which endpoint to use. The independent derivation of `1411 BC` is a separate question.
 
 ### 0.6 Arithmetic-control summary
 
@@ -342,7 +345,7 @@ The explicit arithmetic checks under the stated operators if modal states are pr
 | Typological reading | Joshua-Jesus, Restoration, Judgment, Caleb, Famine Relief, or related theological meaning attached to a checked structure. |
 | Theological note | Broader theological interpretation preserved without letting the theology carry the arithmetic burden. |
 | Dependency-controlled | Claim retained because a controlling file supplies or must supply the broader proof, node-class, or operator. |
-| Audit note | Value, state, operator, label, or dependency that remains uncertain or dependency-controlled. No author-decision blocker remains in this Final source. |
+| Audit note | Value, state, operator, label, or dependency that remains uncertain or dependency-controlled. |
 
 Claim-status rule:
 Claim-status labels are used where they prevent confusion between arithmetic, textual basis, structural inference, dependency control, and typological interpretation. They are not attached to every sentence.
@@ -357,7 +360,7 @@ Claim-status labels are used where they prevent confusion between arithmetic, te
 | Arithmetic base | Same-side spans, cross-axis spans, exact ratios, and scale-state checks. | May carry the local computational claim under the stated operator. |
 | Structural inference | Connects the checked spans into Daniel 12, Creation Year-6, Joshua-Jesus, Leader's Gap, and `12600` lock structures. | Supportive and state-controlled; does not override dependency boundaries. |
 | Typological / theological layer | Explains why Joshua-Jesus, Restoration, Judgment, Caleb, and famine-window labels matter. | Preserved as typological reading or theological note; does not carry the arithmetic burden. |
-| Dependency-controlled layer | Uses `File_00`, `File_04`, `File_16`, `File_17`, `File_18`, `File_51a`, and Final `File_64` for fuller proof. | Local file does not re-prove those dependencies. File_64 controls the complete Judges ledger and lesser-Nexus interpretation; remaining items are dependency hygiene, not author-decision blockers. |
+| Dependency-controlled layer | Uses `File_00`, `File_04`, `File_16`, `File_17`, `File_18`, `File_51a`, and Final `File_64` for fuller proof. | Local file does not re-prove those dependencies. File_64 controls the complete Judges ledger and lesser-Nexus interpretation. |
 | Exploratory / macro-fractal layer | Connects the half-year phase-state to Creation-week, cumulative Creation-week, SKL, and precessional scaling. | Preserved only as dependency-controlled context; not load-bearing in `File_06`. |
 
 Argument-control result:
@@ -417,6 +420,8 @@ Conquest / occupation boundary to Jephthah speech, followed by the completed-bou
 
 File_64 source-state clarification:
 Final File_64 identifies `1107 BC` as Jephthah's speech / accession state because Judges 11:26 concerns the east-Jordan territory occupied before the western crossing. It identifies `1106 BC` as the adjacent completed-boundary / cumulative-harmonic companion. The two states are coordinated rather than competing.
+
+The two occupation dates above are whole-year labels. File_64 §2.1 distinguishes the eastern occupation at 1407t BC from the western crossing at 1406n BC. Register §D.34.3 counts two and a half eastern shares and nine and a half western shares. Ten tribal names occur in the west because Manasseh has land on both banks.
 
 Operator note:
 The ordinary same-side span is:
@@ -524,7 +529,7 @@ Node-class note:
 
 | From | Node-class | To | Node-class | Source span | Arithmetic status |
 |---|---|---|---|---:|---|
-| `4116 BC`, MT Creation Year 6, start of Day 6 | Year-6 anchor | `1106 BC`, Jephthah | Judges bridge endpoint | `3010 years = 7 × 430` | `4116 − 1106 = 3010`; `7 × 430 = 3010` |
+| `4116 BC`, MT Creation Year 6, start of Day 6 | Year-6 anchor | `1106 BC`, completed boundary after Jephthah’s speech | Judges bridge endpoint | `3010 years = 7 × 430` | `4116 − 1106 = 3010`; `7 × 430 = 3010` |
 
 Source-retained statement:
 MT Creation Year 6, `4116 BC`, to Jephthah, `1106 BC`, equals `3010 years`, or `7 × 430`.
@@ -613,7 +618,7 @@ Node-class:
 Exact half-year phase-state scaled through 10x display.
 
 Source-retained law:
-The 10x scale converts the `0.5`-year Aaron/Moses Gap into the `5.0`-year Cumulative Creation Gap.
+The 10x scale converts the `0.5`-year seasonal component of the Aaron/Moses gap into the `5.0`-year Cumulative Creation Gap.
 
 Supplemental author-state clarification:
 The Aaron/Moses branch has two legitimate representations. The ordinary Nisan/Nisan branch preserves the three-year Aaron/Moses separation. The phase-resolved priestly branch allows a Tishri retro-shift, especially for Aaron, and preserves `L = 3.5`.
@@ -716,7 +721,7 @@ The paired `+460` relation between Track A and Track B is arithmetic fact. The i
 | Foundational controls | `File_00` |
 | Aaron/Moses luminary straddle | `File_04`; Restart Capsule v11.15 |
 | Prophetic logic | `File_16`; `File_17` |
-| Data verification | `File_18`, §2E, Kings of Judah Baseline |
+| Data verification | `File_18`, §2.5, Kings of Judah baseline |
 | Rounded / cumulative controls | `File_51a` |
 | Joshua birth comparison / later-file style control | `File_54` |
 | Joseph's bones / Joshua inheritance closure | `File_61` |
@@ -735,12 +740,6 @@ The paired `+460` relation between Track A and Track B is arithmetic fact. The i
 |---|---|---|
 | `File_64` | Jephthah, complete Judges duration ledgers, and the lesser `1016 BC` Judges–Sanctuary Nexus | Distinguishes `1107 BC` speech / accession from the inherited `1106 BC` completed-boundary companion; controls the `111/299/410` manifest, direct `430`, explicit `450`, Joshua-extended `490`, opening / joint / closure convergence, and Jerusalem literary synthesis. |
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
-
-The July 26 2026 bounded File_64 update adds reciprocal routing, clarifies the `1107/1106 BC` Jephthah boundary pair, adds File_64 dependency arithmetic to the control ledger, and adds one File_06 non-collapse Machine Guard. It changes no pre-existing File_06 arithmetic value, Primary anchor, Conquest or Ramesside state, sign convention, operator definition, slash-pair, range, envelope, Mirror protocol, prior Machine Guard, claim-status hierarchy, theological claim, or dependency boundary.
+The 299 × 300/299 conversion in §2.1 gives 300 without moving the speech. In §2.3 the direct Judges tally uses 299 with 40 and 91, giving 430. Section 7 preserves 12600 years by shifting both ends first by five then by 460. Neither shifted endpoint is an independent date for the western crossing.

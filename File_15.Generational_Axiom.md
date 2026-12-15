@@ -1,27 +1,34 @@
 File: File_15
-Title: The Generational Axiom
-Entity: Generational Units
-Classification: Foundational Axiom / Authorized Measuring Standards
-UUID: AXIOM_GENERATIONAL_UNITS
-Status: Final; post-final pressure tested; bounded File_62 generational-carrier reciprocal pointer applied (July 2026); bounded Final File_69 August 18 thematic reciprocal extension applied and focused verified August 18 2026; October 6 2026 bounded 2 Esdras supportive-literature integration applied to this source; inherited Final baseline retained; focused verification only, no new full-file pressure test.
-Pressure-test status: Current; publication-clean verification complete; post-final pressure-tested status retained; bounded File_62 reciprocal pointer machine-diff checked; no publication blocker; focused reciprocal-routing verification complete August 18 2026 for the bounded File_69 August 18 extension; no new full pressure test claimed.
-Reciprocal-routing verification status: File_62 pointer applied and bounded machine-diff checked; no new full pressure test was performed for this pointer-only update; bounded Final File_69 August 18 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 18 2026; no new full pressure test.
-Register Agreement status: Checked against State_Vocabulary_Register v1.31 and Restart Capsule v11.30; bounded File_62 generational-carrier dependency pointer and one File_15 non-redefinition guard only; no pre-existing arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, claim-status labels, theological claims, or dependency boundaries changed; File_69 August 18 reciprocal guard registered at State_Vocabulary_Register v1.42 Part D §D.33 and routed through Restart Capsule v11.41; no pre-existing proof-bearing state or Primary anchor changed.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive; bounded File_69 August 18 reciprocal replacement incorporated into the Publication Manifest v23 release package; no live deployment or external archival capture claimed.
-Source-history status: Version 5.1
-Primary domain: Regular; Cumulative; Theological; Foundational Axiom
-Traditions: MT; NT / Matthew; patriarchal narrative chronology; Exodus / Conquest chronology; 4 Ezra / 2 Esdras — supportive literature
-Canonical source: Markdown
-Primary anchors: 2166 BC; 1886 BC; 1846 BC; 1486 BC; 1446 BC; 1406 BC; 1399 BC; 6 BC; AD 2; 14006 BC; 14466 BC
-Related files: File_00; File_01; File_04; File_05; File_06; File_07; File_09; File_13; File_14; File_16; File_17; File_51a; File_54; File_61; File_62; Restart Capsule v11.55; 490d Repository Style Guide v2.5; Project Procedures v3.5; State Vocabulary Register v1.56; File_69; `File_08`
-Major operators: post-calling lifespan authorization; Abrahamic 100; Jacobean 70; Mosaic 40; exact normalized triad `100:70:40 = 10:7:4`; Abrahamic-base fractions `10/10`, `7/10`, `4/10`; 10x macro scale; fourth-generation multiplication; LCM(40, 70, 100) = 1400; same-side BC span; civil cross-axis span `BC + AD − 1`; endpoint-pair bracket display; cumulative-state distinction; chiastic overlap; Matthew 14-generation echo; File_62 downstream Jacob carrier `1929 → 1859 = 70` and `1929 → 1446 → 1439 = 483 + 7 = 490`; File_62 phase-scaled Mosaic comparison `40.25/80.5` by dependency
-Major modal states: authorized generational-unit state; call-to-death generational-span register; biological-fractal generation register by dependency; exact normalized generational triad state; Abrahamic unit; Jacobean unit; Mosaic unit; fourth-generation multi-scale state; 1400-year LCM state; regular Christological 1400 endpoint state; cross-axis Christological endpoint state; ordered endpoint-pair bracket state; cumulative MT 14000 state; MT + Cainan / restored cumulative 2nd Cainan dependency state; chiastic-overlap state; Terah-Egypt center/doubled-center display state; Matthew 14-generations echo state; Double-7 Sabbath-completion state; File_62 generational-carrier dependency state
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.30; State Vocabulary Register v1.31; Project Procedures v3.5; prior finalized source; corrected Final File_61; Final File_62; Repository_Change_Archive (non-controlling history); Final File_69 August 18 thematic reopening; State Vocabulary Register v1.42; Restart Capsule v11.41; Repository Change Archive v1.51; Publication Manifest v23.
-Current refresh note: Bounded reciprocal routing aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.30, State_Vocabulary_Register v1.31, and Project Procedures v3.5. Register Agreement status is recorded in the header; the File_62 pointer changes no File_15 arithmetic, Primary anchor, authorized generational unit, modal-state logic, node-class, operator definition, sign convention, slash-pair, range, envelope, Mirror protocol, claim-status label, theological claim, or dependency boundary. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive. File_15 remains controlling for the authorized `100/70/40` units; Final File_62 controls its proposed phase chronology and downstream `483 → 490` application; Bounded File_69 August 18 reciprocal routing applied; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary.
 
-Current integration controls (October 6 2026): State_Vocabulary_Register v1.56 §D.45; Restart Capsule v11.55 §10.32; Style Guide v2.5; Project Procedures v3.5; Repository_Change_Archive v1.58; Publication Manifest v30.
-Revision / Register Agreement note (October 6 2026): the bounded additions and reciprocal routes were checked for exact payload fidelity, declared-state arithmetic, verbatim guard agreement, heading placement, and preservation of inherited proof bodies and primary table coordinates. Earlier revision bases and certifications remain historical to their source editions. Local release candidate prepared; public deployment has not been verified.
+Title: The Generational Axiom
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
+Primary domain: Regular; Cumulative; Theological; Foundational Axiom
+
+Traditions: MT; NT / Matthew; patriarchal narrative chronology; Exodus / Conquest chronology; 4 Ezra / 2 Esdras — supportive literature
+
+Canonical source: Markdown
+
+Revision basis: Repository_Change_Archive · File_15
+
 # File_15 — The Generational Axiom
+
+**Reading the study.** Sections 1.1 and 2.1 derive three measures from life after the call. Sections 3–4 test four generations and the least common multiple at the Conquest and Incarnation.
+
+The 100, 70 and 40 in §2.1 run from call to death. In §4.2 the opening pair from 1406n BC to 6n BC and the closing pair from 1399n BC to AD 2n each give 1400 years. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 File_62 generational-carrier reciprocal note:
 Final `File_62` applies File_15’s Jacobean `70` and Mosaic `40` units in a downstream phase-sensitive construction. It observes that `1929 BC → 1859 BC = 70` forms the first Jacobean unit inside `1929 BC → 1439 BC = 490 = 7 × 70`, while `1929 BC → 1446 BC = 483 = 69 × 7` receives the final `7` by the Prophetic expansion. File_62 also refines the Mosaic `40` into proposed quarter- and half-year phase comparisons `40.25/80.5`. These values do not become additional authorized generational units and do not replace File_15’s `100:70:40 = 10:7:4` triad.
@@ -58,9 +65,6 @@ Final File_69 may register the center matrix `1406/1446/1448/1486 BC` and the pa
 
 The source argues that these units are authorized by the productive lifespan of a patriarch from divine commission to death rather than by abstract numerology. The file then applies these units to fourth-generation patterns, the `1400`-year LCM harmonic, chiastic overlap structures, and the `14000`-year cumulative Christological lock.
 
-Publication-cleanup note:
-This public-clean source preserves the Final and post-final pressure-tested file status in the header. Detailed pass logs, pressure-test records, finalization records, and replacement-workflow notes are archived rather than repeated in the public body.
-
 Modal-state rule:
 A shared date-label, number, span, range, theological phrase, or generational term does not create identity unless state, node-class, tradition, and operator agree.
 
@@ -79,22 +83,22 @@ The following states are active in `File_15`. They are simultaneous, non-competi
 | File identity state | `File_15`; `THE_GENERATIONAL_AXIOM.md`; `AXIOM_GENERATIONAL_UNITS` | foundational axiom / authorized measuring-standards file | Preserved. |
 | Source-history state | Version 5.1 | source-history label | Preserved separately from the current Final status. |
 | Authorization principle state | divine commission to death | theological / structural axiom | Productive call-to-death lifespan authorizes a generational unit. This is the file’s central structural axiom, not an ordinary lifespan table by itself. |
-| Call-to-death generational-span register | Abraham `100`; Jacob `70`; Moses `40` | foundational generational-unit axiom | Integrated before Arithmetic Pass. The shared metric is the span from divine call to death. |
+| Call-to-death generational-span register | Abraham `100`; Jacob `70`; Moses `40` | foundational generational-unit axiom | The shared metric is the span from divine call to death. |
 | Exact normalized generational triad state | `100:70:40 = 10:7:4`; `10/10`; `7/10`; `4/10 = 2/5` | exact ratio / Abrahamic-base display | Added as the executable ratio state. Decimal displays remain secondary source displays only. |
 | Biological-fractal generation register | `40`; `80`; Moses-related dependency | File_14 dependency state where opened | Retained as dependency vocabulary. `File_15` does not locally re-prove File_14's biological-fractal argument. |
 | Abrahamic post-calling unit | `75 → 175 = 100`; unit `100` | authorized generational unit | Preserved as Abrahamic standard. Do not collapse with every other `100` in the file. |
 | Jacobean post-calling unit | `77 → 147 = 70`; unit `70` | authorized generational unit | Preserved as Jacobean standard. Author clarification identifies `File_04` as the governing dependency for Jacob age `77`, using Jacob birth `2006 BC` and Flight to Haran / Bethel at `1929 BC`. |
-| Mosaic post-calling unit | `80 → 120 = 40`; unit `40` | authorized generational unit | Preserved as Mosaic standard. Author clarification identifies `File_14` Biological Fractals as the controlling dependency for Moses `40` / `80` biological-fractal framing where that layer is opened; Arithmetic Pass checks only the visible File_15 span while fuller provenance remains dependency-controlled. |
+| Mosaic post-calling unit | `80 → 120 = 40`; unit `40` | authorized generational unit | Preserved as Mosaic standard. Author clarification identifies `File_14` Biological Fractals as the controlling dependency for Moses `40` / `80` biological-fractal framing where that layer is opened; the calculation checks only the visible File_15 span while fuller provenance remains dependency-controlled. |
 | Authorized-unit triad | `100`; `70`; `40` | coordinated measuring rods | These units synchronize at `1400` but remain distinct authorized standards. |
-| Call-to-death normalized fraction state | `100:70:40 = 10:7:4`; Abrahamic `10/10`; Jacobean `7/10`; Mosaic `4/10` | exact rational / normalized unit display | Author clarification integrated in the Arithmetic Pass. The exact normalized display is proof-bearing; the source decimal approximation remains source-retained only. |
+| Call-to-death normalized fraction state | `100:70:40 = 10:7:4`; Abrahamic `10/10`; Jacobean `7/10`; Mosaic `4/10` | exact rational / normalized unit display | The exact normalized display is proof-bearing; the source decimal approximation remains source-retained only. |
 | 10x macro-scale state | `1000`; `700`; `400` | macro-scale display / amplification | Scale-state only. Do not treat the 10x labels as ordinary date spans unless a local row supplies endpoints. |
 | Fourth-generation multi-scale state | `4 × 100 = 400`; `4 × 70 = 280`; `4 × 40 = 160` | Genesis 15:16 fourth-generation application | Preserved as three authorized-scale applications of the fourth-generation principle. |
-| Abraham → Isaac death state | `2166 BC → 1886 BC = 280` | Jacobean fourth-generation application | Source-retained; Arithmetic Pass confirms the same-side BC span. |
+| Abraham → Isaac death state | `2166 BC → 1886 BC = 280` | Jacobean fourth-generation application | Source-retained; the calculation confirms the same-side BC span. |
 | Affliction state | `1846 BC → 1446 BC = 400` | Abrahamic fourth-generation / Affliction state | Source-retained; dependency-controlled by `File_16` / `File_05`. Do not collapse with the `1876 BC` Sojourn state. |
-| Moses Midian state | `1486 BC → 1446 BC = 40` | single Mosaic generation | Source-retained. Author clarification assigns the fuller Moses / Midian provenance to `File_14`; Arithmetic Pass checks the visible same-side span only. |
-| LCM harmonic state | `LCM(40, 70, 100) = 1400` | generational convergence cycle | Preserved as the file’s mathematical harmonic claim; Arithmetic Pass confirms the LCM computation. |
+| Moses Midian state | `1486 BC → 1446 BC = 40` | single Mosaic generation | Source-retained. Author clarification assigns the fuller Moses / Midian provenance to `File_14`; the calculation checks the visible same-side span only. |
+| LCM harmonic state | `LCM(40, 70, 100) = 1400` | generational convergence cycle | Preserved as the file’s mathematical harmonic claim; the calculation confirms the LCM computation. |
 | Regular Christological 1400 endpoint state | `1406 BC → 6 BC = 1400` | Conquest-to-Christ birth endpoint pair | Same-side BC state. Distinct from the cross-axis `1399 BC → AD 2` state. |
-| Cross-axis Christological endpoint state | `1399 BC → AD 2 = 1400` | first Sabbath rest / post-naming endpoint pair | Civil cross-axis state. Arithmetic Pass checks by `1399 + 2 − 1 = 1400`. |
+| Cross-axis Christological endpoint state | `1399 BC → AD 2 = 1400` | first Sabbath rest / post-naming endpoint pair | Civil cross-axis state. The calculation checks by `1399 + 2 − 1 = 1400`. |
 | Ordered endpoint-pair bracket state | `1406–1399 BC → 6 BC–AD 2` | range / bracket display | Preserved as two coordinated endpoint-pair claims: front-to-front and rear-to-rear. Author clarification assigns the Conquest / rest side to `File_06` and the Christological / cross-axis side to `File_13`. It is not treated as a claim that every internal cross-pair yields `1400` unless a later author decision says so. |
 | Cumulative MT 14000 state | `14006 BC → 6 BC = 14000`; `10 × 1400` | cumulative MT macro-scale lock | Preserved as cumulative state, not an ordinary regular Creation endpoint. |
 | MT + Cainan / restored cumulative dependency state | `14466 BC → 6 BC = 14460` | restored cumulative 2nd Cainan dependency state | Classified as restored cumulative 2nd Cainan by dependency. It is not locally re-proved and must not be confused with regular restored 2nd Cainan `+130`. |
@@ -102,7 +106,7 @@ The following states are active in `File_15`. They are simultaneous, non-competi
 | Shem → Isaac chiastic state | `100 + 290 + 100`; `390 + 390` | literal / chiastic paired reading | Preserved as a chiastic-overlap example. The `100` values frame the Abrahamic standard but do not become the post-calling Abrahamic unit by themselves. |
 | Terah → Egypt center / doubled-center state | center `160`; doubled center `320` | Mosaic fourth-generation center and chiastic display | Preserve `160 = 4 × 40` as center value and `160 × 2 = 320` as doubled-center display. |
 | Abraham lifespan chiastic state | `75 + 25 + 75`; `100 + 100` | literal lifespan / chiastic reading | Preserve literal lifespan and chiastic reading separately. |
-| Generational hierarchy state | `100 = 2.5 × 40`; `70 = 1.75 × 40`; `100 ≈ 1.43 × 70`; normalized triad `10:7:4` | hierarchy / ratio display | Decimal displays are retained as source display labels. Author clarification allows the exact normalized fractions `10/10`, `7/10`, and `4/10` relative to the Abrahamic unit. Exact-ratio review is completed in Arithmetic Pass. |
+| Generational hierarchy state | `100 = 2.5 × 40`; `70 = 1.75 × 40`; `100 ≈ 1.43 × 70`; normalized triad `10:7:4` | hierarchy / ratio display | Decimal displays are retained as source display labels. Author clarification allows the exact normalized fractions `10/10`, `7/10`, and `4/10` relative to the Abrahamic unit. |
 | Synchronization-at-1400 state | `1400 ÷ 100`; `1400 ÷ 70`; `1400 ÷ 40` | tri-unit synchronization display | Preserved as generational convergence table. |
 | Matthew 14-generations echo state | `14 + 14 + 14 = 42`; `14000 = 14 × 1000`; `1400 = 14 × 100` | NT / Matthew comparison state | Preserve Matthew’s genealogical `14` and the chronological `14` echoes as related but non-identical uses. |
 | Double-7 Sabbath-completion state | `14 = 7 + 7`; `1400 = 7 × 200`; `14000 = 7 × 2000` | theological / structural interpretation | Preserved as source theological meaning. Does not replace arithmetic. |
@@ -142,7 +146,7 @@ The following states are active in `File_15`. They are simultaneous, non-competi
 | Section | Function | Active state / operator |
 |---|---|---|
 | Related Repository Files | Names controlling dependencies and boundary files | dependency tracking |
-| §0 | Defines file function, working states, node-classes, File map, operators, range controls, Machine Guards, arithmetic controls, claim-status controls, argument controls, and pass scope | file-level modal-state controls; Arithmetic Pass ledger; Argument Pass ledger |
+| §0 | Defines file function, working states, node-classes, File map, operators, range controls, Machine Guards, arithmetic controls, claim-status controls, argument controls, and pass scope | file-level modal-state controls; Arithmetic ledger; Argument ledger |
 | §1 | States the authorization principle | post-calling lifespan authorization |
 | §2 | Records the three patriarchal standards and their 10x macro scale | call-to-death generational-span register; Abrahamic `100`; Jacobean `70`; Mosaic `40`; exact normalized triad `10:7:4`; `10x` scale-state; §2.2A supportive-literature application of existing units |
 | §3 | Applies the fourth-generation principle | `4 × 100`; `4 × 70`; `4 × 40`; same-side BC source checks |
@@ -152,8 +156,6 @@ The following states are active in `File_15`. They are simultaneous, non-competi
 | §7 | Records the `14000`-year Christological lock | cumulative MT; restored cumulative Cainan dependency; Matthew 14 echo; Double-7 theological note |
 | §8 | Preserves cross-reference and dependency index | legacy source references and current dependency handling |
 | Audit notes | Records retained audit and dependency notes | audit notes; dependency boundaries |
-| §0.12 | Records the post-final pressure-test result | pressure-test status; source-hygiene confirmation |
-| Audit notes | Records retained audit and dependency notes | audit notes; dependency boundaries |
 
 ### 0.4 Operator and sign-convention register
 
@@ -161,7 +163,7 @@ The following states are active in `File_15`. They are simultaneous, non-competi
 |---|---|---|
 | Post-calling lifespan authorization | age at death minus age at calling | Defines Abrahamic, Jacobean, and Mosaic units. Arithmetic checks cleanly in §0.8 and §2.1. |
 | Fourth-generation multiplication | `unit × 4` | Applies separately to Abrahamic `100`, Jacobean `70`, and Mosaic `40`. |
-| Lowest common multiple | `LCM(40, 70, 100)` | Produces the `1400` convergence state. Arithmetic Pass checks by prime-factor LCM. |
+| Lowest common multiple | `LCM(40, 70, 100)` | Produces the `1400` convergence state. The calculation checks by prime-factor LCM. |
 | Same-side BC span | higher BC value minus lower BC value | Active for BC-to-BC claims such as `1406 BC → 6 BC`, `14006 BC → 6 BC`, and `14466 BC → 6 BC`. |
 | Civil cross-axis span | `BC + AD − 1` | Active for `1399 BC → AD 2`. This is civil arithmetic, not Mirror protocol. |
 | Endpoint-pair bracket display | front endpoint maps to front endpoint; rear endpoint maps to rear endpoint | Active for `1406–1399 BC → 6 BC–AD 2`. Does not create every-internal-pair equality. |
@@ -169,7 +171,7 @@ The following states are active in `File_15`. They are simultaneous, non-competi
 | Cumulative-state distinction | cumulative MT; restored cumulative 2nd Cainan | Cumulative states must not be used as regular Creation endpoints. |
 | Chiastic overlap | literal reading plus chiastic / overlapped reading | Active only in §5. Literal and chiastic results are simultaneous readings. |
 | Generational division | `1400 ÷ unit` | Synchronization display in §6.2; arithmetic checked in §0.8. |
-| Exact normalized triad | `100:70:40 = 10:7:4`; Abrahamic-base fractions `10/10`, `7/10`, `4/10 = 2/5` | Executable ratio state added in the Arithmetic Pass. |
+| Exact normalized triad | `100:70:40 = 10:7:4`; Abrahamic-base fractions `10/10`, `7/10`, `4/10 = 2/5` | Executable ratio state. |
 | Approximate decimal display | `100 ≈ 1.43 × 70` | Source display only. The exact executable form is `100/70 = 10/7 ≈ 1.43`; the decimal is retained only as an approximate display. |
 | Mirror protocol | inactive | No formal Mirror target-generation protocol is active in the main `File_15` argument. Civil cross-axis span counting remains distinct from Mirror. |
 | LXX source-reconstruction witness | inactive | No active LXX Genesis chronology layer appears in `File_15`; Smith / Rudd source-control is not invoked locally. |
@@ -196,7 +198,7 @@ The Abrahamic `100`, Jacobean `70`, and Mosaic `40` are authorized generational 
 
 Machine Guard [SAME-SIDE / CROSS-AXIS FIREWALL]:
 
-Same-side BC spans use ordinary BC subtraction. Cross-axis civil spans use `BC + AD − 1`. The source’s `1406 BC → 6 BC` and `1399 BC → AD 2` endpoint claims remain distinct and check under their proper operators in the Arithmetic Pass.
+Same-side BC spans use ordinary BC subtraction. Cross-axis civil spans use `BC + AD − 1`. The source’s `1406 BC → 6 BC` and `1399 BC → AD 2` endpoint claims remain distinct and check under their proper operators.
 
 Machine Guard [ENDPOINT-PAIR BRACKET]:
 
@@ -204,7 +206,7 @@ The bracket `1406–1399 BC → 6 BC–AD 2` is preserved as an ordered endpoint
 
 Machine Guard [CUMULATIVE CAINAN DEPENDENCY]:
 
-The `MT + Cainan` row preserves the source value `14466 BC → 6 BC = 14460`. In this pass it is classified as restored cumulative 2nd Cainan by dependency. It remains dependency-controlled until the active Cainan state is confirmed by `File_07`, `File_09`, `File_16`, Restart Capsule v11.15, or another controlling source.
+The `MT + Cainan` row preserves the source value `14466 BC → 6 BC = 14460`. It is classified as restored cumulative 2nd Cainan by dependency. It remains dependency-controlled until the active Cainan state is confirmed by `File_07`, `File_09`, `File_16`, Restart Capsule v11.15, or another controlling source.
 
 Machine Guard [CHIASTIC OVERLAP]:
 
@@ -232,21 +234,21 @@ Final File_62 may apply the Jacobean `70` to its `1929 → 1859 → 1439 BC` car
 
 ### 0.7 Pre-Arithmetic audit clarification register
 
-This register preserves author-supplied clarifications received before the Arithmetic Pass. It resolves dependency provenance; arithmetic verification is recorded in §0.8 and in the section-level arithmetic checks.
+This register preserves author-supplied clarifications. It resolves dependency provenance; arithmetic verification is recorded in §0.8 and in the section-level arithmetic checks.
 
-| Clarification | Applied handling after Arithmetic Pass |
+| Clarification | Applied handling |
 |---|---|
-| `1406–1399 BC → 6 BC–AD 2` bracket | Treat as an ordered endpoint-pair display governed by two dependencies: `File_06` controls the `1406 BC` Conquest and `1399 BC` land-rest side; `File_13` controls the Christological side, including `6 BC`, AD 2, dual Christ anchors, civil cross-axis states, and Mirror / civil / inverse firewalling. No author-decision blocker remains unless the author later intends every internal cross-pair to equal `1400`. |
+| `1406–1399 BC → 6 BC–AD 2` bracket | Treat as an ordered endpoint-pair display governed by two dependencies: `File_06` controls the `1406 BC` Conquest and `1399 BC` land-rest side; `File_13` controls the Christological side, including `6 BC`, AD 2, dual Christ anchors, civil cross-axis states, and Mirror / civil / inverse firewalling. This reading does not require every internal cross-pair to equal `1400`. |
 | Jacob age `77` | Treat as dependency-resolved by `File_04`: Jacob birth `2006 BC`; Flight to Haran / Bethel at `1929 BC`; visible same-side derivation `2006 − 1929 = 77`. `File_15` may cite this as the provenance of the Jacobean call-state without re-proving the whole Jacob file. |
 | Abrahamic `100` | Treat as dependency-controlled by `File_01`: MT Regular Abraham biography uses birth `2166 BC`, call `2091 BC`, and death `1991 BC`; the authorized unit is the post-calling span from call at age `75` to death at age `175`. |
-| Moses / Midian `40` | Treat as source-retained in `File_15` and fuller-provenance controlled by `File_14` where Biological Fractals / Moses `40` / `80` state logic is active. The Arithmetic Pass checks the visible `1486 BC → 1446 BC = 40` same-side span without importing the entire File_14 argument. |
-| Triad ratio display | Preserve the source decimal display `100 ≈ 1.43 × 70`; Arithmetic Pass adds exact ratio language: `100:70:40 = 10:7:4`, or fractions of the Abrahamic base as Abrahamic `10/10`, Jacobean `7/10`, Mosaic `4/10`. |
-| Call-to-death axiom restatement | Integrate the author-supplied axiom as canonical File_15 prose before executing the Arithmetic Pass. Use exact rational notation and claim-status control. |
+| Moses / Midian `40` | Treat as source-retained in `File_15` and fuller-provenance controlled by `File_14` where Biological Fractals / Moses `40` / `80` state logic is active. The calculation checks the visible `1486 BC → 1446 BC = 40` same-side span without importing the entire File_14 argument. |
+| Triad ratio display | Preserve the source decimal display `100 ≈ 1.43 × 70`; the calculation adds exact ratio language: `100:70:40 = 10:7:4`, or fractions of the Abrahamic base as Abrahamic `10/10`, Jacobean `7/10`, Mosaic `4/10`. |
+| Call-to-death axiom | Use exact rational notation and claim-status control for the author’s axiom in File_15. |
 
 ### 0.8 Arithmetic-control summary
 
-Arithmetic Pass scope:
-This pass checks visible same-side BC spans by subtraction, the active civil cross-axis span by `BC + AD − 1`, exact integer multiplications and divisions, exact ratio reductions, LCM computation, and displayed chiastic sums. It does not re-prove dependency-controlled provenance in `File_01`, `File_04`, `File_06`, `File_13`, `File_14`, `File_16`, `File_17`, `File_07`, or `File_09`.
+Scope of the arithmetic
+This section checks visible same-side BC spans by subtraction, the active civil cross-axis span by `BC + AD − 1`, exact integer multiplications and divisions, exact ratio reductions, LCM computation, and displayed chiastic sums. It does not re-prove dependency-controlled provenance in `File_01`, `File_04`, `File_06`, `File_13`, `File_14`, `File_16`, `File_17`, `File_07`, or `File_09`.
 
 Arithmetic-control result:
 All visible arithmetic in `File_15` checks under the stated operators. Remaining notes are dependency-boundary or legacy-cross-reference notes, not arithmetic blockers.
@@ -327,8 +329,8 @@ Claim-status rule:
 
 ### 0.10 Argument-control summary
 
-Argument Pass scope:
-This pass clarifies the evidential role of each claim. It does not re-check arithmetic, alter endpoints, change dependency assignments, open new modal states, or promote theological readings into arithmetic proof.
+Scope of the argument
+This section clarifies the evidential role of each claim. It does not re-check arithmetic, alter endpoints, change dependency assignments, open new modal states, or promote theological readings into arithmetic proof.
 
 Argument-control result:
 The file’s argument now proceeds in four layers.
@@ -340,7 +342,7 @@ The file’s argument now proceeds in four layers.
 | Structural layer | The file interprets the checked arithmetic as an authorized generational architecture: `100`, `70`, and `40`; normalized `10:7:4`; synchronized at `1400`; scaled to `14000`. | Structural inference is permitted only when active state and operator are named. |
 | Theological / typological layer | Patriarchal themes, Christological fulfillment, Matthew echo, and Sabbath completion explain meaning. | These claims support interpretation but do not replace arithmetic or dependency control. |
 
-Argument Pass note:
+Interpretation
 The phrase “complete generational cycle” is retained as a structural-inference label for the `1400` LCM state, not as a generic claim about every `1400`-year span. The `14000` Christological lock is retained as a cumulative MT macro-scale inference from checked arithmetic. The Matthew `14` echo is retained as a textual and structural comparison, not as a claim that Matthew explicitly stated the `14000`-year cumulative architecture.
 
 ## 1. The authorization principle
@@ -474,7 +476,7 @@ Genesis 15:16 supplies the textual datum. The multi-scale application is a struc
 
 ### 3.1 Source arithmetic verification
 
-| Verification | Source calculation | Arithmetic Pass check | Modal-state handling |
+| Verification | Source calculation | Check | Modal-state handling |
 |---|---|---|---|
 | Abraham birth to Isaac death | `2166 BC → 1886 BC = 280 years = 4 × 70` | `2166 − 1886 = 280`; `4 × 70 = 280`; checks | Source-retained Jacobean fourth-generation state. |
 | Affliction span | `1846 BC → 1446 BC = 400 years = 4 × 100` | `1846 − 1446 = 400`; `4 × 100 = 400`; checks | Source-retained Abrahamic fourth-generation / Affliction state; arithmetic checks cleanly in §0.8; dependency-controlled by `File_16` / `File_05`. |
@@ -529,10 +531,10 @@ Source bracket statement:
 ```
 
 Modal-state handling:
-The bracket statement is preserved as an ordered endpoint-pair display. The front endpoint state is `1406 BC → 6 BC`. The rear endpoint state is `1399 BC → AD 2`. The front pair is a same-side BC state and checks as `1406 − 6 = 1400`. The rear pair is a civil cross-axis state and checks as `1399 + 2 − 1 = 1400`. The Arithmetic Pass does not treat the statement as a claim that every internal pairing across the two brackets equals `1400`.
+The bracket statement is preserved as an ordered endpoint-pair display. The front endpoint state is `1406 BC → 6 BC`. The rear endpoint state is `1399 BC → AD 2`. The front pair is a same-side BC state and checks as `1406 − 6 = 1400`. The rear pair is a civil cross-axis state and checks as `1399 + 2 − 1 = 1400`. The calculation does not treat the statement as a claim that every internal pairing across the two brackets equals `1400`.
 
 Audit-resolution note:
-Author clarification assigns this bracket to `File_13` on the Christological / cross-axis side and `File_06` on the Conquest / land-rest side. No author-decision blocker remains under the endpoint-pair reading. Author decision would be required only if the intended source claim is stronger than endpoint-pairing.
+Author clarification assigns this bracket to `File_13` on the Christological / cross-axis side and `File_06` on the Conquest / land-rest side. A stronger claim about the internal pairs would require separate support.
 
 Argument-control note:
 The endpoint-pair table uses arithmetic facts to support a Christological structural inference. The Christological meaning is preserved as a theological application, not as a substitute for the same-side and cross-axis checks.
@@ -604,6 +606,8 @@ $$100+290+100=490.$$
 Structural-inference note:
 Both Shem and Abraham beget at `100` years. The source identifies the Abrahamic standard as framing the structure, but this framing remains chiastic / typological unless the local section explicitly opens a post-calling Abrahamic-unit operator.
 
+On the full MT line without Terah +60, use Shem’s G1 station in 2556 BC. Arphaxad in 2456 BC, Abraham in 2166 BC and Isaac in 2066 BC give the successive 100, 290 and 100. The two spans of 390 share the middle 290.
+
 Arithmetic-control note:
 The literal reading checks as `100 + 290 + 100 = 490`, and `70 × 7 = 490`. The chiastic reading checks as `390 + 390 = 780`, and `130 × 6 = 780`.
 
@@ -622,6 +626,8 @@ $$130+160+130=420.$$
 | Chiastic center doubled | `160 × 2` | 320 | `4 × 80` or `8 × 40`; Mosaic |
 
 The center `160` years equals `4 × 40`, the Mosaic fourth-generation scale.
+
+Here the full MT comparison selects Terah +60. From Terah in 2296 BC to Abraham in 2166 BC, Jacob in 2006 BC and Entry in 1876 BC the three intervals are 130, 160 and 130.
 
 Arithmetic-control note:
 The literal reading checks as `130 + 160 + 130 = 420`. The doubled-center display checks as `160 × 2 = 320`; `4 × 80 = 320`; `8 × 40 = 320`; and the center value checks as `4 × 40 = 160`.
@@ -666,7 +672,7 @@ The three units nest within one another, but the executable comparison state is 
 | Normalized triad | `100:70:40` | `10:7:4` |
 | Abrahamic-base fractions | `100/100`; `70/100`; `40/100` | `10/10`; `7/10`; `4/10 = 2/5` |
 
-Arithmetic Pass result:
+Result:
 The source decimal relation `1 Abrahamic (100) ≈ 1.43 Jacobean (70)` checks as an approximation because `100/70 = 10/7 ≈ 1.43`. For executable repository notation, use the exact forms `10/7`, `100:70:40 = 10:7:4`, and Abrahamic-base fractions `10/10`, `7/10`, and `4/10 = 2/5`.
 
 ### 6.2 Synchronization at 1400 years
@@ -683,7 +689,7 @@ Arithmetic-control note:
 The synchronization values check exactly: `1400 ÷ 100 = 14`; `1400 ÷ 70 = 20`; `1400 ÷ 40 = 35`.
 
 Modal-state note:
-The synchronization table does not make `100`, `70`, and `40` interchangeable. It shows their convergence at the LCM state. Arithmetic Pass checks are recorded in §0.8.
+The synchronization table does not make `100`, `70`, and `40` interchangeable. It shows their convergence at the LCM state. Arithmetic checks are recorded in §0.8.
 
 Claim-status note:
 The division table is arithmetic fact. The theological and typological meanings attached to Abraham, Jacob, and Moses remain interpretive support. They do not make one unit replace another.
@@ -715,13 +721,13 @@ Cumulative MT 14000 state; MT + Cainan / restored cumulative 2nd Cainan dependen
 | MT + Cainan | 14466 BC | 6 BC | 14460 years |
 
 Structural inference:
-The standard MT Cumulative aligns with the `10 × 1400` harmonic in the source argument. Arithmetic Pass checks are recorded in §0.8.
+The standard MT Cumulative aligns with the `10 × 1400` harmonic in the source argument. Arithmetic checks are recorded in §0.8.
 
 Arithmetic-control note:
 The MT row checks as `14006 − 6 = 14000`, and `14 × 1000 = 14000`. The `MT + Cainan` row checks as `14466 − 6 = 14460`. The Cainan row is arithmetic-clean as a same-side BC span, but it is not the standard MT `10 × 1400` lock.
 
 Dependency note:
-The `MT + Cainan` row is classified in this pass as a restored cumulative 2nd Cainan dependency state. This classification follows the controlling distinction between regular restored 2nd Cainan `+130` and cumulative restored 2nd Cainan `+460` in the repository precedents. `File_15` does not locally re-prove the Cainan mechanism.
+The `MT + Cainan` row is classified as a restored cumulative 2nd Cainan dependency state. This classification follows the controlling distinction between regular restored 2nd Cainan `+130` and cumulative restored 2nd Cainan `+460` in the repository precedents. `File_15` does not locally re-prove the Cainan mechanism.
 
 ### 7.2 The “14 generations” echo
 
@@ -823,16 +829,6 @@ Final File_62 uses File_15’s authorized Jacobean `70` and Mosaic `40` in a dow
 Scope note [FILE_15 INACTIVE STATES]:
 No formal Mirror protocol, inverse-number operator, Residue Protocol, calendar suffix state, or LXX source-reconstruction witness is active in the main argument of `File_15`.
 
-## Unresolved issues
+## Scope of the argument
 
-No blocking unresolved issues remain. Retained items are dependency-boundary or source-history controls, not publication blockers.
-
-## Revision and archive note
-
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
+The prime powers in §4.1 give 1400 as the least common multiple. Genesis 15:16 motivates the comparison, while the 280 and 160 applications in §3 depend on the selected biographies. Section 5.1 counts the middle 290 twice to obtain 780. In §7 the restored Cainan raises the Cumulative interval to 14460, leaving the 14000 comparison on the unrestored line.

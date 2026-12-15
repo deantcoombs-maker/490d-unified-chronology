@@ -1,27 +1,34 @@
 File: File_44
-Title: Chronological Scaling Laws `10x / 100x`
-Entity: Chronological Scaling Laws
-Classification: Macro-Harmonics / Fractal Geometry
-UUID: SCALE_LAW_PROTOCOL_SPLIT
-Status: Final; post-final pressure tested; source status `DEFINED` retained; page-derived ×10 / field-harmonic / `12558` dual-placement bounded update applied; bounded Lamech appendix-routing amendment applied September 8 2026
-Pressure-test status: Current; publication-clean verification complete; June 9 2026 post-final pressure test retained; focused check complete for the page-derived ×10 / field-harmonic / `12558` dual-placement bounded update; September 8 2026 Lamech appendix-routing amendment focused-verified only; no new full pressure test claimed.
-Register Agreement status: Original File_44 agreement remains checked against State_Vocabulary_Register v1.18 and its companion controls. The September 8 2026 Lamech routing follows State Vocabulary Register v1.53 §D.43 / Restart Capsule v11.52 §10.30: no arithmetic value, main-chain chronology, operator, or dependency boundary changes; `8646 BC` alone is reclassified from the Primary-anchor inventory to an appendix-only generated comparison.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Primary domain: Macro-harmonics; Prime–Civil interface by dependency; NT genealogical; Cumulative; Flood Gear; Comparative; Calendar; Theological
-Traditions: NT / Luke; NT / Matthew; MT; LXX by Creation-head anchor state; MT / SP / LXX comparative witness commentary where opened
-Canonical source: Markdown
-Primary anchors: `6 BC`; `36 BC`; AD 25; `5250`; `2800`; `2870`; `8050`; `8750`; `700`; `14004 BC`; `1446 BC`; `12558`; `12600`; `12740`; `490`; `5556 BC`; `5256 BC`; `5956 BC`; `4556 BC`; `3506 BC`; `2456 BC`; `1406 BC`; `2106 BC`; `4200`; `4900`; `18200`; `14034 BC`; `1476 BC`; `14496 BC`; `14466 BC`; `5296 BC`; `1296 BC`; `13200`; `7200`; `4300`; `14490`
-Appendix-only generated comparison: `8646 BC` — inherited from the LXX `777` overlay through `File_46` Appendix A; not a main `182/753`-chain prediction or independent Primary anchor.
-Related files: `File_00`; `File_12`; `File_14`; `File_15`; `File_16`; `File_17`; `File_18`; `File_22`; `File_30`; `File_32`; `File_33`; `File_42` by author-supplied source; `File_43`; `File_45` downstream by supplied dependency; `File_46`; `File_51a`; `File_54`; Restart Capsule v11.17; State Vocabulary Register v1.18; 490d Repository Style Guide v2.5; Project Procedures v3.3
-Major operators: same-side BC span; civil cross-axis span `BC + AD − 1` where opened; positive-polarity date-output / rails-space `B/M` state by File_32 / File_33 dependency; P2 positive rails-window `6 BC / 36 BC`; P2 negative-polarity / signed A-space bridge `6 BC / AD 25`; Key-of-23 whole-year expansion `25/23`; exact-ratio expansion `300/299`; exact-ratio expansion `70/69`; `10x`; `100x`; `10 × 70`; `70 × 7`; `12740 ÷ 26`; Flood Gear `1050` step; `2 × 700`; display-only `30 + 40`; display-only `50 × 364`; exact-ratio increment corollary `23n × 25/23 = 23n + 2n`; `13200 = 110 × 120`; `12558` dual placement by `+30` co-translation
-Major modal states: `12558` dual-placement state; page-derived ×10 display state; backbone field-harmonic state; exact-ratio increment-corollary state; appendix-only tenfold Abram realization; scaling-law protocol split state; P2 positive rails-window state; P2 negative-polarity / signed A-space bridge state; File_42 geometry-first dependency state; File_43 Genealogical Bridge dependency state; MirrorVolume span-provenance state; Seal700 generated coefficient state; `12558` exact-ratio expansion state; LXX Maximum Year-6 / Adam-state display state; `5256 BC` Luke Shadow Creation / ledger-boundary shared date-label state; Creation-head 10x dependency-controlled triad state; Flood Gear `1050` ladder state; schematic Noah node state; literal MT Flood / Arphaxad state; MT Noah death subgear state; display-only macro motif state; mod-50 gearbox display state; external LXX reconstruction witness state; MT / SP / LXX witness-state commentary; providential multi-tradition system state where opened
-Major claim-status labels: arithmetic fact; exact-ratio arithmetic fact; dependency-controlled arithmetic fact; source-retained structural label; display motif; structural inference; shared-tradition evidence; theological note; providential synchronization; dependency-controlled; source-reconstruction witness; appendix-only; Machine Guard; argument-control result; audit note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.17; State Vocabulary Register v1.18; Project Procedures v3.3; author-supplied `FILE_44: SCALING_LAWS.md`; File_43 Final Harmonized; File_14 LXX Maximum node-label state; File_54 Luke Shadow Creation / Rounded Scaffold comparison controls; File_32 / File_33 Prime–Civil / Polarity Namespace controls; prior finalized File_44 source; Repository_Change_Archive (non-controlling history); September 8 2026 bounded Lamech routing by current File_18, current File_46 Appendix A, State Vocabulary Register v1.53 §D.43, and Restart Capsule v11.52 §10.30.
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.17, State_Vocabulary_Register v1.18, and Project Procedures v3.3. Bounded page-derived additions (§3.1 extension; §6A) registered from the Regular / Cumulative page publication discussion record. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
 
-September 8 2026 bounded Lamech appendix routing: §6A.1 now remains as a stable routing stub, while its `8646 BC` tenfold-Abram realization is preserved in Appendix A.1 because that deep-frame coordinate inherits the appendix-only LXX `777` overlay through `File_46` Appendix A. The identity `(7200, 4300) = 10 × (720, 430)` remains arithmetically valid; only this specific chronological realization is reclassified. `8646 BC` is therefore removed from the Primary-anchor inventory and retained as an appendix-only generated comparison. Main LXX execution remains `182/753` under State Vocabulary Register v1.53 §D.43 and Restart Capsule v11.52 §10.30. Focused verification only; no new full pressure test or separate re-Finalization is claimed.
+Title: Chronological Scaling Laws `10x / 100x`
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
+Primary domain: Macro-harmonics; Prime–Civil interface by dependency; NT genealogical; Cumulative; Flood Gear; Comparative; Calendar; Theological
+
+Traditions: NT / Luke; NT / Matthew; MT; LXX by Creation-head anchor state; MT / SP / LXX comparative witness commentary where opened
+
+Canonical source: Markdown
+
+Revision basis: Repository_Change_Archive · File_44
 
 # File_44 — Chronological Scaling Laws `10x / 100x`
+
+**Reading the study.** File_44 §§2–3 derives 700 from two genealogical spans and tests a separate pair of expansions of 12558. Section 6.2 compares the older 18200 display with a dated Mod50 crossing.
+
+Appendix A.1 uses two distinct LXX constructions. The 7200 runs from the generated 8646 BC label to 1446 BC, while the 4300 runs from Rounded Cumulative Arphaxad at 5746 BC to the same Exodus. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## 0. File-function
 
@@ -31,9 +38,6 @@ Active state:
 `File_44` scaling-law protocol split state; File_42 geometry-first P2 dependency state; File_43 Genealogical Bridge dependency state; File_32 / File_33 Prime–Civil / Polarity Namespace; NT / Luke and NT / Matthew genealogical witness states; Flood Gear ladder state; display-only macro motif state where marked.
 
 This file does not introduce new civil anchors. It classifies and guards scaling patterns already dependent on upstream files, especially `File_42`, `File_43`, and `File_32` / `File_33`.
-
-Publication-cleanup note:
-This public-clean source preserves the Final and post-final pressure-tested status in the header. Detailed finalization records, pressure-test summaries, cross-file recommendation tables, and Revision Log material are archived rather than repeated in the public body.
 
 Argument-control rule:
 Arithmetic facts preserve the local locks. Structural or theological interpretation does not carry the arithmetic burden unless the section explicitly opens a dependency-controlled proof state. The label `LOCK` marks a retained local arithmetic or dependency-controlled state; it does not by itself prove source-critical intent, historical literalness across traditions, or a theological conclusion.
@@ -57,7 +61,7 @@ A shared date-label, span, ratio, scale value, or theological phrase does not cr
 | `File_43` | Immediate upstream Genealogical Bridge dependency for LukeIntervals, MattSpan_BirthHinge, MattSpan_Carrier, MirrorVolume, Seal700, P2 non-straddling, double-generational knot classification, and `5256 BC` as ledger boundary / cumulative-cube endpoint where that state is opened. |
 | `File_45` | Downstream exact-sweep superstructure file that names `File_44` as the scaling-law dependency. |
 | `File_46` | Controls the LXX `777`-overlay operator executions now preserved in its Appendix A. File_44 Appendix A.1 inherits only the generated `7200` / `8646 BC` realization; it does not promote the overlay into the main LXX chain. |
-| `File_51a` | Rounded Scaffold non-retrojection control, especially where rounded `18200` visibility motifs are retained as non-locks. |
+| `File_51a`, `File_78`, `File_79` | Mod5, the four chronological resolutions, and the king lists, respectively. Distinguish the two routes to 18200 in §6.2. |
 | `File_54` | Comparative Luke / Rounded Scaffold / BJ context for `5256 BC` as Luke Shadow Creation / LukeIntervals from `6 BC`; rounded and comparative states remain distinct from File_43 ledger states. |
 
 ## 0.2 File map
@@ -70,9 +74,9 @@ A shared date-label, span, ratio, scale value, or theological phrase does not cr
 | §3 | Maintained locks | exact-ratio expansion; Flood Gear ladder |
 | §4 | Creation-head 10x triad | arithmetic verified; dependency-controlled anchor-set authorization; LXX source-control |
 | §5 | Flood Gear details | schematic Noah / literal MT / subgear non-collapse |
-| §6 | Matthean and Enochian motifs | display motif only |
-| §7 | mod-50 gear-shift invariance | commentary only |
-| §8 | Finalization and post-final pressure-test notes | final source status, audit notes, pressure-test result, unresolved issues, and cross-file updates |
+| §6 | Matthean and Enochian comparisons | Earlier displays and the dated Mod50 calculation in §6.2 |
+| §7 | Mod50 and Mod500 | File_78 governs date calculation. File_79 applies the rule to the king lists. The older offsets here support interpretation. |
+| §8 | Audit notes and dependency notes | Scope and unresolved issues |
 | Appendix A | Preserved LXX `777`-overlay tenfold-Abram realization | appendix-only generated comparison; no main-chain propagation |
 
 ## 0.3 Machine Guards
@@ -99,7 +103,7 @@ Machine Guard [TRIAD DISPLAY RESTRAINT]:
 Triads or generational displays using `40`, `70`, and `100` are not locks unless independently authorized by the active dependency state. Display motifs do not generate anchors.
 
 Machine Guard [ROUNDED MOTIF NON-RETROJECTION]:
-Rounded or visibility conventions such as `18200 = 50 × 364` under rounded anchors do not retroject into actual chronology, Flood Gear, MirrorVolume, or Seal700.
+The earlier display of `18200 = 50 × 364` supplies no new Actual, Flood Gear, MirrorVolume or Seal700 input. Keep the separate Mod50 interval in §6.2 with its named endpoints.
 
 Machine Guard [MT / SP / LXX WITNESS STATES]:
 Where MT, SP, and LXX are compared, preserve them as distinct textual / chronological witness states. Where the argument opens the larger repository interpretation, classify the relation as structural inference, shared-tradition evidence, theological note, or providential synchronization as appropriate. Do not collapse them into one literal chronology, and do not overstate demonstrable scribal intent unless a local source-critical dependency supplies that evidence.
@@ -141,7 +145,7 @@ The `400/700/1000` Creation-head triad is arithmetically verified and dependency
 | Schematic Noah node state | `4556 BC`; `3506 BC` | schematic projection nodes | Separate from literal MT nodes. |
 | Literal MT Flood / Arphaxad state | `2456 BC` | literal MT node | Separate from schematic Noah nodes. |
 | MT Noah death subgear state | `2106 BC`; `350`; `1400` | observation subgear | Preserved; not substituted into ladder. |
-| Display-only macro motif state | `4200→4900`; `18200 = 50 × 364`; mod-50 gearbox | non-lock motif | Not an arithmetic driver. |
+| Earlier macro displays | `4200→4900` and `18200 = 50 × 364` from stripped labels | local comparisons | Use §6.2 to distinguish the independently dated 18200. The chronological Mod50 and Mod500 rules are in Files 78–79. |
 | Appendix-only tenfold Abram realization | `8646 BC`; `7200`; `4300` | generated comparison inherited from `File_46` Appendix A and `File_30` pair | Appendix A only; the identity remains valid, but `8646 BC` is not a main `182/753`-chain output or Primary anchor. |
 
 ## 0.5 Counting and source-control conventions
@@ -185,7 +189,7 @@ This register records the calculations verified during the arithmetic pass. It d
 | Schematic Noah projection | BC-coordinate projection | `5256 − 700 = 4556`; `2806 + 700 = 3506` | `+ 700` is earlier-date BC-coordinate projection, not forward elapsed-time addition. |
 | MT Noah death subgear | same-side BC spans | `2456 − 2106 = 350`; `3506 − 2106 = 1400 = 2 × 700` | Observation subgear only. |
 | Matthean display motif | addition | `4200 + 700 = 4900 = 10 × 490` | Display motif only; not a lock. |
-| Enochian rounded display motif | multiplication | `50 × 364 = 18200` | Rounded visibility convention only; not a lock. |
+| Enochian comparison | multiplication | `50 × 364 = 18200` | The older display does not fix an event. The independent dated calculation is in File_78 §10. |
 
 Final arithmetic result:
 No arithmetic correction is required. All checked calculations compute as written when their active operator and modal state are preserved.
@@ -212,8 +216,8 @@ This register separates proof-bearing arithmetic from interpretive, theological,
 | Schematic Noah nodes | structural inference; arithmetic fact | Schematic projections are not literal MT chronology unless the local section shifts state. |
 | Literal MT Flood / Arphaxad node | textual / chronology datum by dependency; arithmetic fact | Treated separately from schematic Noah projections. |
 | MT Noah death subgear | arithmetic fact; structural inference | Observation subgear only; does not substitute into the Flood Gear ladder. |
-| `4200→4900` and `18200 = 50 × 364` | display motif; arithmetic fact | Arithmetically true but not a lock, target generator, or substitution rule. |
-| mod-50 MT / SP / LXX commentary | shared-tradition evidence; theological note; providential synchronization where opened | Commentary only; does not prove direct scribal intent or collapse witness traditions. |
+| `4200→4900` and the older `18200 = 50 × 364` display | arithmetic fact and display | Stripping date endings alone creates no new anchor. See §6.2. |
+| MT / SP / LXX comparisons in fifties | calculated dates and their interpretation | File_78 supplies the dates. An inference about shared design retains the distinct witnesses and requires its own evidence. |
 | Downstream File_45 | dependency-controlled future use | File_45 may cite File_44 for scaling-law controls, but File_44 does not import File_45 statistics. |
 
 Argument-control result:
@@ -514,6 +518,8 @@ Literal MT Flood / Arphaxad state; Gear 1.
 Claim-status control:
 `2456 BC` is retained as a literal MT Flood / Arphaxad chronology datum by dependency. The `1050` intervals are arithmetic facts inside the Flood Gear state.
 
+On the full Regular MT line with both Terah +60 and second Cainan switched off, 2456 BC marks the G1 Flood opening and Arphaxad’s birth. The G2 opening is 2458 BC and Arphaxad stays at 2456 BC.
+
 MT Flood / Arphaxad birth:
 
 ```markdown
@@ -576,13 +582,7 @@ The subgear observations check exactly and remain observations, not substitute o
 
 ## 6. Matthean `4200→4900` and Enochian `18200`
 
-Active state:
-display-only macro motif state; Rounded Scaffold non-retrojection state.
-
-Claim-status control:
-The equations in this section are arithmetic facts used only as display motifs. They do not become locks, target generators, Rounded Scaffold chronology, or substitution rules.
-
-These motifs are retained only as display motifs unless independently locked by the capsule or another controlling dependency. They are not permitted to function as arithmetic drivers for anchors or substitutions.
+The earlier comparisons illustrate patterns in the numbers. They cannot supply new anchors on their own. Section 6.2 also gives the independently dated Mod50 crossing, with its two endpoints and its own derivation in `File_78` §10.
 
 ### 6.1 `4200→4900`
 
@@ -607,14 +607,13 @@ The display arithmetic checks exactly, but no lock status is created.
 
 ### 6.2 `18200 = 50 × 364` under rounding
 
-Any derivation that requires rounding of civil anchors, for example `14006→14000` or `4206→4200`, is a visibility convention, not a lock.
+For the earlier display take the magnitudes `14006 − 6 = 14000` and `4206 − 6 = 4200`. Their sum illustrates the factorization below. Removing the six from each label alone establishes no civil crossing.
 
 ```markdown
 18200 = 50 × 364.
 ```
 
-DISPLAY MOTIF ONLY; NOT A LOCK:
-`18200 = 50 × 364` under rounding.
+Book 3 supplies another derivation with identified endpoints. In the Regular LXX Mod50 reading, Creation at 5606 BC to the retained MT–SKL midpoint at civil AD 12595 gives `5606 + 12595 − 1 = 18200`. Holding that midpoint, another `29395 − 12595 = 16800` years reaches the SKL inner face. The two arms are `50 × 364` and `50 × 336`. This is an exact interval between the selected endpoints (`File_78` §10, M50-29). The older display and this dated result have different starting assumptions.
 
 Arithmetic check:
 
@@ -623,7 +622,7 @@ Arithmetic check:
 | `50 × 364` | `18200` | verified |
 
 Arithmetic result:
-The Enochian display arithmetic checks exactly. It remains a rounded visibility convention.
+Both calculations give 18200. The crossing from 5606 BC to AD 12595 specifies the civil interval.
 
 ## 6A. Page-derived ×10 and field-harmonic displays (bounded addition)
 
@@ -631,7 +630,7 @@ Active states: page-derived ×10 display state; backbone field-harmonic state; e
 
 ### 6A.1 The tenfold Abram pair — routed to Appendix A.1
 
-The identity remains valid, but its specific deep-frame realization at `8646 BC` inherits the appendix-only LXX `777` overlay through `File_46` Appendix A. Under the September 8 2026 Lamech ruling, that chronological realization is therefore appendix-only and is preserved at Appendix A.1. This stable routing stub preserves existing §6A.1 references; it does not make `8646 BC` a main `182/753`-chain prediction or independent anchor.
+The identity remains valid, but its specific deep-frame realization at `8646 BC` inherits the appendix-only LXX `777` overlay through `File_46` Appendix A. Under the Lamech ruling, that chronological realization is therefore appendix-only and is preserved at Appendix A.1. This stable routing stub preserves existing §6A.1 references; it does not make `8646 BC` a main `182/753`-chain prediction or independent anchor.
 
 ### 6A.2 The backbone field-harmonic
 
@@ -653,24 +652,13 @@ The `25/23` expansion of any `23`-multiple adds exactly twice its unit. Register
 
 Non-chaining guard: the `AD 25` usage here is a plain civil cross-axis endpoint. It is not the P2 negative-polarity / signed A-space bridge `6 BC / AD 25`, and it must not be chained through `6 BC / 36 BC` (see §0.3). `File_22` retains the center-jewel narrative; `File_44` registers the corollary and instances only.
 
-## 7. mod-50 gear-shift invariance
+## 7. Mod50 and Mod500 in the chronology
 
-Active state:
-MT / SP / LXX witness-state commentary; providential multi-tradition system state where opened; display-only macro motif state.
+The current Book 3 method governs numerical work at these resolutions. For Regular and Cumulative MT, SP and LXX use `File_78` §§1–7. For SKL and Berossus use `File_79` §1 and Appendix A. These procedures supersede any earlier contrary direction for the same calculation.
 
-Claim-status control:
-This section is commentary only. When the larger providential multi-tradition system state is opened, its claims may be classified as shared-tradition evidence, theological note, or providential synchronization, but not direct scribal intent.
+For the biblical genealogies derive Mod50 from the original ages at the specified anchors. Give a tie to the lower fifty. The Mod5 table remains a parallel calculation. For Mod500 first obtain the Mod50 dates and then place each endpoint independently on the 500-year grid from 6 BC. Resolve an exact tie toward 6 BC. For the king lists select the source dates and their stated variations before either rounding step.
 
-Observations about MT / SP / LXX offsets in 50-year blocks may be retained as interpretive commentary, but they must not be used to add targets or override capsule tables.
-
-DISPLAY / COMMENTARY ONLY; NOT A LOCK:
-mod-50 gearbox discussion.
-
-Witness-state boundary:
-MT, SP, and LXX remain distinct textual / chronological witness states. Their offset relations may be discussed as structural inference, shared-tradition evidence, theological note, or providential synchronization when the larger repository interpretation is active.
-
-Non-claim:
-This section does not prove direct scribal intent, does not collapse MT / SP / LXX into one literal chronology, and does not treat them merely as competing literal chronologies unless a local section explicitly opens that state.
+The earlier observation here concerns the meaning of offsets in fifty-year blocks. That interpretation remains commentary. It may suggest shared structure across the three witnesses. An observed offset by itself neither creates a new source date nor demonstrates scribal intent.
 
 Providential-system note:
 Where the providential multi-tradition system state is opened, MT, SP, LXX, BJ / Jubilees, SKL, Berossus, and related traditions may be treated as distinct witness states participating in a larger shared mathematical grammar. This remains an interpretive / theological state. It does not make every tradition a literal chronological replacement for another tradition and does not prove direct scribal awareness without source-critical support.
@@ -684,7 +672,7 @@ Audit note:
 The Creation-head `400/700/1000` triad has no arithmetic issue. The final wording is `arithmetic verified; dependency-controlled anchor set`. This means `File_44` verifies and classifies the triad without introducing `5556 BC`, `5256 BC`, `5956 BC`, or `4556 BC` as new independent anchors.
 
 Audit note:
-The mod-50 MT / SP / LXX discussion remains commentary only. It may support shared-tradition evidence, theological note, or providential synchronization where the larger providential multi-tradition system state is active, but it does not prove direct scribal intent or collapse MT / SP / LXX witness states.
+The commentary qualification in §7 applies to interpreting the offsets. Use the calculations in Files 78–79 for the dates. The earlier display in §6.2 and the Mod50 crossing can be distinguished by naming their endpoints.
 
 Dependency note:
 The §3.1 dual placement and §§6A.2–6A.3 displays are sourced from current `File_18`, `File_30`, and `File_22` as noted locally. §6A.1 is now a routing stub: its `8646 BC` realization depends specifically on the appendix-only LXX `777` overlay preserved in `File_18` Appendix B and executed through `File_46` Appendix A, and is therefore retained only in File_44 Appendix A.1. `File_44` registers scaling-law readings and the increment corollary only; narrative classification of the Adam field, the center jewel, and the overlay remains with the source files.
@@ -709,17 +697,11 @@ Status: appendix-only preservation layer, subordinate to the main LXX `182/753` 
 (7200, 4300) = 10 × (720, 430)
 ```
 
-Deep frame: the expanded LXX cumulative Flood label `8646 BC` stands `7200` from `1446 BC`, and the Arphaxad Flood node stands `4300` (`File_30` pair). Regular frame: Abram's birth stands `720` from the Exodus (`2166 → 1446`) and the sojourn is `430`. Claim-status: arithmetic fact (spans); display motif / structural inference (the ×10 identification); providential multi-tradition system state where opened.
+Deep frame: the expanded LXX cumulative Flood label `8646 BC` stands `7200` from `1446 BC`, and the Rounded Cumulative Arphaxad node at 5746 BC stands 4300 years from 1446 BC (File_30 §1.1 and File_52f §D.4.1). Regular frame: Abram's birth stands `720` from the Exodus (`2166 → 1446`) and the sojourn is `430`. Claim-status: arithmetic fact (spans); display motif / structural inference (the ×10 identification); providential multi-tradition system state where opened.
 
 Appendix-routing note:
 The identity `(7200, 4300) = 10 × (720, 430)` remains valid. The reclassification concerns only the `8646 BC` chronological realization: `File_46` Appendix A derives `7200` from the row-local LXX `777` overlay (`8070 BC → 1446 BC = 6624`; `6624 × 25/23 = 7200`; `1446 + 7200 = 8646 BC`). Current `File_18` keeps that overlay appendix-only and non-propagating. Nothing here changes the regular Abram `720`, the sojourn `430`, the `4300` pair, or any main-chain LXX `182/753` coordinate.
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-Inherited public-clean note: the prior cleanup changed no arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries. The September 8 2026 bounded amendment changes only the classification and routing of the overlay-derived `8646 BC` realization: its arithmetic and interpretation are preserved in Appendix A.1, while `8646 BC` is removed from the Primary-anchor inventory and declared appendix-only. No numerical chronology value, main-chain LXX `182/753` coordinate, scaling operator, or existing proof equation changes.
-
-The inherited full pressure-test status is preserved in the file header. The September 8 amendment received focused verification only; detailed verification records remain external to the public file body.
+Section 2 requires Matthew’s 2800 at the birth hinge. Replacing it by 2870 would change 8050 and the generated difference of 700. In §3.1 moving both endpoints by 30 preserves the interval, so the second placement is a translation. In §6.2 AD 12595 bisects the MT crossing only. The extension to LXX makes unequal arms of 18200 and 16800.

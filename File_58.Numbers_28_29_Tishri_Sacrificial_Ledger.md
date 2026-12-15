@@ -1,31 +1,34 @@
 File: File_58
+
 Title: The Numbers 28–29 Tishri Sacrificial Ledger — Jacob, Exile, Return, and the Forty-Jubilee Hinge
-Status: Final; post-final pressure tested July 12 2026; author-invoked Finalization complete; Pass 2 verified; bounded Final File_68 reciprocal pointer applied August 13 2026
-Finalization status: Complete July 12 2026; temporary pass-language removed; necessary audit and dependency controls retained; bounded File_57 / File_20 routing and control-document registration applied
-Pass 2 verification status: Complete July 12 2026; machine diff, change-class audit, `253/253` arithmetic checks, `30/30` lint / dependency checks, and source-section coverage audit PASS; not a pressure test
-Pressure-test status: Current; full post-final pressure test complete July 12 2026; independent arithmetic, ledger-conservation, phase, state-firewall, dependency-routing, claim-status, and publication-clean checks PASS; bounded stale pass-language cleanup applied; no publication blockers; focused reciprocal-routing verification complete August 13 2026 for the bounded File_68 pointer; no new full pressure test claimed
-Reciprocal-routing verification status: Bounded Final File_68 pointer applied and focused machine-diff, dependency, guard, and Markdown checks completed August 13 2026; no new full pressure test.
-Register Agreement status: File_58 vocabulary and fifty Machine Guards registered at State_Vocabulary_Register v1.24 Part D §D.22; Restart Capsule v11.23 routing current; bounded File_57 and File_20 updates focused pressure tested; File_68 reciprocal guard registered at State Vocabulary Register v1.40 Part D §D.32 and routed through Restart Capsule v11.39; no pre-existing proof-bearing state or Primary anchor changed
-Source-history status: Repository conversion of the previously published human-facing article “Feast of Tabernacles as Cipher: How Numbers 28–29 Encodes Jacob, Exile, and Return (with Jubilees as Second Witness)”
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Calendar; Comparative; Regular; Prophetic; Theological
+
 Traditions: MT; LXX; SP; BJ / Jubilees; Enochian; NT / Johannine by comparison
+
 Canonical source: Markdown
-Classification: Applied List–Chronology / Sacrificial Ledger
-UUID: PROTOCOL_TISHRI_SACRIFICIAL_LEDGER
-Primary textual corpus: Numbers 28–29; Leviticus 16 by subordinate overlay; Genesis 32–33; Genesis 41; Genesis 45–46; Genesis 50; 1 Enoch 89; Jubilees 7; Jubilees 13; Jubilees 16
-Primary values: 7; 14; 16; 21; 30; 33; 40; 49; 60; 66; 70; 110; 182; 189; 280; 360; 400; 430; 490; 550; 1274; 1323; 1960
-Secondary comparison values: 4; 5; 282; 285; 287
-Primary chronology anchors: 2166 BC; 2006 BC; 1929 BC; 1909 BC; 1896 BC; 1876 BC; 1859 BC; 1846 BC; 1446 BC; 1406 BC; 606/605 BC; 587/586 BC; 537/536 BC; 516 BC; 6 BC
-Appendix-only File_58 derived comparison coordinates: 1806 BC; 1873 BC
-Rounded Scaffold comparison endpoints: 1916 BC; 1806 BC
-Appendix-only dependency-controlled comparison label: 1906 BC
-Dependency-controlled comparison anchors: 1973 BC; 1826 BC; 1749 BC; 1694 BC; 1661 BC; 622 BC; 573 BC; 466 BC; 458 BC; 445 BC; AD 31t/32n; AD 32t; AD 65
-Related files: File_00; File_01; File_03; File_04; File_05; File_06; File_08; File_09; File_12; File_13; File_14; File_15; File_16; File_17; File_18; File_20; File_22; File_29; File_51a; File_54; File_57; File_68
-Major operators: printed-animal numeral ledger; complete ritual-animal ledger; slaughtered-offering subset; five-drove source-order operator; purity partition; sex partition; sex/purity dual-partition comparison; female source-order cumulative display; printed-household subtotal ledger; category-partition operator; declared category-order operator; maternal-household pairing; bracket/interior pairing; Genesis 33 three-group household ordering; appendix-only Genesis 46 chronology tests; count-to-chronology projection; male-first clean sequence; unclean framing sequence; animal-year projection; shemitah `×7`; same-side BC span; civil cross-axis span `BC + AD − 1`; local festival-order reversal; tradition-local `−33`; tradition-local `−182`; tradition-local `−215`
-Major modal states: surface sacrificial-list state; selected sacrificial-list cipher state; Numbers-only `280` state; Enochian fixed-week state; lunar comparison state; Leviticus 16 complete ritual-animal ledger state; Leviticus 16 slaughtered-offering subset state; `280/282/285/287` comparison-matrix state; animal-year precedent state; shemitah-scale state; source-order state; category-major reorder state; five-drove source-order state; purity-partition `490/60` state; sex-partition `490/60` state; sex/purity dual-partition invariance state; female source-order `400/430/470/490` state; male-first clean sequence state; unclean framing sequence state; Joseph good/bad polarity state; Genesis 46 famine-context animal-year state; 1 Enoch 89 flock-reception state; Genesis 46 four-household subtotal state; Genesis 33 three-group household order state; appendix-only Genesis 46 `23/33/14` chronology sequence state; appendix-only Benjamin `1906 BC` shared-label state; appendix-only `1873 BC` late-famine derived state; Rachel-ewe lexical state; Leah disputed bovine-etymology state; Rachel-household `14` / Joseph `7 + 7` structural state; Bilhah-household `7` single-heptad state; Genesis 46 `66/70` headcount state; Genesis 46 MT `70` / LXX `75` comparison state; appendix-only Entry-plus-70 projection state; appendix-only `1806 BC` bilateral `360/400` coordinate state; appendix-only Joseph Rounded `40/30/40` symmetry state; appendix-only Jacob–Joseph `30/40` corroboration state; appendix-only Jacob mourning `40/70` state; MT Jacob lane; LXX `−33` lane; SP `−215` lane; BJ / Jubilees comparison state; cumulative comparison state; Johannine endpoint proposal state; future Johannine-file handoff state
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.23; Project Procedures v3.5; State Vocabulary Register v1.24; File_57 Final with bounded File_58 routing update; latest supplied File_14, File_16, and File_20 Final sources; author clarification on declared local cipher operators; author clarification on the Genesis 46 famine context and Joseph Rounded `40 + 30 + 40` structure; author clarification on 1 Enoch 89 flock symbolism and the Rachel `14` / Bilhah `7` household substructure; author direction routing Ezra and Genesis 46 chronology projections to appendices as speculative future-study material; author decision adopting the compact complete Leviticus 16 `+5` overlay ledger; Pass 2 verification report; author-invoked Finalization; supplied source article; Final File_68 after the August 13 2026 Finalization refresh; State Vocabulary Register v1.40; Restart Capsule v11.39
+
+Revision basis: Repository_Change_Archive · File_58
 
 # File_58 — The Numbers 28–29 Tishri Sacrificial Ledger
+
+**Reading the study.** File_58 §§2–7 tests how the offerings of Numbers 28–29 for Tishri 1–22 yield 280 animals and, over seven years, a series of spans compared with Jacob, exile and return.
+
+In §§3–4 the 280 count assumes Tishri 1 falls on Wednesday, with Sabbaths on days 4, 11 and 18. A fourth Sabbath raises the count to 282, while the separate Leviticus 16 comparison adds five animals to either count, including the goat sent away alive. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -46,16 +49,13 @@ Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.23; Projec
 | `File_16` | Controls the `1876 BC` shared year-label, MT / LXX / SP convergence states, Famine / Exile windows, and Bullseye claim restraint. |
 | `File_17` | Controls prophetic span grammar for `490`, `1260`, `1274`, `1290`, `1335`, `2300`, `2520`, `336`, `360`, and `364`. |
 | `File_18` | Supplies raw chronological data and table-source discipline for MT, LXX, SP, cumulative, and comparison rows. |
-| `File_20` | Controls BJ / Jubilees as a non-canonical derivative witness. Recommended Cross-File Update 22 is fulfilled by this Final file; the bounded File_20 pointer update is applied. |
+| `File_20` | Controls BJ / Jubilees as a non-canonical derivative witness. See §8A.5 there and File_57 §3 for the shorter comparison. |
 | `File_22` | Controls cumulative chronology, Aaron/Moses `3 / 3.5` phase states, `12600`, and cumulative `49/70` comparisons. |
 | `File_29` | Controls the `7/13` harmonic weave, clean/unclean theological comparison where opened, and Rule-of-Atonement claim restraint. |
 | `File_51a` | Controls the Rounded Scaffold Joseph endpoints `1916/1806 BC`, the actual/rounded firewall, and the methodological—not literal—status of the rounded Joseph life. |
 | `File_54` | Supplies later-file comparative claim-status restraint, Mirror-role classification, and non-inflated synthesis style. |
-| `File_57` | Controls the selected-list method, printed-number ledger, source-order / category-order separation, operator predeclaration, anti-cherry-picking criteria, and Genesis list-to-chronology template. Its bounded routing update retains the compact precedent and directs the full Numbers 28–29 corpus treatment here. |
+| `File_57` | Controls the selected-list method, printed-number ledger, source-order / category-order separation, operator predeclaration, anti-cherry-picking criteria, and Genesis list-to-chronology template. |
 | `File_68` | Downstream Final use of File_58's independently derived `182×7=1274` and `1260/1274` parallel as calendar-ledger corroboration only. File_58 retains the Numbers 28–29 proof burden. |
-
-Source-history note:
-The WordPress article remains the human-facing publication source-history layer. This Final Markdown file is the canonical AI-forward repository source. Publication-layer reading instructions, typography notes, figure placeholders, and drafting-assistance prose do not carry repository proof weight.
 
 ### File_68 `182×7=1274` reciprocal note
 
@@ -642,7 +642,7 @@ clean = goats 220 + sheep 220 + cattle 50 = 490
 unclean = camels 30 + donkeys 30 = 60
 ```
 
-**Sex partition:**
+The **sex partition** reads the final ten as male donkeys. The alternative rendering “young donkeys” preserves the number ten but does not by itself specify the sex.
 
 ```text
 female = 200 + 200 + 30 + 40 + 20 = 490
@@ -1497,6 +1497,8 @@ Cumulative chronology is a lifespan-stacking method, not a fourth manuscript tra
 | cumulative Flood `4836 BC → Conquest 1406 BC` | `3430 = 70 × 49` |
 | cumulative Adam `14006 BC → Conquest 1406 BC` | `12600 = 70 × 180` |
 
+The first two rows are separate comparisons with the Exodus. The 1936 BC row uses Aaron’s whole-year figure and the 1796 BC row uses Moses’ figure. On the Moses line Levi’s full 137 years run from 1933 to 1796 BC, and on the Aaron line they run from 1936.5 to 1799.5 BC.
+
 ### 15.3 Aaron/Moses phase state
 
 The File_22-controlled phase display is:
@@ -1626,10 +1628,6 @@ The Numbers ledger and arithmetic are the proof-bearing layer. The Jacob–Exile
 5. **Esau dual partition and Genesis 33/46 sequence:** Register the five-drove source order, purity `490/60`, sex `490/60`, female `400/430/470/490` value register, and the Genesis 33 three-group order applied to Genesis 46 as `23 + 33 + 14`. Preserve `1906 BC` as a Benjamin shared-label state and `1873 BC` as a derived late-famine coordinate.
 6. **Appendix routing:** Keep the Ezra material appendix-only. Move all chronological projections of Genesis 46’s household `70`—including alternative sequence arrangements, the `23 + 33 + 14` date walk, Entry-plus-70, Daniel-`1290` translation, Rounded Joseph comparison, and Genesis 50 `30/40` comparison—to a speculative future-study appendix. These observations are preserved but do not carry the main File_58 argument.
 7. **Leviticus 16 overlay:** Adopt the compact complete ritual-animal ledger `1 bull + 2 rams + 2 goats = 5`, retain `4` as the slaughtered-offering subset, and display the subordinate `280/282/285/287` matrix. Do not develop `285` or `287` as active chronological ciphers in File_58.
-
-### C.2 Author-decision closeout
-
-All author-decision items are resolved. No unresolved author decision remained at Pass 2, Finalization, or the post-final pressure test.
 
 ## Appendix D. Speculative Genesis 46 chronology tests and future-study register
 
@@ -1903,50 +1901,10 @@ The source proposes:
 File_58 retains these as argument conclusions with differentiated claim status. File_58 does not use the ledger independently to prove the Exodus anchor, which remains File_05-controlled.
 
 
-## Finalization control
+## Limits of the Johannine comparison
 
-Author-invoked Finalization is complete.
+The phase labels `AD 31t/32n` and `AD 32t` remain proposals. Their interpretation depends on the chronology of John 5, John 7–8 and the Temple `49/50` comparison. See Appendix C.1, item 4.
 
-- Status is set to `Final`.
-- Pass 2 remains the completed verification layer; the separately author-invoked post-final pressure test is now complete.
-- Temporary drafting and unresolved-item language has been removed from the active source; the pressure test removed two stale active `Pass 1B` labels without changing content.
-- Necessary audit notes, claim-status boundaries, and dependency notes remain active.
-- No unresolved author-decision item remains.
-- The Johannine endpoints remain dependency-controlled proposal states pending one or more later Gospel-of-John numerics files.
-- Machine-ingestion controls remain retrieval and non-collapse controls; the source has not been converted into JSON, prompt pairs, or another derived AI format.
+## Scope of the argument
 
-## Cross-file disposition at Finalization
-
-Completed:
-
-1. `File_57` now retains the compact Numbers 28–29 precedent, registers source-order / category-order methodology, and routes the full corpus treatment to File_58.
-2. `File_20` Recommended Cross-File Update 22 is marked fulfilled by File_58.
-3. State Vocabulary Register v1.24 registers the File_58 post-final pressure-test closure at Part D §D.22 and updates the File_20 / File_57 pressure-test routing statements.
-4. Restart Capsule v11.23 records File_58 as post-final pressure tested without promoting local or appendix-only coordinates to Primary-anchor status.
-5. A Repository_Change_Archive addendum records the Finalization and bounded control updates; a future full Archive replacement may absorb that addendum when the active Archive source is mounted.
-
-Publication and preservation follow-up, not source-Finalization blockers:
-
-6. Advance the publication manifest from v7 to v8 and add File_58.
-7. Add the canonical raw-source URL and update the raw-source index, File Index, sitemap, and existing stable WordPress article in place.
-8. Synchronize GitHub once for the File_57/File_58 edition, then create the coordinated release and external archival captures.
-
-Future dependency review:
-
-9. When a later Gospel-of-John numerics file is finalized, conduct a bounded File_58 review of `AD 31t/32n`, `AD 32t`, John 5, John 7–8, and the Temple `49/50` field. Do not promote or alter the current proposal silently.
-
-## Revision Log
-
-- File: `File_58`
-- Revision date: July 12 2026
-- Style Guide version: v2.5
-- Restart Capsule version: v11.23
-- Passes completed: Pass 0; Pass 1A; Pass 1B; Pass 2; Finalization; post-final Pressure Test
-- Unresolved issues: none; dependency-controlled Johannine proposals remain explicitly provisional rather than unresolved
-- Author decisions made: printed-numeral sufficiency; five-drove source order; purity/sex dual `490/60` partition; female `400/430/470/490` value register; male-first clean sequence; unclean framing sequence; Genesis 46 four-household method; Genesis 33 three-group `23/33/14` order; Benjamin `1906` shared-label restraint; collateral-evidence claim posture; midrash-like reception-context restraint; cumulative Jacob `2083.5 → 1446.5 = 637`; exact Nisan phase route; Daniel-1290 seventy-rail translation; 1 Enoch 89 flock reception; Rachel `14` / Joseph `7 + 7`; Bilhah `7` single-heptad restraint; Johannine civil-endpoint / future-file handoff; Ezra appendix-only disposition; Genesis 46 chronology tests appendix-only speculative disposition; compact complete Leviticus 16 `+5` overlay ledger with `4` slaughtered subset and `280/282/285/287` matrix
-- Authorial-direction handling: all seven consolidated author-decision items resolved by explicit author direction; Pass 2 found no new substantive author decision
-- Cross-file updates completed at Finalization: bounded File_57 update; bounded File_20 update; State Vocabulary Register v1.24; Restart Capsule v11.23; Repository_Change_Archive addendum. Publication manifest, indexes, WordPress, GitHub, and external archives remain publication-stage follow-up.
-- Pass 2 result: PASS — `253/253` arithmetic checks; `30/30` lint / dependency checks; all source sections accounted for by integration, correction, or explicit appendix routing
-- Finalization result: PASS — status set to Final; no unresolved author-decision item; Register v1.23 and Capsule v11.22 routing applied; bounded File_57 / File_20 updates completed; no arithmetic or claim-status layer changed
-- Post-final pressure-test result: PASS — independent arithmetic and conservation suite, phase and civil-span audit, claim-status / Machine Guard audit, refreshed dependency audit, and bounded File_57 / File_20 routing checks complete; two stale active `Pass 1B` labels removed; no arithmetic, anchor, operator, modal state, theological claim, or dependency boundary changed
-- Status: Final; post-final pressure tested July 12 2026; author-invoked Finalization complete; Pass 2 verified
+Sections 3.2 and 6.2 separate the seven goats from the other 182 Sukkot animals. Across seven years the two blocks give 1274 and 49, which carry 1859n BC through 585n BC to 536n BC. In §§7.1–2 both orders reach 1446 BC because 30 + 29 and 10 + 24 + 25 both total 59. Reversal preserves the total by construction. The proposed literary design and the feast placement in §11 remain interpretations.

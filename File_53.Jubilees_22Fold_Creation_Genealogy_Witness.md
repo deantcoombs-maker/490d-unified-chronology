@@ -1,22 +1,34 @@
 File: File_53
+
 Title: The Book of Jubilees as a 22-Fold Creation-Genealogy Witness
-Subtitle: Cainan's Expunction, the 7/13 Calendar Grammar, the Flood-to-Rest Chiasm, and Providential Synchronization
-Status: Final; post-final pressure tested June 18 2026; marked Final by author June 18 2026; unified-Enoch / SP-compression bounded update applied (July 2026); File_62 explicit birth-law hermeneutic / BJ reconstruction reciprocal pointer applied (July 2026); bounded Final File_69 reciprocal pointer applied August 17 2026; bounded Final File_69 August 18 thematic reciprocal extension applied and focused verified August 18 2026.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive; bounded File_69 reciprocal replacement incorporated into the Manifest v22 non-archive release package; no live deployment or external archival capture claimed; bounded File_69 August 18 reciprocal replacement incorporated into the Publication Manifest v23 release package; no live deployment or external archival capture claimed.
-Pressure-test status: Current; publication-clean verification complete; post-final pressure test of June 18 2026 retained. Focused checks complete for the unified-Enoch / SP-compression bounded update and the File_62 reciprocal-routing addition; no new full pressure test is claimed for the pointer-only update; focused reciprocal-routing verification complete August 17 2026 for the bounded File_69 pointer; no new full pressure test claimed; focused reciprocal-routing verification complete August 18 2026 for the bounded File_69 August 18 extension; no new full pressure test claimed.
-Reciprocal-routing verification status: Bounded Final File_69 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 17 2026; no new full pressure test was performed for this pointer-only update; bounded Final File_69 August 18 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 18 2026; no new full pressure test.
-Register Agreement status: Checked against State_Vocabulary_Register v1.31 and Restart Capsule v11.30; bounded File_62 reciprocal-routing addition and the prior unified-Enoch / SP-compression addition retained; no pre-existing arithmetic, Primary anchor, modal-state logic, node-class, operator, sign convention, slash-pair, range, envelope, Mirror protocol, prior Machine Guard, claim-status label, theological claim, or dependency boundary changed; File_69 reciprocal guard registered at State_Vocabulary_Register v1.41 Part D §D.33 and routed through Restart Capsule v11.40; no pre-existing proof-bearing state or Primary anchor changed; File_69 August 18 reciprocal guard registered at State_Vocabulary_Register v1.42 Part D §D.33 and routed through Restart Capsule v11.41; no pre-existing proof-bearing state or Primary anchor changed.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Comparative; Calendar; Theological; Cumulative; Mirror; Providential Synchronization
-Traditions: BJ / Jubilees; MT; SP; LXX; Enochian / Watcher tradition by comparison; NT / Christological typology by comparison
+
+Traditions: BJ / Jubilees; MT; SP; LXX; Enochian / Watcher tradition by comparison; NT / Christological typology by comparison; SOR by comparison with File_20 §7A.8.1
+
 Canonical source: Markdown
-Primary anchors: 3856 BC; 3849 BC; 3799 BC; 2549 BC; 2492 BC; 2482 BC; 2425 BC; 2199 BC; 1981 BC; 1906 BC; 1844 BC; 1806 BC; 1444 BC; 1406 BC; 1399 BC; 3886 BC; AD 1405; AD 3885; AD 3855; 3893 BC; 3823–3529 BC; 3528 BC; 4087–3793 BC; 3108 BC; 2758 BC; 2608 BC; 107016
-Related files: `File_00`; `File_12`; `File_13`; `File_16`; `File_17`; `File_18`; `File_20`; `File_22`; `File_43`; `File_51a`; `File_51c`; `File_52d`; `File_54`; `File_61`; `File_62`; Restart Capsule v11.30; State Vocabulary Register v1.31; Project Procedures v3.5; 490d Repository Style Guide v2.5; File_69
-Major operators: same-side BC subtraction; civil cross-axis span `BC + AD − 1`; Protocol 1 / A-space Mirror where opened; BJ 49-register; BJ macro-50 register; `22`; `7 + 1 + 4 + 3 + 3 + 4 = 22`; `13`; `7/13`; explicit birth-law chronology `7 + 33 = 40` and `14 + 66 = 80`; `2 × (7 + 33) = 14 + 66 = 80`; reconstructed BJ spine `100 + 60 + 130`; `49`; `50`; `2450 = 50 × 49 = 5 × 490`; `57`; `2400`; `1150/1250`; `25/23`; `70/69`; `360`; `364`; `430`; `460`; `1290`; `2300`; `22/23/24 × 460`; `+30 Apparent Age`; `−57 Cainan-expunged compression`; `70 + 294 + 1 = 365`; `294 = 6 × 49`; `294 × 364 = 107016 = 293 × 365.2423`; `784 = 16 × 49 = 28 × 28`
-Major modal states: BJ / Jubilees witness state; BJ 22-fold Creation-genealogy state; BJ Leviticus-12 explicit-hermeneutic state; BJ reconstructed-spine / surface-ledger divergence state; File_62 male/female year-scale comparison state; Cainan retained state; Cainan expunged state; 13th solar-position state; Kainan 57-year compression state; secondary compressed ledger; BJ Fall-to-rest trunk; BJ Creation-to-Conquest trunk; BJ Creation-week dual-state protocol; BJ Adam-Day +30 overlay; SP cumulative state; MT cumulative state; LXX cumulative state; restored 2nd Cainan state; Key-of-23 Priestly expansion state; Prophetic expansion state; Mirror corroboration state; providential / over-intended synchronization state; unified Enoch accounting state; SP Enoch 364-day compression state; relocated Enoch display block
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.30; State Vocabulary Register v1.31; Project Procedures v3.5; `File_00`; `File_20`; `File_51a`; `File_54`; corrected Final `File_61`; Final post-final pressure-tested `File_62`; prior `File_53` Final and post-final pressure-tested source; Repository_Change_Archive (non-controlling history); Final File_69; State Vocabulary Register v1.41; Restart Capsule v11.40; Publication Manifest v22 non-archive release package; Final File_69 August 18 thematic reopening; State Vocabulary Register v1.42; Restart Capsule v11.41; Repository Change Archive v1.51; Publication Manifest v23.
-Current refresh note: Bounded reciprocal routing aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.30, State_Vocabulary_Register v1.31, and Project Procedures v3.5. The File_62 addition supplies explicit ancient hermeneutical warrant and a controlled BJ reconstruction protocol only; it does not alter File_53's pre-existing arithmetic, Primary anchors, 22-fold proof, Cainan ledgers, Fall-to-rest trunk, Mirror controls, or dependency boundaries. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive; Bounded File_69 reciprocal routing applied August 17 2026; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary; Bounded File_69 August 18 reciprocal routing applied; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary.
+
+Revision basis: Repository_Change_Archive · File_53
 
 # File_53 — The Book of Jubilees as a 22-Fold Creation-Genealogy Witness
+
+**Reading the study.** Sections 2–3A compare the 22 works with 22 patriarchal heads and distinguish omission from that count from a proposed 57-year compression of the chronology.
+
+In §§5A, 6 and 17 the BJ count from 3856 BC and the shared symbolic count from 3896 BC both end at Flood entry in 2549 BC. Separating 1260 leaves Day 47 or Day 87 respectively. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -27,7 +39,7 @@ Current refresh note: Bounded reciprocal routing aligns active control pointers 
 | `File_16` | Controls the `1876 BC` Nexus, Cainan macro-vector language, and `2300` / `2520` / `2400` dependency contexts where opened. |
 | `File_17` | Controls prophetic span-component grammar, especially `25/23`, `70/69`, `1150`, `1290`, `2300`, `360`, and `364`. |
 | `File_18` | Controls MT / SP / LXX / BJ raw data states and restored / omitted 2nd Cainan variant boundaries where cumulative tables are opened. |
-| `File_20` | Controls BJ / Jubilees fourth-witness framing, BJ non-canonical derivative witness state, 49/50 handling, and BJ chronology terminology. |
+| `File_20` | Controls BJ / Jubilees fourth-witness framing, BJ non-canonical derivative witness state, 49/50 handling, and BJ chronology terminology. Section 7A.8.1 compares the two elapsed counts to the Flood. |
 | `File_22` | Controls cumulative MT harmonics and restored cumulative 2nd Cainan `+460` language where MT cumulative states are opened. |
 | `File_43` | Controls the Luke / Matthew 70-year genealogical bridge by downstream File_54 dependency where `22` Alpha-Omega or Christological comparison is opened. |
 | `File_51a` | Controls the Rounded Scaffold precedent, modal-state table precedent, `+30 Apparent Age`, and Protocol 1 Mirror conventions. |
@@ -58,9 +70,6 @@ The controlling premise is that Jubilees is not technically inspired in the cano
 File_62 reciprocal-routing note:
 Jubilees 3 is textually explicit that Adam's and Eve's timed entry into Eden grounds the male and female purification periods later stated in Leviticus 12. File_53 therefore supplies an ancient hermeneutical warrant for File_62's comparison of the derived year structures `7+33=40` and `14+66=80`. File_61 and File_62 remain the controllers of those chronological coordinates and clutch operators. File_53 also records the bounded BJ method used by File_62: lock the stated biographical spine first, then preserve and analyze the surface jubilee-ledger divergences as evidence of the author's numerical priorities rather than silently harmonizing them.
 
-Publication-cleanup note:
-This public-clean source preserves the Final and post-final pressure-tested status in the header. Detailed pass logs, finalization notes, pressure-test records, Revision Log material, and completed update records are archived rather than repeated in the public body.
-
 ### 0.1 Interpretive hierarchy
 
 | Level | Function |
@@ -80,7 +89,8 @@ The following states are active in `File_53`. They are simultaneous, non-competi
 | BJ / Jubilees witness state | Book of Jubilees | comparative chronological witness | Not canonical Hebrew inspiration; preserves possible chronological and symbolic insight. |
 | BJ 22-fold Creation-genealogy state | `22 works` / `22 heads` | internal symbolic architecture | Primary BJ structure. |
 | BJ Leviticus-12 explicit-hermeneutic state | `7+33=40`; `14+66=80` | explicit ancient chronology / legal-day correspondence | Jubilees 3 grounds the male and female purification totals in Adam's and Eve's entry into Eden. This supplies hermeneutical warrant, not File_61/File_62 arithmetic. |
-| BJ reconstructed-spine / surface-ledger divergence state | `1981→1881→1821→1691 BC`; `100+60+130` | controlled comparative reconstruction | Lock BJ's Abraham anchor and stated MT-compatible ages first; preserve conflicting surface jubilee dates separately and analyze why the author preferred them. |
+| BJ and SOR day-year comparison | 3856 BC and 3896 BC to 2549 BC | `File_20` §7A.8.1 | Compare Days 47 and 87 while preserving the two Creation-week models of §17. |
+| BJ reconstructed-spine / surface-ledger divergence state | `1981→1881→1821→1691 BC`, `100+60+130` | Controlled reconstruction | Use the BJ Abram anchor with the MT ages. Preserve conflicting jubilee dates separately to study possible numerical priorities. |
 | File_62 male/female year-scale comparison state | `1526→1519→1486`; `1526→1512→1446` | downstream File_61/File_62 application | File_53 supplies explicit-hermeneutic precedent only. The coordinates remain outside File_53's Primary anchors and proof burden. |
 | Cainan retained state | Kainan present in Jubilees 8 | historical / narrative ledger | Explains survival of Watcher astral lore after the Flood. |
 | Cainan expunged state | Cainan omitted from sacred 22-count | theological / covenantal ledger | Preserves the 22-fold creation / genealogy symmetry. |
@@ -108,7 +118,7 @@ The following states are active in `File_53`. They are simultaneous, non-competi
 | §§1–3 | 22 works, 22 heads, Cainan expunction, and 13th solar position | BJ 22-fold state; Cainan retained / Cainan expunged ledgers |
 | §§3A.1–3A.10 | Kainan 57-year gap, compressed ledger, 2400 field, Mirror tests, and classification | Cainan-expunged compressed-ledger state; same-side BC subtraction; Mirror corroboration where opened |
 | §§4–5A | 7/13 calendar grammar, Adam / Eve Day 13, and the explicit `7+33/14+66` birth-law chronology | BJ 364-day calendar state; BJ Leviticus-12 explicit-hermeneutic state |
-| §6 | Day-2 / Year-8 / anti-Day-2 Flood | BJ Fall / Flood typological comparison state |
+| §6 | Day 2, Year 8 and the Flood, including the two day-year counts in `File_20` §7A.8.1 | BJ Fall / Flood typological comparison state |
 | §§7–13A | Fall-to-rest trunk, Flood hinge, century-day chiasm, Abrahamic land-token frame, and BJ reconstruction protocol | BJ Fall-to-rest trunk; reconstructed-spine / surface-ledger divergence state |
 | §§14–24 | Repository-level synchronizations with Jared, Abram, Levi, and MT/SP/LXX cumulative fields | Key of 23; restored 2nd Cainan; MT/SP/LXX cumulative states |
 | §§25–31 | Mirror stress-test and Christological typology | Mirror corroboration; cross-axis span `BC + AD − 1`; typological reading |
@@ -150,7 +160,7 @@ Machine Guard [FILE_53 BIRTH-LAW WITNESS NON-RETROJECTION]:
 Jubilees 3 explicitly grounds `7+33=40` and `14+66=80` in Adam's and Eve's entry chronology and may serve as ancient hermeneutical warrant. Do not import File_61/File_62 coordinates, `H7/T14` operators, Joseph rails, Mosaic phase proposals, Joshua `216`, or the Noah lattice into File_53 as BJ dates or local proof.
 
 Machine Guard [FILE_53 BJ RECONSTRUCTION / SURFACE-LEDGER SPLIT]:
-The reconstructed BJ spine `1981→1881→1821→1691 BC = 100+60+130` is a controlled comparative state built from BJ's Abraham anchor and stated MT-compatible ages. It must remain distinct from BJ's printed jubilee-ledger dates. Preserve the divergences as evidence of numerical priorities; do not silently overwrite either state or treat the reconstruction as the transmitted BJ chronology.
+From Abram to the entry into Egypt use the reconstruction in File_20 §§7.1 and 7A2.5. Begin with the BJ birth of Abram at 1981 BC. Applying the MT ages 100, 60 and 130 gives 1881, 1821 and 1691 BC. Preserve the transmitted jubilee dates separately. They govern a description of what BJ prints, even when the calculation of an age follows the reconstruction.
 
 ---
 
@@ -325,7 +335,7 @@ The difference is exactly one mod-50 unit:
 
 `2450 − 2400 = 50`
 
-Thus the literal 57-year removal of Kainan creates a mod-50 structural compression of the primary field. The original field begins at the Fall threshold, `3849 BC`; the compressed field begins at the expunged Creation point, `3799 BC`:
+The compression is `57 − 7 = 50`. The original field begins at the Fall threshold, `3849 BC`, seven years after Creation at 3856 BC. The compressed field begins at the expunged Creation point, `3799 BC`, 57 years after the original Creation position. The change of starting event accounts for the difference.
 
 `3849 − 3799 = 50`
 
@@ -749,6 +759,8 @@ Thus:
 
 BJ does not merely notice an analogy. It makes primeval chronology the foundation of the legal day-count and treats the result as heavenly-tablet order. This demonstrates that applying the same sacred-number grammar across legal days, Creation chronology, years, sabbatical cycles, and jubilees belongs to an attested ancient Jewish hermeneutic.
 
+**Eden and the ark.** Jubilees 3:8–12 gives 40 days for Adam and 80 for Eve before entry into Eden. In the comparison in `File_20` §7A.8.1, the 40 years from the shared symbolic New Year in 3896 BC to BJ Creation in 3856 BC precede the seven years to the Fall. After separating 1260 from the 1300 years between the Fall and the Flood, the two forties frame the seven and give `40 + 7 + 40 = 80 + 7 = 87`. The seven days are counted separately from Eve’s 80. The correspondence is Dean’s reading of the sequence.
+
 Final Files 61–62 apply that explicit precedent to derived year structures:
 
 | Downstream state | Coordinates | Partition | Controller |
@@ -775,6 +787,10 @@ The Fall occurs in Year 8, after seven exact years in Eden.
 The Flood occurs 1300 years later, on the same anniversary pattern.
 
 `8 AM → 1308 AM = 1300`
+
+**Two counts to one Flood year.** From BJ Creation, AM 1 to AM 1308 gives 1307 elapsed years. From the Fall, AM 8 to AM 1308 gives 1300. With `1300 = 1260 + 40`, the seven years before the Fall give `7 + 1260 + 40 = 1307`. Separating the prophetic half-week leaves Day 47, the beginning of the rain. Starting 40 years earlier gives `1347 − 1260 = 87`, the Day 87 boundary after 40 days of rain. The Flood itself remains at Month 2, Day 17 of 2549 BC.
+
+The BJ author may have intended the first reading alone or both. See `File_20` §7A.8.1 for the seven days of Noah’s warning and §10K for the matching intervals in BJ and SP, and in SOR and MT.
 
 The Flood reverses Day 2: the floodgates of heaven open from above and the fountains of the deep open from below. Creation divides waters to establish habitable order; judgment collapses the division.
 
@@ -972,28 +988,20 @@ Active state: BJ reconstructed-spine / surface-ledger divergence state.
 
 Claim-status: comparative method; arithmetic fact within the declared reconstructed state; historical-critical inference concerning BJ's editorial priorities.
 
-The usefulness of BJ's inconsistencies depends on controlling the order of analysis. First lock the stated biographical spine; only then compare the conflicting surface jubilee ledger. For the Abraham–Isaac–Jacob sector, the controlled reconstruction is:
+For the line from Abram to the entry into Egypt, fix the BJ birth of Abram and apply the MT ages. Compare the surviving jubilee dates only after establishing this sequence (File_20 §7A2.5).
 
-| Event | Reconstructed BJ date | Stated interval |
+| Event | Reconstructed BJ date | Basis |
 |---|---:|---:|
 | Abraham born | `1981 BC` | BJ Abraham anchor |
 | Isaac born | `1881 BC` | Abraham age `100` |
 | Jacob born | `1821 BC` | Isaac age `60` |
 | Jacob enters Egypt | `1691 BC` | Jacob age `130` |
 
-The spine is therefore:
+Entry in 1691 BC leaves 245 years to the Exodus in 1446 BC, half of 490. At ten times that scale the BJ Creation of 3856 BC precedes the Conquest of 1406 BC by 2450 years, half of 4900.
 
-`1981→1881→1821→1691 BC = 100+60+130`
+**How to compare a transmitted date.** Preserve its jubilee and week designation. State how far it lies from the reconstruction. For example, the two transmitted birth dates of Isaac and Jacob give 59 years. The age used in this reconstruction is 60. Comparing reconstructed Isaac with transmitted Jacob gives 70. The last comparison can illuminate the use of sevens without changing the date of Jacob’s birth.
 
-This is not a replacement for BJ's transmitted surface chronology. It is a separate reconstruction based on BJ's Abraham anchor and the MT-compatible ages BJ itself states. BJ's surface event dates must then be preserved and examined individually. When a surface date conflicts with the spine, the divergence may reveal which heptadic, jubilee, sanctuary, land, or covenantal alignment the author valued enough to privilege over biographical consistency.
-
-Examples such as Bethel's privileged relation to Conquest and land-rest, or Levi's and Judah's calendrically marked positions, are therefore informative precisely because the arithmetic pressure is visible. The controlled procedure is:
-
-1. lock the inherited biographical spine;
-2. retain the surface BJ date as a separate state;
-3. identify the contradiction rather than smoothing it away;
-4. determine which numerical-theological structure the surface date serves;
-5. compare that explicit BJ design with quieter MT structures without making BJ the controller of MT chronology.
+The dates of Bethel, Levi and Judah can likewise be examined for their relation to the land, the sanctuary and the calendar. Compare those patterns with the MT while keeping the two chronologies distinct. Which alignments the author valued, and whether later amendments contributed to a discrepancy, remain questions of interpretation.
 
 Final File_62 uses this method in its BJ appendix. File_53 controls the general interpretive rule; File_20 remains the principal BJ chronology and fourth-witness controller.
 
@@ -1019,7 +1027,7 @@ Under the Priestly Key:
 
 `460 × 25/23 = 500`
 
-Jared marks the problem; the 460 expands to a clean mod-50 unit.
+Jared marks the Watcher problem. The Key of 23 expands the 460 years to 500, ten units of 50 or one unit of 500. The operation here is multiplication by 25/23. Rounding 460 as a single age to the nearest fifty would give 450. Neither operation supplies a new BJ date. For the Book 3 method of building dates in fifties and projecting them in five hundreds see `File_78` §2.
 
 ## 14A. The unified Enoch accounting and the SP 364-day compression (bounded addition)
 
@@ -1032,14 +1040,16 @@ Enoch is taken at `70`; he remains with the angels `294 = 6 × 49` years — the
 ### 14A.2 The SP 364-day compression
 
 ```markdown
-294 × 364 = 107016 = 293 × 365.2423
+294 × 364 = 107016 ≈ 293 × 365.2423
 ```
 
-Counted in 364-day years, Enoch's `294` in heaven equal `293` solar years of `365.2423` days each — the true solar year emerging to four decimals. The heaven-span thus absorbs exactly one year — Enoch's 365th — reducing his effective span to `364` and compressing the SP chronology by the single year needed to make `1656` from Creation to Noah's death, the SP's member of the Triple-1656 Spine. The SP's inclusive `600th-year` reckoning (`File_18` §3) reaches the same `1656` by its own road: two instruments, one landing, each confirming the other. Guard: the tropical-year emergence is a calibration display under `File_12`'s true-solar display conventions; it opens no new conversion operator here. Claim-status: arithmetic fact (the products and the compression); structural inference (the absorption and the two-paths convergence); dependency-controlled (`File_12`; `File_18`).
+Enoch’s 294 years of 364 days total 107016 days. Dividing by 293 gives a year of 107016/293 days, or 365.2423 days to four decimals. The printed decimal gives 107015.9939 days when multiplied back by 293. The heaven-span thus absorbs exactly one year — Enoch's 365th — reducing his effective span to `364` and compressing the SP chronology by the single year needed to make `1656` from Creation to Noah's death, the SP's member of the Triple-1656 Spine. The SP's inclusive `600th-year` reckoning (`File_18` §3) reaches the same `1656` by its own road: two instruments, one landing, each confirming the other. Guard: the tropical-year emergence is a calibration display under `File_12`'s true-solar display conventions; it opens no new conversion operator here. Claim-status: arithmetic fact (the products and the compression); structural inference (the absorption and the two-paths convergence); dependency-controlled (`File_12`; `File_18`).
 
-### 14A.3 Relocated display block (author-ruled relocation, July 2026)
+### 14A.3 Speculative comparisons on the SP chronology
 
-The following true-but-speculative displays were removed from the Regular page by author ruling and are preserved here as their corpus home. Simple form: `365` years of `364` days amount in effect to `364` normal years. With the compression active, in the SP page frame: Enoch's birth to the Flood spans `784 = 16 × 49 = 28 × 28`; and from his taking (`3528 BC`) — `420` to the Flood (`3108 BC`), `770` to Noah's death (`2758 BC`), and `920 = 460 + 460` to the death of Shem (`2608 BC`), the Watcher unit doubled (§14). Claim-status: arithmetic fact (the spans in the stated frame); structural inference / typological reading (the jubilee and Watcher-unit framings); relocated-display label.
+These comparisons are speculative. In simple form, `365` years of `364` days amount in effect to `364` normal years. With the compression active, in the SP page frame: Enoch's birth to the Flood spans `784 = 16 × 49 = 28 × 28`; and from his taking (`3528 BC`) — `420` to the Flood (`3108 BC`), `770` to Noah's death (`2758 BC`), and `920 = 460 + 460` to the death of Shem (`2608 BC`), the Watcher unit doubled (§14). Claim-status: arithmetic fact (the spans in the stated frame); structural inference / typological reading (the jubilee and Watcher-unit framings); relocated-display label.
+
+In the older example, distinguish the ascent at 70 in 3823 BC, the return after 294 years in 3529 and the final taking one year later in 3528 BC (File_31 §1.1, File_75 §6.3 and File_72 Appendix A). In the older page comparison the dates alone give 3893 − 3108 = 785. Counting the contracted 364 together with 420 gives 784. File_72 Appendix A.6 separately obtains 784 by 3892 − 3108 on the current G2 line. Its ordinary Enoch dates remain 3892–3527 BC. The one-year personal companion belongs only to Noah and Shem. From 3527 BC there are 420 years to the close at 3107 BC.
 
 ### 14A.4 Routing line
 
@@ -1142,6 +1152,8 @@ The +30 apparent-age overlay of the Adam-Day model is:
 with the single anchor:
 
 `3886 BC`
+
+**The shared symbolic New Year.** The 3896 BC starting point in `File_20` §7A.8.1 belongs to the comparison of SOR Year 6 with BJ. It precedes BJ Creation by 40 years. Both week models above retain their own boundaries and 3856 BC remains the BJ anchor for AM 1. Keep the separate +30 apparent-age position at 3886 BC.
 
 Machine Guard [BJ CREATION-WEEK DUAL STATE]:
 Do not flatten these two BJ Creation-week models into one state.
@@ -1386,7 +1398,7 @@ Active state: Protocol 1 / A-space Mirror where opened; civil cross-axis span wh
 
 Claim-status: Mirror source-label; Mirror corroboration.
 
-The strict A-space mirror of `1406 BC` is `AD 1405`.
+The reflection of 1406 BC has coordinate +1405. This section uses its earlier civil rendering, AD 1405. The symmetric Mod5 label is AD 1406.
 
 Operator note: this sentence names the A-space counterpart only. It does not measure a civil cross-axis span.
 
@@ -1652,12 +1664,6 @@ The 57-year Kainan → Shelah interval strengthens the expunction thesis by show
 
 ---
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
+The six groups in §2 total 22, with Shelah at the solar position and Jacob last. Counting Kainan in the narrative while omitting him from the parallel is distinct from removing his 57 years in §3A. The latter shifts Creation and Flood while leaving Shelah fixed. Section 3A.4 deliberately compares the compressed head with the original internal dates. The 50-year difference between the two spans also depends on changing from Fall to Creation.

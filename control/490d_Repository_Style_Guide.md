@@ -1,16 +1,48 @@
+File: 490d_Repository_Style_Guide
+
+Title: 490d Repository Style Guide v2.5
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
+Primary domain: Methodological
+
+Canonical source: Markdown
+
+Revision basis: Repository_Change_Archive · 490d_Repository_Style_Guide
+
 # 490d Repository Style Guide v2.5
 
-Style Guide Version: v2.5
-Revision date: August 28 2026
-Prior version: v2.4 (June 9 2026 state, retained unaltered as the prior-version file)
-Canonical source: Markdown
-Status: Revised control file; v2.5 consolidated-workflow and control-architecture update under Repository Revision Plan v3.0; §2A and §27 rewritten from six sequential passes to the Unified Revision Pass with five editorial layers and a diff-based Verification Pass; §30 prompt template updated; per-file vocabulary (§31.38–§31.167, §32A–§32U, and File_36 / File_41 / File_45 glossary additions) migrated verbatim to State_Vocabulary_Register v1.0 with numbering preserved; historical Update Records and the v2.4 Revision Log Addendum migrated verbatim to Repository_Change_Archive v1.0; all editorial rules, terminology standards, number formatting, sign conventions, modal-state rules, Machine Guard formats, claim-status labels, Mirror protocols, and arithmetic controls retained unchanged; diff-audited June 10 2026; companion-control pointers refreshed to Register v1.3 / Procedures v3.1 / Capsule v11.4 / Archive v1.4 (June 10 2026, author-directed); companion-control pointers refreshed to Register v1.6 / Procedures v3.2 / Capsule v11.7 at File_40 integration (June 11 2026, author-directed one-line pointer update; the prior Active-companion line read Archive v1.3 against the June 10 status note of v1.4 — corrected to the last-attested v1.4, with the Archive's current location unconfirmed and under author review); companion-control pointers refreshed to Register v1.10 / Procedures v3.2 / Capsule v11.9 after File_50c integration (June 18 2026, author-directed one-line pointer update; no Style Guide rules, terminology standards, Machine Guards, claim-status labels, arithmetic controls, or repository procedures changed); companion-control pointers refreshed to Register v1.11 / Procedures v3.2 / Capsule v11.10 after File_55 integration (June 20 2026, author-directed one-line pointer update; no Style Guide rules, terminology standards, Machine Guards, claim-status labels, arithmetic controls, or repository procedures changed); companion-control pointers refreshed to Register v1.12 / Procedures v3.2 / Capsule v11.11 after the File_34 / File_55 hybrid Alulim clarification (June 21 2026, author-directed one-line pointer update; no Style Guide rules, terminology standards, Machine Guards, claim-status labels, arithmetic controls, or repository procedures changed); companion-control pointers refreshed to Register v1.13 / Procedures v3.2 / Capsule v11.12 after the File_52a / File_52b post-final cross-file audit (June 26 2026, author-directed one-line pointer update; no Style Guide rules, terminology standards, Machine Guards, claim-status labels, arithmetic controls, or repository procedures changed); companion-control pointers refreshed to Register v1.14 / Procedures v3.2 / Capsule v11.13 after the File_51a / File_55 public-clean control-registration update (June 27 2026, author-directed one-line pointer update; no Style Guide rules, terminology standards, Machine Guards, claim-status labels, arithmetic controls, or repository procedures changed); companion-control pointers refreshed to Register v1.15 / Procedures v3.2 / Capsule v11.14 after the File_51b convention-entry update (June 27 2026, author-directed one-line pointer update; no Style Guide rules, terminology standards, Machine Guards, claim-status labels, arithmetic controls, or repository procedures changed); companion-control pointers refreshed to Register v1.17 / Procedures v3.2 / Capsule v11.15 after the File_50a compact convention-entry update (June 27 2026, author-directed one-line pointer update; no Style Guide rules, terminology standards, Machine Guards, claim-status labels, arithmetic controls, or repository procedures changed); companion-control pointers refreshed to Register v1.34 / Procedures v3.5 / Capsule v11.33 / Archive v1.43 after File_64 registration and File_63 full post-final pressure-test closure (July 26 2026, author-directed bounded pointer update; no Style Guide rules, terminology standards, Machine Guards, claim-status labels, arithmetic controls, workflow rules, or repository procedures changed); companion-control pointers refreshed to Register v1.35 / Procedures v3.5 / Capsule v11.34 / Archive v1.43 after the expanded July 27 File_64 registration, reciprocal File_04 / File_08 / File_16 routing, and Restart Capsule v11.34 update (July 27 2026, author-directed bounded pointer update; no Style Guide rules, terminology standards, Machine Guards, claim-status labels, arithmetic controls, workflow rules, or repository procedures changed); full change history: Repository_Change_Archive; companion-control pointers refreshed to Register v1.36 / Procedures v3.5 / Capsule v11.35 / Archive v1.45 after File_65 Finalization, reciprocal File_08 / File_16 / File_29 / File_64 routing, and release-package preparation (August 3 2026, pointer-only maintenance; no Style Guide rule, terminology standard, Machine Guard format, arithmetic control, workflow rule, or publication policy changed); companion-control pointers refreshed to Register v1.38 / Procedures v3.5 / Capsule v11.37 / Archive v1.47 / Manifest v19 after the File_66 August 5–7 amendment registration, reciprocal review, and coordinated release regeneration (August 8 2026, pointer-only maintenance; no Style Guide rule, terminology standard, Machine Guard format, arithmetic control, workflow rule, or publication policy changed); companion-control pointers refreshed to Register v1.39 / Procedures v3.5 / Capsule v11.38 / Archive v1.48 / Manifest v20 after File_67 registration and coordinated release preparation (August 10 2026, pointer-only maintenance; no Style Guide rule, terminology standard, Machine Guard format, arithmetic control, workflow rule, or publication policy changed); companion-control pointers refreshed to Register v1.40 / Procedures v3.5 / Capsule v11.39 after Final File_68 registration and eight reciprocal-source updates (August 13 2026, pointer-only maintenance; no Style Guide rule, terminology standard, Machine Guard format, arithmetic control, workflow rule, or publication policy changed); companion-control pointers refreshed to Register v1.40 / Procedures v3.5 / Capsule v11.39 / Archive v1.49 / Manifest v21 after the coordinated File_67–File_68 release closure (August 15 2026, pointer-only maintenance; no Style Guide rule, terminology standard, Machine Guard format, arithmetic control, workflow rule, publication policy, or dependency boundary changed); companion-control pointers refreshed to Register v1.41 / Procedures v3.5 / Capsule v11.40 / Archive v1.49 / Manifest v21 after Final File_69 control registration (August 17 2026, pointer-only maintenance; no Style Guide rule, terminology standard, Machine Guard format, arithmetic control, workflow rule, publication policy, or dependency boundary changed; regular reciprocal-source and File_69 publication layers remain pending); companion-control pointers refreshed to Register v1.42 / Procedures v3.5 / Capsule v11.41 / Archive v1.51 / Manifest v23 after the August 18 Final File_69 thematic closure; pointer-only maintenance; no Style Guide rule, terminology standard, Machine Guard format, arithmetic control, workflow rule, publication policy, or dependency boundary changed; companion-control pointers refreshed to Register v1.44 / Procedures v3.5 / Capsule v11.43 / Archive v1.52 / Manifest v24 after the August 21 File_69 Genesis *Toledot–Shemot* control registration and affected-only no-change reciprocal review; pointer-only maintenance; no Style Guide rule, terminology standard, Machine Guard format, arithmetic control, workflow rule, publication policy, or dependency boundary changed; companion-control pointers refreshed to Register v1.45 / Procedures v3.5 / Capsule v11.44 after Final File_70 control registration, two reciprocal-source replacements, and index/landing/deployment-package preparation; Archive v1.52 and Manifest v24 retained pending author-supplied updates; pointer-only maintenance; no Style Guide rule, terminology standard, Machine Guard format, arithmetic control, workflow rule, publication policy, or dependency boundary changed; companion-control pointers refreshed to Register v1.46 / Procedures v3.5 / Capsule v11.45 after the August 23 renewed Final File_70 Jacob burial-day / day–year guard registration and affected-only no-change reciprocal review; Archive v1.52 and Manifest v24 retained pending later author-directed update; pointer-only maintenance; no Style Guide rule, terminology standard, Machine Guard format, arithmetic control, workflow rule, publication policy, or dependency boundary changed.; companion-control pointers refreshed to Register v1.48 / Procedures v3.5 / Capsule v11.47 after the August 25 nested Three-Gear correction, current File_70 full pressure test, all `19` remaining File_70 guard registrations, and affected-only no-change review; pointer-only maintenance; no Style Guide rule, terminology standard, Machine Guard format, arithmetic control, workflow rule, publication policy, or dependency boundary changed; companion-control pointers refreshed to Register v1.49 / Procedures v3.5 / Capsule v11.48 after renewed Final File_70 trust-state alignment; pointer-only maintenance; no Style Guide rule, terminology standard, Machine Guard format, arithmetic control, workflow rule, publication policy, or dependency boundary changed; companion-control pointers refreshed to Register v1.50 / Procedures v3.5 / Capsule v11.49 after renewed Final File_70 Supplement A central registration and current File_70 reciprocal-guard registration (August 27 2026, pointer-only maintenance; no Style Guide rule, terminology standard, Machine Guard format, arithmetic control, workflow rule, publication policy, or dependency boundary changed); companion-control pointers refreshed to Register v1.51 / Procedures v3.5 / Capsule v11.50 after expanded Final File_70 Supplement A registration, affected-only review, and reciprocal File_70 routing (August 28 2026, pointer-only maintenance; no Style Guide rule, terminology standard, Machine Guard format, arithmetic control, workflow rule, publication policy, or dependency boundary changed); companion-control pointers refreshed to Register v1.52 / Procedures v3.5 / Capsule v11.51 after the September 6 2026 Sothic/365-day companion and File_18 Lamech-`188` central registration; pointer-only maintenance; no Style Guide rule, terminology standard, Machine Guard format, arithmetic control, workflow rule, publication policy, or dependency boundary changed
-Active companion controls: State_Vocabulary_Register v1.58; Project_Procedures v3.5; Restart Capsule v11.57; Repository_Change_Archive v1.60 (non-controlling first-upload record); Publication Manifest v32 (first-upload version verified); current Final File_70; September 6 verification-complete bounded File_12, File_22, and File_70 Supplement A amendments; September 8 Lamech source-hierarchy clarification registered at §D.43; bounded File_00/17/46/51a routing; Revised File_52f integration and the September 25 Rounded rendering / whole-span subtype registered at Register §D.46 / Capsule §10.33. SP September 18 central reconciliation at Register §D.50 / Capsule §10.37 and coordinated Final Files 71–73 at Register §§D.47–D.49 / Capsule §§10.34–10.36 were served byte-exact in the first upload; see the current pointer-maintenance note for verification stages
-Current pointer-maintenance note (October 7 2026): v2.5 retained; header pointers identify Register v1.58 / Capsule v11.57 / Archive v1.60 / Manifest v32. First-upload raw-source/control/index/manifest retrieval passed at 2026-10-07T23:18:14.536489Z: all 13 served objects exactly matched their uploaded source bytes and SHA-256 values. Central registration verified by the independent audit at 2026-10-07T23:22:25.401217+00:00: Register v1.58 §§D.47–D.49 / Capsule v11.57 §§10.34–10.36 for Files 71–73, and separately owned SP reconciliation at §D.50 / §10.37. The File_18 SP central-registration debt is complete for these verified controls; downstream execution products are not thereby recertified. WordPress publication verified at 2026-10-07T23:23:43.182753+00:00: the three canonical Files 71–73 landings, Knowledge Catalog, file-index landing list, Control Documents, Publication Manifest and File_00 landing all returned HTTP 200 with the intended active text and links. The public count is 80 research files; both v32 manifest links and all three canonical source links passed. The eight original research pages remain unchanged. All eight edited bodies were saved, reloaded and matched exactly through 2026-10-07T23:21:56.987Z (WP-SAVED-VERIFICATION.json); the navigation menu remains an exact 227-entry match. Receipt: `wordpress-closeout/PUBLIC-VERIFICATION.json`. Dated recording state: at preparation on 2026-10-07T23:25:04.272061Z, this status-only record had not yet been uploaded; its later served-byte check is recorded separately. Recorded first-upload hashes identify the prior verified served stage, not these edited metadata bytes. Generic Style Guide body, independent chronology states and Sothic trust scopes unchanged. External preservation remains separate; no new full pressure test claimed.
+Use this Guide for presentation and the treatment of evidence. Consult the Restart Capsule for the chronological construction, the Register for file-specific terms and guards and Project Procedures for the authorized stage of revision. Read the owning study before applying a local rule elsewhere.
 
-**Derived from Files 51, 53, 54, File_00 final pressure-tested conventions, File_02 final pressure-tested Flood/SKL conventions, File_03 final File-map convention, the Repository Conformity Plan, File_21 final post-final pressure-tested controls, File_22 final post-final pressure-tested controls, File_25 final post-final pressure-tested Decimal Invariance controls, File_34 final post-final pressure-tested SKL / Berossus controls, and the machine-ingestion / state-safe retrieval refinement — May 2026**
+## Working state register
 
-This guide defines the canonical repository standard going forward. It is based primarily on the final revised form of File 51, with additional implementation controls drawn from the repository-wide conformity plan. The purpose is not merely cosmetic standardization. The purpose is to convert the repository into a consistent, AI-forward Markdown source system that preserves arithmetic precision, modal-state logic, theological restraint, and cross-file retrievability.
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular chronology.** Apply the three Gears to Noah and Shem alone. Keep the matched Flood row with them. In MT with 430 years in Egypt, Terah +60 off and second Cainan off, the G1/G2/G3 openings are 2456/2458/2460 BC. Arphaxad remains at 2456 BC. Within a fixed row the reference used to count Shem’s age can change.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through the linked lives, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 give the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** MT ±2 years at 360 days per year correspond to ±720 literal days. The Sumerian King List (SKL) comparison places −720, 0 and +720 literal years about the primary. An SKL ruler’s local ±2 excludes the extra three years of the Aaron–Moses comparison. Select any specified local position and optional +30 before rounding (Files 78–79).
+
+**Earlier generations.** The author considers backward propagation likely intended and limits its use in Regular chronology to identified side comparisons, such as Kenan and second Cainan. Name the assumption where it enters. The ordinary opening of Adam’s Year 6 is 4116 BC or, under −215, 3901 BC. The suggested extension from 4114 or 3899 BC reaches that same position. Count the two years once (Capsule §§1.3a, 1.16).
+
+**Samaritan reckoning.** The one-year personal distinction affects Noah and Shem. Keep the event year, the independent Creation readings of 4199 and 4200 BC and the Terah variant separate. For the three paths from Lamech use the Capsule §1.12 and Register §D.50.
+
+## File map
+
+| Where to look | Question answered |
+|---|---|
+| [Opening rules](#0-scope-and-rule-types) and §§1–1C | What belongs to the source, its header and its retrieval aids? |
+| [Evidence](#2-core-editorial-principles) and §§2A–3 | How do the editorial layers, claim labels and headings protect the argument? |
+| [Numbers](#4-number-formatting) and §§5–11 | Which date, operation, variant, unit or ordered pair is active here? |
+| [Guards](#12-machine-guard-format) and §§13–17 | How should a table, note, citation or calculation be presented? |
+| [Mirror](#18-mirror-protocols-and-span-operators) and §§19–23 | What produced a target, how is it measured and how much of the argument does it carry? |
+| [Intake](#24-file-intake-sheet) and §§25–30 | Which pass is authorized and how should it be recorded? |
+| [Definitions](#31-modal-state-glossary-working-definitions) and §§32–33 | Which terms apply generally and which must be read in the Register? |
+
+This Guide sets the editorial standard for the canonical Markdown. A reader should be able to recover the calculation, the state of each date, the role of theological evidence and the source of a dependency.
 
 This guide governs the source text. WordPress, HTML, PDF, and DOCX versions are derived publication layers.
 
@@ -55,6 +87,8 @@ House rules are added for repository-wide normalization in Markdown, even where 
 ### 0.3 Implementation rules
 
 Implementation rules govern the process of revising older repository files into the current standard. These rules are procedural rather than stylistic. They define how each file should be audited, revised, risk-rated, and prepared for derived publication.
+
+For the current workflow follow Project Procedures §§5–14. A dated version identifies its historical setting. In an active instruction use the current edition unless the author specifies otherwise.
 
 ### 0.4 Editorial aim
 
@@ -146,6 +180,8 @@ Major modal states:
 
 Recommended full form:
 
+Record the edition actually consulted in the working log. In the published file, give the current edition and use `Revision basis` to identify its record in the Repository Change Archive.
+
 ```markdown
 File: File_53
 Title: The Book of Jubilees as a 22-Fold Creation-Genealogy Witness
@@ -157,7 +193,7 @@ Primary anchors: 3856 BC; 1406 BC; 1399 BC
 Related files: File_51c; File_52a
 Major operators: 25/23; 70/69; 300/299
 Major modal states: Cainan expunged; restored 2nd Cainan; +30 Apparent Age
-Revision basis: 490d Repository Style Guide v2.4
+Revision basis: Repository_Change_Archive · File_53
 ```
 
 ### 1A.2 Function of the header
@@ -252,6 +288,8 @@ Preferred placement:
 If the file does not use a working state register, place the File map immediately after `## 0. File-function`.
 
 The File map should appear before the first dense argumentative or arithmetic section.
+
+Keep established section identifiers. If the preferred numbers are occupied, use a clearly located unnumbered map, as in this Guide.
 
 ### 1B.3 Standard form
 
@@ -429,14 +467,9 @@ Theological, typological, and symbolic observations should not be deleted merely
 
 The rule is therefore not removal, but classification.
 
-When theological material is:
+Preserve a theological or typological reading when it is textually anchored or needed to explain the significance of a number, event or recurrence. Identify the relevant biblical or extra-biblical source. When evaluating the strength of the reading, ask how closely it follows that source, which numerical structure it explains and what independent arithmetic supports that structure.
 
-- textually anchored;
-- necessary to explain the meaning of a numeric structure;
-- coherent with the file’s active biblical or extra-biblical source;
-- not being used to replace arithmetic proof;
-
-it should be preserved as a labeled note, aside, or subsection.
+Use a labeled note, aside or subsection. Keep its role clear when a reader encounters it outside the surrounding discussion.
 
 Preferred labels:
 
@@ -480,13 +513,13 @@ The repository may use dense technical prose. The aim is not to make every file 
 
 ### 2A.0 Workflow form
 
-Under Project Procedures v3.0, repository normalization proceeds in three turns per file, not six sequential passes:
+Project Procedures §6 defines three stages. For Low or Medium risk, each stage normally takes one turn. For High or Critical risk, divide the middle stage as shown below.
 
 1. **Pass 0 — Intake + Mechanical Lint**: File Intake Sheet, risk rating, deterministic lint report, section-level revision plan. No revision occurs.
 2. **Pass 1 — Unified Revision Pass**: one controlled rewrite applying all five editorial layers below, section by section, under all content invariants.
 3. **Pass 2 — Verification Pass**: machine diff between source and revision; audit of every change by class; scripted arithmetic recheck where parseable; consolidated Author-Decision list.
 
-Finalization remains a separate author-invoked act. High-risk files split Pass 1 once (layers 1–3, then layers 4–5). The five layers below are no longer separate passes; they are the checklists the Unified Revision Pass must satisfy simultaneously, and the audit classes the Verification Pass confirms.
+For High or Critical risk, use **Pass 1A** for Structural, Terminology and Modal-State work. Record open calculations and interpretive questions for **Pass 1B**, which addresses Arithmetic and Argument. Pass 2 compares the result with the complete intake. The five layers guide the work. The three change classes in §27.3 describe the differences. Finalization requires the author’s instruction.
 
 ### 2A.1 Structural layer
 
@@ -607,11 +640,15 @@ When a file contains layered argumentation, use explicit claim-status language. 
 | Typological reading | Theological or literary correspondence between persons, events, or structures | May support argument when textually anchored |
 | Exploratory note | Interesting but not load-bearing | Footnote or appendix material |
 | Appendix-only | Useful but should not support the main argument | Appendix material only |
-| Audit note | Possible error, dependency, or unresolved issue | Requires author decision |
+| Audit note | A value, interpretation or application needs checking with the source available | Record the uncertainty and recommendation when supported. Reserve a substantive choice for the author (§14.3). |
 
 ### 2B.3 Primary burden rule
 
-Do not allow providential, exploratory, statistical, or appendix-only material to carry the primary burden of proof unless the file explicitly announces that such material is the subject of investigation.
+State the main claim and identify what supports it. A study may investigate a statistical pattern or a providential reading directly. Identify the inquiry and its evidentiary limits. Keep an exploratory suggestion provisional. Bring any essential appendix evidence into the main argument and explain how the conclusion depends on it.
+
+To attribute a pattern to the probable design of a human author, require strong textual **and** arithmetic support. A scan can establish a frequency. Intent requires a separate argument. A sound supporting observation may remain in the body when the reader needs it to understand a claim. Apply §22 according to the function of the material.
+
+Respect a narrower limit in the study itself. In File_65 §5.3 the promised rest helps explain why the author uses a jubilee scale. The typology contributes no numerical evidence to §§2–4.
 
 ### 2B.4 Authorial vs providential distinction
 
@@ -654,6 +691,8 @@ Use strict hierarchical nesting. Do not skip levels.
 | H2 | `##` | Major numbered sections: `1`, `2`, `3` |
 | H3 | `###` | Subsections: `2.1`, `4A.7`, `A.1` |
 | H4 | `####` | Sub-subsections: `2.3.1`, `14.1a` |
+
+Read the levels by parentage. A letter can identify a peer branch, as in §§2.3a and 9.8a here. A child beneath a numbered H3 needs an H4. A number in a specimen does not change the parent of a live heading.
 
 ### 3.1 General rules
 
@@ -700,19 +739,14 @@ Preferred form:
 
 All numbers appear without commas.
 
-Correct:
+Use ungrouped numerals in the source. The second column illustrates the forms to avoid and is exempt from normalization.
 
-- `14006 BC`;
-- `12600`;
-- `258600`;
-- `100000 iterations`.
-
-Incorrect:
-
-- `14006 BC`;
-- `12600`;
-- `258600`;
-- `100000 iterations`.
+| Source form | Rejected grouping example |
+|---|---|
+| `14006 BC` | `14,006 BC` |
+| `12600` | `12,600` |
+| `258600` | `258,600` |
+| `100000 iterations` | `100,000 iterations` |
 
 This applies in:
 
@@ -726,17 +760,12 @@ This applies in:
 
 ### 4.2 BC/AD formatting
 
-Use:
+Give the BC numeral first, with a space before BC. Write AD before its numeral, with a space. Use neither punctuation nor grouping commas.
 
-- `4106 BC`;
-- `AD 4105`.
-
-Do not use:
-
-- `4106BC`;
-- `4106 B.C.`;
-- `4106 BC`;
-- `4105 AD`.
+| Source form | Rejected examples |
+|---|---|
+| `4106 BC` | `4106BC`, `4106 B.C.` |
+| `AD 4105` | `4105 AD` |
 
 A-space values carry no BC/AD suffix:
 
@@ -766,7 +795,7 @@ Examples:
 - `2518.5 BC`;
 - `4121.5–4114.5 BC`.
 
-Do not introduce arbitrary decimal expansions. Only integers, exact halves, and exact rational expressions belong in the source unless a specific exact rational is intended.
+Preserve a half year as an exact half. Use an integer, an exact half or the applicable rational form for computation. Where a protocol specifies an exact terminating decimal, retain it with its unit. Identify approximations explicitly and preserve the exact expression from which each was calculated.
 
 ### 4.5 Exact rationals
 
@@ -817,8 +846,7 @@ S_K = 8400/23 + 1/40
 S_K = 336023/920 = 365.242391304... days
 ```
 
-Display rule:
-The decimal `365.2423914` is a rounded display of `S_K`. Use `336023/920` where exact residue arithmetic is required.
+**Precision of the display.** For arithmetic use `S_K = 336023/920` days. The expansion begins `365.242391304…`. Nearest rounding at seven decimal places gives `365.2423913`. File_00 §3.24.1 uses the same rounding. Both studies preserve `365.2423914` as the earlier approximation. Only the fraction controls the computation.
 
 The root block is:
 
@@ -842,7 +870,7 @@ Physical residue over q solar years = q/40 days
 Conceptual residual-display = (q/40) × p/q = p/40 days
 ```
 
-Compact register:
+In the three Key rows the left result is physical drift and the right result is a conceptual display. The final row has its own side-ratio calculation.
 
 | Register | Operator | Physical residue | Conceptual residual-display |
 |---|---:|---:|---:|
@@ -850,6 +878,8 @@ Compact register:
 | Prophetic | `70/69` | `69/40 = 1.725 days` | `70/40 = 1.75 days` |
 | Enochian | `300/299` | `299/40 = 7.475 days` | `300/40 = 7.5 days` |
 | Enochian side ratio | `294/293` | `19/920 ≈ 0.020652 day` | optional side-ratio display only; not a Key-of-23 residual-display constant |
+
+For the side ratio use `293 × S_K − 294 × 364 = 19/920` day (File_00 §3.24.6). Its reference is the 294 Enochian years in that comparison. The three rows above it use the difference between `S_K` and `K`.
 
 Machine Guard [RESIDUE PROTOCOL]:
 The residue formula does not replace ordinary Key-of-23 whole-number conversion. Use `25/23`, `70/69`, and `300/299` as exact rational operators for chronological conversion. Invoke residue arithmetic only where the file explicitly shifts from whole-year conversion to drift-to-day calculation. Distinguish physical residue from conceptual residual-display. Do not feed display constants such as `0.625`, `1.75`, `7.0`, `7.5`, or `175` back into ordinary date arithmetic as if they were civil-year spans. When `6.9 days` is displayed as `7.0 days`, the operation is residual day-year lift: `6.9 years × 70/69 = 7 years`, with `7` schematic years corresponding to `2520` days. It is not a physical residue-rounding rule.
@@ -887,7 +917,7 @@ The `175-day` display follows the same rule:
 25 × 7.0 residual-display days = 175 residual-display days
 ```
 
-Do not treat `175` as the physical residue over `6900` years unless the file explicitly defines a local operator that changes the active state from physical residue to residual day-year display.
+Over 6900 years the physical residue stays at 172.5 days. The value 175 belongs to the residual day-year display. A local exercise using that lift must name the operator and the change of unit. Retain the physical amount beside the display.
 
 ---
 
@@ -895,7 +925,7 @@ Do not treat `175` as the physical residue over `6900` years unless the file exp
 
 ### 5.1 Same-side spans
 
-When both dates lie on the same side of the BC/AD axis, compute by subtraction.
+For two dates in the same era subtract the earlier and later positions in chronological order. With BC numerals subtract the later numeral from the earlier. In AD subtract the earlier numeral from the later. Where the calculation resolves different New Year boundaries, also apply the phase difference in §5.4.
 
 Examples:
 
@@ -904,13 +934,13 @@ Examples:
 
 ### 5.2 Cross-axis spans
 
-When the span crosses the BC/AD axis, use the repository-standard formula:
+For an elapsed civil span from BC to AD take the two year numerals. At matching New Year boundaries the following expression gives the elapsed years directly. For different seasons see §5.4.
 
 ```markdown
 BC + AD − 1
 ```
 
-Example:
+For the Nisan hybrid in File_51b §6B use Rounded +60 Terah at 4166n BC and the end of Actual MT Year 6 without +60 at AD 4115n.
 
 ```markdown
 4166 + 4115 − 1 = 8280
@@ -918,15 +948,15 @@ Example:
 
 ### 5.3 Do not mix operators
 
-Do not apply same-side subtraction to cross-axis spans. Do not apply `BC + AD − 1` to same-side spans.
+Use same-side subtraction only for dates in the same era. For civil BC-to-AD years retain the single missing-year correction. When measuring a width on a signed grid, subtract coordinates on that grid (§18). Name the measure before computing from a pair of printed dates.
 
 ### 5.4 Civil-year note
 
-The repository uses civil BC/AD reckoning with no year 0. This is why cross-axis spans use `BC + AD − 1`.
+Civil reckoning passes from 1 BC to AD 1 with no year zero. This gives `BC + AD − 1`. At expressly resolved New Year boundaries, add half a year from Nisan to Tishri or subtract half a year from Tishri to Nisan. Matching seasons require no phase adjustment. The same phase difference applies to same-side elapsed counts. Preserve finer dates where the calculation uses them.
 
 ### 5.5 Audit categories for arithmetic
 
-Every Arithmetic-layer check (within the Unified Revision Pass, or as a standalone Arithmetic Pass under the High-risk split) should cover at least these categories:
+Use the following checks in the Arithmetic layer, including when it is paired with Argument in Pass 1B. The civil rows assume matching calendar boundaries. Identify an explicit phase difference before computing an elapsed span.
 
 | Arithmetic type | Rule |
 |---|---|
@@ -937,10 +967,10 @@ Every Arithmetic-layer check (within the Unified Revision Pass, or as a standalo
 | Key of 23, Prophetic | `70/69` |
 | Key of 23, Enochian | `300/299` |
 | Residue Protocol | only when explicitly invoked; physical residue uses `N / 40 days` |
-| Residual-display constants | display-only unless a residual day-year lift operator is active |
+| Residual-display constants | Keep the physical residue separate. A stated day-year lift gives a conceptual display (§4.7). |
 | Exact halves | preserve `.5`; no decimal drift |
 | Exact rationals | preserve rational form |
-| Unknown operators | mark as defined in prerequisite file |
+| Unknown operators | Locate the definition and cite it. If a required definition is missing, identify the affected passage in a dependency note (§25.2). |
 
 ---
 
@@ -1035,6 +1065,8 @@ Examples:
 | pattern | recurrence, structural alignment, span-family, or cycle-family |
 | date | anchor, endpoint, boundary, block-member, or mirror target, where applicable |
 
+A symbolic day-year can itself be the intended state. In that case say which year the day represents. Keep that interpretation distinct from rounding an event to a seasonal boundary (File_78 §§1.1–1.3).
+
 ### 6.6 Cainan / Kainan spelling
 
 Use `2nd Cainan` as the default repository variant-state label unless a file has adopted a local spelling convention.
@@ -1051,7 +1083,7 @@ If both spellings appear in one file, define the convention on first use.
 
 ### 6.7 File_02 Flood and SKL terminology
 
-The following terms are repository-wide labels after the `File_02` Flood/SKL update.
+File_02 supplies the Flood and SKL terms below. Select the Egyptian Sojourn and Terah setting for a Regular MT example. For the king lists identify the reign total and the dated anchor separately.
 
 | Term | Meaning | Handling |
 |---|---|---|
@@ -1060,13 +1092,13 @@ The following terms are repository-wide labels after the `File_02` Flood/SKL upd
 | `MT Standard-Normal +60` | Standard-Normal state with `+60 Terah` applied | Use for 2518 BC Flood and 4174 BC Creation endpoint states |
 | `cumulative Flood Week` | Week-of-years envelope in cumulative chronology | Use for `4836–4829 BC` and `5296–5289 BC` states |
 | `judgment-week envelope` | AD-side civil counterpart to the cumulative Flood Week | Use for `AD 65–72`, with AD 70 as internal event-target |
-| `Sumerian A / SKL Short` | SKL state using the 17980-year total for 23 kings | Main `File_02` SKL display state |
-| `Sumerian B / SKL Long` | SKL state using the 24510-year total for 23 kings | Alternate SKL state, shifted by the 6480-year variant |
+| `Sumerian A / SKL Short` | 17980 years from the sum of the whole reigns assigned to the 23 kings of Kish | Main `File_02` SKL display state |
+| `Sumerian B / SKL Long` | 24510 whole years in the dynastic total for the same 23 kings | Use its own anchor. The two Flood dates differ by 6480 years (§9.7). |
 | `+30 Apparent Mode` | SKL mode rail shifting the whole beginning-and-anchor pair by 30 years | Applicable to SKL Short and SKL Long |
-| `+2 local rail` | Local two-year SKL shift of the beginning-and-anchor pair | Related to but not interchangeable with `+720 scale-state` |
-| `+720 scale-state` | Cosmic SKL/Berossus expression of the +2 pattern through 720 days / years | Must be declared explicitly when active |
+| `+2 local rail` | Two-year companion to every SKL and Berossus date | For a complete count move both ends together. Keep the 720-year choice separate (§9.7). |
+| `+720 scale-state` | The positive member of the SKL/Berossus ±720-year comparison corresponding to ±720 MT days | Name the position and its unit explicitly |
 | `whole-year total` | SKL total used for local arithmetic | Use for `17980` and `24510` when the month/day appendage is dependency-controlled |
-| `appended month/day textual datum` | SKL phrase `3 months and 3.5 days` preserved in addition to whole-year totals | Full function remains dependency-controlled by `File_34` |
+| `appended month/day textual datum` | The same 3 months and 3½ days in each Kish count | Optional detail. Keep Nisan 1 and whole years as the default (File_34 §4.1). |
 
 Avoid bare `MT Regular` when the file requires the distinction between `MT Minimum-Regular` and `MT Standard-Normal`. Avoid bare `Sumerian A` or `Sumerian B` without defining whether the active label means SKL Short or SKL Long.
 
@@ -1109,6 +1141,8 @@ unless grammar strictly requires another form.
 
 ### 7.2 Mod compounds
 
+In ordinary descriptive prose use hyphenated compounds. File_78 §0.1 also identifies the formal Book 3 names `Mod0.5`, `Mod5`, `Mod50` and `Mod500`. Retain these as formal labels. The counterexamples below concern generic forms.
+
 Use:
 
 - `mod-5`;
@@ -1145,6 +1179,8 @@ When adjustments are described, use direct notation such as:
 - `4(+2) + 2(−1) = +6`.
 
 If a sign rule reverses in a later table, say so explicitly.
+
+In the first direction an adjustment takes Rounded to Actual. The named Shift below takes Actual to Rounded. Label each column with its own direction.
 
 ### 8.3 Sign convention table framing
 
@@ -1235,7 +1271,7 @@ Do not assume state continuity across subsection boundaries. On first use in a n
 
 When several modal states are active, a compact table is preferred.
 
-Example:
+In this MT example 4116 BC is the Actual Year 6 opening. Both overlays use the Rounded formation anchor of 4106 BC independently.
 
 | State | Date | Function in file | Adopted? |
 |---|---:|---|---|
@@ -1246,7 +1282,7 @@ Example:
 
 ### 9.6 Minimum-Regular and Standard-Normal states
 
-Some files require two simultaneous uses of regular MT terminology. The `File_02` standard is:
+File_02 uses two Regular MT frames. Within either one, +60 Terah is a separate variant. These examples give the G2 Flood opening.
 
 | State | Date example | Function |
 |---|---:|---|
@@ -1255,6 +1291,8 @@ Some files require two simultaneous uses of regular MT terminology. The `File_02
 | `MT Standard-Normal` | Flood 2458 BC | Normative operating state; full 430 Egypt; no `+60 Terah` |
 | `MT Standard-Normal +60` | Flood 2518 BC | Standard-Normal plus `+60 Terah` |
 
+The corresponding Minimum and Standard Entry dates are 1661 and 1876 BC. In the Minimum frame `1446 + 215 = 1661`. The same year is the midpoint of 1876 and 1446 BC. File_38 and Register §D.4 distinguish the two uses. Identify the frame separately from the selected Gear and the +60 Terah setting.
+
 Machine Guard [MT MINIMUM / STANDARD-NORMAL]:
 Do not collapse `MT Minimum-Regular` and `MT Standard-Normal` into bare `MT Regular`. The minimum state may be the forward-most comparison position, while the standard-normal state may be the normative operating date. Identify which state is active before computing.
 
@@ -1262,19 +1300,29 @@ Do not collapse `MT Minimum-Regular` and `MT Standard-Normal` into bare `MT Regu
 
 When a file uses the Sumerian King List as a chronological witness, preserve the SKL state and rail.
 
+The Physical rows use Nisan 1 and whole years. Short sums 23 selected reigns. Long uses the transmitted dynastic total. These names describe two constructions of the Kish count and imply no separate manuscript attribution. Here “Beginning” identifies the opening of the post-Flood count. File_79 §1.1 separately gives the earlier Pre-Creation and Alorus positions.
+
 | State | Whole-year total | Anchor | Beginning |
 |---|---:|---:|---:|
 | `Sumerian A / SKL Short, Physical` | 17980 | 2906 BC | 20886 BC |
 | `Sumerian B / SKL Long, Physical` | 24510 | 2856 BC | 27366 BC |
 
-Rail labels:
+The difference between reign totals is `24510 − 17980 = 6530` years. The Long anchor at 2856 BC is 50 years later than the Short anchor at 2906 BC. The resulting displacement of the Flood is `27366 − 20886 = 6480` years. For matched positions from Pre-Creation through the Flood inclusive, apply that displacement once to derive Long from Short. After the Flood each list uses its own reigns and anchor.
+
+Choose the list and the applicable local or larger position before an apparent-age overlay. The positive labels below name individual cases.
 
 | Rail | Function |
 |---|---|
 | `Physical` | Base SKL beginning-and-anchor state |
 | `+30 Apparent Mode` | Global SKL mode rail shifting the beginning-and-anchor pair by 30 years |
-| `+2 local rail` | Local two-year shift of the beginning-and-anchor pair |
+| `+2 local rail` | The local companion, two years earlier in BC numbering |
 | `+720 scale-state` | Cosmic SKL/Berossus expression related to `+2` through `2 years = 720 days` |
+
+**Reading a single printed date.** Every ruler and boundary in Berossus and in both SKL counts has a local +2 companion. State which position enters the calculation. When comparing a reign or a whole list on the +2 track, move both ends together so the length stays fixed. The shift never accumulates from one ruler to the next (File_34 §2.2).
+
+Select the −720, 0 or +720 position first, then the local position. Apply any +30 Apparent Mode last, before rounding, including the anchor for a complete track. The default Long pair is 2886/2856 BC (Apparent Age / base). The +2 companions are 2888/2858 BC. For the two overlapping spans of 30 years see File_26 §8.4.
+
+**Scope of the earlier guard.** The beginning-and-anchor instruction below concerns a whole list. Register §D.38.5 governs the full set of positions, including the local −2, 0 and +2 at each larger position. See File_11 §1.5 for an individual ruler.
 
 Machine Guard [SKL +2 / +720 SCALE-STATE]:
 The SKL `+2 local rail` and the SKL/Berossus `+720 scale-state` are related scale states, not interchangeable arithmetic operators. Apply `+2` directly only when the local SKL beginning-and-anchor pair is active. Declare the `+720` or `±720` scale-state explicitly when operating in the cosmic SKL/Berossus grid.
@@ -1285,12 +1333,14 @@ The Rounded Scaffold is a methodological and geometric deduction built on the ba
 
 Before `File_51a` or another file that explicitly opens the Rounded Scaffold, references to Rounded Scaffold values should be clarity-only forward references. They may distinguish a rounded methodological state from normal chronological states, but they must not make the Rounded Scaffold carry the literal chronological argument.
 
-Example:
+Joseph illustrates the distinction. The first row uses Actual dates in the 1876 BC Entry frame. The second gives the corresponding File_51a Rounded dates.
 
 | Date-label | State | Handling |
 |---|---|---|
 | Joseph 1915–1805 BC | Standard 1876 BC Entry state | Literal active Joseph chronology |
-| Joseph 1916–1806 BC | Rounded Scaffold state | Methodological mod-5 state; clarity-only before `File_51a` |
+| Joseph 1916–1806 BC | Rounded Scaffold state | Mod5 birth at 1916 BC. Death at 1806 BC [MOD-5 THEORETICAL]. Before File_51a this display served clarity. |
+
+In the Regular MT Mod5 example, Jacob’s age at Joseph’s birth changes from 91 to 90. This moves the birth back from 1915 to 1916 BC. Joseph’s 110 years already fit the grid. His theoretical end is `1916 − 110 = 1806` BC. In the Regular Mod50 table of File_78 the displayed birth is 1906 BC and the rounded whole life is 100 years. This gives `1906 − 100 = 1806` BC. The textual lifespan remains 110. The shared numeral alone cannot identify the calculation.
 
 Machine Guard [ROUNDED SCAFFOLD STATUS]:
 The Rounded Scaffold is a methodological deduction and comparison layer, not a literal chronology of MT, SP, LXX, BJ, SOR, SKL, or Berossus. Before `File_51a` opens the Rounded Scaffold directly, cite Rounded Scaffold values only to prevent state confusion. Do not let rounded values overwrite actual, standard, BJ, SOR, or tradition-specific chronology.
@@ -1309,6 +1359,21 @@ The `9890` cumulative-to-regular MT Creation bridge is actual chronology in `Fil
 
 Machine Guard [ROUNDED SCAFFOLD NON-RETROJECTION]:
 Do not identify clean, mod-10, harmonically regular, Mirror, SKL mod-10, 10x-scaled, or apparently rounded values with the File_51a Rounded Scaffold unless the local section explicitly opens that state. File_22's `9890` Cumulative-Regular Decimal Bridge is actual chronology. The `9900` rounded counterpart belongs to the later Rounded Scaffold state.
+
+### 9.9 Selecting the source at each resolution
+
+First state which year a day represents. Then, if the event is to be rounded, locate it on the 360-day calendar. December 25 of 1 BC represents 6n BC in the ordinary day-year reading or 7t BC from the preceding evening. At Mod0.5 its mapped Day 265 rounds to 1t BC. January 1, AD 1 opens Day 271 and rounds to AD 1n. Day 90 still rounds to the opening Nisan and Day 270 to Tishri. The following openings advance to the next half-year boundary. Keep the two conceptions approximate and use File_78 §§1.1–1.4 for the six John and Jesus positions.
+
+A half-day corresponds to 0.5, 5, 50 or 500 years. A full day corresponds to 1, 10, 100 or 1000 years. The following choices govern construction.
+
+| Calculation | Starting material | What to preserve |
+|---|---|---|
+| Mod5 and Mod50 genealogies | Start each independently from the original ages. Round an exact midpoint down. | Theoretical Regular MT Mod5 ends use the split-lifespan rule in File_51a §3.4. Regular Mod50 ends use rounded whole lives. Cumulative lines link whole lives. |
+| Fixed intervals | Use the specified event and anchor. | In Regular MT with 430 years in Egypt keep the 600 years from Jacob’s birth to the Conquest intact at Mod50 (File_78 §2.3). |
+| Mod50 events dated independently of the genealogy | On the Nativity ruler use signed distance from 6 BC. For B BC use 6 − B and for civil AD D use D + 5. | Round the magnitude, taking a tie toward zero, and restore the sign. For example, 257 BC gives 256 BC at Mod50 and then 6 BC at Mod500. |
+| Mod500 | Project each Mod50 event independently on the grid based at 6 BC. Round the magnitude of its distance, resolve exact ties toward zero and restore the sign. | Measure the span between projected events. Jacob and the Conquest appear at 2006 and 1506 BC, 500 years apart. |
+
+For biblical genealogies use File_78 §§1–6. For comparisons consult its §§7–10. For the SKL and Berossus select the source positions first, then use File_79 §§1–5 and Appendix A. A dated event uses the origin and ruler specified for that calculation.
 
 ---
 
@@ -1352,13 +1417,12 @@ Standard meanings:
 | `n` | Nisan-state label | Spring / Nisan display state where the file marks the date explicitly |
 | `t` | Tishri-state label | Fall / Tishri display state where the file marks the date explicitly |
 
-Examples:
+File_51b §2 illustrates both settings in a comparison of 8280 elapsed years.
 
-- `2460n BC`;
-- `1959t–1955n BC`;
-- `AD 1952t–1955n`.
+- Nisan · `4166n BC → AD 4115n`
+- Tishri · `4167t BC → AD 4114t`
 
-Nisan remains the default state when no suffix appears, unless the local file explicitly defines a different default. Tishri remains valid where stated.
+Nisan is the default in every chronology unless another setting is stated. Preserve an explicit Tishri setting, a different calendar or a finer event date.
 
 A suffixed date is not automatically an exact `.5` computational state. Exact half-year values govern arithmetic only when the file states an exact `.5` value or defines a phase-resolved computation. Otherwise, `n` and `t` remain display labels and modal-state identifiers.
 
@@ -1441,6 +1505,8 @@ Required classification:
 
 If the file asserts a civil cross-axis span from a slash-pair to an AD date, check each member component-wise with `BC + AD − 1`.
 
+File_00 §6.1 retains the pair toward AD 14000 as an adjusted display. The two calculations below show what a civil reading would yield if each member were tested in turn.
+
 Example:
 
 ```markdown
@@ -1457,9 +1523,11 @@ A slash-pair is not a range, average, or loose alternative. When paired with a M
 
 A cumulative Flood Week is an envelope, not a single-year anchor and not an inclusive ordinal count unless the local file explicitly defines such a count.
 
+In Actual Cumulative MT, 4836 BC is the head of the week and 4831 BC is its Moses member. In Rounded Cumulative MT the Moses member is 4836 BC. State the function even when the same numeral also appears in a prime comparison (Capsule §3.1a).
+
 | Form | Node-class | Handling |
 |---|---|---|
-| `4836–4829 BC` | base rounded cumulative Flood Week | Preserve as a week-of-years envelope |
+| `4836–4829 BC` | Base Cumulative Flood Week, including the Actual envelope of File_02 | Preserve the whole display. Specify the role of 4836 BC in any Rounded comparison. |
 | `5296–5289 BC` | restored cumulative 2nd Cainan Flood Week | Preserve as the `+460` shifted week-of-years envelope |
 | `AD 65–72` | judgment-week envelope | AD-side civil counterpart; AD 70 may be an internal event-target |
 
@@ -1473,7 +1541,7 @@ Example:
 4829 + 72 − 1 = 4900
 ```
 
-Do not rewrite the statement as a single-point claim such as `4836 BC → AD 70 = 4900` unless the interior event-target state has been declared.
+**Check the counterexample.** Pairing 4836 BC with AD 70 gives `4836 + 70 − 1 = 4905`. Naming the event alone cannot change the interval. For 4900 years ending at AD 70 select 4831 BC, the interior member. Across the whole week, for each integer `k` from 0 through 7, pair `(4836 − k) BC` with `AD (65 + k)`. Restoring Cainan shifts all the BC members by 460 years, including 4831 to 5291 BC. Use a separate comparison for that week.
 
 ---
 
@@ -1621,6 +1689,8 @@ Common labels:
 
 Use these labels only when they genuinely identify the function of the paragraph. Do not multiply labels unnecessarily.
 
+Use `Dependency note:` when a necessary premise is missing. Identify exactly which passage depends on it and continue the independent work. Use `Audit note:` for a remaining uncertainty when the source is available.
+
 ### 14.2 Statistical note label
 
 When a section documents a span also flagged by scan material, the preferred opener is:
@@ -1635,7 +1705,7 @@ This is a preferred formula, not a mandatory heading.
 
 Use `Audit note:` when a value, operator, state, or dependency appears uncertain.
 
-Preferred form:
+The following form illustrates a substantive choice reserved for the author. Where the source supports a recommendation, give it first and state the uncertainty. Where the derivation cannot be reconstructed, name the missing step. Consult Project Procedures §§5.1, 11.5 and 13 before referring a question.
 
 ```markdown
 Audit note:
@@ -1682,6 +1752,8 @@ Do not impose a different naming pattern unless the repository is formally norma
 
 Until formal normalization is undertaken, preserve the local file-reference style already in use in the source being edited.
 
+Use the dated alias and version pair when citing an earlier edition. For the current File_70 guard count, distinguish the main study from Supplement A (Register §§D.39–42).
+
 ### 15.5 Cross-file update note
 
 When a revision creates a dependency or changes how a later file should refer to an earlier file, record this in a revision log.
@@ -1692,6 +1764,8 @@ Preferred form:
 Cross-file update needed:
 File_52c should reference the revised definition of Protocol 1 in Style Guide v2 §18.3.
 ```
+
+This example demonstrates how to record a proposed update. It grants no authority to edit another file. Keep the exploratory second-order File_52c separate from the Final whole-span study File_52f (Register §§D.12 and D.46).
 
 ---
 
@@ -1721,6 +1795,8 @@ Use similarly compact forms for extra-biblical texts:
 - `SOR` when used as the repository abbreviation for Seder Olam Rabbah;
 - `Berossus`;
 - `Sumerian Kings List`.
+
+For the repository abbreviation SKL use “Sumerian King List” (§6.1). Preserve a cited title in its own form.
 
 ### 16.3 Multiple references
 
@@ -1772,6 +1848,8 @@ Do not use:
 
 except where code literally requires it.
 
+Keep `10x` when it names an established scale or source label, as in §9.8a. Use `×` for a product.
+
 ### 17.4 Labels in math
 
 Use `\text{}` inside LaTeX labels:
@@ -1817,7 +1895,7 @@ Dense equation clusters should remain readable and should identify the active an
 
 ### 18.1 One cross-axis span formula
 
-The repository uses one standard formula for cross-axis spans:
+The repository uses one standard expression for a civil BC-to-AD count. At matched seasonal boundaries the result is the elapsed span. Apply §5.4 when the seasons differ.
 
 ```markdown
 BC + AD − 1
@@ -1829,26 +1907,43 @@ This distinction is critical.
 
 There is:
 
-- one cross-axis span operator;
+- one civil BC-to-AD span expression, with any specified phase adjustment,
 - more than one admissible mirror-generation protocol.
 
 Do not blur them together.
 
 ### 18.3 Protocol names
 
-Use:
+These protocols generate counterparts. Identify the separate measure used to compare two positions (§5).
 
 | Protocol | Definition | Function |
 |---|---|---|
-| Protocol 1 | Pure rounded A-space integer mirror | Used for rounded mirror generation |
-| Protocol 2 | Tishri/Nisan phase mirror, midpoint-pivot | Used for phase-resolved mirror generation |
+| Protocol 1 | Pure Rounded integer reflection | Give the rendering. The earlier civil rendering and the symmetric Mod5 rendering label the positive coordinate differently. |
+| Protocol 2 | Tishri/Nisan phase reflection at the midpoint pivot | A single literal boundary changes season and keeps its numeral. For an interval reflect both endpoints and reverse their order. |
 
-Whenever a cross-axis calculation appears, specify which protocol is active if the context does not make it obvious.
+For a Mirror calculation name the protocol where it might be unclear. An ordinary BC to AD elapsed interval can be measured without invoking a reflection.
 
 Use phrasing such as:
 
 - `under Protocol 1`;
 - `using the Protocol-2 phase mirror`.
+
+**Which label is being used?** In the earlier astronomical rendering, 1406 BC has coordinate −1405. Its reflected +1405 is AD 1405. On the symmetric Rounded grid, `q(B BC) = 1 − B` and `q(AD A) = A − 1`. Thus the same reflected +1405 is printed AD 1406 on that grid. Here `q = 0` is an algebraic origin. The symmetric width is 2810. Reading 1406 BC and AD 1406 instead as civil dates gives 2811 years.
+
+**AD 6 in File_52f.** In §§1.4 and 8.6 the Rounded label AD 6 has coordinate +5. From a date B BC its width is `5 − (1 − B) = B + 4`. At 2066 BC this gives `2070 = 90 × 23`. The civil span at the same season is `2066 + 6 − 1 = 2071` years. The grid width and the elapsed span answer different questions.
+
+**Rounded and hybrid comparisons.** The first row compares two Rounded boundaries. The other three rows each use one Rounded and one Actual endpoint. For a hybrid, indicate which measure is intended. The first two rows below use symmetric labels. The last two measure elapsed time with the Rounded +60 date on the BC side and the close of Actual MT Year 6 without +60 on the AD side.
+
+| Comparison | Endpoints | Calculation |
+|---|---|---|
+| Rounded upper boundaries | 4171 BC to AD 4111 | `4110 − (−4170) = 8280` on the grid |
+| Actual Year 6 opening to Rounded +60 | 4116 BC to AD 4166 | `4165 − (−4115) = 8280` on the grid |
+| Nisan hybrid | 4166n BC to AD 4115n | `4166 + 4115 − 1 = 8280` elapsed years |
+| Explicit autumn hybrid | 4167t BC to AD 4114t | `4167 + 4114 − 1 = 8280` elapsed years |
+
+Both grid examples would give 8281 if the printed numerals were used as civil dates. The companion Year 7 comparisons are 4174n BC to AD 4107n and 4175t BC to AD 4106t. Each uses an Actual +60 BC endpoint and gives 8280 elapsed years. For the chosen states see File_51b §§2, 6–7 and File_76 Appendix A.1.
+
+**Other coordinates.** In a Prime study distinguish the positive B/M rails from signed A-space output (File_32). The ordinary M rail in File_33 is the apparent rail. A `10x` scale, the 6 BC ruler in File_79 §1.3 and an Inverse transformation each require their own definition. Never change a whole set of AD labels merely to impose one rendering.
 
 ### 18.4 Mirror local-burden rule
 
@@ -1939,7 +2034,7 @@ Examples:
 - `Scaffold +60 base anchor: 4166 BC`;
 - `MT Year-6 anchor: 4116 BC`;
 - `Upper rounded MT +60 Creation boundary: 4171 BC`;
-- `Mirror target of the MT Year-6 anchor: AD 4115`;
+- `Actual MT Year 6 close on the AD side of the Nisan hybrid, without +60 Terah: AD 4115n`, paired with Rounded MT +60 at `4166n BC` (File_51b §6B),
 - `Transmitted SP lower rounded boundary: 4411 BC`.
 
 ### 19.2 Short reuse
@@ -2054,7 +2149,7 @@ Dense paragraphs should be decompressed when they contain multiple state shifts,
 
 ### 22.1 Function of appendices
 
-Appendix material should be used for:
+The following are possible uses of an appendix. Preserve concise supporting evidence in the body where the argument requires it. See §18.5 for the distinction between Mirror coordinate-completion and corroboration.
 
 - secondary corroboration;
 - providential overpattern;
@@ -2070,7 +2165,7 @@ Appendix material must not carry the primary claim unless explicitly promoted in
 
 ### 22.3 Appendix-only label
 
-When material is useful but not load-bearing, label it as appendix-only.
+After assessing the role of the evidence, use the appendix-only label for material assigned exclusively to an appendix. A concise secondary observation may stay beside the calculation it explains.
 
 Example:
 
@@ -2146,6 +2241,7 @@ Dependencies:
 Known unresolved issues:
 Revision priority:
 Risk level:
+Controlling exemplar(s):
 ```
 
 ### 24.2 Function
@@ -2154,7 +2250,7 @@ The intake sheet prevents the revision process from beginning with prose smoothi
 
 ### 24.3 Intake rule
 
-For high-risk or critical files, complete the intake sheet before rewriting any prose.
+Complete intake for every file before revising the prose. Use the split route in §27.2 for High or Critical risk.
 
 ---
 
@@ -2168,14 +2264,14 @@ Assign a risk rating before editing.
 |---|---|---|
 | Low | Mostly formatting and terminology | Revise directly |
 | Medium | Some modal states or arithmetic need clarification | Revise with audit notes |
-| High | Dense arithmetic, Mirror logic, Prime dependencies, or unresolved constants | Create annotated draft before final rewrite |
-| Critical | Depends on missing Prime Files or undefined operators | Do not infer; mark dependency |
+| High | Dense arithmetic, Mirror logic, Prime dependencies or unresolved constants | Record audit notes at intake. Split revision into 1A and 1B. |
+| Critical | A required Prime source or operator is missing | Mark the affected passages and proceed with independent work under the split route. |
 
 ### 25.2 Dependency-blocked files
 
 If a file depends on missing operators, undefined Prime constants, or unavailable prerequisite files, do not invent the missing structure.
 
-Use:
+In current work use `Dependency note:` and name the affected passage, the missing input and the source needed to proceed. Continue with the independent passages. The inherited example cited by Project Procedures §13 uses `Audit note:` for this same block.
 
 ```markdown
 Audit note:
@@ -2184,10 +2280,7 @@ This section depends on [missing file/operator/constant]. Do not infer. Mark as 
 
 ### 25.3 High-risk workflow
 
-For high-risk files, use a two-step revision process:
-
-1. produce audit and revision plan;
-2. revise after the audit is accepted or clarified.
+Record the audit and revision plan in Pass 0. After authorization use Pass 1A for the first three layers and Pass 1B for the last two. Verify against intake in Pass 2. Use the same order for Critical risk and leave each blocked passage open.
 
 ---
 
@@ -2209,7 +2302,9 @@ When revising, never silently change:
 - a display label vs computational state;
 - a primary argument into an appendix-only claim, or the reverse.
 
-If a file contains an apparent error, mark it as:
+The sign in `+215` names a move from the Minimum toward the Standard frame in BC numerals. For the reverse direction state `−215`. Name the starting frame whenever a local table uses another convention.
+
+Record the reason and the controlling evidence for an apparent error. Apply only changes permitted by the current pass and Project Procedures §5.1. Keep an unresolved interpretive choice in the text for review. This example illustrates a reserved decision.
 
 ```markdown
 Audit note:
@@ -2222,7 +2317,7 @@ Precision outranks smoothness. Repository continuity outranks local elegance.
 
 ## 27. Per-File Revision Workflow
 
-Every file goes through the same consolidated workflow (Project Procedures v3.0).
+Follow Project Procedures §§5–14 for the consolidated workflow. Keep the unchanged intake throughout.
 
 ### 27.1 Pass 0 — Intake + Mechanical Lint
 
@@ -2230,22 +2325,22 @@ Create or update the File Intake Sheet (§24). Assign risk level: Low, Medium, H
 
 ### 27.2 Pass 1 — Unified Revision Pass
 
-One controlled rewrite applying the five editorial layers of §2A simultaneously: Structural, Terminology, Modal-State, Arithmetic, Argument. All content invariants apply (Machine Guard [UNIFIED PASS INVARIANTS]).
+For Low or Medium risk, revise section by section with all five editorial layers of §2A together. For High or Critical risk use the split below. All content invariants apply throughout (Machine Guard [UNIFIED PASS INVARIANTS]).
 
 Deliverables: revised Markdown; audit notes; unresolved issues; recommended cross-file updates; Revision Log.
 
-High-risk split: for High or Critical risk ratings, Pass 1 divides once — Structural + Terminology + Modal-State first, then Arithmetic + Argument.
+**High or Critical risk.** Pass 1A covers Structural, Terminology and Modal-State work against intake. Record arithmetic and argument questions. Pass 1B begins with the 1A draft and addresses those questions under the Arithmetic and Argument layers. Provide the revision deliverables for each half.
 
 ### 27.3 Pass 2 — Verification Pass
 
-1. Machine diff between source file and revised file.
+1. Compare the complete revised file by machine diff with the complete intake source, including the reading key and dated records.
 2. Audit of the diff by change class: every change must be formatting, terminology, or an explicitly logged correction; nothing outside those classes may have changed.
 3. Scripted arithmetic recheck where spans and products are parseable; mismatches become `Audit note:` candidates, never silent corrections.
-4. Consolidated Author-Decision list: every reserved item presented once, recommendation first.
+4. Present each reserved item once in a consolidated Author-Decision list. Lead with a recommendation when the evidence supports one. If the source logic is unknown, identify the missing step first.
 
 ### 27.4 Finalization
 
-Only when the author says to mark the file Final. Same content as the former Finalization Pass: set `Status: Final`; remove temporary pass-language; retain necessary audit and dependency notes; update the Revision Log; list unresolved issues and required cross-file updates; verify the File map; verify no derived-AI-format reshaping. Then offer a pressure test.
+Only when the author says to mark the file Final. Set `Status: Final`; remove temporary pass-language; retain necessary audit and dependency notes; update the Revision Log; list unresolved issues and required cross-file updates; verify the File map; verify no derived-AI-format reshaping. Then offer a pressure test.
 
 ### 27.5 Publication Pass
 
@@ -2253,20 +2348,26 @@ Prepare derived publication format only after Markdown is stable (§2A.6).
 
 ### 27.6 Revision Log
 
-After revision, record:
+Record each stage. At intake use the external handoff record. At revision and verification use the full form in Project Procedures §10. Preserve the working log in the Repository Change Archive under the file identifier (§16 of Project Procedures). Keep the current edition, revision basis and necessary interpretive qualifications in the published file.
 
 ```markdown
-Revision Log:
-- date
-- passes completed
-- unresolved issues
-- author decisions needed
-- cross-file updates required
+## Revision Log
+
+- File:
+- Revision date:
+- Style Guide version:
+- Restart Capsule version:
+- Passes completed:
+- Unresolved issues:
+- Author decisions made:
+- Authorial-direction handling:
+- Cross-file updates required:
+- Status:
 ```
 
 ### 27.7 Vocabulary registration
 
-When a file is finalized, register its new state vocabulary, convention updates, and Machine Guards in the State Vocabulary Register, and append the Update Record to the Repository_Change_Archive. The Style Guide and Project Procedures receive at most a one-line status pointer; they no longer absorb per-file vocabulary.
+After the author designates a file Final, identify the destinations for later authorized updates. Per-file vocabulary, convention updates and Machine Guards belong in the Register. The Update Record belongs verbatim in the Repository Change Archive. The Style Guide and Procedures receive at most a one-line status pointer. List work outside the target as recommended cross-file updates until it is authorized.
 
 ---
 
@@ -2274,51 +2375,15 @@ When a file is finalized, register its new state vocabulary, convention updates,
 
 Do not revise files in numerical order only. Review them in dependency order.
 
-### 28.1 Recommended dependency order
+Use the current checklist, File_00 source map and Register to identify the dependencies. Check the governing controls and the studies that supply the calculation before revising files that rely on them. For example, resolve the Rounded Scaffold in File_51a before checking a dependent inverse study.
 
-| Phase | Files | Reason |
-|---|---|---|
-| Phase 1 | Style Guide + Restart Capsule | Controls all later revisions |
-| Phase 2 | File 51a, 51b, 51c, 52a–52e, 53 | Current standard-bearing files |
-| Phase 3 | Files 0–10 | Foundational biblical chronology |
-| Phase 4 | Files 11–28 | Regular / cumulative / manuscript-tradition expansion |
-| Phase 5 | Files 29–41 | Prime system, only after dependencies are clearly defined |
-| Phase 6 | Files 42–50 | High-complexity bridge files |
-| Phase 7 | Cross-file index, glossary, master anchor table | Final harmonization |
-
-### 28.2 Pilot set
-
-Start with a small pilot batch before revising everything.
-
-Recommended pilot:
-
-| File | Why |
-|---|---|
-| Style Guide | Must be hardened first |
-| File_51a | Main template source |
-| File_51b | Mirror and deep-time standard |
-| File_51c | BJ macro-rounded witness |
-| File_52a | Inverse architecture standard |
-| File_53 | Tests authorial/providential classification |
-
-### 28.3 Second batch
-
-After the pilot:
-
-| File group | Focus |
-|---|---|
-| Restart Capsule | Ensure all later files cite the same constants |
-| Files 52a–52e | Inverse architecture and modal-state discipline |
-| Files 47–50 | Prime and high-dependency material |
-| Files 0–30 | Backfill older material |
-
-### 28.4 Reason for dependency order
-
-The newer files already embody the current standard and should become stable exemplars before older files are rewritten.
+Keep the exploratory companions File_51c and Files 52c–52e distinct from the Final whole-span study File_52f.
 
 ---
 
 ## 29. Repository-Wide Control Files
+
+Use the following templates to organize review work. The controlling documents are this Guide, the Restart Capsule, the State Vocabulary Register and Project Procedures. A planning list does not install a definition or add a fifth control.
 
 ### 29.1 File Inventory Table
 
@@ -2346,9 +2411,11 @@ Examples of anchors to include:
 - `AD 1405`;
 - `AD 29515`.
 
+Identify the state of the example before using it. AD 1405 occurs in the earlier civil rendering of the Conquest comparison. AD 29515 is a source Pillar position. Use File_51b and File_34 for the respective constructions and File_79 for a projection on its own ruler.
+
 ### 29.3 Modal-State Glossary
 
-Create a controlled glossary for:
+For general definitions use §§31.1–37. For the following file-specific entries use the current Register, especially §§32F–G for the Priestly and Christological studies, §32S for the Rod of Enoch, §32T for Samaria, §32J for File_18 and §32U for File_34. Keep the source file as the precedent for its own work.
 
 - actual;
 - rounded;
@@ -2451,32 +2518,33 @@ This is especially important for Prime Files 29–41.
 
 ## 30. Practical AI Revision Prompt
 
-Use this prompt template for each file revision:
+Use the following prompt with the name of the target, the working sources and the authorized stage.
 
 ```text
-You are revising File_[number] under 490d Repository Style Guide v2.5, Project Procedures v3.0, the Restart Capsule, and the State Vocabulary Register entries active for this file.
+Review [target and edition] under the current 490d Style Guide, Project Procedures, Restart Capsule and relevant State Vocabulary Register entries. Consult the owning sources and the applicable author decisions. Identify the authorized pass before you begin.
 
-Pass 0 (this turn): produce only the File Intake Sheet, risk rating, lint report, revision plan, early audit notes, and controlling exemplar(s). Do not revise.
+Keep the original file unchanged. Make a working copy for revision. Preserve arithmetic, operators, signs, anchors, variants, suffixes, ordered pairs, node-classes, Mirror protocols, theological claims and their evidential roles. Mark an uncertainty with an Audit note and a missing prerequisite with a Dependency note. Continue independent work. Apply the decision thresholds in Procedures §5.1 within the current pass. Never silently correct arithmetic.
 
-Pass 1 (next turn): one Unified Revision Pass applying the Structural, Terminology, Modal-State, Arithmetic, and Argument layers simultaneously.
-1. Preserve all arithmetic, anchors, modal states, node-classes, sign conventions, operators, Mirror protocols, and theological claims unless a clear inconsistency is identified.
-2. Normalize Markdown structure, headings, terminology, number formatting, BC/AD format, table framing, and math notation.
-3. Identify but do not silently fix uncertain arithmetic; use Audit note: / Dependency note:.
-4. Label claim-status where needed.
-5. Return: revised file text; audit notes; unresolved issues; recommended cross-file updates; Revision Log.
+Pass 0. Give the complete intake, risk rating, mechanical lint, active states and anchors, operators, dependencies, problem areas, plan, early audit questions and controlling exemplars. No source edits.
 
-Pass 2 (final turn): Verification Pass — machine diff against the source, change-class audit, arithmetic recheck, consolidated Author-Decision list.
+Low or Medium risk. Pass 1 applies the Structural, Terminology, Modal-State, Arithmetic and Argument layers together.
 
-End every response with a Next Step statement.
+High or Critical risk. Pass 1A applies only the first three layers to intake and records questions for 1B. Pass 1B applies Arithmetic and Argument to that draft. Leave blocked passages open.
+
+For each revision give the working text, audit notes, unresolved issues, recommended cross-file updates and Revision Log. Trace each change.
+
+Pass 2. Compare the entire revised file directly with intake, audit all changes by class, recheck parseable arithmetic by script and consolidate any reserved author decisions. Give a recommendation first when the evidence permits. Update the Revision Log.
+
+State the next step. Do not exceed the authorized scope. Final designation, a separate pressure test, changes to another target and publication each require their own authority.
 ```
-
-For High or Critical risk files, split Pass 1: layers 1–3 in one turn, layers 4–5 in the next.
 
 ---
 
 ## 31. Modal-State Glossary: Working Definitions
 
-Generic, repository-wide states are defined here (§31.1–§31.37). All file-specific entries — former §31.38–§31.167 — were migrated verbatim, numbering preserved, to the State Vocabulary Register v1.0. Read any cross-reference to `Style Guide §31.38`–`§31.167` as `State Vocabulary Register §31.38`–`§31.167`.
+Generic, repository-wide states are defined here (§§31.1–31.37). Read any cross-reference to `Style Guide §31.38`–`§31.167` as `State Vocabulary Register §31.38`–`§31.167`. Part A of the Register retains the source numbering.
+
+The present Register extends Part A through §31.167b. Follow §0.1 of that Register for inherited branches and repeated numbers. Cite the title along with §31.91, §32M.1 or §32O.1. Preserve the original sequence and gaps in the convention updates.
 
 ### 31.1 Actual
 
@@ -2484,7 +2552,7 @@ An unrounded chronological state, usually referring to the textual or computed c
 
 ### 31.2 Rounded
 
-A scaffolded or rounded chronological state used for structural comparison, mod-5 analysis, or larger repository architecture. A rounded state is not automatically a literal chronology. When the term refers to the Rounded Scaffold, it belongs to the methodological mod-5 comparison layer unless the active file explicitly promotes it into its own argument.
+A comparison state constructed by a stated rounding rule. Identify its source and resolution. The Rounded Scaffold names the methodological Mod5 layer of File_51a. See §§9.8–9.9 for its proper scope and the distinct inputs at each resolution.
 
 ### 31.3 Regular
 
@@ -2540,11 +2608,11 @@ A chronological state in which the 2nd Cainan is omitted or removed from the act
 
 ### 31.16 Protocol 1
 
-Pure rounded A-space integer mirror.
+Pure Rounded integer reflection. Identify the earlier astronomical/civil rendering or the symmetric Rounded rendering (§18.3) before reading an AD label.
 
 ### 31.17 Protocol 2
 
-Tishri/Nisan phase mirror, midpoint-pivot.
+Tishri/Nisan reflection about the midpoint pivot. A single literal boundary reflects to the other season with the same numeral. For an interval reflect both ends and reverse the order (§18.3).
 
 ### 31.18 Nisan-state label
 
@@ -2576,7 +2644,7 @@ The normative operating MT state under the full 430 years in Egypt and without `
 
 ### 31.25 Cumulative Flood Week
 
-A cumulative week-of-years envelope. In `File_02`, the base rounded cumulative Flood Week is `4836–4829 BC`, and the restored cumulative 2nd Cainan Flood Week is `5296–5289 BC`.
+A seven-year Cumulative envelope. File_02 gives 4836–4829 BC in Actual MT. The head at 4836 BC coincides with the Moses position in Rounded Cumulative MT. The corresponding Actual Moses member is 4831 BC. Restoring second Cainan gives 5296–5289 BC. See §11.9 and Capsule §3.1a.
 
 ### 31.26 Judgment-week envelope
 
@@ -2584,11 +2652,11 @@ The AD-side envelope paired with a cumulative Flood Week by civil cross-axis ari
 
 ### 31.27 Sumerian A / SKL Short
 
-The SKL state in which the 23 kings have the whole-year total `17980`. The Physical state begins at `20886 BC` and is anchored to `2906 BC`.
+The SKL state using the 17980-year sum of whole reigns for the 23 kings of Kish. The Physical count begins at 20886 BC and is anchored to 2906 BC.
 
 ### 31.28 Sumerian B / SKL Long
 
-The SKL state in which the 23 kings have the whole-year total `24510`. The Physical state begins at `27366 BC` and is anchored to `2856 BC`.
+The SKL state using the 24510 whole years of the dynastic total for the same 23 kings. The Physical count begins at 27366 BC and is anchored to 2856 BC. For the 6480-year difference of dated beginnings see §9.7.
 
 ### 31.29 SKL +30 Apparent Mode
 
@@ -2596,7 +2664,7 @@ A global SKL mode rail shifting the SKL beginning-and-anchor pair by 30 years wh
 
 ### 31.30 SKL +2 local rail
 
-A local two-year SKL rail shifting the beginning-and-anchor pair by two years while preserving the whole-year total. It is related to the `+720 scale-state` but must not be substituted for it without an explicit scale shift.
+The companion two years earlier at each SKL and Berossus date. On the +2 track both ends of a reign or list move together. See §9.7 for the distinct local and 720-year choices.
 
 ### 31.31 SKL +720 scale-state
 
@@ -2608,7 +2676,7 @@ The integer SKL total used for local arithmetic when an appended month/day textu
 
 ### 31.33 Appended month/day textual datum
 
-The SKL phrase `3 months and 3.5 days`, preserved in addition to the whole-year total. Its full function remains dependency-controlled by `File_34` unless a file explicitly opens that operator.
+An optional refinement of the two Kish counts. Short includes En-tarah-ana’s 3 months and 3½ days. Long includes the same fraction in the dynastic summary. Count it once in each duration. At 30 days per month each adds `90 + 3.5 = 93.5` days, so the difference remains 6530 years. The ordinary dates stay at Nisan 1 (File_34 §4.1).
 
 ### 31.34 File map
 
@@ -2628,7 +2696,7 @@ Any AI-facing format generated from the canonical Markdown source, including RAG
 
 ### 31.38–31.167 Per-file states (migrated)
 
-Migrated verbatim to State_Vocabulary_Register v1.0, Part A, numbering preserved. The Register entries are active controls of equal authority. New per-file states register there, not here.
+Use Part A of the State Vocabulary Register. Its entries retain their original authority and numbering. Register new per-file states there.
 
 ---
 
@@ -2642,7 +2710,7 @@ The strongest standards derived from File 51 are these:
 4. distinguish node-classes explicitly;
 5. preserve exact half-year states internally;
 6. separate mirror-generation protocol from cross-axis span operator;
-7. distinguish same-side subtraction from cross-axis arithmetic;
+7. distinguish same-side subtraction, ordinary cross-axis elapsed time and the stated width on a signed grid,
 8. use restrained Markdown as the canonical source;
 9. keep prose exact, spare, and non-inflated;
 10. frame dense tables before presenting them;
@@ -2665,85 +2733,3 @@ And the governing safeguard is:
 
 **do not silently change the repository’s arithmetic, anchors, modal states, node-classes, operators, sign conventions, or mirror protocols. If a value appears wrong, mark it for audit rather than correcting it without review.**
 
----
-
-## 34. Revision Log: v2.5
-
-| Item | Status |
-|---|---|
-| Version number | Advanced from v2.4 to v2.5 |
-| Revision date | June 10 2026 |
-| Authorizing decisions | Repository Revision Plan v3.0 §9, Decisions 1–3, author-approved June 10 2026 |
-| Workflow change | §2A and §27 rewritten: six sequential passes replaced by Pass 0 (Intake + Lint), Pass 1 (Unified Revision Pass, five editorial layers), Pass 2 (Verification Pass with machine diff); High-risk split retained; Publication Pass retained; Finalization unchanged as author-invoked |
-| Prompt template | §30 updated to the three-turn form |
-| Vocabulary migration | §31.38–§31.167, §32A–§32U, and File_36 / File_41 / File_45 glossary additions and Machine Guards migrated verbatim to State_Vocabulary_Register v1.0; original numbering preserved; pointer sections added |
-| History migration | All Cross-File / Style-Guide Update Records and the v2.4 Revision Log Addendum migrated verbatim to Repository_Change_Archive v1.0 (non-controlling) |
-| Content invariants | No arithmetic, anchor, modal state, node-class, sign convention, operator, slash-pair, range, envelope, Mirror protocol, claim-status label, Machine Guard content, theological claim, or dependency boundary altered; verified by line-accounting and block-verbatim diff audit June 10 2026 |
-| Rules retained unchanged | §0–§1C, §2–§2B (except §2A workflow form), §3–§26, §28–§29, §31.1–§31.37, §32, §33 |
-| Pressure-test status | Diff-audited at migration; full pressure test available on author request |
-## Revision Log — August 3 2026 File_65 companion-pointer refresh
-
-- Revision date: August 3 2026.
-- Scope: pointer-only maintenance after Final File_65, Register v1.36, Capsule v11.35, Archive v1.45, reciprocal source replacements, and manifest v17 preparation.
-- Changes: active companion pointers advanced to State Vocabulary Register v1.36, Restart Capsule v11.35, and Repository Change Archive v1.45; Revision date refreshed; no Style Guide rule or generic control changed.
-- Historical pointer restraint: the July 27 record remains v11.34 / v1.35 / Archive v1.43 as the historical state of that event.
-- Status: Style Guide remains v2.5.
-## Revision Log — August 8 2026 File_66 amendment companion-pointer refresh
-
-- Style Guide version remains `v2.5`; no editorial rule, terminology standard, Machine Guard format, number-formatting rule, claim-status category, Mirror protocol, arithmetic control, workflow rule, or publication policy changed.
-- Companion pointers advanced to State Vocabulary Register v1.38, Restart Capsule v11.37, Repository Change Archive v1.47 addendum / assembly package, and Publication Manifest v19 after the coordinated File_66 August 5–7 amendment registration.
-- Project Procedures remains v3.5.
-- The pointer refresh is bounded maintenance only; all non-header/non-log Style Guide content is preserved from the supplied v2.5 source.
-
-## Revision Log — August 10 2026 File_67 companion-pointer refresh
-
-- Style Guide version remains `v2.5`; no editorial rule, terminology standard, Machine Guard format, number-formatting rule, claim-status category, Mirror protocol, arithmetic control, workflow rule, or publication policy changed.
-- Companion pointers advanced to State Vocabulary Register v1.39, Restart Capsule v11.38, Repository Change Archive v1.48, and Publication Manifest v20 after File_67 registration and release preparation.
-- Project Procedures remains v3.5.
-
-## Revision Log — August 13 2026 File_68 companion-pointer refresh
-
-- Style Guide version remains `v2.5`; no generic Style Guide rule changed.
-- Companion pointers advanced to State Vocabulary Register v1.40 and Restart Capsule v11.39 after Final File_68 registration and eight reciprocal-source updates.
-- Archive v1.48 / Manifest v20 remained the pending publication layer at this historical step.
-
-## Revision Log — August 15 2026 File_67–File_68 publication-pointer closure
-
-- Style Guide version remains `v2.5`.
-- Active companion pointers are now State Vocabulary Register v1.40, Project Procedures v3.5, Restart Capsule v11.39, Repository Change Archive v1.49, and Publication Manifest v21.
-- Scope is pointer-only maintenance. No Style Guide rule, terminology standard, Machine Guard format, number-formatting rule, claim-status category, Mirror protocol, arithmetic control, workflow rule, publication policy, or dependency boundary changed.
-
-## Revision Log — August 17 2026 File_69 control-pointer refresh
-
-- Style Guide version remains `v2.5`; no generic Style Guide rule changed.
-- Companion pointers advanced to State Vocabulary Register v1.41 and Restart Capsule v11.40 after Final File_69 registration.
-- Project Procedures remains v3.5. Repository Change Archive v1.49 and Publication Manifest v21 remain the current File_67–File_68 publication controls pending File_69 release work.
-- Scope is pointer-only maintenance. No Style Guide rule, terminology standard, Machine Guard format, number-formatting rule, claim-status category, Mirror protocol, arithmetic control, workflow rule, publication policy, or dependency boundary changed.
-
-## Revision Log — August 25 2026 renewed Final File_70 pointer refresh
-
-- Style Guide version remains `v2.5`.
-- Active companion pointers advance to State Vocabulary Register v1.49 and Restart Capsule v11.48 after renewed author-invoked Finalization of File_70.
-- Repository Change Archive v1.52 and Publication Manifest v24 remain non-controlling prior release records pending later author-directed regeneration.
-- No Style Guide rule, terminology standard, Machine Guard format, arithmetic control, workflow rule, publication policy, or dependency boundary changed.
-## Revision Log — August 27 2026 File_70 Supplement A control-pointer refresh
-
-- Style Guide version remains `v2.5`.
-- Active companion pointers advance to State Vocabulary Register v1.50 and Restart Capsule v11.49 after central registration of renewed Final File_70 Supplement A and the current File_70 reciprocal guard.
-- Repository Change Archive v1.52 and Publication Manifest v24 remain non-controlling prior release records pending later author-directed regeneration.
-- Scope is pointer-only maintenance. No Style Guide rule, terminology standard, Machine Guard format, number-formatting rule, claim-status category, Mirror protocol, arithmetic control, workflow rule, publication policy, or dependency boundary changed.
-
-
-
-## Revision Log — September 6 2026 Sothic/365-day companion control-pointer refresh
-
-- Style Guide version remains `v2.5`; generic rules and body are unchanged.
-- Active control pointers advance to State Vocabulary Register v1.52 and Restart Capsule v11.51.
-- Registration covers the bounded Sothic/365-day states/guards and File_18 Lamech-`188` audit-only classification.
-- Repository Change Archive v1.52 and Publication Manifest v24 remain prior non-controlling release records pending later publication maintenance.
-- No Style Guide rule, terminology standard, Machine Guard format, arithmetic control, workflow rule, publication policy, or dependency boundary changed.
-
-
-## Revision Log — September 8 2026 Lamech control-pointer refresh
-
-Current pointers advance to State Vocabulary Register v1.53 §D.43 and Restart Capsule v11.52 for the author-directed Lamech settlement. Style Guide remains v2.5; all generic rules and the prior body are unchanged. No archive/manifest regeneration, pressure test, or deployment is claimed.

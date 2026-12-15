@@ -1,34 +1,34 @@
 File: File_08
+
 Title: The Kings — The Resolution
-Legacy source title: ENTITY_THE_KINGS.md
-Entity: THE KINGS
-Classification: The Resolution
-UUID: ERA_KINGS_JUDAH
-Status: Final; post-final pressure tested baseline retained; author-directed precise/Rounded United-Monarchy chronology correction applied July 24 2026; bounded File_64 reciprocal Judges-derived `1016 BC` pointer applied July 26 2026; bounded July 27 2026 Northern-Kingdom `+33`, paired-`930`, and double-`400` reciprocal amendment applied and focused verified; prior File_13, File_14, File_19, File_31, and Samaria Node updates retained; bounded Final File_65 reciprocal pointer applied August 3 2026; bounded File_66 reciprocal pointer applied August 8 2026; bounded File_67 reciprocal pointer applied August 10 2026; bounded File_68 famine-year interval correction applied August 12 2026; bounded Final File_68 reciprocal pointer applied August 13 2026; October 6 2026 bounded 2 Esdras supportive-literature integration applied to this source; inherited Final baseline retained; focused verification only, no new full-file pressure test.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive; File_65 reciprocal replacement prepared in the August 3 2026 release package.
-Pressure-test status: Current; prior focused pressure tests retained; July 24 2026 precise/Rounded United-Monarchy correction received bounded arithmetic, state-firewall, table, and Markdown verification only; focused reciprocal-routing verification complete July 26 2026 for the original File_64 pointer; focused bounded verification complete July 27 2026 for the Northern `+33`, paired-`930`, double-`400`, dependency, Machine-Guard, table, heading, fence, and publication-clean amendment; no new full pressure test is claimed. Bounded File_65 pointer received focused diff, guard, dependency, and Markdown checks only; no new full pressure test and no File_65 pressure-tested status claimed.; focused reciprocal-routing verification complete August 10 2026 for the bounded File_67 pointer; no new full pressure test claimed; focused reciprocal-routing verification complete August 13 2026 for the bounded File_68 pointer; no new full pressure test claimed
-Focused correction verification status: Complete July 24 2026 — included in the File_63 Finalization package-level `176/176` verification PASS; no new full pressure test claimed
-Focused Northern-amendment verification status: Complete July 27 2026 — `47/47` targeted arithmetic, phase, state-firewall, dependency, protected-section, Machine-Guard, Markdown-table, heading, fence, and publication-clean checks PASS; `21/21` Markdown tables structurally valid; `18/18` Machine Guards present and unique; `52/52` code-fence markers balanced; §§2–4 remain byte-identical to the prior source; no proof-bearing correction required
-Reciprocal-routing verification status: Original bounded File_64 pointer applied and focused checked July 26 2026; expanded July 27 File_64 reciprocal amendment applied and focused machine-diff, arithmetic, phase, dependency, state-firewall, Machine-Guard, Markdown-structure, and publication-clean checks completed; no new full pressure test was performed for either bounded update. Final File_65 pointer applied August 3 2026 and focused machine-diff checked; no new full pressure test; bounded Final File_68 pointer applied and focused machine-diff, dependency, guard, and Markdown checks completed August 13 2026; no new full pressure test
-Register Agreement status: Existing File_08 states and Machine Guards retain their prior control basis. The exact File_65 reciprocal guard is registered at State Vocabulary Register v1.36 Part D §D.29 and routed through Restart Capsule v11.35. The bounded File_65 pointer imports no File_65 coordinate as a File_08 Primary anchor and changes no source duration, historical chronology, Judah `+50` ledger, precise or Rounded royal rail, operator, Mirror protocol, claim-status label, theological claim, or dependency boundary. Current bounded reciprocal routing is aligned to State_Vocabulary_Register v1.38 / Restart Capsule v11.37; no pre-existing proof-bearing arithmetic or Primary anchor is changed.; File_67 reciprocal guard registered at State_Vocabulary_Register v1.39 §D.31 and routed through Restart Capsule v11.38; no pre-existing proof-bearing state or Primary anchor changed; File_68 reciprocal guard registered at State Vocabulary Register v1.40 Part D §D.32 and routed through Restart Capsule v11.39; no pre-existing proof-bearing state or Primary anchor changed
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Regular; Prophetic; Calendar; Theological
+
 Traditions: MT; biblical Kings / Samuel; Ezekiel; Daniel; Jeremiah; Josephus / Second Temple destruction tradition
+
 Canonical source: Markdown
-Primary anchors: 1876 BC; 1446 BC; precise royal phase fields 1050t/n BC; 1010t/n BC; 970t/n BC; 930t/n BC; Rounded royal comparison 1051n/1011n/971n/931n BC; 1016 BC; 967/966 BC; 726–721 BC; late 722 BC ±1; 587/586 BC; 537/536 BC; 1191 BC; 701 BC; 686 BC; 1846 BC; AD 70; AD 29515
-Derived comparison coordinates: approximately 963t/n BC; 1003 BC by rounded whole-year comparison; 999/992/979 BC
-Dependency-controlled comparison coordinates: 1929/1922/1909 BC; 1896/1889/1876 BC; 1400n–1399n BC; 1366 BC
-Related files: File_00; File_04; File_05; File_06; File_07; File_13; File_14; File_16; File_17; File_18; File_19; File_51a; File_54; File_63; File_64; Restart Capsule v11.55; State Vocabulary Register v1.56; File_65; File_66; File_67; File_68
-Major operators: same-side BC span; civil cross-axis span `BC + AD − 1` if opened; precise Nisan/Tishri royal phase rails; Rounded mod-5 royal rail by File_51a dependency; exact David diagonal `1010n→970t=40.5`; Triple `430`; Ezekiel `390 + 40`; Kings dual-ledger `+50`; Israel literal-reign back-projection from `722t/721n BC`; lesser Northern `+33`; paired `7 + 13` three-node construction rail; uniform same-side `930` translation; alternative single-`33` routes; land-rest / Joshua double-`400`; `967 − 587 = 380`; `966 − 586 = 380`; `1191 → 701 = 490`; `36 + 394.5 = 430.5`; `967 BC` second month → `537 BC` second month = `430`; `1846 → 586 = 1260`; lunar-to-360-day rounded calendar gearbox; Av 10 Lunar Day `128` → Prophetic Day `130`; Av 9 Lunar Day `127` → Prophetic Day `129`; Daniel `1290`; Samaria Node schematic ledger; Israel literal-reign schematic ledger; `966 → 726 = 240`; `1446 → 966 → 726 = 480 + 240`; Davidic `30 + 2 + 5 + 33`; Hebron `7` / `7.5`
-Major modal states: precise United-Monarchy phase rail; Rounded United-Monarchy mod-5 rail; precise Solomon phase joint / proposed co-rule interpretation; Actual / Historical Temple ledger; Verbatim / Schematic Kings ledger; File_64 Judges-derived `1016 BC` corroboration state; Kings of Israel lesser `+33` state; Northern lesser-variant `999/992/979 BC` construction state; Jacob–construction paired-`930` comparison state; crossed Jacob–Temple double-`430` state; Bethel–Adam sleep / wife typology state; land-rest / Joshua double-`400` Temple state; `967/966 BC` Temple foundation adjacent-state; Samaria Node / Israel literal-reign schematic ledger state; Temple-borrowed Israel ledger state; `587/586 BC` adjacent Fall of Jerusalem date-state; subordinate Ramesside Conquest-to-Hezekiah state; File_19 applied Hezekiah expansion state; Temple 430.5 month-state bridge; literal post-exilic 430 coreference state; repository-wide lunar-to-360 calendar rule; Jeremiah Protocol calendar-state; Josephus Mirror; exact Hebron state; rounded Hebron state; David / Adam / Christ typological comparison; Final File_13 Christological dependency state; Final File_14 adjacent-date dependency state
-Major claim-status labels: textual datum; source-retained chronology datum; arithmetic fact; structural inference; dependency-controlled; Mirror corroboration; typological reading; theological note; reception-history note; audit note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.33; State Vocabulary Register v1.34; Project Procedures v3.5; prior finalized source; author-directed precise/Rounded United-Monarchy correction of July 24 2026; corrected File_18 table source; File_51a Rounded Scaffold controller; Final File_63 downstream synthesis; Final post-final pressure-tested File_64 including the July 27 `1876/1016 BC` amendment; bounded File_64 reciprocal updates of July 26–27 2026; author-directed Northern `+33`, paired-`930`, and double-`400` discussion; listed file dependencies; Repository_Change_Archive (non-controlling history); Final File_65 and its August 3 2026 reciprocal-control package; State Vocabulary Register v1.36; Restart Capsule v11.35; Repository Change Archive v1.45 (non-controlling history).; Final post-final pressure-tested File_67; State Vocabulary Register v1.39; Restart Capsule v11.38; Final File_68 after the August 13 2026 Finalization refresh; State Vocabulary Register v1.40; Restart Capsule v11.39
-Current refresh note: The July 24 2026 bounded correction distinguishes the precise `1050t/n→1010t/n→970t/n→930t/n BC` rail from the File_51a Rounded `1051n→1011n→971n→931n BC` rail. The July 26 pointer retains File_64's independent `1016 BC` Judges corroboration. The July 27 bounded amendment additionally registers the historically anchored lesser Northern `+33` comparison, its `963/1003/999 BC` coordinates, the `999/992/979 BC` construction rail, paired Jacob–construction `930` spans, crossed alternative `860` routes, and double-`400` companions. These are comparison states only: they do not replace the actual `930 BC` division, the existing `966→726 BC` Samaria `+36` route, the Judah `+50`, the historical `967/966 BC` Temple, or either United-Monarchy rail. The August 3 2026 bounded File_65 pointer adds only the exact reciprocal dependency and non-collapse guard; no Primary anchor, source duration, historical chronology, operator, or existing proof spine changed.
 
-File_68 residual-audit note: The Genesis 45:6 comparison now uses interval-safe terminology. Jacob’s Entry at `1876 BC` is the Famine-Year-2 close / Year-3 head after two completed famine years. No Kings arithmetic, reign state, or typological conclusion changes; no new full pressure test is claimed.
+Revision basis: Repository_Change_Archive · File_08
 
-Current integration controls (October 6 2026): State_Vocabulary_Register v1.56 §D.45; Restart Capsule v11.55 §10.32; Style Guide v2.5; Project Procedures v3.5; Repository_Change_Archive v1.58; Publication Manifest v30.
-Revision / Register Agreement note (October 6 2026): the bounded additions and reciprocal routes were checked for exact payload fidelity, declared-state arithmetic, verbatim guard agreement, heading placement, and preservation of inherited proof bodies and primary table coordinates. Earlier revision bases and certifications remain historical to their source editions. Local release candidate prepared; public deployment has not been verified.
 # File_08 — The Kings: The Resolution
+
+**Reading the study.** File_08 §§1.0A–1.4 separates the royal calendars and tests the different ways of measuring Judah’s 50 years and Israel’s 33 or 36 years against the two kingdoms’ dates.
+
+In §§1.0A and 4.3 David’s 1010n to 970t BC span gives 40.5 years, with 7.5 at Hebron and 33 over all Israel. The Mod5 comparison from 1011n to 971n BC gives 40 years, and only the seven-year Hebron reading is divided into two and five. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -49,7 +49,7 @@ Revision / Register Agreement note (October 6 2026): the bounded additions and r
 | `File_54` | Later-file claim-status, Mirror classification, and typological restraint exemplar. |
 | `File_63` | Downstream carrier synthesis using the corrected precise / Rounded royal distinction. File_08 remains the Kings controller. |
 | `File_64` | Final post-final pressure-tested Judges duration-ledger synthesis. It independently derives `1016 BC`, then opens the bounded Kings-of-Israel lesser `+33`, `963/1003/999 BC`, the `999/992/979 BC` construction sequence, paired Jacob–construction `930` rails, crossed `860` routes, and double-`400` companions. File_08 adopts only the Kings-domain comparison states and retains control of the historical `966 BC` Temple, Judah `+50`, royal chronology, and Northern-state firewalls. |
-| Restart Capsule v11.30; State Vocabulary Register v1.31 | Repository-wide anchor, modal-state, and operator control; corrected Kings vocabulary remains pending formal registration. |
+| Restart Capsule and State Vocabulary Register | Consult the Capsule for anchors and operators. Register §D.27 covers the precise and Rounded rails. Check each other term against its own entry. |
 | `File_65` | Final comparative companion controlling the A7-primary / A6-audit reverse Judah ledger, the Ahaziah–Athaliah succession seam, the fixed post-Athaliah `292`, exact `299 → 300` completion, and the File_65-local schematic `886n BC` node. File_08 remains the Kings source-duration and dual-ledger controller. |
 | `File_68` | Downstream Final synthesis using File_08's `1016/966 BC` Temple pair, Judah `+50`, `430/480` carriers, and `606/586/536 BC` closing field inside the generation-resolved Sanctuary/Kings matrix. File_08 remains the Kings chronology controller. |
 
@@ -258,7 +258,6 @@ The second route is now registered locally because it belongs to the Kings domai
 | §4 | Records David as New Adam | `30 + 2 + 5 + 33`; exact / rounded Hebron state; typological comparison |
 | §5 | Lists cross-references and dependency status | dependency tracking |
 | §6 | Records audit and dependency notes | dependency control |
-| Revision and archive note | Records public-clean archive routing and preservation controls | publication cleanup |
 
 ## 0.4 Terminology controls
 
@@ -577,8 +576,10 @@ The source states that the Verbatim sum exceeds history by `50` years.
 Dependency note:
 The detailed arithmetic verification belongs to `File_18`, §2.5, United Monarchy and Kings of Judah. This file preserves the `+50` dual-ledger claim and does not locally reconstruct the reign-sum table.
 
+In File_18 §2.5.3 the reported reigns total 393.5 years with Athaliah’s six completed years and both three-month reigns. File_65 §2.13 uses her seventh-year boundary for the primary schematic total of 394.5. Adding 36 and subtracting the historical 380.5 gives 50 years with that boundary, or 49 with six completed years.
+
 Claim-status note:
-The visible `966 BC`, `1016 BC`, and `50` calculations are arithmetic facts under the stated ledgers. The claim that the Verbatim / Schematic Kings ledger exceeds the Actual / Historical ledger by `50` years is dependency-controlled by `File_18`, §2.5 and the Kings dual-ledger controls in `File_16`.
+The visible `966 BC`, `1016 BC`, and `50` calculations are arithmetic facts under the stated ledgers. The claim that the Verbatim / Schematic Kings ledger exceeds the Actual / Historical ledger by `50` years is explained by the reign calculations in File_65 §2.13 alongside File_18 §2.5 and File_16 §1.4.
 
 ### 1.4 Kings of Israel lesser `+33` completion
 
@@ -611,7 +612,7 @@ Extending the lesser Northern rail backward through the schematic royal `40` giv
 1003 − 963 = 40.
 ```
 
-The rounded whole-year `1003 BC` comparison overlaps the rounded historical display at which David begins to reign over all Israel after seven years in Hebron. The precise `7.5`-year Hebron chronology remains controlling and is not replaced.
+The Northern comparison reaches 1003 BC by counting 40 years back from 963 BC. The historical comparison reaches the same label by counting seven whole years forward from David’s accession in 1010 BC. It uses the whole-year Hebron figure with the historical starting date. The precise `7.5`-year Hebron chronology remains controlling and is not replaced.
 
 Applied to the historical Temple foundation, the same lesser `+33` translates the complete rounded construction sequence:
 
@@ -741,7 +742,7 @@ The calendar-gearbox equations are arithmetic facts under the repository-wide lu
 Active state:
 Josephus Mirror / calendar corroboration.
 
-The destruction of the Second Temple in AD 70 also falls on Av 10.
+The Josephus comparison used here places the destruction of the Second Temple in AD 70 on Av 10.
 
 Mirror-status note:
 In `File_08`, this is preserved as Josephus Mirror / calendar corroboration for the Jeremiah Protocol. It is not promoted to File_00 foundational Mirror protocol.
@@ -985,40 +986,6 @@ The Av 9 / Daniel `1290` relation is preserved as source alignment. The decimal 
 Audit note:
 No blocking audit issue remains in this Final source. The July 27 Northern `+33` amendment is bounded, arithmetically verified, and state-firewalled from the actual `930 BC` division, the Samaria `+36` route, the Judah `+50`, and the historical Temple. The prior mixed `1011→971/970→931 BC` Actual row has been corrected: `1011n→971n→931n BC` belongs to the Rounded mod-5 rail, while `1010t/n→970t/n→930t/n BC` belongs to the precise phase rail. The unsupported Hezekiah `530` relation remains removed by author clarification; the replacement `490` relation checks and is controlled as structural / Sabbatical inference. The Davidic exact / rounded states remain separate. The Christological `30 + 3.5` and traditional `33` comparison is preserved as reception-history / typological material under `File_13 Final` dependency control; File_13 now supplies the Christ-side state vocabulary but File_08 does not re-prove it locally.
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source retains the prior Final and pressure-tested baseline while applying the bounded July 24 2026 royal chronology correction, the bounded July 26 2026 File_64 reciprocal pointer, and the bounded July 27 2026 Northern `+33` / paired-`930` reciprocal amendment.
-
-The July 24 correction:
-
-- distinguishes the precise Nisan/Tishri `1050→1010→970→930 BC` rails from the Rounded `1051→1011→971→931 BC` rail;
-- reclassifies the former `1011→971/970→931 BC` mixed row as Rounded rather than Actual / Historical;
-- preserves `966 BC` as the cardinal Temple foundation and mod-5-compatible coordinate;
-- leaves the Triple `430`, Kings `+50`, Hezekiah, Jeremiah, Davidic typology, and all unrelated File_08 controls unchanged.
-
-The July 26 reciprocal update:
-
-- adds Final File_64 to the dependency map and cross-reference table;
-- registers its Judges-derived `430/450/490` convergence as downstream corroboration of the existing schematic `1016 BC` pivot;
-- adds the File_64 Judges / Kings non-collapse Machine Guard;
-- imports no Judges duration as a Kings reign-sum input.
-
-The July 27 reciprocal amendment:
-
-- registers the actual-fall-anchored lesser Northern `+33` while preserving the borrowed-Temple Samaria `+36` route;
-- adds the derived `963/1003/999 BC` coordinates and `999/992/979 BC` construction sequence;
-- adds the paired Jacob–construction `930`, crossed alternative `860`, and double-`400` comparisons;
-- adds four non-collapse Machine Guards and focused verification language;
-- changes no Primary anchor, historical monarchy date, Judah `+50`, prophetic proof, or dependency boundary.
-
-Detailed history belongs in the `Repository_Change_Archive`. A new full pressure test was not performed for these bounded updates.
-
-The July 24 correction changes the royal chronology classification, associated anchors, state labels, and arithmetic display. The July 26 pointer changes dependency routing and non-collapse control. The July 27 amendment adds bounded comparison arithmetic and state vocabulary only. No unrelated arithmetic, operator, Mirror protocol, or theological claim is changed.
-
-## August 3 2026 File_65 reciprocal-control update
-
-- Added Final File_65 as a bounded reciprocal dependency.
-- Added the exact non-collapse Machine Guard registered at State Vocabulary Register v1.36 §D.29.
-- Routed current control pointers through Restart Capsule v11.35 and Repository Change Archive v1.45.
-- Changed no pre-existing arithmetic, Primary anchor, source duration, operator, historical chronology, or dependency boundary.
-- Focused replacement checks performed; no new full pressure test.
+The two Temple dates in §1.3 give the schematic 50 directly. Verifying the same excess from reigns requires a decision on Athaliah and the partial reigns. The northern 241.5-year comparisons in §1.4 use opposite seasonal endpoints, and each single 33-year adjustment gives 860 while both together give 827. In §3 the lunar and schematic counts are ordinals. The AD 70 association remains a reported comparison.

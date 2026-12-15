@@ -1,31 +1,36 @@
 File: File_61
+
 Title: The Jacob–Moses Cumulative–Regular Root System
-Subtitle: The Hidden Kohath–Amram Generations, the Fourteen-Year Clutch, Joseph’s Crossed Double Portion, and the Joshua Closure
-Status: Final; bounded September 13 2026 Terah-inclusive `−33` scope pointer applied;  post-final pressure tested July 21 2026; Joseph-bones Exodus–Conquest integration applied at Finalization; bounded File_62 half-clutch / Joseph-inheritance / Joshua-`216` corrective amendment applied July 23 2026; focused pressure tested
-Finalization status: Original Finalization complete July 21 2026 by explicit author instruction; bounded File_62 corrective amendment applied July 23 2026 without reopening the original direct-overlay, crossed-hands, Joseph-bones, Isaac-register, or macro-trunk proof spines
-Pass 2 verification status: Prior focused revised-draft verification retained — `288/288` arithmetic-ledger rows PASS; `18/18` Markdown tables structurally valid; `32/32` Machine Guards present and unique; superseded as current trust-status by the full post-final pressure test
-Pressure-test status: Current; original full post-final pressure test of July 21 2026 retained; bounded File_62 corrective-amendment focused pressure test complete July 23 2026 — `2028/2028` focused dependency-integrity, bounded-diff, arithmetic-ledger, half-clutch, Joseph-inheritance, Joshua-`216`, state-firewall, Machine-Guard, Markdown-structure, and publication-clean checks PASS; `312/312` arithmetic-ledger rows, `20/20` Markdown tables, `35/35` Machine Guards, and `556/556` code-fence markers verified; no publication blocker
-Register Agreement status: Checked against State_Vocabulary_Register v1.30 and Restart Capsule v11.29; bounded File_62 dependency, half-clutch midpoint, Joseph fixed-offset inheritance, male/female birth-law interface, and Joshua-`216` additions only; later control-document registration of File_62-specific vocabulary remains a separate task
-Publication-cleanup status: Public-clean Final Markdown; no control document, archive, manifest, or derived publication layer was altered
-Source-history status: New repository file generated from the author-directed discussion following the July 21 2026 File_60 replacement; original Finalization followed the fourteen-year clutch, Joseph crossed-double-portion, and Joseph-bones integrations; July 23 2026 bounded correction imports only the controlling Half-Clutch Root Theorem from Final File_62
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Regular; Cumulative; Comparative; Calendar; Prophetic; Theological
-Traditions: MT `+215`; MT Minimum / `−215`; localized LXX `−33` by dependency; cumulative MT; Enochian and Priestly calendar comparison; Hebrew Bible
+
+Traditions: MT `+215`; MT Minimum / `−215`; Genesis 46 LXX for the household list; localized LXX `−33` by dependency; cumulative MT; Enochian and Priestly calendar comparison; Hebrew Bible
+
 Canonical source: Markdown
-Classification: Chronological Synthesis / Cross-Modal Interface / Cumulative–Regular Integration
-UUID: PROTOCOL_JACOB_MOSES_CUMULATIVE_REGULAR_ROOT_SYSTEM
-Primary textual corpus: Genesis 15–22; Genesis 28–30; Genesis 35; Genesis 37; Genesis 41–50; especially Genesis 48 and Genesis 50:25–26; 1 Chronicles 5:1–2; 1 Chronicles 7:20–27; Exodus 1; Exodus 6; Exodus 7–13; especially Exodus 13:19; Leviticus 12; Numbers 11; Numbers 20; Numbers 33; Deuteronomy 34; Joshua 24; especially Joshua 24:32; Hebrews 11:22; Daniel 9; Ezra 1–3; Ezekiel 16
-Primary anchors: 2438.5/2438/2435 BC; 2263.5/2263/2260 BC; 2083.5/2083/2080 BC; 2066 BC; 2006 BC; 1937t/1936.5/1936/1933n/1933 BC; 1929 BC; 1922 BC; 1919 BC; 1915 BC; 1909.5/1909 BC; 1906 BC; 1885/1878/1876/1871 BC; 1859 BC; 1826.5/1826/1823 BC; 1805 BC; 1799.5/1799/1796 BC; 1789 BC; 1782 BC; 1700 BC; 1670/1666.5/1663/1656 BC; 1567 BC; 1529.5/1529/1526 BC; 1486 BC; 1476 BC; 1447t/1446.5/1446n BC; 1407t/1406n BC; 1366 BC; 1296 BC; 606 BC; 539 BC; 536 BC; 5436 BC; 4836–4829 BC; 14036/14009.5/14006 BC
-Derived clutch coordinates: 2424.5/2421 BC; 2249.5/2246 BC; 2069.5/2066 BC; 1922.5/1919 BC; 1785.5/1782 BC; 1652.5/1649 BC; 1515.5/1512 BC
-Derived half-clutch coordinates: 2431.5/2428 BC; 2256.5/2253 BC; 2076.5/2073 BC; 1929.5/1926 BC; 1792.5/1789 BC; 1659.5/1656 BC; 1522.5/1519 BC
-Cumulative apparent head: 14036 BC
-Derived extended heads: 14499.5/14496 BC restored-Cainan/Apparent Adam
-Primary values: 2.5; 3; 3.5; 4; 7; 7.5; 14; 23; 24; 25; 26; 27; 28; 30; 33; 35; 37.5; 40; 66; 70; 73.5; 77; 80; 80.5; 83; 87.5; 94; 100; 110; 119; 120; 123; 129; 133; 133.5; 137; 140; 140.5; 147; 161; 166; 175; 180; 215; 216; 230; 270; 273; 294; 336; 343; 350; 360; 420; 430; 444; 460; 473; 483; 486.5; 487; 490; 500; 530; 840; 1330; 1370; 1400; 1470; 2520; 3430; 4300; 4900; 11760; 12100; 12210; 12250; 12600
-Related files: File_00; File_01; File_03; File_04; File_05; File_06; File_07; File_09; File_12; File_14; File_15; File_16; File_17; File_18; File_22; File_23; File_51a; File_55; File_58; File_60; File_62
-Major operators: same-side BC subtraction; cumulative lifespan stacking; MT `+215` / MT Minimum `−215` whole-biography translation; localized LXX `−33` by dependency; ordinary `3`-year Aaron/Moses branch; phase-resolved `L = 3.5`; EnvNorm `7`; EnvSpread `7.5`; Priestly `336`; Prophetic `360`; Enochian `364`; whole-year shorthand; Tishri/Nisan phase display; extremal non-overlap lifespan envelope; local cumulative fourteen-year clutch `T14(C) = C − 14`; exact half-clutch midpoint `H7(C) = C − 7`; one-boundary contraction; two-boundary restoration; translated-rail preservation; fixed-offset collateral commutation `T14/H7(C ± 110) = T14/H7(C) ± 110`; backward Kohath-anchored Joseph insertion; forward Levi-anchored Joseph insertion; crossed-hands whole-year display; exact crossed phase diagonals; base/Apparent Adam dual-square comparison; fixed Joshua-endpoint contraction `230 → 216`; base no-Cainan 26-head count; Joshua 27th-generation continuation; restored cumulative second Cainan `+460`; Apparent Age `+30`; `10x` lifespan scaling; direct regular–cumulative shared-label comparison
-Major modal states: Jacob–Moses direct-overlay corridor; Isaac transition / Adamic macro-trunk state; cumulative Moses/Nisan trunk; cumulative Aaron/Tishri phase branch; whole-year Aaron-side display; MT `+215` regular biography state; MT Minimum / `−215` regular biography state; localized LXX `−33` comparison state by dependency; Jacob `70/77` lattice; cumulative Levi Danielic week state; Kohath `133` partition state; hidden Kohath–Amram elasticity state; extremal `14`-year envelope state; fourteen-year clutch state; half-clutch midpoint state; original / half-clutched / fully clutched three-rail state; translated Jacob–Moses root rail; cumulative Kohath recovery state; Judah `129` traditional witness state; `270/273` gestation state; male `7 + 33 = 40` half-clutch state; female `14 + 66 = 80` full-clutch state; `1663 BC` shared-label hinge; three-heptad Amram field; Aaronic half-week state; Joseph backward cumulative portion; Joseph forward cumulative portion; inherited half- and full-clutch Joseph portions; bidirectional Joseph double portion; same-rail `27/83/27` Levi container; crossed `30/80/30` double-generation state; exact `137 ± 3.5` diagonal state; base/Apparent Adam double-`110²` state; Rachel–Benjamin household-completion state; fixed Joshua `230 → 216` contraction state; base 26-head / Joshua-27 continuation state; Egyptian ideal-`110` comparison state; Joseph-bones Exodus–Conquest transport / Shechem-burial state; resurrection / double-life typology; Joseph–Joshua `430/460` double-translation state; `12600 = 110² + 500` closure; Babylonian `1330/1370/1470` scale state; Abraham `175 → 161 → 175` reciprocal clutch state; Abrahamic half-scale `80.5 → 87.5` state by File_62 dependency; translated Isaac Priestly–Prophetic register-exchange state; restored-Cainan / Apparent `25 × 490` state; inverse-tree root/trunk metaphor state
-Revision basis: 490d Repository Style Guide v2.5; Project Procedures v3.5; Restart Capsule v11.29; State Vocabulary Register v1.30; File_60 July 21 2026 replacement as immediate parent; Final File_62 post-final pressure tested as the controlling detailed source for the half-clutch midpoint, Joseph fixed-offset inheritance, male/female birth-law interface, Abrahamic half-scale, and Joshua `216`; File_22 cumulative controller; File_03 and File_04 regular biography controllers; File_18 and File_51a count / table sources; author discussion record following File_60 completion through the File_62 investigation; Genesis 50:25–26; Exodus 13:19; Joshua 24:32; Hebrews 11:22; William H. Peck and Geraldine Pinch / Eugene H. Merrill for bounded Egyptian ideal-`110` source control; original Finalization and full post-final pressure test of July 21 2026; bounded File_62 corrective amendment and focused pressure test July 23 2026; listed repository dependencies
+
+Revision basis: Repository_Change_Archive · File_61
+
+For the fourth generation and the Mystery Shiloh Date, see §§6.8E–G.
 
 # File_61 — The Jacob–Moses Cumulative–Regular Root System
+
+**Reading the study.** Why is Moses seventh from Abram? Compare the names retained through Levi and Judah (§6.2B). Then consider where the `80` years fall if Kohath was named before his birth (§6.7) or entered Egypt with Jacob (§6.8). The purpose is to understand the symbolism of the recorded genealogy. Section 6.8B compares the end of Amram’s allotted lifespan with his schematic birth in the century chart. Sections 6.8E–6.8F start from Amram’s latest possible death in §6.8 and compare the four generations with Luke’s genealogy. Section 6.8G explains why the author calls `1606 BC` the **Mystery Shiloh Date**. The ages at fatherhood remain unknown.
+
+In §§6–8 the three excesses all measure the same fourteen years. Moving only one endpoint contracts a span. Moving both endpoints together preserves it. The 1519 and 1512 BC positions leave Moses’ Regular birth at 1526 BC. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -39,18 +44,23 @@ Revision basis: 490d Repository Style Guide v2.5; Project Procedures v3.5; Resta
 | `File_06` | Controls the `1406 BC` Conquest, Aaron/Moses terminal field, first land-rest horizon, and Joshua chronology by dependency. |
 | `File_07` | Controls Creation / Adam cumulative heads and `+30 Apparent Age`, including the `14036 BC` cumulative Apparent-Adam head used in Joseph’s second square. |
 | `File_09` | Controls cumulative master architecture, cumulative Flood / Conquest envelopes, and macro-harmonic cumulative relations above the direct-overlay corridor. |
+| `File_11` | §1.3 gives the coordinated Gear 1 dates for Noah, Shem and the Flood, with Arphaxad fixed at `2456 BC` (§§6.8C–6.8D here). |
 | `File_12` | Controls the Solar/Lunar Straddle, EnvNorm `7`, EnvSpread `7.5`, Aaron/Moses `L = 3.5`, Priestly `336`, Prophetic `360`, Enochian `364`, and calendar-state non-collapse. |
+| `File_13` | Section 7.4 supplies the conception of Jesus at `6n BC` for the Incarnation comparison. |
 | `File_14` | Controls gestational and purification values, especially `270/273/280`, Levitical `7 + 33` / `14 + 66` comparison vocabulary, biological-fractal terminology, and interval-feasibility support for patriarchal birth labels. |
 | `File_15` | Controls the authorized Abrahamic `100`, Jacobean `70`, and Mosaic `40` generational units. |
 | `File_16` | Controls the `1876/1661 BC` Egypt field, the `606/605 BC` exile field, the `539/538–536 BC` restoration horizon by dependency, and shared-year-label restraint. |
 | `File_18` | Supplies the regular and cumulative chronology tables, the `1670/1663/1656 BC` Plenty/Famine companion triad, the exact Moses/Nisan and Aaron/Tishri cumulative lines, the base no-Cainan `26`-head count, the restored/native Cainan `27`-generation alternative, and the textual-data distinction between begetting-age and lifespan ledgers. |
 | `File_22` | Primary controller of cumulative MT lifespan stacking, the `14006 → 1406 = 12600` trunk, cumulative Abraham–Jacob–Levi–Kohath–Amram–Moses coordinates, the `1937t/1933n` phase display, restored cumulative second Cainan `+460`, the `14496 BC` apparent head, and Joshua `1296 BC` register conversion. |
 | `File_23` | Controls the ordinary Aaron/Moses `3`-year branch and the phase-resolved `3.5`-year branch as simultaneous non-competing states. |
+| `File_43` | Section 6.3 explains the figurative place of God at the end of Luke’s genealogy. Use `File_77` §8.2 for the interval counts. |
 | `File_51a` | Supplies cumulative / regular non-retrojection precedent, the explicit twenty-six-lifespan Adam-to-Moses ledger totaling `12600`, and the methodological distinction between lifespan volume and overlapping historical chronology. |
 | `File_55` | Controls the Moses/Joshua terminal field, Joshua’s chronology-derived age `30` at the Exodus, Joshua register-conversion context, and related `430/460/500` comparison grammar. |
-| `File_58` | Supplies the state-safe precedent for Jacob regular lanes, return from Haran `1909 BC`, Benjamin `1906 BC` shared-label restraint, and localized `−33` handling. |
+| `File_58` | Section 1.4 distinguishes the `66` who came with Jacob from the MT household of `70`. Supplies the state-safe precedent for Jacob regular lanes, return from Haran `1909 BC`, Benjamin `1906 BC` shared-label restraint, and localized `−33` handling. |
 | `File_60` | Immediate parent file. Controls the `147/161/175` lattice, the regular `161 → 175` Priestly expansion, Kohath’s `133` relation inside Joseph’s doubled `147`, Joseph’s two-tribe double portion through Ephraim and Manasseh, the cumulative `270/273` witness, the heptadic–decimal framework, and the claim-status boundary between arithmetic, structural inference, and providential synchronization. |
-| `File_62` | Final; post-final pressure-tested companion and controlling detailed source for `H7(C) = C − 7`, the original / half / full clutch rails, Joseph’s inherited fixed-offset translations, the male `7 + 33` and female `14 + 66` birth-law interface, Moses’ half-scale `80.5 → 87.5` relation, and the fixed-Joshua `230 → 216` contraction. File_61 imports only the bounded controlling results. |
+| `File_62` | Controlling detailed source for `H7(C) = C − 7`, the original / half / full clutch rails, Joseph’s inherited fixed-offset translations, the male `7 + 33` and female `14 + 66` birth-law interface, Moses’ half-scale `80.5 → 87.5` relation, and the fixed-Joshua `230 → 216` contraction. File_61 imports only the bounded controlling results. |
+| `File_72` | §§C.2–C.3 give the reversal of `500 + 100` and `100 + 500` around the Flood and divide Noah’s life into `500 + 450` (§6.8D here). |
+| `File_77` | Sections 2.1 and 2.4 supply Rounded Creation at `4106 BC`. Sections 8.1–8.2 supply the schematic century and Gospel comparisons at `1606 BC`. Neither fixes a Regular date for Amram. |
 
 Dependency note:
 `File_61` is a synthesis file. It does not replace `File_22` as controller of cumulative chronology, `File_03` and `File_04` as controllers of Joseph/Joshua and Jacob/Levi regular biographies, `File_18` as table source, or `File_60` as controller of the Levitical `147/161/175` and `161/299/460` architecture.
@@ -73,7 +83,7 @@ Egyptological scholarship recognizes `110` years as an ideal Egyptian lifespan. 
 The file has eight principal functions:
 
 1. define the Jacob–Moses direct-overlay corridor in which cumulative boundaries and regular events occupy the same historical centuries;
-2. show how the omitted Kohath and Amram begetting ages preserve the elasticity required for the complementary `215`- and `430`-year Egypt registers;
+2. compare the `215` and `430` years in Egypt and test what the lifespans of Kohath and Amram can establish under two readings of Genesis 46.
 3. derive the repeated `14` from three maximum lifespan envelopes, define the local cumulative clutch `T14(C) = C − 14`, and register its exact midpoint `H7(C) = C − 7`;
 4. show that the original, half-clutched, and fully clutched rails preserve the same lifespan intervals while landing on regular or extremal coordinates;
 5. interpret the lower rails through the repeated `270/273` gestation, the male `7 + 33 = 40` and female `14 + 66 = 80` birth-law forms, and Aaron’s `3.5` division of the heptad;
@@ -139,7 +149,7 @@ The metaphor does not reverse biological descent and does not itself generate ar
 | §3 | Cumulative Jacob and the regular `70/77` lattice | Jacob full-lifespan division |
 | §4 | Cumulative Levi, Jacob’s Haran call, and the divided Danielic week | `483/486.5/490`; `7/7.5` |
 | §5 | Kohath’s `133` inside Joseph’s doubled `147` | File_60 handoff |
-| §6 | Hidden begetting ages and the maximum `487/444/350` envelopes | extremal non-overlap model |
+| §6 | Lifespan limits `487/444/350` and the two readings of Kohath at Entry | MT and LXX lists, Levi and Judah (§§6.2A–6.2B), `7 + 7` (§6.7) and `1606 BC` (§§6.8–6.8D). The fourth generation and Luke’s genealogy follow in §§6.8E–6.8F. The Mystery Shiloh Date is explained in §6.8G |
 | §7 | Defines the fourteen-year clutch, its exact half-clutch midpoint, and the complete mechanical output | `T14(C) = C − 14`; `H7(C) = C − 7`; contraction / restoration |
 | §8 | Translates the Jacob–Moses cumulative root onto regular and extremal coordinates | translated rail preservation |
 | §9 | Joins the conserved `270/273` gestation with the male `7 + 33 = 40` and female `14 + 66 = 80` birth-law forms | half/full clutch; purification / gestation typology |
@@ -173,6 +183,12 @@ The metaphor does not reverse biological descent and does not itself generate ar
 | Kohath `133` partition | `1700 → 1567 = 133`; `1567 → 1406 = 161` | File_60 regular `−215` handoff | Shows Joseph’s `294 = 2 × 147` divided as `147 − 14` and `147 + 14`. |
 | Hidden-generation elasticity | no begetting ages for Kohath / Amram | literary-chronological state | Textual silence is fact; intentional preservation of both Egypt registers is structural inference. |
 | Extremal non-overlap envelope | `487`; `444`; `350` | maximum lifespan-capacity model | Not a literal father-dies/son-born chronology. |
+| Named generations from Abram (§6.2B) | `7` to Moses and `9` to Nahshon | inclusive counts of names | Selectivity in Levi’s line is the author’s reading. Preserve the received count in §13.4. |
+| Kohath named in advance (§6.7) | `1796 → 1789 → 1782 BC` | conditional bounds | The LXX comparison concerns how a genealogy can include later descendants. |
+| Kohath present at Entry (§6.8) | `1876 → 1743 → 1606 BC` | full lifespans without overlap | At least `80` years remain to Moses’ birth. A deliberately omitted generation is the author’s hypothesis. |
+| Amram in the century chart (§6.8B) | `4106 − 25 × 100 = 1606 BC` | 26th opening, second Cainan included | Amram’s schematic birth shares the year of the upper limit in §6.8. His Cumulative boundary remains `1663 BC`. |
+| The fourth generation and the Mystery Shiloh Date (§§6.8E and 6.8G) | `1606 → 1446 BC` and `1606 → 6 BC` | four forties and four hundreds | The first interval ends at the Exodus. The author reads the second as a prophecy of the Incarnation. |
+| Luke’s 77th position (§6.8F) | `7606 BC` and `3046 BC` | 76 intervals from Christ | Figurative positions at 100 and 40 years per interval. The Regular dates remain unchanged. |
 | Fourteen-year clutch state | `T14(C) = C − 14` | local cumulative translation mechanism | Generated from the repeated extremal surplus; bounded to the declared Abraham–Moses trunk. |
 | Half-clutch midpoint state | `H7(C) = C − 7 = [C + T14(C)] ÷ 2` | exact bilateral midpoint of the full clutch | Mechanically derived from `14 = 7 + 7`; not an independent manuscript or biographical variant. |
 | Three-rail clutch state | original / `H7` / `T14` | parallel cumulative coordinate rails | Preserves `175/180/147/137/133/137`; terminal lower rows are derived interfaces measured from fixed Moses/Aaron anchors. |
@@ -219,7 +235,7 @@ The metaphor does not reverse biological descent and does not itself generate ar
 | Derived coordinate | A coordinate produced by the declared local clutch or cumulative extension; not automatically a Primary anchor or ordinary historical event. |
 | Local operator | A bounded mechanism defined and executed inside File_61 without repository-wide promotion. |
 | Structural inference | Reading multiple verified relations as one cumulative–regular root architecture. |
-| Authorial-design hypothesis | Proposal that the omitted begetting ages preserve complementary `215/430` registers intentionally. |
+| Authorial-design hypothesis | The omission of begetting ages may preserve both `215/430` readings. The further proposal that a generation was deliberately omitted belongs only to the case in §6.8. |
 | Typological reading | Gestation, purification, national birth, priestly division of the week, Joseph’s separation and double portion, Jacob’s crossed hands, Benjamin’s household completion, Joseph’s bones carried from Egypt into the inheritance, `27 = 3³` resurrection symbolism, and Joshua’s national closure. |
 | Theological note | Israel’s multiplication in Egypt as gestation, Exodus as national birth, Moses’ maternal rhetoric, and Israel/Jerusalem as woman or bride. |
 | Providential synchronization | Coherence exceeding demonstrable conscious scribal access or source-critical proof. |
@@ -292,7 +308,7 @@ Machine Guard [FILE_61 EXTREMAL ENVELOPE RESTRAINT]:
 `487`, `444`, and `350` are maximum non-overlap lifespan envelopes generated by an extremal assumption. They are not literal historical sequences in which each son is born only when his father dies.
 
 Machine Guard [FILE_61 HIDDEN-AGE CLAIM RESTRAINT]:
-The absence of Kohath’s and Amram’s begetting ages is a textual fact. The conclusion that the silence intentionally preserves both `215` and `430` is an authorial-design hypothesis / structural inference, not a direct textual statement.
+Exodus 6 omits the ages at fatherhood. Intentional preservation of both `215` and `430` is an interpretation. Keep the two full-Sojourn tests separate. Use Levi’s `94` years before Kohath only in the maximum calculation. If Kohath was already present at Entry, those years overlap his life. Neither the analogy with the LXX nor the minimum `80`-year vacancy establishes a Regular birth date or an extra name in the Cumulative ledger.
 
 Machine Guard [FILE_61 JUDAH TRADITION]:
 Judah’s `129`-year lifespan and `1789 BC` death label are traditional comparison data. They may bisect the `1796–1782 BC` span but must not carry the primary proof independently.
@@ -491,7 +507,7 @@ The variants are therefore complementary lenses on one corridor, not competing r
 | Joseph backward head | `1906 BC` | `1909.5 BC` | `1909 BC` | Return `1909`; Benjamin `1906`; Joseph `1915–1805` | Kohath-anchored collateral portion / regular family events |
 | Joseph forward boundary | `1823 BC` | `1826.5 BC` | `1826 BC` | `460` to Joshua regular; Apparent-Adam square row | Levi-anchored collateral portion / derived boundary |
 | Kohath | `1796 BC` | `1799.5 BC` | `1799 BC` | Judah death `1789`; Levi death `1782` | cumulative birth / successor boundary |
-| Amram | `1663 BC` | `1666.5 BC` | `1666 BC` | Plenty/Famine companion `1670/1663/1656` | cumulative boundary / regular shared year-label |
+| Amram | `1663 BC` | `1666.5 BC` | `1666 BC` | Plenty/Famine companion `1670/1663/1656` (Regular Minimum transition at `1878 − 215 = 1663 BC`) | cumulative boundary / regular shared year-label |
 | Aaron / Moses | `1526 BC` Moses | `1529.5 BC` Aaron | `1529 BC` Aaron | regular births `1529/1526` | direct cumulative / regular convergence |
 | terminal | `1406n BC` | `1407t BC` Aaron terminal | `1406/1407 BC` | deaths and Conquest | terminal phase field |
 | Joshua regular | — | — | — | `1476–1366 BC` | regular `110`-year biography |
@@ -574,6 +590,10 @@ The whole-year Aaron-side display gives:
 
 The exact `2083.5` coordinate stands `77.5` years from the Nisan whole-year birth-label `2006 BC`. The `77` relation therefore belongs to the recognized whole-year display and must not be misreported as exact `.5` arithmetic.
 
+**Two starting points for the count to Aaron.** On the Aaron branch the Cumulative sequence places the lives of Jacob, Levi, Kohath and Amram end to end. Their lifespans determine the interval of `147 + 137 + 133 + 137 = 554` years. Both the whole-year display (`2083 − 1529 = 554`) and the exact Tishri endpoints (`2083.5 − 1529.5 = 554`) preserve it.
+
+Starting at Jacob’s Regular birth in `2006n BC` instead gives `477` years to Aaron’s Regular birth in `1529n BC`. The two Regular spans of `400` years share `323` years (§6.8B).
+
 The Moses/Nisan cumulative Jacob coordinate also shares a year-label with the regular MT `+215` Ishmael birth state:
 
 ```text
@@ -606,7 +626,7 @@ Therefore:
 
 ### 3.4 Jacob’s regular lifespan also divides as `77 + 70`
 
-Jacob’s call and flight to Haran occur at age `77` in `1929 BC`:
+Jacob’s call at Bethel and flight to Haran occur at age `77` in `1929 BC`. Section 6.8B compares his age when he anointed the pillar with the `77` years from `1606 BC` to Aaron’s birth.
 
 ```text
 2006 − 1929 = 77
@@ -926,18 +946,40 @@ The biblical genealogies progressively reduce their chronological detail:
 | Genesis 11 | begetting age; years after begetting |
 | Exodus 6 | total lifespans of Levi, Kohath, and Amram; no begetting ages for the internal succession |
 
-The decisive silence concerns when Kohath begot Amram and when Amram begot Moses and Aaron. Those omitted ages prevent the internal Egypt chronology from being fixed by a rigid father-to-son chain.
+Exodus 6:16–20 gives Levi `137` years, Kohath `133` and Amram `137`. It leaves their ages at fatherhood unstated. Exodus 7:7 gives Moses’ age as `80` when he spoke to Pharaoh. These are the figures used below.
 
-### 6.2 The complementary-register hypothesis
+### 6.2 The two lengths of the stay in Egypt
 
-Under the author’s interpretation, the silence permits both principal Egypt registers to remain valid:
+The Exodus remains at `1446 BC`. In the full MT reckoning Jacob enters Egypt in `1876 BC`, giving `430` years in Egypt. In the divided reckoning `1876 BC` marks Abram’s call. The first `215` years lead to Jacob’s Entry in `1661 BC` and the second `215` to the Exodus (Exodus 12:40–41, `File_16` §§2.1–2.2).
 
-- `430` years in the full Egypt state;
-- a `215 + 215` divided Sojourn state.
+The author proposes that the silence about the ages at fatherhood leaves room for both reckonings. The two lengths come from the Sojourn accounts. The lifespans test how much time the named generations can cover. For the full `430`, the decisive question is **whether Kohath was already alive at Entry**.
 
-Had the begetting ages been stated, they might have privileged one rigid reconstruction. Their absence preserves maximum lifespan capacities while allowing the historical generations to overlap.
+#### 6.2A Could the list include someone before his birth?
 
-The omission is textual fact. The conclusion that this flexibility is intentional is an authorial-design hypothesis.
+Genesis 46:11 names Kohath among Levi’s sons. The next verse names Judah’s sons Er and Onan and records that both had died in Canaan. Genesis 46:26–27 distinguishes the `66` descendants who came with Jacob from the `70` in his household. Jacob, Joseph and Joseph’s two Egyptian-born sons account for the difference (`File_58` §1.4). The usual MT count excludes Er and Onan from both totals even though the genealogy names them.
+
+**The LXX gives a closer parallel.** In [Genesis 46:20 LXX](https://ccat.sas.upenn.edu/nets/edition/01-gen-nets.pdf#page=39) Joseph’s line already includes Manasseh, Manasseh’s son Machir and Machir’s son Gilead (Galaad). Joseph married Asenath at the beginning of the seven years of plenty. Manasseh was born before the famine, and Joseph sent for Jacob in its second year (Genesis 41:45–53 and 45:6–11). At most about nine years had passed since the marriage. Manasseh was still a child. The Greek list therefore looks ahead to descendants born after Jacob’s arrival.
+
+The LXX likewise gives `66` in verse 26, with `75` for the household in verse 27. The example of Machir and Gilead comes from Joseph’s Egyptian family. Applying the same principle to Kohath would require reading the `66` themselves as a family reckoning that could include a later birth. This is the author’s proposed analogy. Neither text specifies a later birth for Kohath.
+
+#### 6.2B Why seven names from Abram to Moses?
+
+The author reads the shorter line through Levi as a deliberate selection of names. Count Abram (Abraham) as the first generation and include the last name in each line.
+
+| Line | Names in the recorded succession | Names from Abram | Names from the tribal father |
+|---|---|---:|---:|
+| Levi | Abram → Isaac → Jacob → Levi → Kohath → Amram → Moses | 7 | 4 |
+| Judah | Abram → Isaac → Jacob → Judah → Perez → Hezron → Ram → Amminadab → Nahshon | 9 | 6 |
+
+**Why stop at Nahshon?** Exodus 6:16–23 gives the line of Moses and Aaron, then joins the two families through Aaron’s wife Elisheba, daughter of Amminadab and sister of Nahshon. Numbers 1:1–7 places Nahshon alongside Moses and Aaron at the Sinai census as Judah’s representative. Genesis 46:11–12 and Ruth 4:18–20 supply Judah’s line through Perez.
+
+Judah’s line thus preserves two more names on the way to the same period. Genesis 46 already names Hezron at Entry. The comparison counts the names reaching the Exodus generation. It does not assign all the births to the stay in Egypt or require an equal number of generations in both families.
+
+For the author, the shorter succession gives **seven named generations from Abram to Moses**, with six links between the names. The seven close the pattern in `File_00` §B.2, with seven from Adam through Enoch, twelve from Methuselah through Terah and seven from Abram through Moses. In the base MT count without second Cainan, `7 + 12 + 7 = 26` (§13.4).
+
+This comparison supports the author’s reading of a selective genealogy. The difference of two names cannot tell us how many ancestors, if any, the record passed over. The symbolic argument uses the names and lifespans as transmitted. Both calculations below leave that seven intact.
+
+Sections 6.3–6.7 ask how the full `430` fits if Kohath was born later. Section 6.8 asks how much time remains unaccounted for if he came with Jacob.
 
 ### 6.3 Maximum envelope from Levi’s birth
 
@@ -974,7 +1016,7 @@ The regular full-`430` Entry occurs in `1876 BC`; Levi dies in `1782 BC`:
 1876 − 1782 = 94
 ```
 
-Add the remaining maximum lifespan chain:
+For this maximum alone, place Kohath’s entire life after Levi’s remaining `94` years. This requires freedom to place Kohath’s birth after Entry (§6.2A).
 
 ```text
 Entry → Levi death     94
@@ -1047,13 +1089,257 @@ This restates File_60’s Abrahamic / Priestly relation:
 | Entry | `444` | `430` | `14` |
 | Levi death | `350` | `336` | `14` |
 
-The repeated difference shows that the same overlap is preserved after each fixed earlier segment is removed.
+The actual ages at fatherhood remain unknown.
+
+From the birth comparison to Entry, remove 1919 − 1876 = 43 from both 487 and 473. From Entry to Levi’s death, remove another 94 from both 444 and 430. The three rows therefore express one difference.
+
+### 6.7 If Kohath was still to be born · the fourteen-year interval
+
+From Entry to Moses’ birth there are `1876 − 1526 = 350` years. Kohath and Amram together supply at most `133 + 137 = 270`. With only these two intervening generations, at least `350 − 270 = 80` years must pass **before** Kohath’s birth. Levi has `94` years left at Entry. Under the same assumptions the two limits are therefore `80` and `94` years after Entry.
+
+| Years after Entry | BC | Meaning in this calculation |
+|---:|---:|---|
+| 80 | 1796 | Earliest possible start for Kohath. The full 270 years are needed to reach Moses’ birth. |
+| 87 | 1789 | Midpoint. The traditional date of Judah’s death falls here (§8.5). |
+| 94 | 1782 | Latest start, at Levi’s death. The remaining 256 years to Moses’ birth require 14 years of overlap. |
+
+Thus `94 = 80 + 7 + 7`. The same `14` that appears in `444 − 430` is visible between the two limits, with `1796 − 1789 = 1789 − 1782 = 7`. The calculation supplies the endpoints independently of the tradition about Judah. Neither endpoint fixes a Regular birth date for Kohath.
+
+### 6.8 If Kohath entered with Jacob · three spans of eighty years
+
+Suppose Kohath was born just before the Entry in `1876 BC`. Give him all `133` years after Entry and place Amram’s birth at the end of his father’s life. This limiting case allows the two lives to cover as much time as possible. Levi’s remaining `94` years now run concurrently with Kohath’s life.
+
+| BC | Years from the preceding point | Event or calculated limit |
+|---:|---:|---|
+| 1876 | — | Jacob enters Egypt. Begin Kohath’s full lifespan here for the comparison. |
+| 1743 | 133 | Kohath’s death and Amram’s birth at the limit, `1876 − 133 = 1743` |
+| **1606** | **137** | **Amram’s death at the limit, `1743 − 137 = 1606`. The two lives have covered 270 years.** |
+| 1526 | 80 | Moses’ Regular birth |
+| 1446 | 80 | Exodus |
+| 1366 | 80 | Joshua’s Regular death (`File_03`) |
+
+**Why the vacancy is at least eighty years.** From Entry to the Exodus, `430 − (133 + 137 + 80) = 80`. If Kohath was older at Entry, or if Amram was born earlier in Kohath’s life, the two named lives cover fewer years after Entry. For example, even one full year of Kohath’s life before Entry would increase the minimum vacancy to `81` years.
+
+The author proposes that **a generation may have been deliberately omitted** to preserve the seven names from Abram to Moses (§6.2B) and leave a meaningful vacancy of at least `80` years. Its significance lies in the symmetry of the limiting case. The first `80` years, unaccounted for by the named lives, equal the `80` from Moses’ birth to the Exodus and the `80` from the Exodus to Joshua’s death. Together they cover `240` years.
+
+`1606 − 1526 = 1526 − 1446 = 1446 − 1366 = 80`
+
+Exodus 6:20 names Amram and Jochebed as Moses’ parents. The table measures the time left uncovered when the two full lives are placed first. It cannot locate a break in the genealogy or determine the number or lifespan of any omitted ancestors. These endpoints belong to the symbolic comparison. Amram’s historical dates remain open. The Cumulative list of names and its lifespan total remain unchanged.
+
+**Where the eighty years fall.** Hold Entry and Moses’ birth fixed. The two readings put the same `80` years on opposite sides of the `270`.
+
+| Reading | Entry to Moses’ birth, all dates BC | Elapsed years |
+|---|---|---:|
+| Kohath born later, at the earliest limit (§6.7) | 1876 → 1796 → 1663 → 1526 | 80 + 133 + 137 = 350 |
+| Kohath at Entry, both lives taken in full (§6.8) | 1876 → 1743 → 1606 → 1526 | 133 + 137 + 80 = 350 |
+
+In the first row the `80` years elapse within Levi’s remaining life. In the second they measure the vacancy after the two lifespans. In either row Moses’ own `80` years to the Exodus bring the whole to `430`.
+
+#### 6.8A From Abram and Jacob to the opening of the gap
+
+The same `80` measures the approach to `1606 BC`. Use the Regular MT births of Abram at `2166 BC` and Jacob at `2006 BC`, with the full stay in Egypt (`File_00` §B.2). Count forward in time by subtracting the later BC year from the earlier one.
+
+| Endpoint | From Abram’s birth | From Jacob’s birth |
+|---|---:|---:|
+| **1606 BC · Opening of the minimum gap** | **2166 − 1606 = 560 = 80 × 7** | **2006 − 1606 = 400 = 80 × 5** |
+| 1526 BC · Moses’ birth | 2166 − 1526 = 640 = 80 × 8 | 2006 − 1526 = 480 = 80 × 6 |
+| 1446 BC · Exodus | 2166 − 1446 = 720 = 80 × 9 | 2006 − 1446 = 560 = 80 × 7 |
+| 1366 BC · Joshua’s death | 2166 − 1366 = 800 = 80 × 10 | 2006 − 1366 = 640 = 80 × 8 |
+
+The two columns stay two units apart because `2166 − 2006 = 160 = 80 × 2`. Abram to the opening of the gap and Jacob to the Exodus each span `560` years. Jacob’s `400` here runs from his birth to `1606 BC`. The distinct `400` years of affliction in `File_00` §B.2 run from `1846` to `1446 BC`.
+
+The author sees a reason for the placement of the vacancy. **Seven named generations** carry the genealogy from Abram through Moses. **Seven periods of eighty years** carry the chronology from Abram’s birth to the opening of the gap, one such period before Moses’ birth. The correspondence concerns the use of seven in two different counts. It leaves the length of each actual generation open.
+
+#### 6.8B Why 1606 BC recurs
+
+**Amram’s name stands at the same boundary in two different counts.** In §6.8, `1606 BC` closes the full `137` years assigned to Amram after Kohath’s `133`. In the scheme of one hundred years per generation it marks **Amram’s schematic birth**.
+
+| Reckoning | How it reaches 1606 BC | What the date represents |
+|---|---|---|
+| Two full lives from Entry (§6.8) | `1876 − 133 − 137 = 1606` | End of Amram’s allotted lifespan and opening of the minimum gap |
+| A century per generation (`File_77` §8.1) | `4106 − 25 × 100 = 1606` | End of Kohath’s century and beginning of Amram’s |
+
+The century chart starts with the Rounded MT Creation at `4106 BC` and includes second Cainan. With Adam first, Kohath is 25th, Amram 26th and Moses 27th. **Twenty-five completed centuries** bring us to the opening of the 26th. Amram’s century runs from `1606` to `1506 BC` and Moses’ from `1506` to `1406 BC`. This chart leaves the base 26-name count in §13.4 and the Cumulative Amram boundary at `1663 BC` unchanged.
+
+The same date separates two squares in the comparison from Rounded Creation to Christ (`File_77` §§2.1 and 8.1–8.2).
+
+| Span | Years |
+|---|---:|
+| Rounded Creation to Amram’s schematic birth | `4106 − 1606 = 2500 = 25 × 100 = 50 × 50` |
+| From that birth to Christ at 6 BC | `1606 − 6 = 1600 = 40 × 40` |
+
+**Isaac, Jacob and Joshua.** Return to the Regular MT dates of §6.8A. From Isaac’s birth to the opening of the gap, `2066 − 1606 = 460 = 20 × 23` years. These are Isaac’s `60` years to Jacob’s birth plus Jacob’s `400`. From the gap’s opening to Joshua’s birth, `1606 − 1476 = 130` years. Jacob was that age when he entered Egypt.
+
+| Earlier event | BC | Corresponding point 400 years later | BC |
+|---|---:|---|---:|
+| Jacob’s birth | 2006 | Opening of the minimum gap | 1606 |
+| Jacob anoints the pillar at Bethel | 1929 | Aaron’s birth | 1529 |
+| Jacob enters Egypt | 1876 | Joshua’s birth | 1476 |
+| Beginning of the affliction | 1846 | Exodus | 1446 |
+
+Each row spans **`400` years**. In either date column the first `130` years divide into `77 + 53`. The final `30` bring the total to `160` (`File_00` §B.2, `File_16` §§4.2 and 5.2.3, `File_62` §8.6A and §13.6 below).
+
+The two lifespans also explain the `130` directly. Of the `400` years from Entry to Joshua’s birth, `133 + 137 = 270` bring us to `1606 BC`, leaving `400 − 270 = 130`.
+
+**Jacob at Bethel and Aaron the priest.** In the Regular MT reckoning Jacob was `77` when he anointed the pillar at Bethel, the House of God (`2006 − 1929 = 77`, §3.4). Genesis 28:17–22 describes Jacob pouring oil on the pillar. Genesis 31:13 calls the act an anointing. The age comes from the chronology.
+
+From the opening of the gap in `1606 BC` to **Aaron’s birth** in `1529 BC`, the interval is again `77` years (`1606 − 1529 = 77`). Three more years bring us to Moses’ birth at `1526 BC`. Thus `77 + 3 = 80`. The author sees a priestly significance in the repeated `77`. Jacob anointed the pillar, and Moses later poured oil on Aaron’s head to consecrate him (Leviticus 8:12).
+
+**Two spans of 400 years overlap for 323 years.** Start with Jacob’s Regular birth in `2006 BC`. The first span ends at the opening of the gap in `1606 BC`. The second begins at Bethel in `1929 BC` and ends at Aaron’s birth in `1529 BC`. The table uses the Nisan dates throughout.
+
+| Interval (BC) | Elapsed years | Jacob’s birth to the gap | Bethel to Aaron’s birth |
+|---|---:|---:|---:|
+| 2006 → 1929 · Jacob’s birth to Bethel | 77 | 77 | — |
+| **1929 → 1606 · Bethel to the opening of the gap** | **323** | **323** | **323** |
+| 1606 → 1529 · Opening of the gap to Aaron’s birth | 77 | — | 77 |
+| **Total** | **477** | **400** | **400** |
+
+The shared `323` years follow directly from §6.8. Jacob was `77` at Bethel and `130` at the Entry, leaving `53` years between them. In the limiting case, Kohath’s `133` and Amram’s `137` follow the Entry in full. Thus `1929 − 1606 = 53 + 133 + 137 = 323`.
+
+The first span gives `77 + 323 = 400` and the second gives `323 + 77 = 400`. Counting the shared years once gives the following totals.
+
+- **Jacob to Aaron** · `2006 − 1529 = 77 + 323 + 77 = 477` years. Equivalently, `400 + 400 − 323 = 477`.
+- **Jacob to Moses** · `2006 − 1526 = 477 + 3 = 480` years. The final `77` years to Aaron and the `3` more to Moses complete the `80` years of §6.8A.
+
+The Bethel-to-Aaron span also holds in the two matching phases proposed in `File_62` §8.6A (`1929n → 1529n BC` and `1930t → 1530t BC`). Section 3.2 treats the separate count from Cumulative Jacob.
+
+**From Amram to the captivity.** Using the `606 BC` captivity date of §16.2, the thousand years begin at `1606 BC`. The Exodus divides them into `160` and `840` years.
+
+`1606 − 1446 = 160` and `1446 − 606 = 840`, so `1606 − 606 = 1000`.
+
+The author asks why one count ends Amram’s life at the very point where the other begins it. He suspects the scribes left this correspondence for the reader to ponder. The repeated `130 + 30` and the larger spans give that question its setting. The interpretation concerns the pattern of the transmitted numbers. Amram’s historical dates remain open.
+
+#### 6.8C Two overlapping spans of 500 years
+
+In **Gear 1**, the Flood opens in the same year that Arphaxad is born, `2456 BC`. The first `500` years run from the Flood opening to Shem’s death. The second `500` run from Noah’s death to `1606 BC`, when the minimum gap of §6.8 begins. The two counts share the `150` years between the deaths of Noah and Shem.
+
+| Interval (BC, Nisan) | Elapsed years | Flood to Shem’s death | Noah’s death to 1606 BC |
+|---|---:|---:|---:|
+| 2456 → 2106 · Flood opening to Noah’s death | 350 | 350 | — |
+| **2106 → 1956 · Noah’s death to Shem’s death** | **150** | **150** | **150** |
+| 1956 → 1606 · Shem’s death to the opening of the gap | 350 | — | 350 |
+| **Total** | **850** | **500** | **500** |
+
+Thus `350 + 150 = 500` and `150 + 350 = 500`. Counting the shared years once gives **`350 + 150 + 350 = 850`**. The two spans of `400` in §6.8B follow the same pattern, with `323` years in common.
+
+**Why Gear 1 matters.** Use the Regular MT with the full `430` years in Egypt, no Terah adjustment, no second Cainan and no Apparent Age (`File_11` §1.3). The Flood and the deaths of Noah and Shem move together across the three Gears. The first span therefore stays at `500` in all three. Arphaxad’s birth and the later `1606 BC` boundary stay fixed. Only Gear 1 places the Flood opening at Arphaxad’s birth and Noah’s death exactly `500` years before that boundary.
+
+**Where Kohath enters the count.** From Shem’s death in `1956 BC` there are `80` years to the Entry in `1876 BC`. In the limiting case of §6.8, Kohath’s full `133` years end in `1743 BC` and Amram’s `137` end in `1606 BC`. This accounts for the last `350` years above. The same two lives also fit into the `350` years from Entry to Moses’ birth, with the `80` years on the other side.
+
+- **Shem’s death to the gap** · `1956 − 1606 = 80 + 133 + 137 = 350`.
+- **Entry to Moses’ birth** · `1876 − 1526 = 133 + 137 + 80 = 350`.
+
+Together these cover `80 + 270 + 80 = 430` years from Shem’s death to Moses’ birth. The `270` years of the two lives belong to both counts.
+
+**Kohath’s century.** On the separate chart of one century per generation (`File_77` §8.1), the second `500` runs from the opening of Abram’s century in `2106 BC` through the close of Kohath’s in `1606 BC`. The five centuries belong to **Abram, Isaac, Jacob, Levi and Kohath**. Amram’s century opens where Kohath’s closes. That chart counts second Cainan from Rounded Creation at `4106 BC`. Abram’s Regular birth remains `2166 BC` (§6.8A).
+
+#### 6.8D Two overlapping spans of 950 years
+
+Noah’s lifetime from `3056` to `2106 BC` spans **`950` years**. The same number of years runs from **Shem’s birth as reckoned in Gear 1** to the opening of the gap in `1606 BC`. Both spans include the `450` years from Shem’s birth in `2556 BC` to Noah’s death in `2106 BC`. The Flood divides those shared years into `100 + 350`.
+
+The dates for Noah, Shem and the Flood follow the Regular MT Gear 1 row in `File_11` §1.3 (compare `File_72` §§C.2–C.3). The endpoint of `1606 BC` comes from counting the full lives of Kohath and Amram from the Entry (§6.8).
+
+| Interval (BC, Nisan) | Years | Noah’s life | Shem’s birth to 1606 BC |
+|---|---:|---:|---:|
+| 3056 → 2556 · Noah’s birth to Shem’s birth | 500 | 500 | — |
+| **2556 → 2456 · Shem’s birth to the Flood opening** | **100** | **100** | **100** |
+| **2456 → 2106 · Flood opening to Noah’s death** | **350** | **350** | **350** |
+| 2106 → 1956 · Noah’s death to Shem’s death | 150 | — | 150 |
+| 1956 → 1606 · Shem’s death to the opening of the gap | 350 | — | 350 |
+| **Total** | **1450** | **950** | **950** |
+
+**From Noah’s birth to Shem’s death.** Noah’s first `600` years divide as `500 + 100`. Shem’s `600` reverse the order to `100 + 500`. They share the `100` years immediately before the Flood. Count that century once and the sequence becomes **`500 + 100 + 500`**, a total of `1100` years.
+
+**From the Flood to 1606 BC.** The final `500` of the first pattern is the first `500` of §6.8C. It runs from the Flood opening and Arphaxad’s birth in `2456 BC` to Shem’s death in `1956 BC`. Noah’s death divides it into `350 + 150`. The next `350` years complete **`350 + 150 + 350`**, a total of `850` years.
+
+**From Noah’s birth to 1606 BC.** Noah’s `500 + 450` becomes `450 + 500` from Shem’s birth to `1606 BC`. The latter span includes Shem’s `600` years and the `350` years after his death. Its end also marks the close of Kohath’s century on the separate chart in `File_77` §8.1. Counting the common `450` once gives **`500 + 450 + 500 = 1450`** years from Noah’s birth to `1606 BC`. The first two counts give the same total when we count the Flood-to-Shem interval once, `1100 + 850 − 500 = 1450`.
+
+#### 6.8E The fourth generation and the promise of deliverance
+
+**How late could Amram have died if Kohath entered Egypt with Jacob?** To find the latest possible date, assume Kohath was a baby newly born at Entry in `1876 BC`. Give him all `133` years after Entry and place Amram’s birth at the very end of Kohath’s life, in `1743 BC`. Allow Amram his full `137` years. The two lives then cover `270` years without overlap (§6.8).
+
+On these assumptions, **Amram can live no later than 1606 BC**. Every year Kohath had already lived at Entry, or that father and son lived together, would move that limit a year earlier. The latest possible death therefore gives the **shortest possible gap** before Moses’ birth in `1526 BC`, exactly `80` years. The four forties begin at this limit. For the name **Mystery Shiloh Date**, see §6.8G.
+
+The two lifespans locate the starting point independently of the prophecy. Count forward from Entry through the two lives, then count back from each of the two deliverances.
+
+| Starting point | Calculation in BC years | How the count reaches 1606 BC |
+|---|---|---|
+| Entry into Egypt | `1876 − 133 − 137 = 1606` | Latest possible death of Amram under §6.8 |
+| Exodus | `1446 + 4 × 40 = 1606` | Four Mosaic generations |
+| Conception of Jesus | `6 + 4 × 400 = 1606` | Four repetitions of the 400 years of affliction |
+
+**The promise to Abram.** Genesis 15:13–16 gives both the `400` years of affliction and the promise וְדוֹר רְבִיעִי יָשׁוּבוּ הֵנָּה, “in the fourth generation they will return here.” The promised return belongs to Abram’s descendants. God himself hears their groaning, remembers his covenant and tells Moses what he has come to do (Exodus 2:23–25 and 3:7–8). The first-person words are וָאֵרֵד לְהַצִּילוֹ, “I have come down to rescue them.” The Exodus in `1446 BC` marks the deliverance from Egypt. The crossing into the land follows in `1406 BC`.
+
+`File_15` §§2.1–3 measures a generation by the years from calling to death. Abraham has `175 − 75 = 100` such years. Moses has `120 − 80 = 40`. The chronology reckons the affliction from `1846` to `1446 BC`, or `4 × 100 = 400` years, within the full `430` years in Egypt. Keep the number **four** and change the measure to Moses’ forty. The last `160` years now divide as follows.
+
+| Period in BC | Years | Place in the count |
+|---|---:|---|
+| 1606 → 1526 | 80 | Two forties in the minimum gap before Moses’ birth |
+| 1526 → 1486 | 40 | Moses’ first forty years, ending with his flight |
+| 1486 → 1446 | 40 | His forty years in Midian, ending with the call and deliverance |
+
+Thus **the missing eighty years supply the first two forties**. Moses supplies the other two (Acts 7:23–30, 34–36). In the author’s reading, the genealogy leaves a generation unnamed so that the reader can discover where the four forties begin. One proposed omission in the family line and two forty-year measures of time answer different questions. The calculation determines the required interval in this reading. It cannot establish the identity or number of omitted ancestors.
+
+**God comes to rescue his people.** Joseph had promised that God would surely visit Israel, פָּקֹד יִפְקֹד (Genesis 50:24–25). God takes up the same words in the first person, פָּקֹד פָּקַדְתִּי, “I have surely visited” (Exodus 3:16, compare 4:31). Zechariah likewise speaks of God visiting and redeeming his people, remembering the covenant and the oath sworn to Abraham (Luke 1:68–75).
+
+The author reads **1606 BC as a prophecy of God coming in Christ to deliver his people**. From the limit of Amram’s life, `1606 − 1446 = 160 = 4 × 40` reaches the Exodus and `1606 − 6 = 1600 = 4 × 400` reaches the conception and Incarnation of Jesus at `6n BC` (Luke 1:31–35, John 1:14 and `File_13` §7.4). At ten times the Mosaic measure, each of the four units now contains the entire `400` years of affliction. The number of generations and the length of the affliction in Abram’s promise thus appear together.
+
+Here `1600 = 40 × 40` follows directly from the BC dates. `File_05` §§5.2–5.3 reaches the same number by expanding `1472` years from the Exodus to Christ’s ministry. The two comparisons have different beginnings, endpoints and operations.
+
+#### 6.8F Luke’s 77th position and the opening of the gap
+
+Luke traces Jesus’ ancestry back to “Adam, the son of God” (Luke 3:23–38). On the reading with one Ram and second Cainan, count Jesus first and Adam 76th. The final reference to God occupies **position 77**, one interval beyond Adam. That makes `76` intervals from Jesus. The position is figurative. It assigns no beginning to God (`File_43` §6.3).
+
+Hold Christ at `6 BC`. Count back through Luke’s genealogy at 100 and 40 years per interval. In both rows the point of comparison is **Amram’s latest possible death in 1606 BC**, calculated from the two full lives after Entry. `File_77` §8.2 supplies the dates for Adam at `75` intervals. One further interval places the reference to God in each reckoning.
+
+| Years per interval | Adam, position 76 | God, position 77 | Years to Amram’s limit in 1606 BC |
+|---:|---:|---:|---:|
+| 100 | 7506 BC | `6 + 76 × 100 = 7606 BC` | `7606 − 1606 = 6000` |
+| 40 | 3006 BC | `6 + 76 × 40 = 3046 BC` | `3046 − 1606 = 1440` |
+
+At forty years per interval the Exodus and the Incarnation are also `1446 − 6 = 1440` years apart. The four Mosaic generations therefore stand between two equal spans.
+
+| BC | Years | Forty-year intervals |
+|---|---:|---:|
+| 3046 → 1606 | 1440 | 36 |
+| 1606 → 1446 | 160 | 4 |
+| 1446 → 6 | 1440 | 36 |
+| **3046 → 6** | **3040** | **36 + 4 + 36 = 76** |
+
+The author sees a parallel between the proposed missing generation in Levi’s line and Luke’s closing words, “the son of God.” The gap after Amram’s allotted years supplies the first two forties of the four. Luke’s final words carry the count one interval beyond Adam, placing all four forties at the center of the span from the 77th position to Christ.
+
+#### 6.8G The Mystery Shiloh Date · 1606 BC
+
+**Jacob speaks of Shiloh on his deathbed.** In his final blessing Jacob tells Judah that the scepter will remain with his line עַד כִּי־יָבֹא שִׁילֹה, “until Shiloh comes” (Genesis 49:10). When Jacob finishes instructing his sons, he draws his feet into the bed and dies (Genesis 49:28–33). He has lived in Egypt for `17` years (Genesis 47:28). In the Regular MT chronology with the full `430` years in Egypt, his death falls in `1876 − 17 = 1859 BC`.
+
+**The two deaths.** Count the named generations after Jacob in the line of Levi (§6.2B). Levi is first, Kohath second, Amram third and Moses fourth. If Kohath was newborn at Entry in `1876 BC`, his full `133` years take us to `1743 BC`. Give Amram his full `137` years with no overlap. The latest possible death of Amram is then **1606 BC** (§6.8). The interval from Jacob’s deathbed prophecy to the latest possible death of Amram, his great-grandson, is **`1859 − 1606 = 253 = 11 × 23`** years.
+
+The genealogy now leaves a gap of at least `80` years before the birth of Moses in `1526 BC`. In the author’s reading, **1606 BC marks the place of an unnamed ancestor**. Moses remains fourth after Jacob in the recorded succession. The calculation establishes the shortest interval under the stated assumptions. It cannot identify an ancestor or establish how many names were omitted.
+
+**Why call it the Mystery Shiloh Date?** In one strand of Jewish interpretation, Shiloh became a name for the coming Messiah. When the Babylonian Talmud asks the Messiah’s name, the school of Rabbi Shila answers from Jacob’s blessing (Sanhedrin 98b). In the author’s interpretation, the name in Judah’s blessing has a counterpart in the numbers of Levi’s genealogy. **In the blessing, a name is given and its bearer remains a mystery. In the genealogy, a date can be recovered and the ancestor remains unnamed.** The author sees in that missing ancestor a type of the mystery of Christ. The name applies here to the limit of Amram’s life. Section 6.8B separately places his schematic birth at the same date on the century chart.
+
+**Two pairs of intervals from 1606 BC.** As §6.8E shows, four forties reach the Exodus and four hundreds reach the Incarnation. Follow each count one step further. The raising of the Tabernacle adds one year to the first count. The civil Mirror adds ten to the second.
+
+| Endpoint | Date | Elapsed years from 1606 BC |
+|---|---:|---:|
+| Exodus | 1446 BC | `1606 − 1446 = 160 = 4 × 40` |
+| Tabernacle erected | 1445 BC | `1606 − 1445 = 161 = 7 × 23` |
+| Conception and Incarnation of Christ | 6n BC | `1606 − 6 = 1600 = 4 × 400` |
+| Whole-year civil Mirror of 6 BC | AD 5 | `1606 + 5 − 1 = 1610 = 70 × 23` |
+
+Moses erected the Tabernacle on the first day of the first month of the second year after leaving Egypt (Exodus 40:17–18, File_18 §2.4). **Later Israel set up the Tent of Meeting at Shiloh** (Joshua 18:1). The year added to the Exodus count therefore brings the sanctuary itself into the pattern. Its association with the place called Shiloh comes later.
+
+Each interval in the second pair is ten times its counterpart in the first. The whole-year civil Mirror of `6 BC` is `AD 5`. Counting across the era boundary without a year zero gives `6 + 5 − 1 = 10` years (File_77 §1). The separate phase reflection of `6n BC` gives `AD 6t` (File_77 §7.2).
+
+**From Jacob’s deathbed.** The same factor of `23` links both comparisons to the year Jacob spoke. The span from Jacob’s death to the erection of the Tabernacle is `253 + 161 = 414 = 18 × 23` years. From Jacob’s death to the civil Mirror it is `253 + 1610 = 1863 = 81 × 23` years.
+
+**The name at Christ’s return.** In this reading, Jacob’s words about the one who is to come find their culmination in the returning Christ. John sees the rider on the white horse, who bears “a name written, that no man knew, but he himself” (Revelation 19:12, KJV). The same passage calls him the Word of God and King of kings (Revelation 19:11–16). The mystery of the name remains even as the King is revealed. The figure `AD 5` belongs solely to the Mirror calculation. No date is assigned to Christ’s return.
 
 ## 7. The Fourteen-Year Clutch — Compression, Translation, and Restoration
 
 ### 7.1 The `14` is derived before it is used
 
-Section 6 established the same surplus from three independent measurement heads:
+Sections 6.3–6.6 measure one surplus from three starting points. The translation uses that surplus regardless of which reading of Genesis 46 one favors.
 
 ```text
 487 − 473 = 14
@@ -1302,7 +1588,7 @@ The coordinates are extremal capacity markers, not assertions that the historica
 
 ### 8.5 Judah and the exact Aaronic midpoint
 
-The unshifted Moses/Nisan Kohath boundary stands a double heptad before regular Levi’s death:
+The unshifted Moses/Nisan Kohath boundary stands a double heptad before regular Levi’s death. These are the same two endpoints derived from the full Sojourn in §6.7. The date for Judah is traditional.
 
 ```text
 1796 − 1789 = 7
@@ -2018,6 +2304,8 @@ The base no-restored-Cainan cumulative lifespan ledger contains twenty-six heads
 | Abraham → Moses | `7` | Abraham; Isaac; Jacob; Levi; Kohath; Amram; Moses |
 | **Total** | **`26`** | base cumulative Adam–Moses ledger |
 
+The final seven count Abram through Moses inclusively. Section 6.2B compares the longer list through Judah. The possible omission discussed in §6.8 leaves this count of transmitted names unchanged.
+
 Joshua supplies the next national head:
 
 ```text
@@ -2410,6 +2698,8 @@ Using the whole-year cumulative Levi display:
 
 The head `1936 BC` is also regular Jacob’s age-`70` year and stands one normalized week before the age-`77` Haran call.
 
+Section 6.8B uses the same captivity date. From the opening of Amram’s schematic century at `1606 BC` to `606 BC` are `1000` years. The Exodus at `1446 BC` falls `160` years into that span, leaving `840`.
+
 ### 16.3 Levi scale through the backward Joseph heads
 
 The paired backward Joseph heads and Babylonian endpoints give:
@@ -2781,7 +3071,7 @@ The numerical grammar continues; only the scale and resolution change.
 
 ### 18.1 Formal statement
 
-> **The Jacob–Moses cumulative–regular root theorem:** From cumulative Jacob through Moses, regular chronology, the `±215` variant field, whole-year and phase-resolved `3/3.5` and `7/7.5` states, and cumulative lifespan boundaries form a direct-overlay corridor. The hidden Kohath–Amram begetting ages generate three maximum lifespan envelopes whose common `14`-year surplus defines a bounded local clutch `T14(C) = C − 14`; its exact midpoint is `H7(C) = C − 7 = [C + T14(C)] ÷ 2`. The original, half-clutched, and fully clutched Abraham–Moses rails preserve `175/180/147/137/133/137` while landing on regular or extremal coordinates. The lower rails conserve the `270/273` gestation and produce the male `1526 → 1519 → 1486 = 7 + 33 = 40` and female `1526 → 1512 → 1446 = 14 + 66 = 80` birth-law forms. Joseph receives two collateral `110`-year portions, one counted backward from Kohath and one forward from Levi; because they are fixed-offset constructions, both inherit `H7` and `T14` mechanically while remaining outside the genealogical trunk. On the source uncrossed rails they overlap as `27 | 83 | 27 = 137`; in the whole-year crossed-hands state they reverse as `30 + 80` and `80 + 30`, producing `140 = 2 × 70`. Base Adam and Apparent Adam reproduce the double `110² → 110 × 111` geometry, while the source Joseph portions translate into Joshua’s regular `110`-year biography by `430/460`. Joshua remains fixed at the cumulative `1296 BC` endpoint: the full clutch contracts the measured Moses-to-Joshua span from `230` to `216 = 6³ = 3 × 72 = 8 × 27` without moving Moses, Exodus, Conquest, or Joshua. Joshua functions as the `27th = 3³` continuation in the base no-Cainan ledger, and the backward Joseph square closes the `12600` trunk as `110² + 500`. Abraham supplies the reciprocal law `175 → 161 → 175`; File_62 supplies its half-scale `80.5 → 87.5`; translated Isaac supplies the exchange from `35 × 336` to `35 × 360`; and the chronology then consolidates into the macro-harmonic trunk extending to Adam.**
+> **The Jacob–Moses cumulative–regular root theorem:** From cumulative Jacob through Moses, regular chronology, the `±215` variant field, whole-year and phase-resolved `3/3.5` and `7/7.5` states, and cumulative lifespan boundaries form a direct-overlay corridor. Stacking the known lifespans gives one `14`-year surplus measured from three starting points. It defines a bounded local clutch `T14(C) = C − 14`. Its exact midpoint is `H7(C) = C − 7 = [C + T14(C)] ÷ 2`. The original, half-clutched, and fully clutched Abraham–Moses rails preserve `175/180/147/137/133/137` while landing on regular or extremal coordinates. The lower rails conserve the `270/273` gestation and produce the male `1526 → 1519 → 1486 = 7 + 33 = 40` and female `1526 → 1512 → 1446 = 14 + 66 = 80` birth-law forms. Joseph receives two collateral `110`-year portions, one counted backward from Kohath and one forward from Levi; because they are fixed-offset constructions, both inherit `H7` and `T14` mechanically while remaining outside the genealogical trunk. On the source uncrossed rails they overlap as `27 | 83 | 27 = 137`; in the whole-year crossed-hands state they reverse as `30 + 80` and `80 + 30`, producing `140 = 2 × 70`. Base Adam and Apparent Adam reproduce the double `110² → 110 × 111` geometry, while the source Joseph portions translate into Joshua’s regular `110`-year biography by `430/460`. Joshua remains fixed at the cumulative `1296 BC` endpoint: the full clutch contracts the measured Moses-to-Joshua span from `230` to `216 = 6³ = 3 × 72 = 8 × 27` without moving Moses, Exodus, Conquest, or Joshua. Joshua functions as the `27th = 3³` continuation in the base no-Cainan ledger, and the backward Joseph square closes the `12600` trunk as `110² + 500`. Abraham supplies the reciprocal law `175 → 161 → 175`; File_62 supplies its half-scale `80.5 → 87.5`; translated Isaac supplies the exchange from `35 × 336` to `35 × 360`; and the chronology then consolidates into the macro-harmonic trunk extending to Adam.**
 
 ### 18.2 The cohesive chronological system
 
@@ -2798,21 +3088,9 @@ The systems remain distinct precisely so that they can interlock.
 
 ### 18.3 Why the Kohath–Amram silence matters
 
-The absent begetting ages are the mechanical space in which the two chronologies can coexist. They permit:
+The author sees the selection of seven names from Abram through Moses as significant in its own right (§6.2B). The missing ages at fatherhood leave the historical overlaps unknown. The full lifespans still give a maximum of `444` years when Levi’s remaining `94` come first. The surplus over `430` is `14 = 7 + 7`. This double heptad also marks Jacob’s service and Joseph’s years of plenty and famine (§7.2).
 
-```text
-maximum lifespan capacity
-− controlled overlap
-= regular elapsed history
-```
-
-The repeated surplus is:
-
-```text
-14 = 7 + 7
-```
-
-The same unit forms Jacob’s household, preserves it through famine, contracts the Levitical lifespan volume into the `430` Egypt chronology, and supplies the translation that maps cumulative blocks onto regular or extremal coordinates.
+If Kohath came with Jacob, the named lives can account for at most `350` years from Entry to Exodus. The minimum vacancy of `80` matches the next two spans of `80` through Joshua’s Regular death (§6.8). The arithmetic holds independently of the proposed reason for the vacancy. Both readings preserve the same Cumulative line.
 
 ### 18.4 Why the clutch matters
 
@@ -2942,9 +3220,9 @@ The inverse-tree metaphor can now be stated precisely:
 
 ### 18.10 Claim-status conclusion
 
-The dated equations and factorizations are arithmetic facts under named states. The local `T14` operator and root-system interpretation are structural inferences. The intentional function of the omitted begetting ages is an authorial-design hypothesis. Joseph’s double portion and Jacob’s crossed hands are textual; their embodiment as reversed `110` rails is typological. Purification, national birth, maternal, bride, priestly-division, Joseph-bones promised-rest, `27 = 3³` resurrection, and double-life readings are typological and theological. Egyptian source control supports only the ideal-lifespan status of `110`, not a technical Egyptian resurrection cipher. The full coordination of biography, calendar, Egypt, Exodus, Conquest, exile, and restoration is classified as providential synchronization unless direct source-critical evidence establishes conscious construction.
+The dated equations and factorizations are arithmetic facts under named states. The local `T14` operator and root-system interpretation are structural inferences. The author sees meaning in the seven named generations of Levi’s line from Abram to Moses. The reading of Kohath’s name in advance (§6.7) and the proposed omission of a generation (§6.8) are interpretations. Neither supplies a historical date of birth. Joseph’s double portion and Jacob’s crossed hands are textual; their embodiment as reversed `110` rails is typological. Purification, national birth, maternal, bride, priestly-division, Joseph-bones promised-rest, `27 = 3³` resurrection, and double-life readings are typological and theological. Egyptian source control supports only the ideal-lifespan status of `110`, not a technical Egyptian resurrection cipher. The full coordination of biography, calendar, Egypt, Exodus, Conquest, exile, and restoration is classified as providential synchronization unless direct source-critical evidence establishes conscious construction.
 
-# Appendix A. Arithmetic ledger
+## Appendix A. Arithmetic ledger
 
 The ledger records the visible arithmetic used in the main argument. Phase-sensitive rows retain their display-state labels; a `PASS` result confirms the printed calculation only and does not collapse node-classes or claim-status levels.
 
@@ -3262,10 +3540,92 @@ The ledger records the visible arithmetic used in the main argument. Phase-sensi
 | A310 | `161 = 2 × 80.5` | Contracted Abrahamic value split in half | arithmetic fact; PASS |
 | A311 | `14 = 2 × 7` | Full clutch as two half-clutches | arithmetic fact; PASS |
 | A312 | `80.5 × 25/23 = 87.5` | Half-scale Priestly expansion | arithmetic fact; PASS |
+| A313 | `1876 − 1526 = 350` | Entry to Moses’ birth, full Sojourn | arithmetic fact · PASS |
+| A314 | `133 + 137 = 270` | Two complete lifespans | arithmetic fact · PASS |
+| A315 | `350 − 270 = 80` | Minimum delay before Kohath under §6.7 | arithmetic fact · PASS |
+| A316 | `1876 − 80 = 1796` | Earliest start, two intervening generations | arithmetic fact · PASS |
+| A317 | `1876 − 94 = 1782` | Latest start at Levi’s death | arithmetic fact · PASS |
+| A318 | `1876 − 1789 = 87` | Traditional Judah comparison | arithmetic fact · PASS |
+| A319 | `1796 − 1789 = 1789 − 1782 = 7` | Two heptads | arithmetic fact · PASS |
+| A320 | `1782 − 1526 = 256 = 270 − 14` | Years remaining at the later limit | arithmetic fact · PASS |
+| A321 | `94 = 80 + 7 + 7` | Levi’s remaining years in §6.7 | arithmetic fact · PASS |
+| A322 | `1876 − 133 = 1743` | Kohath’s limit if present at Entry | arithmetic fact · PASS |
+| A323 | `1743 − 137 = 1606` | Amram’s limit in the same case | arithmetic fact · PASS |
+| A324 | `430 − (133 + 137 + 80) = 80` | Minimum vacancy in §6.8 | arithmetic fact · PASS |
+| A325 | `1606 − 1526 = 1526 − 1446 = 1446 − 1366 = 80` | Three equal intervals through Joshua’s Regular death | arithmetic fact · PASS |
+| A326 | `1606 − 1366 = 240 = 3 × 80` | Full three-part span | arithmetic fact · PASS |
+| A327 | `1606 − 6 = 1600 = 40 × 40` | Comparison with Christ | arithmetic fact · PASS |
+| A328 | `80 + 133 + 137 = 133 + 137 + 80 = 350` | Two placements of the same 80 years before Moses’ birth | arithmetic fact · PASS |
+| A329 | `2166 − 1606 = 560 = 80 × 7` | Abram to the minimum gap | arithmetic fact · PASS |
+| A330 | `2166 − 1526 = 640 = 80 × 8` | Abram to Moses’ birth | arithmetic fact · PASS |
+| A331 | `2166 − 1446 = 720 = 80 × 9` | Abram to the Exodus | arithmetic fact · PASS |
+| A332 | `2166 − 1366 = 800 = 80 × 10` | Abram to Joshua’s death | arithmetic fact · PASS |
+| A333 | `2006 − 1606 = 400 = 80 × 5` | Jacob to the minimum gap | arithmetic fact · PASS |
+| A334 | `2006 − 1526 = 480 = 80 × 6` | Jacob to Moses’ birth | arithmetic fact · PASS |
+| A335 | `2006 − 1446 = 560 = 80 × 7` | Jacob to the Exodus | arithmetic fact · PASS |
+| A336 | `2006 − 1366 = 640 = 80 × 8` | Jacob to Joshua’s death | arithmetic fact · PASS |
+| A337 | `1876 − 133 − 137 = 1606` | Limit of the two full lifespans from Entry | arithmetic fact · PASS |
+| A338 | `4106 − 25 × 100 = 1606` | Opening of Amram’s schematic century, second Cainan included | arithmetic fact · PASS |
+| A339 | `1606 − 1506 = 1506 − 1406 = 100` | Amram and Moses, successive centuries | arithmetic fact · PASS |
+| A340 | `4106 − 1606 = 2500 = 25 × 100 = 50 × 50` | Rounded Creation to Amram’s schematic birth | arithmetic fact · PASS |
+| A341 | `2066 − 1606 = 460 = 20 × 23` | Regular Isaac to the opening of the gap | arithmetic fact · PASS |
+| A342 | `2066 − 2006 = 60 = 460 − 400` | Isaac to Jacob | arithmetic fact · PASS |
+| A343 | `2006 − 1876 = 1606 − 1476 = 130` | Jacob to Entry and gap to Joshua’s birth | arithmetic fact · PASS |
+| A344 | `1876 − 1846 = 1476 − 1446 = 30` | Entry to affliction and Joshua’s age at Exodus | arithmetic fact · PASS |
+| A345 | `2006 − 1606 = 1876 − 1476 = 1846 − 1446 = 400` | Three corresponding intervals | arithmetic fact · PASS |
+| A346 | `400 − (133 + 137) = 130` | Remainder to Joshua’s birth | arithmetic fact · PASS |
+| A347 | `2006 − 1846 = 1606 − 1446 = 130 + 30 = 160` | Two spans divided in the same proportions | arithmetic fact · PASS |
+| A348 | `1446 − 606 = 840` | Exodus to the captivity position used in §16.2 | arithmetic fact · PASS |
+| A349 | `1606 − 606 = 160 + 840 = 1000` | The millennium divided at the Exodus | arithmetic fact · PASS |
+| A350 | `2006 − 1929 = 1606 − 1529 = 77` | Jacob at Bethel and the interval to Aaron’s birth, whole years | arithmetic fact · PASS |
+| A351 | `1929 − 1529 = 400 = 2006 − 1606` | Bethel to Aaron and Jacob’s birth to the gap | arithmetic fact · PASS |
+| A352 | `1606 − 1526 = 77 + 3 = 80` | Aaron and Moses within the opening eighty years | arithmetic fact · PASS |
+| A353 | `2083 − 1529 = 554` | Cumulative Jacob to Aaron, whole-year display (§3.2) | arithmetic fact · PASS |
+| A354 | `147 + 137 + 133 + 137 = 554` | Lifespans of Jacob, Levi, Kohath and Amram | arithmetic fact · PASS |
+| A355 | `2083.5 − 1529.5 = 554` | Cumulative Jacob to Aaron, exact Tishri endpoints | arithmetic fact · PASS |
+| A356 | `1929 − 1606 = (1929 − 1876) + 133 + 137 = 53 + 133 + 137 = 323` | Shared interval in the limiting case (§6.8B) | arithmetic fact · PASS |
+| A357 | `2006 − 1606 = 77 + 323 = 400` | Jacob’s Regular birth to the opening of the gap | arithmetic fact · PASS |
+| A358 | `1929 − 1529 = 323 + 77 = 400` | Bethel to Aaron’s Regular birth | arithmetic fact · PASS |
+| A359 | `2006 − 1529 = 77 + 323 + 77 = 400 + 400 − 323 = 477` | Regular Jacob to Aaron, counting the overlap once | arithmetic fact · PASS |
+| A360 | `2006 − 1526 = 477 + 3 = 400 + 80 = 480` | Regular Jacob to Moses | arithmetic fact · PASS |
+| A361 | `2456 − 2106 = 1956 − 1606 = 350` | Equal outer intervals in §6.8C | arithmetic fact · PASS |
+| A362 | `2106 − 1956 = 150` | Gear 1 deaths of Noah and Shem, shared interval | arithmetic fact · PASS |
+| A363 | `2456 − 1956 = 350 + 150 = 500` | Gear 1 Flood opening and Arphaxad’s birth to Shem’s death | arithmetic fact · PASS |
+| A364 | `2106 − 1606 = 150 + 350 = 5 × 100 = 500` | Noah’s death to the gap, also five centuries on the separate chart | arithmetic fact · PASS |
+| A365 | `2456 − 1606 = 350 + 150 + 350 = 500 + 500 − 150 = 850` | Full interval with the overlap counted once | arithmetic fact · PASS |
+| A366 | `1956 − 1606 = 80 + 133 + 137 = 1876 − 1526 = 133 + 137 + 80 = 350` | The two full lives with 80 years before or after | arithmetic fact · PASS |
+| A367 | `1956 − 1526 = 80 + 270 + 80 = 350 + 350 − 270 = 430` | Shem’s death to Moses’ birth | arithmetic fact · PASS |
+| A368 | `3056 − 2456 = 500 + 100 = 2556 − 1956 = 100 + 500 = 600` | Noah to the Flood and Shem’s lifetime in Gear 1 | arithmetic fact · PASS |
+| A369 | `3056 − 1956 = 500 + 100 + 500 = 600 + 600 − 100 = 1100` | Noah’s birth to Shem’s death | arithmetic fact · PASS |
+| A370 | `2556 − 2106 = 100 + 350 = 450` | Shared years on either side of the Flood | arithmetic fact · PASS |
+| A371 | `3056 − 2106 = 500 + 450 = 600 + 350 = 950` | Noah’s life | arithmetic fact · PASS |
+| A372 | `2556 − 1606 = 450 + 500 = 600 + 350 = 950` | Shem’s life and the 350 years following his death | arithmetic fact · PASS |
+| A373 | `3056 − 1606 = 500 + 450 + 500 = 950 + 950 − 450 = 1100 + 850 − 500 = 1450` | The same whole from both pairs of spans | arithmetic fact · PASS |
+| A374 | `1846 − 1446 = 4 × 100 = 400` | Affliction within the 430 years | arithmetic fact · PASS |
+| A375 | `1446 + 4 × 40 = 1876 − 133 − 137 = 1606` | Four Mosaic units counted back to the lifespan limit | arithmetic fact · PASS |
+| A376 | `1606 − 1526 = 2 × 40 = 80` | Minimum vacancy | arithmetic fact · PASS |
+| A377 | `1526 − 1486 = 1486 − 1446 = 40` | Moses’ two forties to the Exodus | arithmetic fact · PASS |
+| A378 | `1606 − 1446 = 80 + 40 + 40 = 160` | Four forties together | arithmetic fact · PASS |
+| A379 | `1606 − 6 = 4 × 400 = 10 × 160 = 40 × 40 = 1600` | Direct interval to the Incarnation | arithmetic fact · PASS |
+| A380 | `77 − 1 = 76` | Intervals to Luke’s figurative last position | arithmetic fact · PASS |
+| A381 | `6 + 75 × 100 = 7506` | Adam with the century measure | arithmetic fact · PASS |
+| A382 | `6 + 76 × 100 = 7606` | Position 77 with the century measure | arithmetic fact · PASS |
+| A383 | `7606 − 1606 = 6000` | Centuries to the opening of the gap | arithmetic fact · PASS |
+| A384 | `6 + 75 × 40 = 3006` | Adam with the Mosaic measure | arithmetic fact · PASS |
+| A385 | `6 + 76 × 40 = 3046` | Position 77 with the Mosaic measure | arithmetic fact · PASS |
+| A386 | `3046 − 1606 = 1446 − 6 = 36 × 40 = 1440` | Two equal flanks | arithmetic fact · PASS |
+| A387 | `36 + 4 + 36 = 76` | Four central intervals among 76 | arithmetic fact · PASS |
+| A388 | `3046 − 6 = 1440 + 160 + 1440 = 76 × 40 = 3040` | Complete forty-year projection | arithmetic fact · PASS |
+| A389 | `1876 − 17 = 1859` | Jacob’s death after seventeen years in Egypt | arithmetic fact · PASS |
+| A390 | `1859 − 1606 = 253 = 11 × 23` | Jacob’s death to the limit for Amram | arithmetic fact · PASS |
+| A391 | `1606 − 1445 = 161 = 7 × 23` | Limit for Amram to the raising of the Tabernacle | arithmetic fact · PASS |
+| A392 | `1606 + 5 − 1 = 1610 = 70 × 23` | Limit for Amram to the civil Mirror of 6 BC | arithmetic fact · PASS |
+| A393 | `1859 − 1445 = 253 + 161 = 414 = 18 × 23` | Jacob’s death to the raising of the Tabernacle | arithmetic fact · PASS |
+| A394 | `1859 + 5 − 1 = 253 + 1610 = 1863 = 81 × 23` | Jacob’s death to the civil Mirror of 6 BC | arithmetic fact · PASS |
 
-# Appendix B. Diagram set
+## Appendix B. Diagram set
 
-## B.1 The direct-overlay root system
+### B.1 The direct-overlay root system
 
 ```text
 CUMULATIVE                 REGULAR / VARIANT CROSSINGS
@@ -3285,7 +3645,7 @@ CUMULATIVE                 REGULAR / VARIANT CROSSINGS
 1407t / 1406n        ───▶  deaths / Conquest
 ```
 
-## B.2 The clutch formula
+### B.2 The clutch formula
 
 ```text
 Original block:
@@ -3309,7 +3669,7 @@ Original rail     → one-boundary contraction → translated restored rail
 80                → 66                       → 14 + 66
 ```
 
-## B.3 Original, half-clutched, and fully clutched Abraham–Moses rails
+### B.3 Original, half-clutched, and fully clutched Abraham–Moses rails
 
 ```text
 ORIGINAL                H7 MIDPOINT             T14 TRANSLATED
@@ -3330,7 +3690,7 @@ Moses-side              half-clutch             full-clutch
 interface 1526          interface 1519          interface 1512
 ```
 
-## B.4 Translated Jacob–Moses landings
+### B.4 Translated Jacob–Moses landings
 
 ```text
 2080 cumulative Jacob / regular Ishmael
@@ -3346,7 +3706,7 @@ interface 1526          interface 1519          interface 1512
 1512 full-clutch terminal interface / extremal Amram death
 ```
 
-## B.5 Moses’ male/female birth-law partitions
+### B.5 Moses’ male/female birth-law partitions
 
 ```text
 MALE / HALF CLUTCH
@@ -3376,14 +3736,14 @@ Exodus 1446
 14 + 66 = 80
 ```
 
-## B.6 The three-heptad Amram field
+### B.6 The three-heptad Amram field
 
 ```text
 1670 ─3.5─ 1666.5 ─3.5─ 1663 ─7─ 1656 ─3.5─ 1652.5 ─3.5─ 1649
           Aaron-side                 Famine             translated Aaron-side
 ```
 
-## B.7 Joseph’s bidirectional double portion
+### B.7 Joseph’s bidirectional double portion
 
 ```text
 Aaron/Tishri exact:
@@ -3397,7 +3757,7 @@ Moses/Nisan:
               └────────── 110 ─────────┘
 ```
 
-## B.8 Crossed-hands whole-year matrix
+### B.8 Crossed-hands whole-year matrix
 
 ```text
 1936 ──30── 1906 ──80── 1826 ──30── 1796
@@ -3407,7 +3767,7 @@ Moses/Nisan:
 30 + 80 + 30 = 140 = 70 + 70
 ```
 
-## B.9 Base and Apparent Adam squares
+### B.9 Base and Apparent Adam squares
 
 ```text
 Apparent Adam 14036 ──12100 = 110²──▶ Levi 1936 ──110──▶ Joseph-F 1826
@@ -3419,7 +3779,7 @@ Base Adam     14006 ──12100 = 110²──▶ Joseph-B 1906 ──110──�
 Both terminal spans = 12210 = 110 × 111
 ```
 
-## B.10 Joseph–Joshua `430/460` double translation
+### B.10 Joseph–Joshua `430/460` double translation
 
 ```text
 Joseph forward cumulative   1936 ───── 110 ─────▶ 1826
@@ -3435,7 +3795,7 @@ Joseph backward cumulative  1906 ───── 110 ─────▶ 1796
                          (430 to Joshua regular)
 ```
 
-## B.11 Joseph’s bones from Egypt to inheritance
+### B.11 Joseph’s bones from Egypt to inheritance
 
 ```text
 Joseph’s coffin in Egypt
@@ -3455,7 +3815,7 @@ Entry span: 1446 − 1406 = 40
 Burial date: not assigned to 1406
 ```
 
-## B.12 Abraham’s reciprocal clutch
+### B.12 Abraham’s reciprocal clutch
 
 ```text
 Original:
@@ -3470,7 +3830,7 @@ Isaac follows:
 175 → 161 → 175
 ```
 
-## B.13 Translated Isaac’s calendar exchange
+### B.13 Translated Isaac’s calendar exchange
 
 ```text
 Adam 14006
@@ -3486,7 +3846,7 @@ Conquest 1406
 11760 + 840 = 12600 = 35 × 360 = 37.5 × 336
 ```
 
-## B.14 Restored Cainan and Apparent Age
+### B.14 Restored Cainan and Apparent Age
 
 ```text
 Base Adam → translated Isaac:
@@ -3500,7 +3860,7 @@ Base Adam → translated Isaac:
 14496 → 2246 = 12250 = 25 × 490 = 175 × 70
 ```
 
-## B.15 Root-to-trunk transition
+### B.15 Root-to-trunk transition
 
 ```text
                               Adam
@@ -3520,9 +3880,9 @@ Base Adam → translated Isaac:
                          Joshua, 27th continuation
 ```
 
-# Appendix C. Dependency, proof, and routing matrix
+## Appendix C. Dependency, proof, and routing matrix
 
-## C.1 Proof-burden matrix
+### C.1 Proof-burden matrix
 
 | Claim family | Controlling source | Local function in `File_61` | Claim-status ceiling |
 |---|---|---|---|
@@ -3537,6 +3897,16 @@ Base Adam → translated Isaac:
 | Gestation / purification `270/273`, `7 + 33`, `14 + 66` | `File_14`; `File_60`; `File_22`; Final `File_62`; Leviticus 12; Jubilees 3 | half/full clutch birth-law interface | arithmetic + ancient-hermeneutical / typological reading |
 | Mosaic maternal rhetoric | Numbers 11:12 | national-birth interpretation | textual datum + typological reading |
 | Israel/Jerusalem as woman or bride | Ezekiel 16 | feminine covenantal comparison | textual datum + theological note |
+| Kohath and the Entry list | Genesis 41:45–53, 45:6–11 and 46:11–12, 20, 26–27 in the MT and LXX, `File_58` §1.4 | Names in the household and the count of those who entered | Textual comparison. Its extension to Kohath is a proposal. |
+| Seven names through Levi, nine through Judah | Genesis 46:11–12, Exodus 6:16–23, Ruth 4:18–20, Numbers 1:1–7, `File_00` §B.2 | Count from Abram through Moses or Nahshon | Recorded names. Deliberate selection is an interpretation. |
+| Jacob at Bethel and Aaron’s birth | Genesis 28:17–22 and 31:13, Leviticus 8:12, `File_62` §8.6A, §§3.2, 3.4 and 6.8B here | Regular Jacob to Aaron spans `77 + 323 + 77 = 477` years. The two spans of `400` share `323` years. Moses follows Aaron by `3` years. | The priestly association of `77` is the author’s typological reading. The Cumulative count is separate (§3.2). |
+| Gear 1 Flood to the opening of the gap | `File_11` §1.3, `File_77` §8.1 and §§6.8–6.8C here | `350 + 150 + 350 = 850` with two spans of `500` | On the century chart `1606 BC` closes Kohath’s century. In the lifespan limit it closes Amram’s `137` years. |
+| Noah’s life and the span from Shem’s birth to `1606 BC` | `File_11` §1.3, `File_72` §§C.2–C.3, §§6.8C–6.8D here | `500 + 450 = 450 + 500 = 950` | The shared `450` begin at Shem’s Gear 1 birth and end at Noah’s death. The second `950` includes `350` years after Shem’s death. |
+| Amram at `1606 BC` | `File_77` §§2.1, 2.4, 8.1–8.2, `File_16` §§4.2 and 5.2.3, §§6.8 and 16.2 here | Two roles for the same year and four spans of `400` | The counts are exact within their schemes. A deliberate invitation to the reader is the author’s hypothesis. |
+| Three intervals of `80` | Exodus 6:16–20 and 7:7, `File_03`, `File_77` §§8.1–8.2 | Minimum vacancy, Moses and Joshua, then comparison with `6 BC` | Conditional arithmetic. Intentional omission is a hypothesis. |
+| The fourth generation (§6.8E) | Genesis 15:13–16, Exodus 3:7–8, 16, Luke 1:68–75, `File_15` §§2–3 and `File_13` §7.4 | `4 × 40` to deliverance and `4 × 400` to the Incarnation from the same opening | Conditional chronology. The prophetic application is the author’s reading. |
+| Luke’s 77th position (§6.8F) | Luke 3:23–38, `File_43` §6.3 and `File_77` §8.2 | Two projected dates and `36 + 4 + 36` Mosaic intervals | Figurative extension of the selected count. No historical date for God. |
+| Mystery Shiloh Date (§6.8G) | Genesis 47:28 and 49:10, 28–33, Exodus 40:17–18, Joshua 18:1, Revelation 19:11–16, File_18 §2.4 and File_77 §1 | Jacob’s death to Amram’s limit, then the 160/161 and 1600/1610 comparisons | The unnamed ancestor as a type of Christ is the author’s reading. The Mirror gives no date for the return. |
 | `215/430` complementarity | `File_04`; `File_05`; `File_18`; `File_60` | hidden-generation elasticity | structural inference / authorial-design hypothesis |
 | Fourteen-year clutch and exact midpoint | File_61 §6–§7; Final File_62 for detailed half-clutch proof | `T14` / `H7` cumulative translations | arithmetic + structural inference; local operators only |
 | Restored cumulative second Cainan `+460` | `File_22`; `File_18` | advances `24 × 490` to `25 × 490` when paired with `+30` | dependency-controlled arithmetic |
@@ -3550,11 +3920,13 @@ Base Adam → translated Isaac:
 | `27 = 3³` resurrection reading | File_61 author interpretation | cubic flanks and Joshua continuation | typological / theological only |
 | Half-clutch / Joseph inheritance / Joshua `216` | Final `File_62` | bounded correction and theorem handoff | arithmetic + structural inference; File_62 retains detailed proof |
 
-## C.2 New File_61 contribution inventory
+### C.2 New File_61 contribution inventory
 
 | Contribution | Why it is new here |
 |---|---|
 | Direct-overlay corridor definition | Earlier files preserve local examples; File_61 defines Jacob–Moses as one cross-modal operating zone. |
+| Two readings of Kohath at Entry | Placing `80` before the two full lives or after them gives the same `350` years to Moses’ birth (§§6.7–6.8). |
+| The fourth generation and Luke’s genealogy | Derives `1606 BC` from the two lives and the two deliverance spans, then locates the four forties within Luke’s `76` intervals (§§6.8E–6.8F). |
 | Extremal `487/444/350` envelope synthesis | Combines full lifespans with the regular `430/336` chronology and isolates the repeated `14`. |
 | Fourteen-year clutch | Converts the repeated envelope surplus into one uniform local cumulative translation. |
 | Exact half-clutch midpoint | Derives `H7(C) = C − 7` from `14 = 7 + 7` and creates the original / midpoint / full three-rail state. |
@@ -3580,42 +3952,19 @@ Base Adam → translated Isaac:
 | Restored-Cainan/Apparent `25 × 490` | Shows `+460 +30` advancing `24 × 490` to `25 × 490 = 175 × 70`. |
 | Root/trunk resolution model | Distinguishes direct local overlay from remote macro-harmonic projection. |
 
-## C.3 Proof-weight hierarchy
+### C.3 Proof-weight hierarchy
 
 | Level | Material |
 |---|---|
 | Primary proof | repeated envelope `14`; uniform `T14` clutch; exact `H7` midpoint; preserved three-rail lifespans; Levi cumulative block becoming Levi’s regular biography; Joseph’s two exact `110` portions and their fixed-offset inheritance; `27/83/27`; crossed `30/80/30`; double `110²` matrix; `430/460` Joshua translations; fixed-endpoint `230 → 216`; Abraham `175 → 161 → 175`; translated Isaac `11760/840/12600` partition |
 | Strong secondary corroboration | Ishmael/Isaac landing; Kohath on Levi death; Judah–Levi `7 + 7`; Aaronic outer-week midpoints; restored Cainan plus Apparent Age producing the twenty-fifth `490` |
-| Typological / theological interpretation | national gestation; male `7 + 33` and female `14 + 66`; maternal rhetoric; Israel as woman/bride; Jubilees 3 comparative warrant; Aaron as covenantal divider; Ephraim/Manasseh crossed-hands embodiment; Joseph’s bones carried from Egypt into the inheritance; `27 = 3³` resurrection; double-life language |
+| Typological / theological interpretation | the fourth generation and God’s coming in Christ (§§6.8E–6.8F), national gestation; male `7 + 33` and female `14 + 66`; maternal rhetoric; Israel as woman/bride; Jubilees 3 comparative warrant; Aaron as covenantal divider; Ephraim/Manasseh crossed-hands embodiment; Joseph’s bones carried from Egypt into the inheritance; `27 = 3³` resurrection; double-life language |
 | Restrained or secondary display | detailed File_62 Joseph regular/cumulative comparisons; whole-year cross-branch `123/120`; Aaron-age `83` corroboration; Egyptian `110` as cultural background; uninterpreted `166` and `119` |
 
-## C.4 Recommended later cross-file routing
+### C.4 Related studies
 
-No other file is altered by the July 23 2026 bounded File_61 corrective amendment. The following bounded reciprocal pointers remain recommended for a later control-document / cross-file routing pass:
+File_60 supplies the Levitical comparison. File_62 gives the detailed half-clutch proof, translated Joseph comparisons, Mosaic phase carrier, BJ warrant and Joshua `216`. File_22 controls the cumulative chronology. For the Regular Joseph and Joshua dates, see File_03. For Jacob and Levi, see File_04. File_14 controls the purification intervals, and File_18 supplies the chronology tables.
 
-| File | Recommended pointer |
-|---|---|
-| `File_60` | Identify File_61 as the downstream cumulative–regular integration file and controller of the fourteen-year clutch and Joseph’s bidirectional crossed double portion. |
-| `File_62` | Retain File_62 as the controlling detailed source for the half-clutch, translated Joseph comparisons, Mosaic phase carrier, BJ hermeneutical warrant, and Joshua `216`; File_61 carries only the bounded theorem and correction. |
-| `File_22` | Point to File_61’s use of the cumulative Abraham–Moses line, translated rail, Joshua register, and Joseph branch while preserving File_22 as cumulative controller. |
-| `File_03` | Point to Joseph’s bidirectional cumulative double portion, age-`30` comparison, and Joshua closure; retain File_03 as regular Joseph/Joshua controller. |
-| `File_04` | Point to the cumulative–regular `70/77` lattice and Levi `490` partition; retain File_04’s variant controls. |
-| `File_14` | Point to File_61’s bounded `14 + 66` and `7 + 33` chronological applications while preserving File_14’s purification / biological-fractal control. |
-| `File_18` | Add a pointer to the root-system, Joseph double portion, and base `26` / restored-Cainan `27` count firewall without changing table rows. |
-| `State_Vocabulary_Register` | Register the Final File_61 states and Machine Guards in a later bounded control-document pass. |
-| `Restart Capsule` | Add Final File_61 to repository scope and direct-integration routing in a later bounded control-document pass. |
+## Scope of the argument
 
-# Finalization and post-final pressure-test note
-
-- File: `File_61`
-- Original Finalization date: July 21 2026
-- Bounded corrective-amendment date: July 23 2026
-- Amendment basis: explicit author instruction after Final File_62 post-final pressure testing; correction limited to the half-clutch midpoint, Joseph fixed-offset inheritance, male/female birth-law interface, Abrahamic half-scale pointer, and fixed-Joshua `216`
-- Original proof spine retained: Jacob–Moses direct-overlay corridor; extremal-envelope derivation; `T14` clutch; translated Abraham–Moses rail; crossed-hands matrix; Joseph-bones bridge; Joshua `430/460` closure; base `26` / Joshua-`27` count; Isaac register exchange; Adamic macro-trunk examples
-- Corrected controls: `H7(C) = C − 7`; `1519 BC` midpoint classification; `T14/H7(C ± 110)` Joseph inheritance; male `7 + 33 = 40`; female `14 + 66 = 80`; fixed-endpoint `230 → 216`; `80.5 → 87.5` File_62 dependency
-- Arithmetic ledger: `312` rows
-- Focused pressure-test result: `2028/2028` focused dependency-integrity, bounded-diff, arithmetic-ledger, half-clutch, Joseph-inheritance, Joshua-`216`, state-firewall, Machine-Guard, Markdown-structure, and publication-clean checks PASS; `312/312` arithmetic-ledger rows, `20/20` Markdown tables, `35/35` Machine Guards, and `556/556` code-fence markers verified
-- Original post-final baseline retained: `464/464` checks PASS; `288/288` arithmetic rows; `18/18` tables; `33/33` Machine Guards
-- Unresolved issues: none blocking Final status; detailed Joseph regular/cumulative comparisons, Mosaic phase carrier, BJ method, and Noah lattice remain controlled by File_62 rather than imported here
-- Control-document status: no State Vocabulary Register, Restart Capsule, Repository Change Archive, Publication Manifest, dependency file, or publication layer was altered; bounded routing updates remain recommended in Appendix C.4
-- Publication status: Final canonical Markdown source; no publication blocker identified
+The first 312 rows of Appendix A precede the Kohath comparisons. A313–A336 test the two readings of Kohath at Entry and the spans from Abram and Jacob. A337–A349 check the century chart and the comparisons at 1606 BC. A350–A352 compare Jacob’s age at Bethel with the years to Aaron and Moses from 1606 BC. A353–A355 check the separate Cumulative total of 554 years. A356–A360 check the 323 shared years and the Regular intervals of 477 and 480 years. A361–A367 check the 150 years shared by the two spans of 500 and the 270 years shared by the two spans of 350. A368–A373 check the shared 450 years, the two spans of 950 and the two ways of measuring the full 1450 years. A374–A388 check the fourth-generation and Luke calculations in §§6.8E–6.8F. A389–A394 check Jacob’s deathbed date, the 253 years to the limit for Amram and the spans to the Tabernacle and the civil Mirror in §6.8G. The fourteen-year surplus follows from removing the same segments on each side of the comparison. In §11.3A the 110-year Joseph offsets commute with translation. In §14.3A the fixed Cumulative endpoint at 1296 BC gives the contraction from 230 to 216. Section 6.8 uses Joshua’s Regular death at 1366 BC.

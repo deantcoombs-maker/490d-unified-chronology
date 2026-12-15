@@ -1,45 +1,34 @@
 File: File_69
+
 Title: The Enoch-Centered Genealogical Accordion
-Subtitle: Luke, Matthew, Jubilees, and the `180/182`, `70/72`, and `600/614` Resolution System
-Status: Final; renewed author-invoked Finalization complete August 21 2026; Genesis *Toledot–Shemot* Pass 0, Pass 1A, Pass 1B, Independent Pass 2 Verification, the combined pressure test, and focused Finalization-diff verification complete; State Vocabulary Register v1.44 / Restart Capsule v11.43 control registration complete; affected-only reciprocal review complete with no source amendment required; the August 20 2026 Final remains the protected inherited parent; no source-level publication blocker remains; bounded Final File_70 reciprocal pointer applied August 22 2026.
-Risk level: High-risk Final source; additive Genesis-literary and regular-MT Atonement-Weave module under the protected August 20 Final; inherited §§1–5A and Appendices A.1–A.7/B.1–B.7 remain protected; no blocking arithmetic, state, node-class, dependency, literary-placement, structural, or publication-source defect remains.
-Finalization status: Complete August 21 2026 by explicit author instruction. Finalization normalized only status, workflow disposition, source-history framing, current section labels, and the August 21 revision record; no proof equation, coordinate table, count, carrier, rail, node-class, dependency boundary, Machine Guard, or argument conclusion changed. The combined pre-Finalization pressure test remains the current proof trust basis; no new full post-Finalization pressure test is claimed.
-Immediate pre-Finalization source: `File_69.Enoch_Centered_Genealogical_Accordion_Pass_2_Toledot_Shemot_Pressure_Tested.md`; SHA-256 `b2aba9b384d8ac83d6d5a7716589bc75084c2d8e66aac53f72c5b153dd1fa27f`.
-Frozen August 20 parent: `File_69.Enoch_Centered_Genealogical_Accordion(20260821-143254).md`; SHA-256 `44c252f8377b670567c991ebc9f6bacb8ddfcf21e946209865dabc35e67e7917`.
-Earlier cumulative-substrate parent: Final `File_09.Cumulative_Architecture.md`; SHA-256 `4bb1ce7ffe3d445a92f8863992df67e42e59271757b29af967e85d72731d06d5`.
-August 20 cumulative-substrate Pass-1A status: Structure, dependency routing, terminology, working states, node classes, File map, claim boundaries, argument controls, and ten cumulative-substrate Machine Guards remain integrated and unchanged.
-August 20 cumulative-substrate Pass-1B status: Complete. The exact cumulative matrix, bilateral Key expansions, birth-law propagation, Shelah six/seven seam, `12558/12600/12740` root, `26/27` carrier-equivalent clutch, Enoch `5879/5880` phase clutch, and admitted `8132/8622` same-side complement field remain integrated in §5A, Appendix A.7, and Appendix B.7.
-August 21 Genesis *Toledot–Shemot* Pass-0 status: Complete August 21 2026. The frozen parent passed mechanical lint; the proposed amendment was classified High-risk; `201/201` exact Pass-0 arithmetic-manifest rows passed; nine inherited regions were frozen.
-August 21 Genesis *Toledot–Shemot* Pass-1A status: Complete August 21 2026. Structure, terminology, literary-state routing, modal states, regular-MT node classes, proof-burden hierarchy, File map, claim ceilings, appendix routing, and fourteen local Machine Guards remain integrated. Independent Pass 2 adds one bounded Gear-2/Gear-3 co-registration guard, for fifteen new local guards total.
-August 21 Genesis *Toledot–Shemot* Pass-1B status: Complete August 21 2026. The exact regular-MT accordion, Noah/Shem variant grid, Isaac-center matrix, Cainan cross-modal seal, Creation-to-Jacob rectangle, Jacob–Enoch `1260` bridge, secondary Enoch–Isaac module, and all `201` Pass-0 manifest rows are integrated in §5B and Appendices A.8/B.8.
-Verification status: Independent Pass 2 Verification and the combined pressure test are complete for the August 21 module. The independently rebuilt ledger verifies `208/208` canonical arithmetic rows in two engines, `876/876` full-source parseable equalities, `57/57` integrated semantic/structural controls, `25/25` critical proof chains, `27/27` adversarial substitutions, `5/5` genealogical seams, `16/16` literary controls, all nine protected regions, and all `61` source Machine Guards. Focused Finalization-diff verification confirms that Finalization changed only permitted status, workflow, source-history, section-label, and revision-record framing.
-Pressure-test status: Combined pre-Finalization pressure test complete August 21 2026 for the Genesis *Toledot–Shemot* reopening and retained as the current proof trust basis. It independently re-executed the arithmetic, attacked the proof with wrong-state substitutions, audited literary and chronological node classes, checked the `−215` quarantine, verified the Module-2/Module-1 proof hierarchy, and preserved all nine inherited protected regions. No proof-bearing arithmetic or principal conclusion changed; no new full post-Finalization pressure test is claimed.
-Reciprocal-routing verification status: bounded Final File_70 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 22 2026; no new full pressure test.
-Pass-1A structural verification status: protected regions `9/9` exact; inherited Machine Guards `46/46` exact; total Machine Guards `60/60` unique; new guards `14/14` unique; Markdown tables `76` with `0` invalid frames; headings `200` with `0` level jumps and `0` duplicates; code-fence markers `1038` balanced: `TRUE`.
-Pass-1B arithmetic / argument verification status: retained as source history — all `201/201` Pass-1B rows execute exactly. Independent Pass 2 reclassifies proof weight without changing those equations, transfers CR014 to the technical Enoch/Gear family, and adds seven explicit Gear-2/Gear-3 controls, yielding `208/208` canonical rows: `111` primary, `71` secondary, `20` appendix-only, and `6` quarantined.
-Register Agreement status: Registered at State_Vocabulary_Register v1.44 Part D §D.35 and routed through Restart Capsule v11.43. All inherited `46` File_69 guards and the fifteen August 21 Genesis *Toledot–Shemot* guards are centrally registered (`61/61` total). Affected-only review confirms that Files 01, 04, 07, 11, 14, 15, 16, 18, 20, 22, 29, 43, 53, 54, 63, and 68 require no reciprocal source amendment; their existing source, operator, node-class, proof-burden, and non-retrojection controls remain sufficient. No generated coordinate is promoted to the repository Primary-anchor inventory; File_70 reciprocal guard registered at State_Vocabulary_Register v1.45 Part D §D.36 and routed through Restart Capsule v11.44; no pre-existing proof-bearing state or Primary anchor changed.
-Publication-cleanup status: Public-clean Final canonical Markdown and canonical File_69 replacement source. Central control registration and affected-only reciprocal review are complete. No reciprocal content source was changed. Repository Change Archive, Publication Manifest, indexes, landing pages, deployment, and external archival recapture remain separate subsequent work; bounded File_70 reciprocal replacement included in the File_70 deployment package; Repository Change Archive and Publication Manifest updates pending author-supplied prior files; no live deployment claimed.
-Source-history status: The August 16–20 File_69 development, August 18 full pressure-tested Final, August 20 cumulative-substrate Final, and August 21 pre-Finalization Pass-2 source remain preserved. The renewed August 21 Final adds a Genesis literary framework and independently executed regular-MT Atonement proof without correcting or replacing the inherited Enoch-centered coordinate generator.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: NT Genealogical; Genesis Literary; Comparative; Calendar; Regular; Cumulative; Prophetic; Theological; Mirror by inherited proof; same-side complement by inherited Final
+
 Traditions: Genesis MT; NT / Luke; NT / Matthew; 1 Enoch; BJ / Jubilees; LXX; SP by bounded comparison; Second Temple chronology
+
 Canonical source: Markdown
-Classification: Chronological Synthesis / Genealogical-Accordion Interface / Genesis *Toledot–Shemot* Regular-MT Extension
-UUID: PROTOCOL_ENOCH_CENTERED_GENEALOGICAL_ACCORDION
-Primary textual corpus: Genesis 2:1–4; Genesis 4:25–5:5; Genesis 5–6; Genesis 9:28–11:32; Genesis 12; Genesis 17; Genesis 25:7–20; Genesis 35:28–37:2; Genesis 46:8–27; Exodus 1:1–5; Acts 7:4 as the death-before-departure warrant for the harmonized Terah state; 1 Chronicles 3; Numbers 13; Joshua 11; Isaiah 40; Jeremiah 22; Daniel 8–12; Haggai 2; Matthew 1–2; Matthew 24; Luke 2–3; John 10; Revelation 11 by typological comparison; 1 Enoch 6–16 and 72–93; Jubilees 2–8; 1–2 Maccabees by calendrical comparison
-Primary dependency-controlled anchors: cumulative MT Creation `14012t/14011n–14005t/14004n BC`; regular MT Creation `4122t/4121n–4115t/4114n BC`; regular MT Year-6 heads `4116/4176/4246 BC` under declared variants; MT Minimum Creation `3907t/3906n–3900t/3899n BC`; MT `+60 Terah` Creation `3966–3959 BC`; Rounded MT `4136/4106 BC`; cumulative Shem `5436 BC`; cumulative Flood `4836 BC`; MT Minimum / Gear-1 Flood `2456 BC`; BJ Creation `3856–3849 BC`; regular Terah-to-Entry nodes `2296/2236/2226/2166/2156/2026/2016/1886/1876 BC`; Gear-1 regular Noah-death labels `2296/2236/2166/2106 BC`; Gear-1 regular Shem-death labels `2146/2086/2016/1956 BC`; regular Cainan `2551–2091 BC`; Moses age-40 `1486 BC`; primary Exodus `1446 BC`; Conquest `1406 BC`; land-rest `1399 BC`; cumulative Joshua `1296 BC`; Joshua birth `1476 BC`; Joshua death `1366 BC`; Christ heads `7t/6n BC` and `9t/8n BC`; covenant datum Jan 1, AD 1; `AD 65`; `AD 135`; `AD 137`
-Final-File_09 cumulative-substrate states: base Creation `14011/14009/14006/14004 BC`; Apparent Adam `14041/14039/14036/14034 BC`; restored-Cainan Creation `14471/14469/14466/14464 BC`; derived restored-Cainan/Apparent companion `14501/14499/14496/14494 BC`; Cainan `4858–4851 BC`; Shelah `4398–4391 BC`; actual cumulative Enoch close / Methuselah birth `8132–8125 BC`.
-Local generated coordinates: Lukan Enoch fields `12646/12536/12576/12466 BC`, `4946/4836/4876/4766 BC`, and `6046/5936/5976/5866 BC`; Matthean Enoch fields `10126/10016/10056/9946 BC`, `3966/3856/3896/3786 BC`, and `4846/4736/4776/4666 BC`; Enochic Enoch fields `7786/7676/7716/7606 BC`, `3056/2946/2986/2876 BC`, and `3716/3606/3646/3536 BC`; Matthean exile-bearing Abraham head brackets `2876/2960 BC`; undoubled Abraham heads `2806/2888 BC`; Matthean Levi-branch Mosaic closes `2386/2456 BC`; rail-exchanged heads and centers `2916→2426→1446 BC` and `2998→2494→1486 BC`; phase-forwarded Abraham pairs `2871t/2870n`, `2801t/2800n`, `2953t/2952n`, and `2881t/2880n BC`; forwarded Jeconiah pairs `911t/910n` and `841t/840n BC`; companion fields `12786/12676/12714/12604 BC`, `10238/10128/10166/10056 BC`, `7872/7762/7800/7690 BC`; generated God / Adam heads `13906/13796/13836/13726 BC`, `11386/11276/11316/11206 BC`, `9046/8936/8976/8866 BC`, `4346/4276 BC`, and `4472/4400 BC`
-New derived / generated cumulative-interface coordinates: `14511 BC`; `14051–14044 BC`; `13971 BC`; `4796–4789 BC`; `4358–4351 BC`; `14018–14011 BC`; `14487 BC`; `1453 BC`; completed Enoch `8131–8124 BC`; figurative-Adam companions `8622–8615 BC` and `8621–8614 BC`; projected Enoch `1412–1405 BC`; generated Luke-Creation close `5249 BC`; complement-output triples `2869/2876/2883`, `2868/2875/2882`, `3359/3366/3373`, and `3358/3365/3372`. None is promoted to the repository Primary-anchor inventory.
-Final regular-MT *Toledot–Shemot* nodes: first-*toledot* literary hinge after Genesis 2:1–3; Adam heading Genesis 5:1; Noah heading Genesis 6:9; sons-of-Noah heading Genesis 10:1; Shem heading Genesis 11:10; Terah heading Genesis 11:27; Ishmael/Isaac headings Genesis 25:12/19; Esau headings Genesis 36:1/9; Jacob heading Genesis 37:2; Israel *shemot* threshold Genesis 46:8; unshifted Terah biographies `2296–2091 BC` and `2236–2031 BC`; Isaac wedding `2026 BC`; Jacob Entry `1876 BC`; secondary regular Enoch Gear-2 rail `3264–3257 BC`, Gear-3 rail `3266–3259 BC`, no-Cainan rail `3136–3129 BC`, and `+60 Terah` no-Cainan rail `3196–3189 BC`
-Primary values: `2`; `3`; `6`; `7`; `8`; `10`; `13`; `14`; `20`; `21`; `23`; `25`; `26`; `27`; `28`; `30`; `33`; `35`; `37`; `38`; `40`; `41`; `42`; `49`; `50`; `56`; `60`; `62`; `63`; `69`; `70`; `72`; `76`; `77`; `80`; `81`; `82`; `100`; `105`; `110`; `130`; `140`; `147`; `150`; `175`; `180`; `182`; `205`; `215`; `270`; `280`; `290`; `299`; `300`; `336`; `350`; `360`; `364`; `390`; `410`; `420`; `460`; `483`; `490`; `497`; `500`; `504`; `540`; `600`; `614`; `840`; `910`; `936`; `980`; `1008`; `1150`; `1200`; `1260`; `1274`; `1370`; `1380`; `1400`; `1440`; `1470`; `1512`; `1890`; `1944`; `1950`; `1960`; `2016`; `2070`; `2126`; `2270`; `2300`; `2330`; `2340`; `2400`; `2450`; `2520`; `2548`; `2590`; `2625`; `2700`; `2800`; `2870`; `2880`; `2912`; `2940`; `2952`; `3024`; `3430`; `3640`; `3780`; `3920`; `4200`; `4346`; `4600`; `4680`; `4732`; `4860`; `4865`; `4900`; `4914`; `5040`; `5096`; `5670`; `5832`; `5879`; `5880`; `6000`; `6140`; `6480`; `6720`; `8400`; `9000`; `9660`; `9890`; `10000`; `10143`; `10290`; `11270`; `12500`; `12558`; `12600`; `12740`; `13041`; `13230`; `13860`; `17940`
-Related files: File_00; File_01; File_03; File_04; File_05; File_06; File_07; Final File_09; File_11; File_12; File_13; File_14; File_15; File_16; File_17; File_18; File_20; File_22; File_25; File_29; File_43; File_46; File_51a; File_53; File_54; File_61; File_63; File_68; Restart Capsule v11.42; State Vocabulary Register v1.43; 490d Repository Style Guide v2.5; Project Procedures v3.5; Repository Change Archive v1.52 as non-controlling history; Publication Manifest v24 as current undeployed release control; File_70
-Major operators: same-side BC subtraction; civil cross-axis span `BC + AD − 1`; exact `+110` translation; invariant four-point cell; generation resolution `70+110=180` and `72+110=182`; ordinary `70/72` generation carriers; week resolution `490+110=600` and `504+110=614`; seven-cell expansion `7×180=1260` and `7×182=1274`; Matthew undoubled `14|13|14=41`; Jeconiah overlap `14|14|14=42`; occupied-row volume `13u+14u=27u`; crossed-Mirror `81×70=5670` and `81×72=5832`; slot–rail exchange `110−70=40` and `110−72=38`; cumulative `2|3|2=7`; bilateral `23→25`, `483→490`, and `460→500`; male `7+33=40`; female `14+66=80`; local decennial resolution `d=10=70÷7`; regular-MT Atonement sequence `6+1+6+1`; `+60 Terah`; regular restored second Cainan `+130`; cumulative restored second Cainan `+460`; unshifted regular-core execution; quarantined whole-system `−215` translation shadow; carrier-equivalent `26/27×483/490`; completed Enoch `12×490`; scalar partition `5880+20×336=12600`; complement axes `C_E(x)=8132−x` and `C_A(x)=8622−x`; `25/23`; `70/69`; `300/299`; `23×430`; `23×490`; `5×460`; `10x` Decimal Invariance; localized `+30` Apparent Age
-Major modal states: inherited File_69 full-outer Lukan `77`, corresponding-boundary `76`, Matthean `41/42`, `62/63`, `26/27/28`, covenant `6|7|8`, crossed-Mirror, Mosaic-center, generation-resolved, ordinary-carrier, and week-resolved states; Final-File_09 cumulative-substrate dependency state; four-state cumulative `2|3|2` matrix state; bilateral Key-completion state; cumulative male/female birth-law substrate; Shelah six/seven carrier seam; `12558/12600/12740` root interface; carrier-equivalent `26/27×483/490` duration state; actual/completed Enoch `5879/5880` phase clutch; actual/completed figurative-Adam companions; `8132/8622` same-side complement axes; first-*toledot* literary-hinge state; ten-major-section Genesis *toledot* contraction state; Adam `130` / Seth `105` scope-restraint state; sons-of-Noah / individual-Shem heading distinction; Noah/Shem death-state ingress; Shem–Terah overlapping-boundary seam; unshifted `+60 Terah` proof state; local decennial one-seventh resolution; Terah-to-*shemot* `6/7→13/14→27/28→41/42` accordion target; Abraham–Sarah / Isaac–Entry matrix state; Isaac-*toledot* wedding-center state; `420=42×10=3×140=6×70` corridor target; Cainan `460×5` cross-modal seal; Jacob textual-`130` / Enoch-`1260` bridge; regular Enoch Gear-2/Gear-3 co-registration state; Module-2-primary / Module-1-secondary proof-burden state; `−215` translation-shadow quarantine; Atonement-Weave interpretive state
-Major claim-status labels: textual datum; literary-heading datum; source-retained chronology datum; variant-generated regular node; arithmetic fact; local-resolution state; derived companion coordinate; generated carrier head; carrier-equivalent duration; same-side complement output; coordinate echo; structural inference; mechanistic inference; literary-chronological co-registration; shared-tradition evidence; theological / typological reading; Atonement-Weave interpretation; providential synchronization; dependency-controlled; appendix-only; quarantined; audit note
-Revision basis: 490d Repository Style Guide v2.5; Project Procedures v3.5; Restart Capsule v11.43; State Vocabulary Register v1.44; Repository Change Archive v1.52 and Publication Manifest v24 as the prior coordinated File_09/File_69 release controls; frozen August 20 Final File_69; Final File_09 after the August 19 cumulative-substrate closure; Pass-0 protected-region, arithmetic, and coordinate controls; Pass-1A structural source; Pass-1B verified source; `File_69.Pass_2_Toledot_Shemot_Arithmetic_Manifest.csv`; Independent Pass-2 verifier, pressure ledger, and verification report; focused August 21 Finalization-diff verifier; affected-only no-change review of Files 01, 04, 07, 11, 14, 15, 16, 18, 20, 22, 29, 43, 53, 54, 63, and 68; author discussion and explicit Finalization/control-registration instructions through August 21 2026; Final File_70; State Vocabulary Register v1.45; Restart Capsule v11.44; bounded File_70 reciprocal routing August 22 2026.
-Current finalization note: Renewed Finalization is complete for the Genesis *toledot–shemot* and regular-MT Atonement module. The canonical ledger contains `208` rows; all inherited August 20 theorem bodies and nine protected regions remain unchanged; all `61` source Machine Guards are centrally registered at State Vocabulary Register v1.44; affected-only reciprocal review requires no content-source amendment; no Primary anchor is promoted and no source-level publication blocker remains; Bounded File_70 reciprocal routing applied; File_69 remains the immediate parent and no File_70-local coordinate enters File_69 proof or Primary-anchor inventory.
+
+Revision basis: Repository_Change_Archive · File_69
 
 # File_69 — The Enoch-Centered Genealogical Accordion
+
+**Reading the study.** Sections 2–4 ask how the positions of Enoch in the Lukan, Matthean and seven-week schemes compare when the 110 years in File_68 are applied to a generation, to a week or as a single shift of the entire series.
+
+In §§2.1 and 4.1 the same 110 gives 180 when added to one generation of 70, or 600 when added once to a week of 490. Extending each of seven generations separately gives 1260. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 *Luke, Matthew, Jubilees, and the `180/182`, `70/72`, and `600/614` Resolution System*
 
@@ -63,7 +52,7 @@ Current finalization note: Renewed Finalization is complete for the Genesis *tol
 | `File_01`; `File_03`; `File_04`; `File_07` | Control Abraham and Sarah `2166/2156 BC`, Jacob birth/Entry and textual age `130`, Joseph's descent-to-Entry narrative, the regular Creation-week / Year-6 distinctions, and the Day-13/Day-14 interpretive ceiling. File_69 imports these as parent node classes and literary controls; it does not replace their chronologies. |
 | `File_16`; `File_46` | Supply bounded precedent for the `1876 BC` / Danielic-Nexus field and for expansion operators on the Luke–Matthew `70`-year lattice. They do not generate File_69's coordinate tables. |
 | `File_05`; `File_06`; `File_61` | Control the primary `1446 BC` Exodus, the historical `1406 BC` Moses-death/Conquest transition, Joshua `1476–1366 BC`, and the Joseph/Joshua `110` closure field. |
-| `File_70` | Downstream Genesis narrative capstone. Uses File_69's first-*toledot* hinge, Terah `70+70` center, regular Creation rails, and Gear-2 Enoch co-registration to execute `7+7 | 70+70 | 7+7`, `2340/2352/2366`, and the bounded Enoch–Joseph Jubilee partition. It imports no File_70-local coordinate into File_69. |
+| `File_70` | Downstream Genesis narrative capstone. Uses File_69's first-*toledot* hinge, Terah `70+70` center, regular Creation rails, and Gear-2 Enoch co-registration to execute `7+7 \| 70+70 \| 7+7`, `2340/2352/2366`, and the bounded Enoch–Joseph Jubilee partition. It imports no File_70-local coordinate into File_69. |
 | `File_00`; Restart Capsule; State Vocabulary Register; Style Guide; Project Procedures | Control repository-wide arithmetic, state, node-class, Machine Guard, claim-status, and workflow discipline. |
 
 ### File_68 cross-reference route
@@ -89,9 +78,7 @@ Machine Guard [FILE_69 FILE_70 TOLEDOT-ATONEMENT CAPSTONE ROUTING]:
 Final File_70 is the downstream Genesis narrative capstone to Final Files 68–69. It may use File_69's first-*toledot* hinge, ten/eleven count distinction, Terah `70+70` center, regular Creation rails, and Gear-2 Enoch `3264/3257 BC` co-registration to execute `7+7 | 70+70 | 7+7`, `2340/2352/2366`, and the bounded Enoch–Joseph Jubilee partition. File_69 retains control of the genealogical accordion, regular-MT *toledot–shemot* proof, generated coordinates, and Gear-2/Gear-3 distinction. No File_70-local coordinate or narrative synthesis becomes a File_69 Primary anchor or replaces its proof spine.
 
 
-## Source-history and finalization note
-
-File_69 was discovered through an Enoch-centered working sequence and then reorganized for final argument into:
+## Order of the argument
 
 ```text
 generation-resolved `180/182`
@@ -101,29 +88,22 @@ generation-resolved `180/182`
 
 The reason remains mechanistic. `180/182` makes the local four-point cell visible; `70/72` confirms that the same incidence survives without expansion; `600/614` applies the fixed `110` once per completed seven-generation week rather than once per generation.
 
-The author-invoked August 16 Final and full pressure-test baseline remain the inherited control for unchanged material. Two bounded August 17 amendments added the reversed external `14+13` / internal `13+14` fingerprint and the Matthean Levi-branch sliding double-`14` Mosaic lock.
-
-The August 18 reopening is broader than a pointer-only or arithmetic-only amendment. It integrates four linked discoveries into the file's central argument:
+Four results connect these scales.
 
 1. Matthew's undoubled `41`-figure inventory is structurally `14|13|14`, so Matthew itself contains both directional `27`-row forms: `14+13` and `13+14`.
 2. Jeconiah's exile overlap converts the central `13` to `14`, yielding the declared `14|14|14=42`, while the forwarded Jeconiah row reproduces Kenan's `70+840=910` anatomy and performs a count-switch analogous to second Cainan.
 3. The January 1, AD 1 covenant datum discloses the `6|7|8` Creation sequence and crossed Abrahamic Mirror fields of `81×70=5670` and `81×72=5832`, each equal to three `27`-generation volumes.
 4. The `+110` rail exchanges the omitted `70/72` slot for a Mosaic residual of `40/38`, preserving or translating the exact centers `1406/1446/1448/1486 BC`.
 
-Because the revision changes the thesis hierarchy, §1 count logic, the §3.4 theorem sequence, synthesis, conclusion, guards, and arithmetic appendices, it was treated as a High-risk reopening. The High-risk split Unified Revision Pass, independent Pass 2 Verification, author-invoked Finalization, and full post-final pressure test are complete. Control registration, reciprocal-source refresh, archive work, and publication regeneration remain separate bounded downstream stages.
-
-The August 20 reopening began from the now-Final File_09 cumulative substrate. Pass 1A established the structural receiving layer:
+Section 5A and Appendices A.7/B.7 use the cumulative substrate from File_09.
 
 1. the proof-burden handoff from Final File_09;
 2. the source / derived / generated cumulative node classes;
 3. the `26/27` count-versus-duration firewall;
 4. the actual/completed Enoch `5879/5880` clutch;
-5. the `8132/8622` same-side complement namespace;
-6. the coordinated File_09/File_69 publication deferral.
+5. the `8132/8622` same-side complement namespace.
 
-Pass 1B then integrated the exact arithmetic and argument in §5A and Appendices A.7/B.7. No inherited File_69 theorem is corrected or replaced.
-
-The August 21 reopening is a separate High-risk amendment. It adds the Genesis *toledot–shemot* literary spine and an independently executed regular-MT Atonement proof. Pass 1A fixed structure, terminology, states, node classes, proof-burden routing, claim ceilings, and Machine Guards. Pass 1B executed the unshifted Terah-to-Entry accordion, Isaac-center matrices, Cainan cross-modal seal, Creation-to-Jacob rectangle, Jacob–Enoch `1260` bridge, and secondary Enoch–Isaac arithmetic in §5B and Appendices A.8/B.8. Independent Pass 2 and the combined pressure test verified the integrated module, and renewed Finalization was invoked August 21 2026. No inherited Enoch-centered theorem is corrected or replaced.
+Section 5B and Appendices A.8/B.8 trace the Genesis *toledot–shemot* sequence and the regular-MT Atonement proof. They cover the unshifted Terah-to-Entry accordion, Isaac-center matrices, Cainan cross-modal seal, Creation-to-Jacob rectangle, Jacob–Enoch `1260` bridge and secondary Enoch–Isaac arithmetic.
 
 ## 0. File-function and controls
 
@@ -249,7 +229,7 @@ The file has twenty-seven local functions:
 
 ### 0.2A Cumulative-substrate node-class register
 
-The complete Pass-0 coordinate inventory contains `43` rows. Every row remains non-primary. Existing File_69 nodes retain their inherited classes when reached by a new complement relation.
+The complete coordinate inventory contains `43` rows. Every row remains non-primary. Existing File_69 nodes retain their inherited classes when reached by a new complement relation.
 
 | Label | Value / cell | Object class and controller | File_69 handling | Primary promotion |
 |---|---:|---|---|---:|
@@ -295,7 +275,7 @@ The complete Pass-0 coordinate inventory contains `43` rows. Every row remains n
 | Completed figurative-Adam complement triple | `3358/3365/3372` | span outputs / coordinate echoes; Reopened File_69 | Adjacent completed rail | `No` |
 | Interlaced figurative-Adam field | `3359/3365/3372 or 3359/3366/3372` | span outputs / coordinate echoes; Reopened File_69 | 6+7 or 7+6=13 | `No` |
 | Generated 3296 complement | `3296` | same-side complement output; Reopened File_69 | Luke God/Enoch-birth complement; do not promote | `No` |
-| Excluded outer companion | `5746` | arithmetically available but not admitted; Pass-0 exclusion | Do not open unless separately authorized 8622−2876; unnecessary to current proof | `No` |
+| Excluded outer companion | `5746` | arithmetically available but not admitted | Do not open unless separately authorized 8622−2876; unnecessary to current proof | `No` |
 
 Node-class rule:
 A complement difference is a scalar output first. When it equals an existing File_68/File_69, BJ, cumulative, or historical coordinate label, the equality is a controlled echo and does not merge occupants, events, traditions, source status, or node classes. The arithmetically available `5746` output remains excluded from the active proof.
@@ -308,7 +288,7 @@ The register below fixes the literary and chronological object classes before §
 |---|---:|---|---|---:|
 | First *toledot* | Genesis 2:4 | literary heading after completed `6+1`; Genesis text / File_07 comparison | Literary prototype; no chronological date assigned | `No` |
 | Adam *toledot* | Genesis 5:1 | literary heading; Genesis text | Follows Seth/Enosh and calling on YHWH; opens Adamic line | `No` |
-| Adam age at Seth | `130` | textual biographical age; Genesis 5:3 | Local `13×10` ingress; no date generated in Pass 1A | `No` |
+| Adam age at Seth | `130` | textual biographical age; Genesis 5:3 | Local `13×10` ingress; no date generated | `No` |
 | Seth age at Enosh | `105` | textual biographical age; Genesis 5:6 | Recorded-only secondary datum | `No` |
 | Noah *toledot* | Genesis 6:9 | literary heading; Genesis text | Preserved-humanity / Flood narrative ingress | `No` |
 | Noah post-Flood years and death | `350`; age `950` | textual biographical data; Genesis 9:28–29 | Literary preface to Genesis 10:1; regular death dates remain derived | `No` |
@@ -356,9 +336,9 @@ A literary heading, a textual age, a regular biography node, a variant-generated
 | §6 | State how Luke, Matthew, cumulative MT, and regular MT complete the File_68 mainframe | regular / cumulative Creation and Flood completion; Matthean count-clutch; Mosaic centers; cumulative Enoch hinge; §5B independent regular proof |
 | §7 | Synthesis and claim ceiling | inherited arithmetic; literary-heading data; regular node classes; derived coordinate; structural inference; Atonement-Weave interpretation; providential synchronization |
 | §8 | Conclusion and reopening boundaries | Enoch-centered; Matthean-microcosmic; cumulative-substrate grounded; Genesis-literary; independently regular-MT verified; Christ-terminated |
-| Appendix A | Arithmetic manifest | inherited controls plus A.7 cumulative substrate and complete A.8 `208`-row Independent-Pass-2 regular-MT ledger |
+| Appendix A | Arithmetic manifest | inherited controls plus A.7 cumulative substrate and complete A.8 `208`-row regular-MT ledger |
 | Appendix B | Compact master tables in explanatory order | inherited tables plus B.7 cumulative substrate and executed B.8 *toledot–shemot* controls |
-| Appendix C | Revision state, coordinated File_09/File_69 release routing, and August 21 reopening/finalization log | workflow routing; C.7–C.9 records |
+| Appendix C | Cross-file dependencies and interpretive limits | boundaries on generated coordinates and count states |
 
 ### 0.4 Terminology register
 
@@ -2434,6 +2414,8 @@ Therefore the interval contains:
 ```
 
 The circumcision instant is JD `1721423.5`, Jan 1, AD 1 Julian, which is Dec 30, 1 BC under the proleptic Gregorian calendar. The Gregorian label is a conversion of the same instant; it does not shorten the physical interval.
+
+In the local day count of File_78 §1.1, December 25 represents 6n BC, or 7t BC from the preceding evening. Rounding the events to seasons under §1.2 places the birth at 1t BC and the naming at AD 1n. The civil interval remains seven elapsed Julian days.
 
 The Christ-generation heads reproduce the same `6/8` distinction:
 
@@ -5250,7 +5232,7 @@ Terah lifespan − Abram age at call
 = 130.
 ```
 
-Terah is therefore `130` when Abram is born. Compared with the age-`70` firstborn threshold:
+Acts 7:4 gives the order of the events. Assigning Terah’s death and Abram’s departure to the same year gives Terah an age of `130` at Abram’s birth. Compared with the age-`70` firstborn threshold:
 
 ```text
 130 − 70 = 60,
@@ -5626,7 +5608,7 @@ Module 1 shows that the proof-bearing Terah-to-*shemot* accordion belongs to the
 
 #### Regular and cumulative Creation–Enoch envelopes
 
-The restored-Cainan regular field carries two explicit same-gear rails:
+For this secondary comparison alone, extend the Regular Gear choice back to Enoch and Creation with second Cainan restored. Shifting both heads by two years preserves the interval of 980. Section 5B.1 also reaches 4246 BC as the ordinary Year-6 opening, 4116 + 130. The two readings of 4246 BC give no further two-year shift.
 
 | Gear state | Creation final-seven rail | Enoch final-seven rail | Corresponding translation | Outer envelope |
 |---|---:|---:|---:|---:|
@@ -6154,45 +6136,26 @@ Enoch simultaneously functions as:
 
 Matthew's `14|13|14` is the local textual microcosm. The first *toledot* is the literary prototype. The Terah-to-*shemot* accordion is the independent regular-MT proof. Cainan is the cross-modal clutch. The covenant datum is the calendrical disclosure. Moses is the historical center interface. The whole system is therefore **Enoch-centered, Matthean-microcosmic, Genesis-literary, cumulative-and-regular integrated, Creation-bounded, MT-contoured, mechanically generated, fractal-like in finite form, Atonement-patterned, and Christ-terminated**.
 
-### 8.1 Coordinated File_09/File_69 reopening boundary
-
-The inherited conclusion remains the August 18 proof result. The finalized cumulative-substrate reopening adds the following corollary:
+### 8.1 Cumulative corollary from File_09
 
 > Final File_09 independently supplies a cumulative Creation–Cainan substrate compatible with File_69's `70/72`, `180/182`, `490/504`, `600/614`, and `26/27/28` states. The Shelah seam expresses the same `6/7` grammar that underlies the genealogical `13/14` architecture. The actual cumulative Enoch close `8132–8125 BC`, its completed `5880=12×490` companion, and their figurative-Adam counterparts form same-side complement axes that reproduce the principal Luke, Matthew, BJ, and Enochic coordinates. The one-year `5879/5880` displacement converts a same-rail `7+7=14` into the interlaced `6+7` or `7+6=13`, making cumulative Enoch the phase clutch between File_69's two governing count states.
 
-This author-finalized source is the canonical File_69 replacement source. Independent Pass 2 Verification and the combined pre-Finalization pressure test remain the current proof trust basis; Finalization changed only status, workflow, source-history, and revision-record framing.
+### 8.2 Genesis *Toledot–Shemot*
 
-The intended release remains one coordinated File_09/File_69 package. The August 18 v23 File_69 publication package is undeployed intermediate source history.
+Acts 7:4 supplies the warrant for death before departure. The ten-section map follows the traditional division. The Noah/Shem labels here use Gear 1. The master ladder compares states across the chronology.
 
-### 8.2 August 21 Genesis *Toledot–Shemot* amendment boundary
+### 8.3 Weight of the regular-MT evidence
 
-The August 20 Final conclusion remains the inherited proof result. Pass 1B integrated the literary spine, fourteen local guards, the principal §5B argument, and all `201/201` Pass-0 equations. That source remains preserved as the immediate pre-verification state.
+The `208` rows divide into `111` primary, `71` secondary, `20` appendix-only and `6` quarantined rows.
 
-### 8.3 August 21 verification, pressure-test, and renewed Finalization disposition
-
-Independent Pass 2 and the combined pressure test are complete.
-
-Current disposition:
-
-- independent canonical arithmetic ledger: `208/208` PASS;
-- Pass-1B inherited arithmetic retained: `201/201` unchanged;
-- new explicit Gear-2/Gear-3 controls: `7/7` PASS;
-- proof weights: `111` primary; `71` secondary; `20` appendix-only; `6` quarantined;
-- inherited protected regions: `9/9` exact;
-- inherited centrally registered guards: `46/46` exact;
-- local Genesis/regular-MT guards: `15/15` present and unique;
-- total source guards: `61/61`;
 - primary proof: the unshifted, interleaved `2296 BC` decennial coordinate accordion and Terah-to-*shemot* `420` corridor;
 - secondary proof: body-level Enoch/Isaac relations, with detailed Gear and cumulative intersections appendix-routed;
 - `−215` state: mathematically retained but quarantined from the principal corridor;
-- Primary-anchor promotions: none;
-- blocking arithmetic, state, dependency, literary-placement, or argument defect: none.
-
-The pressure test required bounded control corrections rather than a proof revision: Acts 7:4 is named as the death-before-departure warrant; the ten-section map is identified as the traditional division; Noah/Shem labels are identified as Gear 1; the master ladder is explicitly cross-state rather than one continuous biography; and the Gear-2/Gear-3 Enoch rails are now fully executed and guarded. By explicit author instruction, this pressure-tested source is now the renewed canonical Final. Focused Finalization-diff verification confirms that Finalization changed only status, workflow, source-history, section-label, and revision-record framing. Central registration, reciprocal-source updates, archive, manifest, index, landing-page, deployment, and external-recapture work remain separate subsequent stages.
+- No generated coordinate becomes a Primary anchor.
 
 ## Appendix A. Arithmetic manifest
 
-The August 16 equations remain controlled by the inherited full pressure-test baseline. Section A.4A retains the first August 17 reversed-`27` amendment; the prior A.4B Levi-branch controls are renumbered and expanded as A.4D. New sections A.4B and A.4C record the Matthean count-clutch, Jeconiah forwarding, covenant-Mirror, and `6|7|8` arithmetic. The August 18 independent Pass 2 report re-executed the newly visible rows and protected the inherited baseline; the current full post-final pressure test now re-executes all `323` Appendix A equations and all `416` parseable arithmetic equations throughout the complete source.
+Section A.4A sets out the reversed-`27` comparison. Sections A.4B–A.4C give the Matthean count-clutch, Jeconiah forwarding, covenant-Mirror and `6|7|8` arithmetic. Section A.4D controls the Levi branch.
 
 ### A.1 Count and terminal controls
 
@@ -6490,8 +6453,7 @@ The machine-executed amendment ledger verifies all `34` visible arithmetic rows 
 1446−1406=40
 ```
 
-August 18 Final pressure-test note:
-The full post-final pressure test independently executes every visible equation in §§A.4B–A.4D and the complete Appendix A manifest, checks the branch inventories, validates the `t/n` phase pair forms, and confirms that the historical `1486/1446/1406 BC` hierarchy remains dependency-controlled.
+Keep the `t/n` phase pairs distinct. The historical `1486/1446/1406 BC` hierarchy remains dependency-controlled.
 
 ### A.5 Week-resolved `600/614` controls
 
@@ -6589,7 +6551,7 @@ The full post-final pressure test independently executes every visible equation 
 
 ### A.7 Cumulative-substrate arithmetic manifest
 
-The canonical Pass-0 ledger contains `317` exact arithmetic rows. Pass 1B integrates every row below without adding an unverified equation family. Row identifiers, claim-status labels, object classes, controllers, and notes remain preserved in `File_69.Pass_0_Cumulative_Substrate_Arithmetic_Manifest.csv`.
+The canonical ledger below contains `317` exact arithmetic rows. Row identifiers, claim-status labels, object classes, controllers, and notes remain preserved in `File_69.Pass_0_Cumulative_Substrate_Arithmetic_Manifest.csv`.
 
 | Family | Rows | Function |
 |---|---:|---|
@@ -6609,7 +6571,7 @@ The canonical Pass-0 ledger contains `317` exact arithmetic rows. Pass 1B integr
 | `COMPLEMENT_LUKE_CREATION` | `19` | Actual/completed Luke-Creation echo matrices |
 | `COMPLEMENT_FIGURATIVE_ADAM` | `19` | Actual/completed figurative-Adam echo matrices |
 | `NON_COLLAPSE_CONTROLS` | `10` | Shared-scalar and measurement adversarial controls |
-| **Total** | **`317`** | exact Pass-1B cumulative-substrate ledger |
+| **Total** | **`317`** | exact cumulative-substrate ledger |
 
 #### A.7.1 `MATRIX` — Four-state `2|3|2` matrix and `30/460/430/490` translations
 
@@ -7012,7 +6974,7 @@ Measurement note: the manifest deliberately retains `497`, `504`, and `540` as d
 
 ### A.8 Genesis *Toledot–Shemot* and regular-MT arithmetic manifest
 
-The canonical Independent-Pass-2 ledger contains `208` exact rows. It retains all `201` Pass-1B equations, transfers the mixed-node CR014 row from the primary Creation family to the technical Enoch/Gear family, calibrates body-level Module-1 proof weights, and adds seven explicit Gear-2/Gear-3 controls. The six `MINUS_215_QUARANTINE` rows remain mathematically recorded but are not executed in the principal regular-MT proof.
+The canonical ledger contains `208` exact rows, including seven explicit Gear-2/Gear-3 controls. The mixed-node CR014 row belongs to the technical Enoch/Gear family. The six `MINUS_215_QUARANTINE` rows remain mathematically recorded but are excluded from the principal regular-MT proof.
 
 | Family | Rows | Proof role |
 |---|---:|---|
@@ -7027,7 +6989,7 @@ The canonical Independent-Pass-2 ledger contains `208` exact rows. It retains al
 | `SHEM_ISAAC_MODULE1` | `21` | Shem–Isaac `490`, overlapping `390`, and restored-Cainan companion |
 | `ENOCH_MODULE1_SECONDARY` | `53` | Secondary Enoch/Isaac corroboration; technical Gear and intersection controls |
 | `MINUS_215_QUARANTINE` | `6` | Mathematically valid whole-system translation shadow; non-executed in the principal proof |
-| **Total** | **`208`** | exact Independent-Pass-2 Genesis/regular-MT ledger |
+| **Total** | **`208`** | exact Genesis/regular-MT ledger |
 
 | Proof weight | Rows |
 |---|---:|
@@ -7039,264 +7001,264 @@ The canonical Independent-Pass-2 ledger contains `208` exact rows. It retains al
 #### A.8.1 `TOLEDOT_NUMERIC` — Bounded textual-age and heading-adjacent controls
 
 ```text
-TL001 [primary; arithmetic fact; scalar/span; state=Genesis toledot literary frame; controller=File_69 Pass 0 / declared source controls]: 130=13×10 — Adam age at Seth; core decennial ingress
-TL002 [secondary; arithmetic fact; scalar/span; state=Genesis toledot literary frame; controller=File_69 Pass 0 / declared source controls]: 105=7×15 — Seth age at Enosh; recorded only, not developed
-TL003 [secondary; arithmetic fact; scalar/span; state=Genesis toledot literary frame; controller=File_69 Pass 0 / declared source controls]: 950−600=350 — Noah after-Flood lifespan
-TL004 [secondary; arithmetic fact; scalar/span; state=Genesis toledot literary frame; controller=File_69 Pass 0 / declared source controls]: 350=5×70 — Noah after-Flood span; secondary literary ingress
-TL005 [primary; arithmetic fact; scalar/span; state=Genesis toledot literary frame; controller=File_69 Pass 0 / declared source controls]: 100+290+100=490 — Shem-to-Isaac literal cell
-TL006 [primary; arithmetic fact; scalar/span; state=Genesis toledot literary frame; controller=File_69 Pass 0 / declared source controls]: 100+40=140 — Abraham age when Isaac is 40
-TL007 [primary; arithmetic fact; scalar/span; state=Genesis toledot literary frame; controller=File_69 Pass 0 / declared source controls]: 180−40=140 — Isaac remaining life after wedding
-TL008 [primary; arithmetic fact; scalar/span; state=Genesis toledot literary frame; controller=File_69 Pass 0 / declared source controls]: 420=6×70 — Terah-to-Shemot corridor; years, not persons
+TL001 [primary; arithmetic fact; scalar/span; state=Genesis toledot literary frame; controller=File_69 / declared source controls]: 130=13×10 — Adam age at Seth; core decennial ingress
+TL002 [secondary; arithmetic fact; scalar/span; state=Genesis toledot literary frame; controller=File_69 / declared source controls]: 105=7×15 — Seth age at Enosh; recorded only, not developed
+TL003 [secondary; arithmetic fact; scalar/span; state=Genesis toledot literary frame; controller=File_69 / declared source controls]: 950−600=350 — Noah after-Flood lifespan
+TL004 [secondary; arithmetic fact; scalar/span; state=Genesis toledot literary frame; controller=File_69 / declared source controls]: 350=5×70 — Noah after-Flood span; secondary literary ingress
+TL005 [primary; arithmetic fact; scalar/span; state=Genesis toledot literary frame; controller=File_69 / declared source controls]: 100+290+100=490 — Shem-to-Isaac literal cell
+TL006 [primary; arithmetic fact; scalar/span; state=Genesis toledot literary frame; controller=File_69 / declared source controls]: 100+40=140 — Abraham age when Isaac is 40
+TL007 [primary; arithmetic fact; scalar/span; state=Genesis toledot literary frame; controller=File_69 / declared source controls]: 180−40=140 — Isaac remaining life after wedding
+TL008 [primary; arithmetic fact; scalar/span; state=Genesis toledot literary frame; controller=File_69 / declared source controls]: 420=6×70 — Terah-to-Shemot corridor; years, not persons
 ```
 
 #### A.8.2 `CREATION_6_1_6_1` — Creation prototype and restored-Cainan translation
 
 ```text
-CR001 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 4121−4115=6
-CR002 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 4115−4114=1
-CR003 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 4114−4108=6
-CR004 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 4108−4107=1
-CR005 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 4121−4107=14
-CR006 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 6+1+6+1=14
-CR007 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 4251−4245=6
-CR008 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 4245−4244=1
-CR009 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 4244−4238=6
-CR010 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 4238−4237=1
-CR011 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 4251−4237=14
-CR012 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 4116+130=4246 — Year-6 heads remain distinct from completed boundary table
-CR013 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 4114+130=4244 — Year-6 heads remain distinct from completed boundary table
+CR001 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 / declared source controls]: 4121−4115=6
+CR002 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 / declared source controls]: 4115−4114=1
+CR003 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 / declared source controls]: 4114−4108=6
+CR004 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 / declared source controls]: 4108−4107=1
+CR005 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 / declared source controls]: 4121−4107=14
+CR006 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 / declared source controls]: 6+1+6+1=14
+CR007 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 / declared source controls]: 4251−4245=6
+CR008 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 / declared source controls]: 4245−4244=1
+CR009 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 / declared source controls]: 4244−4238=6
+CR010 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 / declared source controls]: 4238−4237=1
+CR011 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 / declared source controls]: 4251−4237=14
+CR012 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 / declared source controls]: 4116+130=4246 — Year-6 heads remain distinct from completed boundary table
+CR013 [primary; arithmetic fact; scalar/span; state=regular MT Creation; restored-Cainan comparison; controller=File_69 / declared source controls]: 4114+130=4244 — Year-6 heads remain distinct from completed boundary table
 ```
 
 #### A.8.3 `TERAH_DECENNIAL_LADDER` — Principal `6/7→13/14→27/28→41/42` axis
 
 ```text
-TR001 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 2296−2236=60 — +60 Terah/base-Terah birth displacement
-TR002 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 2236−2226=10 — base Terah birth to +60-state firstborn threshold
-TR003 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 2226−2166=60 — firstborn threshold to Abram birth
-TR004 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 2166−2156=10 — Abraham–Sarah age difference
-TR005 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 60+10+60+10=140 — decennial 6+1+6+1
-TR006 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 2296−2166=130 — Noah/Terah/Abram co-registered 13×10 envelope
-TR007 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 2296−2156=140 — Sarah completes 14×10
-TR008 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 205−75=130 — Terah death/call harmonization
-TR009 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 130−70=60 — textual generation of +60 Terah
-TR010 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 205−75−70=60 — same +60 derivation in one equation
-TR011 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 2296−2091=205 — +60 Terah biography
-TR012 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 2236−2031=205 — base Terah biography
-TR013 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 2091−2031=60 — death-coordinate displacement
-TR014 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 2296−2226=70 — 7×10 state
-TR015 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 2296−2026=270 — 27×10 state; Isaac wedding
-TR016 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 2296−2016=280 — 28×10 state; Shem death +60
-TR017 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 2296−1886=410 — 41×10 state; Isaac death
-TR018 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 2296−1876=420 — 42×10 state; Jacob Entry/Nexus
-TR019 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 60=6×10 — local count-state
-TR020 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 70=7×10 — local count-state
-TR021 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 130=13×10 — local count-state
-TR022 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 140=14×10 — local count-state
-TR023 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 270=27×10 — local count-state
-TR024 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 280=28×10 — local count-state
-TR025 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 410=41×10 — local count-state
-TR026 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 420=42×10 — local count-state
-TR027 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 60+10+60+10+130+10+130+10=420 — full eight-step accordion
-TR028 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 140+140+140=420 — triple-14 corridor
-TR029 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 Pass 0 / declared source controls]: 42=14+14+14 — Matthew triple-14 contraction
+TR001 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 2296−2236=60 — +60 Terah/base-Terah birth displacement
+TR002 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 2236−2226=10 — base Terah birth to +60-state firstborn threshold
+TR003 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 2226−2166=60 — firstborn threshold to Abram birth
+TR004 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 2166−2156=10 — Abraham–Sarah age difference
+TR005 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 60+10+60+10=140 — decennial 6+1+6+1
+TR006 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 2296−2166=130 — Noah/Terah/Abram co-registered 13×10 envelope
+TR007 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 2296−2156=140 — Sarah completes 14×10
+TR008 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 205−75=130 — Terah death/call harmonization
+TR009 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 130−70=60 — textual generation of +60 Terah
+TR010 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 205−75−70=60 — same +60 derivation in one equation
+TR011 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 2296−2091=205 — +60 Terah biography
+TR012 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 2236−2031=205 — base Terah biography
+TR013 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 2091−2031=60 — death-coordinate displacement
+TR014 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 2296−2226=70 — 7×10 state
+TR015 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 2296−2026=270 — 27×10 state; Isaac wedding
+TR016 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 2296−2016=280 — 28×10 state; Shem death +60
+TR017 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 2296−1886=410 — 41×10 state; Isaac death
+TR018 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 2296−1876=420 — 42×10 state; Jacob Entry/Nexus
+TR019 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 60=6×10 — local count-state
+TR020 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 70=7×10 — local count-state
+TR021 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 130=13×10 — local count-state
+TR022 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 140=14×10 — local count-state
+TR023 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 270=27×10 — local count-state
+TR024 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 280=28×10 — local count-state
+TR025 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 410=41×10 — local count-state
+TR026 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 420=42×10 — local count-state
+TR027 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 60+10+60+10+130+10+130+10=420 — full eight-step accordion
+TR028 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 140+140+140=420 — triple-14 corridor
+TR029 [primary; arithmetic fact; scalar/span; state=unshifted +60/base Terah regular-MT field; controller=File_69 / declared source controls]: 42=14+14+14 — Matthew triple-14 contraction
 ```
 
 #### A.8.4 `NOAH_SHEM_VARIANT_GRID` — `+60/+130` co-registration and `130→140` ingress
 
 ```text
-NS001 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 2296−2236=60 — Noah death variant row
-NS002 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 2236−2166=70 — difference of +130 and +60 operators
-NS003 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 2166−2106=60 — Noah death variant row
-NS004 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 2296−2106=190 — full Noah variant width
-NS005 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 60+70+60=190 — Noah row interval signature
-NS006 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 2146−2086=60 — Shem death variant row
-NS007 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 2086−2016=70 — difference of +130 and +60 operators
-NS008 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 2016−1956=60 — Shem death variant row
-NS009 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 2146−1956=190 — full Shem variant width
-NS010 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 60+70+60=190 — Shem row interval signature
-NS011 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 2296−2146=150 — Noah/Shem corresponding state
-NS012 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 2236−2086=150 — Noah/Shem corresponding state
-NS013 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 2166−2016=150 — Noah/Shem corresponding state
-NS014 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 2106−1956=150 — Noah/Shem corresponding state
-NS015 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 60+130=190 — Cartesian toggle maximum
-NS016 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 2296−2166=130 — Noah overlay 60+70
-NS017 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 60+70=130 — Noah overlay anatomy
-NS018 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 60+10+60=130 — Terah household resolves the 70
-NS019 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 60+10+60+10=140 — Sarah completion
-NS020 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 Pass 0 / declared source controls]: 140−130=10 — 13→14 completion increment
+NS001 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 2296−2236=60 — Noah death variant row
+NS002 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 2236−2166=70 — difference of +130 and +60 operators
+NS003 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 2166−2106=60 — Noah death variant row
+NS004 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 2296−2106=190 — full Noah variant width
+NS005 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 60+70+60=190 — Noah row interval signature
+NS006 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 2146−2086=60 — Shem death variant row
+NS007 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 2086−2016=70 — difference of +130 and +60 operators
+NS008 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 2016−1956=60 — Shem death variant row
+NS009 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 2146−1956=190 — full Shem variant width
+NS010 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 60+70+60=190 — Shem row interval signature
+NS011 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 2296−2146=150 — Noah/Shem corresponding state
+NS012 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 2236−2086=150 — Noah/Shem corresponding state
+NS013 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 2166−2016=150 — Noah/Shem corresponding state
+NS014 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 2106−1956=150 — Noah/Shem corresponding state
+NS015 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 60+130=190 — Cartesian toggle maximum
+NS016 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 2296−2166=130 — Noah overlay 60+70
+NS017 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 60+70=130 — Noah overlay anatomy
+NS018 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 60+10+60=130 — Terah household resolves the 70
+NS019 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 60+10+60+10=140 — Sarah completion
+NS020 [primary; arithmetic fact; scalar/span; state=regular +60 Terah / +130 Cainan variant overlay; controller=File_69 / declared source controls]: 140−130=10 — 13→14 completion increment
 ```
 
 #### A.8.5 `ABRAHAM_SARAH_ISAAC_ENTRY` — Isaac center, `270/280/290` matrix, and Creation links
 
 ```text
-AI001 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 2166−2026=140 — Abraham birth to Isaac wedding
-AI002 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 2026−1886=140 — Isaac wedding to Isaac death
-AI003 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 2156−2016=140 — Sarah birth to Shem death +60
-AI004 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 2016−1876=140 — Shem death +60 to Entry
-AI005 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 2166−1886=280 — Abraham birth to Isaac death
-AI006 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 2156−1876=280 — Sarah birth to Entry
-AI007 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 2156−1886=270 — Sarah birth to Isaac death
-AI008 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 2166−1876=290 — Abraham birth to Entry
-AI009 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 270=130+140 — 13+14 at 10-year resolution
-AI010 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 280=140+140 — 14+14 at 10-year resolution
-AI011 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 290=140+10+140 — 14+1+14 at 10-year resolution
-AI012 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 2026−1991=35 — wedding to Abraham death
-AI013 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 1991−1956=35 — Abraham death to base Shem death
-AI014 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 1956−1886=70 — base Shem death to Isaac death
-AI015 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 35+35+70=140 — wedding-to-death decomposition
-AI016 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 2026−1956=70 — first 70 of Isaac post-wedding life
-AI017 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 2026−2016=10 — wedding to +60 Shem death
-AI018 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 2016−1886=130 — +60 Shem death to Isaac death
-AI019 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 10+130=140 — alternative 70/130 weave
-AI020 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 100+40=140 — Abraham age at wedding
-AI021 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 140+35=175 — Abraham age at death
-AI022 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 180−40=140 — Isaac remaining life
-AI023 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 2166−1991=175 — Abraham lifespan
-AI024 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 2006−1876=130 — Jacob textual age at Entry
-AI025 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 4116−2166=1950 — Creation Year-6 to Abraham
-AI026 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 1950=15×130 — 70/130 weave
-AI027 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 4116−2156=1960 — Creation Year-6 to Sarah
-AI028 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 1960=28×70 — File_69 28-volume
-AI029 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 Pass 0 / declared source controls]: 1960=4×490 — four Danielic weeks
+AI001 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 2166−2026=140 — Abraham birth to Isaac wedding
+AI002 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 2026−1886=140 — Isaac wedding to Isaac death
+AI003 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 2156−2016=140 — Sarah birth to Shem death +60
+AI004 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 2016−1876=140 — Shem death +60 to Entry
+AI005 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 2166−1886=280 — Abraham birth to Isaac death
+AI006 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 2156−1876=280 — Sarah birth to Entry
+AI007 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 2156−1886=270 — Sarah birth to Isaac death
+AI008 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 2166−1876=290 — Abraham birth to Entry
+AI009 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 270=130+140 — 13+14 at 10-year resolution
+AI010 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 280=140+140 — 14+14 at 10-year resolution
+AI011 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 290=140+10+140 — 14+1+14 at 10-year resolution
+AI012 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 2026−1991=35 — wedding to Abraham death
+AI013 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 1991−1956=35 — Abraham death to base Shem death
+AI014 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 1956−1886=70 — base Shem death to Isaac death
+AI015 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 35+35+70=140 — wedding-to-death decomposition
+AI016 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 2026−1956=70 — first 70 of Isaac post-wedding life
+AI017 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 2026−2016=10 — wedding to +60 Shem death
+AI018 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 2016−1886=130 — +60 Shem death to Isaac death
+AI019 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 10+130=140 — alternative 70/130 weave
+AI020 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 100+40=140 — Abraham age at wedding
+AI021 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 140+35=175 — Abraham age at death
+AI022 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 180−40=140 — Isaac remaining life
+AI023 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 2166−1991=175 — Abraham lifespan
+AI024 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 2006−1876=130 — Jacob textual age at Entry
+AI025 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 4116−2166=1950 — Creation Year-6 to Abraham
+AI026 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 1950=15×130 — 70/130 weave
+AI027 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 4116−2156=1960 — Creation Year-6 to Sarah
+AI028 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 1960=28×70 — File_69 28-volume
+AI029 [primary; arithmetic fact; scalar/span; state=regular MT biographical/event nodes; controller=File_69 / declared source controls]: 1960=4×490 — four Danielic weeks
 ```
 
 #### A.8.6 `GENERATION_COUNT_GRAMMAR` — `7|13/14|6`, seam allocation, and Matthew count states
 
 ```text
-GC001 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 Pass 0 / declared source controls]: 7+13+6=26 — without second Cainan
-GC002 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 Pass 0 / declared source controls]: 7+14+6=27 — with second Cainan
-GC003 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 Pass 0 / declared source controls]: 7+6+6+7=26 — four-flank no-Cainan allocation
-GC004 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 Pass 0 / declared source controls]: 7+7+6+7=27 — retained Cainan; 14|13 allocation
-GC005 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 Pass 0 / declared source controls]: 7+6+7+7=27 — retained Cainan; 13|14 allocation
-GC006 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 Pass 0 / declared source controls]: 13+14=27 — internal orientation
-GC007 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 Pass 0 / declared source controls]: 14+13=27 — external orientation
-GC008 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 Pass 0 / declared source controls]: 14+14=28 — completed double-14
-GC009 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 Pass 0 / declared source controls]: 14+13+14=41 — Matthew undoubled
-GC010 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 Pass 0 / declared source controls]: 14+14+14=42 — Matthew declared
+GC001 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 / declared source controls]: 7+13+6=26 — without second Cainan
+GC002 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 / declared source controls]: 7+14+6=27 — with second Cainan
+GC003 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 / declared source controls]: 7+6+6+7=26 — four-flank no-Cainan allocation
+GC004 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 / declared source controls]: 7+7+6+7=27 — retained Cainan; 14|13 allocation
+GC005 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 / declared source controls]: 7+6+7+7=27 — retained Cainan; 13|14 allocation
+GC006 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 / declared source controls]: 13+14=27 — internal orientation
+GC007 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 / declared source controls]: 14+13=27 — external orientation
+GC008 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 / declared source controls]: 14+14=28 — completed double-14
+GC009 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 / declared source controls]: 14+13+14=41 — Matthew undoubled
+GC010 [primary; arithmetic fact; scalar/span; state=Adam–Moses / Matthew count states; controller=File_69 / declared source controls]: 14+14+14=42 — Matthew declared
 ```
 
 #### A.8.7 `CAINAN_CROSS_MODAL_SEAL` — Cumulative/regular `460` and `2300` interface
 
 ```text
-CX001 [primary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 Pass 0 / declared source controls]: 4851−4391=460 — cumulative Cainan lifespan lower endpoints
-CX002 [primary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 Pass 0 / declared source controls]: 2551−2091=460 — regular Cainan lifespan
-CX003 [primary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 Pass 0 / declared source controls]: 4851−2551=2300 — birth-form transfer
-CX004 [primary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 Pass 0 / declared source controls]: 4391−2091=2300 — death-form transfer
-CX005 [primary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 Pass 0 / declared source controls]: 2300=5×460 — Daniel 8 / sanctuary scalar by File_16/File_22
-CX006 [secondary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 Pass 0 / declared source controls]: 2151−2091=60 — Cainan death with/without +60 Terah
-CX007 [secondary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 Pass 0 / declared source controls]: 2091−2031=60 — Terah death with/without +60
-CX008 [secondary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 Pass 0 / declared source controls]: 2151−2031=120 — symmetric death envelope
-CX009 [secondary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 Pass 0 / declared source controls]: 2091−2081=10 — author-designated Covenant-of-Pieces continuation
-CX010 [secondary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 Pass 0 / declared source controls]: 2151−2081=70 — 60+10 local completion
-CX011 [secondary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 Pass 0 / declared source controls]: 60+10=70 — local completion anatomy
+CX001 [primary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 / declared source controls]: 4851−4391=460 — cumulative Cainan lifespan lower endpoints
+CX002 [primary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 / declared source controls]: 2551−2091=460 — regular Cainan lifespan
+CX003 [primary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 / declared source controls]: 4851−2551=2300 — birth-form transfer
+CX004 [primary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 / declared source controls]: 4391−2091=2300 — death-form transfer
+CX005 [primary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 / declared source controls]: 2300=5×460 — Daniel 8 / sanctuary scalar by File_16/File_22
+CX006 [secondary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 / declared source controls]: 2151−2091=60 — Cainan death with/without +60 Terah
+CX007 [secondary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 / declared source controls]: 2091−2031=60 — Terah death with/without +60
+CX008 [secondary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 / declared source controls]: 2151−2031=120 — symmetric death envelope
+CX009 [secondary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 / declared source controls]: 2091−2081=10 — author-designated Covenant-of-Pieces continuation
+CX010 [secondary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 / declared source controls]: 2151−2081=70 — 60+10 local completion
+CX011 [secondary; arithmetic fact; scalar/span; state=cumulative +460 / regular +130-plus-lifespan interface; controller=File_69 / declared source controls]: 60+10=70 — local completion anatomy
 ```
 
 #### A.8.8 `CREATION_JACOB_2300_RECTANGLE` — Creation-to-Jacob bilateral `2300/130` field
 
 ```text
-MR001 [secondary; arithmetic fact; scalar/span; state=regular Creation/Jacob comparison; File_16 dependency; controller=File_69 Pass 0 / declared source controls]: 4306−2006=2300 — restored-Cainan +60 Creation-side to Jacob birth
-MR002 [secondary; arithmetic fact; scalar/span; state=regular Creation/Jacob comparison; File_16 dependency; controller=File_69 Pass 0 / declared source controls]: 4176−1876=2300 — +60 Creation-side to Entry
-MR003 [secondary; arithmetic fact; scalar/span; state=regular Creation/Jacob comparison; File_16 dependency; controller=File_69 Pass 0 / declared source controls]: 4306−4176=130 — Cainan vertical
-MR004 [secondary; arithmetic fact; scalar/span; state=regular Creation/Jacob comparison; File_16 dependency; controller=File_69 Pass 0 / declared source controls]: 2006−1876=130 — Jacob textual vertical
-MR005 [secondary; arithmetic fact; scalar/span; state=regular Creation/Jacob comparison; File_16 dependency; controller=File_69 Pass 0 / declared source controls]: 4306−1876=2430 — crossed upper-to-lower
-MR006 [secondary; arithmetic fact; scalar/span; state=regular Creation/Jacob comparison; File_16 dependency; controller=File_69 Pass 0 / declared source controls]: 4176−2006=2170 — crossed lower-to-upper
-MR007 [secondary; arithmetic fact; scalar/span; state=regular Creation/Jacob comparison; File_16 dependency; controller=File_69 Pass 0 / declared source controls]: 2430=2300+130 — upper crossed anatomy
-MR008 [secondary; arithmetic fact; scalar/span; state=regular Creation/Jacob comparison; File_16 dependency; controller=File_69 Pass 0 / declared source controls]: 2170=2300−130 — lower crossed anatomy
+MR001 [secondary; arithmetic fact; scalar/span; state=regular Creation/Jacob comparison; File_16 dependency; controller=File_69 / declared source controls]: 4306−2006=2300 — restored-Cainan +60 Creation-side to Jacob birth
+MR002 [secondary; arithmetic fact; scalar/span; state=regular Creation/Jacob comparison; File_16 dependency; controller=File_69 / declared source controls]: 4176−1876=2300 — +60 Creation-side to Entry
+MR003 [secondary; arithmetic fact; scalar/span; state=regular Creation/Jacob comparison; File_16 dependency; controller=File_69 / declared source controls]: 4306−4176=130 — Cainan vertical
+MR004 [secondary; arithmetic fact; scalar/span; state=regular Creation/Jacob comparison; File_16 dependency; controller=File_69 / declared source controls]: 2006−1876=130 — Jacob textual vertical
+MR005 [secondary; arithmetic fact; scalar/span; state=regular Creation/Jacob comparison; File_16 dependency; controller=File_69 / declared source controls]: 4306−1876=2430 — crossed upper-to-lower
+MR006 [secondary; arithmetic fact; scalar/span; state=regular Creation/Jacob comparison; File_16 dependency; controller=File_69 / declared source controls]: 4176−2006=2170 — crossed lower-to-upper
+MR007 [secondary; arithmetic fact; scalar/span; state=regular Creation/Jacob comparison; File_16 dependency; controller=File_69 / declared source controls]: 2430=2300+130 — upper crossed anatomy
+MR008 [secondary; arithmetic fact; scalar/span; state=regular Creation/Jacob comparison; File_16 dependency; controller=File_69 / declared source controls]: 2170=2300−130 — lower crossed anatomy
 ```
 
 #### A.8.9 `SHEM_ISAAC_MODULE1` — Shem–Isaac `490`, overlapping `390`, and restored-Cainan companion
 
 ```text
-SI001 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 2556−2456=100 — Shem to Arphaxad
-SI002 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 2456−2166=290 — Arphaxad to Abraham
-SI003 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 2166−2066=100 — Abraham to Isaac
-SI004 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 100+290+100=490 — literal Shem-to-Isaac cell
-SI005 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 2556−2066=490 — literal total
-SI006 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 2556−2166=390 — left overlapping arm
-SI007 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 2456−2066=390 — right overlapping arm
-SI008 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 390=3×130 — 130 scalar arm
-SI009 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 100+390=490 — left closure
-SI010 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 390+100=490 — right closure
-SI011 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 2686−2586=100 — restored-Cainan Shem to Arphaxad
-SI012 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 2586−2166=420 — restored-Cainan center
-SI013 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 420=6×70 — six ordinary generations
-SI014 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 2166−2066=100 — Abraham to Isaac unchanged
-SI015 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 100+420+100=620 — restored-Cainan whole
-SI016 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 2686−2166=520 — left restored arm
-SI017 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 2586−2066=520 — right restored arm
-SI018 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 520=4×130 — restored arm scalar
-SI019 [secondary; arithmetic fact; scalar/span; state=parallel regular Year-6-to-Shem trunk; restored-Cainan state; Gear labels remain node-distinct; controller=File_69 Pass 0 / declared source controls]: 4246−2686=1560 — restored-Cainan Year-6 head to restored-Cainan Shem
-SI020 [secondary; arithmetic fact; scalar/span; state=parallel regular Year-6-to-Shem trunk; no-Cainan state; Gear labels remain node-distinct; controller=File_69 Pass 0 / declared source controls]: 4116−2556=1560 — base Year-6 head to no-Cainan Shem
-SI021 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 Pass 0 / declared source controls]: 1560=12×130 — invariant trunk
+SI001 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 / declared source controls]: 2556−2456=100 — Shem to Arphaxad
+SI002 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 / declared source controls]: 2456−2166=290 — Arphaxad to Abraham
+SI003 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 / declared source controls]: 2166−2066=100 — Abraham to Isaac
+SI004 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 / declared source controls]: 100+290+100=490 — literal Shem-to-Isaac cell
+SI005 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 / declared source controls]: 2556−2066=490 — literal total
+SI006 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 / declared source controls]: 2556−2166=390 — left overlapping arm
+SI007 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 / declared source controls]: 2456−2066=390 — right overlapping arm
+SI008 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 / declared source controls]: 390=3×130 — 130 scalar arm
+SI009 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 / declared source controls]: 100+390=490 — left closure
+SI010 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 / declared source controls]: 390+100=490 — right closure
+SI011 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 / declared source controls]: 2686−2586=100 — restored-Cainan Shem to Arphaxad
+SI012 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 / declared source controls]: 2586−2166=420 — restored-Cainan center
+SI013 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 / declared source controls]: 420=6×70 — six ordinary generations
+SI014 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 / declared source controls]: 2166−2066=100 — Abraham to Isaac unchanged
+SI015 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 / declared source controls]: 100+420+100=620 — restored-Cainan whole
+SI016 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 / declared source controls]: 2686−2166=520 — left restored arm
+SI017 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 / declared source controls]: 2586−2066=520 — right restored arm
+SI018 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 / declared source controls]: 520=4×130 — restored arm scalar
+SI019 [secondary; arithmetic fact; scalar/span; state=parallel regular Year-6-to-Shem trunk; restored-Cainan state; Gear labels remain node-distinct; controller=File_69 / declared source controls]: 4246−2686=1560 — restored-Cainan Year-6 head to restored-Cainan Shem
+SI020 [secondary; arithmetic fact; scalar/span; state=parallel regular Year-6-to-Shem trunk; no-Cainan state; Gear labels remain node-distinct; controller=File_69 / declared source controls]: 4116−2556=1560 — base Year-6 head to no-Cainan Shem
+SI021 [secondary; arithmetic fact; scalar/span; state=regular MT Gear-1 / restored-Cainan comparison; controller=File_69 / declared source controls]: 1560=12×130 — invariant trunk
 ```
 
 #### A.8.10 `ENOCH_MODULE1_SECONDARY` — Secondary regular/cumulative Enoch corroboration with appendix-only Gear/intersection controls
 
 ```text
-CR014 [appendix-only; arithmetic fact; scalar/span; state=regular restored-Cainan Gear-3 Enoch co-registration; Year-6-head label remains node-distinct; controller=File_69 Pass 0 / declared source controls]: 4246−4239=7 — Gear-3 Creation final-seven rail; same 4246 label also functions as a restored-Cainan Year-6 head under a different node class
-EN001 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 4246−3266=980 — restored-Cainan Gear-3 corresponding heads
-EN002 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 4239−3259=980 — restored-Cainan Gear-3 corresponding tails
-EN003 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 3266−3259=7 — Enoch final-seven rail
-EN004 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 4246−3259=987 — full Gear-3 regular outer envelope
-EN005 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 987=7+980 — regular Creation-to-Enoch anatomy
-EN006 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 980=2×490 — regular completed body
-EN007 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 4116−3136=980 — no-Cainan corresponding head
-EN008 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 3136−3129=7 — no-Cainan final-seven rail
-EN009 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 4176−3196=980 — +60 Terah, no-Cainan head
-EN010 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 3196−3189=7 — +60 Terah, no-Cainan tail
-EN011 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 3266−2006=1260 — Enoch head to Jacob birth
-EN012 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 3136−1876=1260 — no-Cainan Enoch head to Entry
-EN013 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 4246−4116=130 — Cainan vertical
-EN014 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 3266−3136=130 — Cainan vertical
-EN015 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 2006−1876=130 — Jacob age vertical
-EN016 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 4246−2006=2240 — upper full row
-EN017 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 4116−1876=2240 — lower full row
-EN018 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 2240=32×70 — full row scalar
-EN019 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 980+280=1260 — Module 2 nested within Module 1
-EN020 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 1260=18×70 — genealogical/prophetic scalar
-EN021 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 1260=3.5×360 — half-week scalar
-EN022 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 1260=(7×360)/2 — half of seven prophetic years
-EN023 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 3266−2876=390 — regular head to schematic Enoch closure head
-EN024 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 3366−3266=100 — schematic Creation head to regular head
-EN025 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 100+390=490 — Enoch-side Isaac grammar
-EN026 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 3366−2876=490 — schematic week
-EN027 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 5880=12×490 — cumulative completed body
-EN028 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 5880=6×980 — sixfold expansion of completed body
-EN029 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 5887=7+5880 — cumulative outer envelope
-EN030 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 14466−3266=11200 — restored-Cainan cumulative Adam/Year-6 Moses-side node to regular Enoch head
-EN031 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 11200=160×70 — 70-scalar
-EN032 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 14466−3196=11270 — restored-Cainan cumulative Adam/Year-6 Moses-side node to the +60-Terah no-Cainan Enoch head
-EN033 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 11270=23×490 — Key-of-23 week scalar
-EN034 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 14471−3271=11200 — upper envelope component
-EN035 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 14464−3264=11200 — lower envelope component
-EN036 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 8585−4245=4340 — actual lower-endpoint bridge
-EN037 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 8584−4244=4340 — completed lower-endpoint bridge
-EN038 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 4340=62×70 — 62-generation scalar
-EN039 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 8585−4175=4410 — no Cainan +60 Terah comparison
-EN040 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 8584−4174=4410 — completed companion
-EN041 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 4410=63×70 — 63-generation scalar
-EN042 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 4340+980=5320 — 76×70
-EN043 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 5320=76×70 — corresponding-boundary Lukan count
-EN044 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 4410+980=5390 — 77×70
-EN045 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 Pass 0 / declared source controls]: 5390=77×70 — full-outer Lukan count
-EN046 [secondary; arithmetic fact; scalar/span; state=regular restored-Cainan Gear-2 Enoch co-registration; controller=File_11 / File_18 / File_69 Independent Pass 2]: 4244−3264=980 — Gear-2 corresponding heads
-EN047 [secondary; arithmetic fact; scalar/span; state=regular restored-Cainan Gear-2 Enoch co-registration; controller=File_11 / File_18 / File_69 Independent Pass 2]: 4237−3257=980 — Gear-2 corresponding tails
-EN048 [secondary; arithmetic fact; scalar/span; state=regular restored-Cainan Gear-2 Enoch co-registration; controller=File_11 / File_18 / File_69 Independent Pass 2]: 3264−3257=7 — Gear-2 Enoch final-seven rail
-EN049 [secondary; arithmetic fact; scalar/span; state=regular restored-Cainan Gear-2 Enoch co-registration; controller=File_11 / File_18 / File_69 Independent Pass 2]: 4244−3257=987 — Gear-2 outer envelope
-EN050 [secondary; arithmetic fact; Gear displacement; state=Gear-2 / Gear-3 regular restored-Cainan co-registration; controller=File_11 / File_69 Independent Pass 2]: 4246−4244=2 — Creation-side Gear-3 extension beyond Gear 2
-EN051 [secondary; arithmetic fact; Gear displacement; state=Gear-2 / Gear-3 regular restored-Cainan co-registration; controller=File_11 / File_69 Independent Pass 2]: 3266−3264=2 — Enoch-head Gear-3 extension beyond Gear 2
-EN052 [secondary; arithmetic fact; Gear displacement; state=Gear-2 / Gear-3 regular restored-Cainan co-registration; controller=File_11 / File_69 Independent Pass 2]: 3259−3257=2 — Enoch-close Gear-3 extension beyond Gear 2
+CR014 [appendix-only; arithmetic fact; scalar/span; state=regular restored-Cainan Gear-3 Enoch co-registration; Year-6-head label remains node-distinct; controller=File_69 / declared source controls]: 4246−4239=7 — Gear-3 Creation final-seven rail; same 4246 label also functions as a restored-Cainan Year-6 head under a different node class
+EN001 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 4246−3266=980 — restored-Cainan Gear-3 corresponding heads
+EN002 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 4239−3259=980 — restored-Cainan Gear-3 corresponding tails
+EN003 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 3266−3259=7 — Enoch final-seven rail
+EN004 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 4246−3259=987 — full Gear-3 regular outer envelope
+EN005 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 987=7+980 — regular Creation-to-Enoch anatomy
+EN006 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 980=2×490 — regular completed body
+EN007 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 4116−3136=980 — no-Cainan corresponding head
+EN008 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 3136−3129=7 — no-Cainan final-seven rail
+EN009 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 4176−3196=980 — +60 Terah, no-Cainan head
+EN010 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 3196−3189=7 — +60 Terah, no-Cainan tail
+EN011 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 3266−2006=1260 — Enoch head to Jacob birth
+EN012 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 3136−1876=1260 — no-Cainan Enoch head to Entry
+EN013 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 4246−4116=130 — Cainan vertical
+EN014 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 3266−3136=130 — Cainan vertical
+EN015 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 2006−1876=130 — Jacob age vertical
+EN016 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 4246−2006=2240 — upper full row
+EN017 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 4116−1876=2240 — lower full row
+EN018 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 2240=32×70 — full row scalar
+EN019 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 980+280=1260 — Module 2 nested within Module 1
+EN020 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 1260=18×70 — genealogical/prophetic scalar
+EN021 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 1260=3.5×360 — half-week scalar
+EN022 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 1260=(7×360)/2 — half of seven prophetic years
+EN023 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 3266−2876=390 — regular head to schematic Enoch closure head
+EN024 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 3366−3266=100 — schematic Creation head to regular head
+EN025 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 100+390=490 — Enoch-side Isaac grammar
+EN026 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 3366−2876=490 — schematic week
+EN027 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 5880=12×490 — cumulative completed body
+EN028 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 5880=6×980 — sixfold expansion of completed body
+EN029 [secondary; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 5887=7+5880 — cumulative outer envelope
+EN030 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 14466−3266=11200 — restored-Cainan cumulative Adam/Year-6 Moses-side node to regular Enoch head
+EN031 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 11200=160×70 — 70-scalar
+EN032 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 14466−3196=11270 — restored-Cainan cumulative Adam/Year-6 Moses-side node to the +60-Terah no-Cainan Enoch head
+EN033 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 11270=23×490 — Key-of-23 week scalar
+EN034 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 14471−3271=11200 — upper envelope component
+EN035 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 14464−3264=11200 — lower envelope component
+EN036 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 8585−4245=4340 — actual lower-endpoint bridge
+EN037 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 8584−4244=4340 — completed lower-endpoint bridge
+EN038 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 4340=62×70 — 62-generation scalar
+EN039 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 8585−4175=4410 — no Cainan +60 Terah comparison
+EN040 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 8584−4174=4410 — completed companion
+EN041 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 4410=63×70 — 63-generation scalar
+EN042 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 4340+980=5320 — 76×70
+EN043 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 5320=76×70 — corresponding-boundary Lukan count
+EN044 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 4410+980=5390 — 77×70
+EN045 [appendix-only; arithmetic fact; scalar/span; state=regular/cumulative Enoch comparison; declared Gear and variant required; controller=File_69 / declared source controls]: 5390=77×70 — full-outer Lukan count
+EN046 [secondary; arithmetic fact; scalar/span; state=regular restored-Cainan Gear-2 Enoch co-registration; controller=File_11 / File_18 / File_69]: 4244−3264=980 — Gear-2 corresponding heads
+EN047 [secondary; arithmetic fact; scalar/span; state=regular restored-Cainan Gear-2 Enoch co-registration; controller=File_11 / File_18 / File_69]: 4237−3257=980 — Gear-2 corresponding tails
+EN048 [secondary; arithmetic fact; scalar/span; state=regular restored-Cainan Gear-2 Enoch co-registration; controller=File_11 / File_18 / File_69]: 3264−3257=7 — Gear-2 Enoch final-seven rail
+EN049 [secondary; arithmetic fact; scalar/span; state=regular restored-Cainan Gear-2 Enoch co-registration; controller=File_11 / File_18 / File_69]: 4244−3257=987 — Gear-2 outer envelope
+EN050 [secondary; arithmetic fact; Gear displacement; state=Gear-2 / Gear-3 regular restored-Cainan co-registration; controller=File_11 / File_69]: 4246−4244=2 — Creation-side Gear-3 extension beyond Gear 2
+EN051 [secondary; arithmetic fact; Gear displacement; state=Gear-2 / Gear-3 regular restored-Cainan co-registration; controller=File_11 / File_69]: 3266−3264=2 — Enoch-head Gear-3 extension beyond Gear 2
+EN052 [secondary; arithmetic fact; Gear displacement; state=Gear-2 / Gear-3 regular restored-Cainan co-registration; controller=File_11 / File_69]: 3259−3257=2 — Enoch-close Gear-3 extension beyond Gear 2
 ```
 
 #### A.8.11 `MINUS_215_QUARANTINE` — Mathematically valid whole-system translation shadow; non-executed in the principal proof
 
 ```text
-Q21501 [quarantined; conditional arithmetic fact; uniform translation shadow; state=−215 whole-system translation; inactive in principal proof; controller=File_69 Pass 0 / declared source controls]: 2296−215=2081 — uniform shifted Terah birth; not active core
-Q21502 [quarantined; conditional arithmetic fact; uniform translation shadow; state=−215 whole-system translation; inactive in principal proof; controller=File_69 Pass 0 / declared source controls]: 2091−215=1876 — uniform shifted Terah death/call; not active core
-Q21503 [quarantined; conditional arithmetic fact; uniform translation shadow; state=−215 whole-system translation; inactive in principal proof; controller=File_69 Pass 0 / declared source controls]: 2236−215=2021 — uniform shifted base-Terah birth; not active core
-Q21504 [quarantined; conditional arithmetic fact; uniform translation shadow; state=−215 whole-system translation; inactive in principal proof; controller=File_69 Pass 0 / declared source controls]: 2031−215=1816 — uniform shifted base-Terah death; not active core
-Q21505 [quarantined; conditional arithmetic fact; uniform translation shadow; state=−215 whole-system translation; inactive in principal proof; controller=File_69 Pass 0 / declared source controls]: 2296−1876=420 — outer corridor arithmetic remains active, but not decomposed as a core 205+215 mechanism
-Q21506 [quarantined; conditional arithmetic fact; uniform translation shadow; state=−215 whole-system translation; inactive in principal proof; controller=File_69 Pass 0 / declared source controls]: 205+215=420 — translation-shadow decomposition only
+Q21501 [quarantined; conditional arithmetic fact; uniform translation shadow; state=−215 whole-system translation; inactive in principal proof; controller=File_69 / declared source controls]: 2296−215=2081 — uniform shifted Terah birth; not active core
+Q21502 [quarantined; conditional arithmetic fact; uniform translation shadow; state=−215 whole-system translation; inactive in principal proof; controller=File_69 / declared source controls]: 2091−215=1876 — uniform shifted Terah death/call; not active core
+Q21503 [quarantined; conditional arithmetic fact; uniform translation shadow; state=−215 whole-system translation; inactive in principal proof; controller=File_69 / declared source controls]: 2236−215=2021 — uniform shifted base-Terah birth; not active core
+Q21504 [quarantined; conditional arithmetic fact; uniform translation shadow; state=−215 whole-system translation; inactive in principal proof; controller=File_69 / declared source controls]: 2031−215=1816 — uniform shifted base-Terah death; not active core
+Q21505 [quarantined; conditional arithmetic fact; uniform translation shadow; state=−215 whole-system translation; inactive in principal proof; controller=File_69 / declared source controls]: 2296−1876=420 — outer corridor arithmetic remains active, but not decomposed as a core 205+215 mechanism
+Q21506 [quarantined; conditional arithmetic fact; uniform translation shadow; state=−215 whole-system translation; inactive in principal proof; controller=File_69 / declared source controls]: 205+215=420 — translation-shadow decomposition only
 ```
 
 ## Appendix B. Compact master tables
@@ -7738,36 +7700,19 @@ Gear displacement: 4246−4244=3266−3264=3259−3257=2.
 | Cainan–Shelah seam | `13\|14 ↔ 14\|13` | attribution clutch |
 | Quarantined shadow | uniform `−215` Terah translations | arithmetic record only; not principal proof |
 
-## Appendix C. Finalization State, Completed Downstream Updates, and Revision Log
+## Appendix C. Cross-file dependencies and limits
 
-### C.1 Finalization and inherited completed work
-
-Author-invoked Finalization and the full post-final pressure test are complete for the August 18 integrated source.
-
-The prior Final's downstream package remains preserved as source history:
-
-- State Vocabulary Register v1.41 and Restart Capsule v11.40 registration of the inherited `28` File_69 guards;
-- thirteen bounded reciprocal-source replacements under eight registered reciprocal guards;
-- pointer-only Style Guide v2.5 and Project Procedures v3.5 synchronization;
-- Publication Manifest v22 CSV/XLSX;
-- raw-source index, sitemap, File Index insertion, Publication Manifest page update, File_69 WordPress landing source, static HTML, deployment runbook, external-capture URL list, release inventory, and checksums.
-
-Those artifacts describe the August 17 Final. They remain historically valid but are not current publication outputs for the August 18 Final and require bounded regeneration before publication.
-
-### C.2 Completed downstream updates
-
-The bounded downstream sequence is complete for the August 18 Final:
+### C.1 Reciprocal references
 
 1. `File_43` and `File_54` register Matthew's `14|13|14=41`, Jeconiah-completed `14|14|14=42`, the `62/63` non-collapse, and the `2806/2876` and `2888/2960 BC` head distinctions by dependency only.
 2. `File_09` and `File_13` register the covenant-datum `6|7|8` state, phase-forwarded Abraham pairs, and crossed `5670/5832` Mirror coordinate-completions without converting them into ordinary civil spans.
 3. `File_18`, `File_25`, `File_29`, and `File_53` register the Jeconiah `70+840=910` checksum and the bounded Jeconiah / second-Cainan count-clutch analogy while preserving all source, chronology, and claim-status distinctions.
 4. `File_05`, `File_06`, `File_14`, and `File_15` register the `1406/1446/1448/1486 BC` center matrix and preserve the historical / primary / companion hierarchy.
 5. `File_68` registers the Matthean `14|13|14` microcosm, the `81=3×27` covenant-Mirror fields, and the slot–rail Mosaic center theorem as downstream File_69 results only.
-6. State Vocabulary Register v1.42 and Restart Capsule v11.41 register the new File_69 states, all `36` File_69 Machine Guards, and the five new reciprocal-routing guards. No generated coordinate is promoted to the Primary-anchor inventory.
-7. Publication Manifest v23 and the associated raw-source index, sitemap, landing/static HTML, File Index snippets, Publication Manifest page, release inventory, checksums, and deployment runbook are regenerated from the canonical August 18 Final.
-8. Repository Change Archive v1.51 records the thematic reopening, Pass 2 Verification, Finalization, full post-final pressure test, control registration, affected-only reciprocal refresh, and publication regeneration while preserving v1.50 byte-for-byte as its suffix.
 
-The reciprocal package contains exactly the thirteen affected files named above. Files 12, 17, 20, and 22 are intentionally excluded because the August 18 information does not require changing their existing reciprocal controls.
+### C.2 Anchor status
+
+The cross-references leave Primary-anchor status unchanged.
 
 ### C.3 Deliberately bounded items
 
@@ -7786,117 +7731,6 @@ The reciprocal package contains exactly the thirteen affected files named above.
 - `5670/5832` are phase-resolved Mirror coordinate-completions, not ordinary civil chronology.
 - `1448 BC` is a strict companion center, not a replacement Exodus or Conquest date.
 - `71` is the arithmetic midpoint between `70/72`, not an authorized third genealogical carrier.
-- The full post-final pressure test identified no blocking arithmetic, state, dependency, structural, or publication-source defect.
+## Scope of the argument
 
-### C.4 Revision Log
-
-- File: `File_69`
-- Revision date: August 18 2026
-- Status: Final; author-invoked Finalization and full post-final pressure test complete
-- Style Guide version: v2.5
-- Restart Capsule version: v11.41 current control
-- State Vocabulary Register version: v1.42 current control; all `36` File_69 guards and five August 18 reciprocal guards registered
-- Workflow completed: High-risk split Pass 1A Structure / Terminology / Modal-State; Pass 1B Arithmetic / Argument; independent Pass 2 Verification; author-invoked Finalization; full post-final pressure test
-- Downstream closure: exactly thirteen affected reciprocal sources refreshed; Repository Change Archive v1.51 and Publication Manifest v23 release package complete; live deployment and external archival recapture pending
-- Full-file arithmetic: `416/416` parseable equations PASS
-- Appendix arithmetic: `323/323` manifest rows PASS
-- Independent structural assertions: `365/365` PASS
-- Source structure: `47/47` Markdown tables valid; `36/36` Machine Guards present and unique; inherited `28/28` guards byte-identical; `141/141` headings unique with no level jumps; `828/828` code-fence markers balanced; no tabs, raw HTML, numeric comma formatting, or trailing whitespace
-- Baseline preservation: `6/6` designated proof-bearing regions remain byte-identical to the pre-reopening source; finalization changed no arithmetic equation, coordinate table, carrier, terminal, rail, or theorem body
-- Core theorems pressure tested: Matthew `14|13|14=41`; Jeconiah completion `14|14|14=42`; `62/63` non-collapse; external `14+13` / internal `13+14`; adjacent `26/27/28` Cainan states; Jeconiah `70+840=910`; covenant `6|7|8`; `5670/5832=3×27×70/72`; seven-row Levi branch; double-`14` Mosaic lock; `1406/1446/1448/1486 BC` center matrix; `110−70=40`; `110−72=38`
-- Inherited Final baseline: August 16 2026 full pressure test and Finalization; August 17 reversed-`27` and Levi-branch amendments focused verified
-- Finalization diff scope: metadata, source-history/finalization framing, Appendix A verification framing, and Appendix C workflow state only; proof-bearing body and equations preserved
-- Structural decisions: preserve `180/182 → 70/72 → 600/614`; make §1.9 the Matthean textual foundation; preserve `63` as the external full-outer composite while registering `62`; organize §3.4 as external fingerprint → internal inversion → Matthean microcosm → covenant Mirror → Mosaic center matrix
-- Argument decisions: make Matthew's `14|13|14` the local textual microcosm; classify Jeconiah–Cainan as analogy rather than identity; treat `6|7|8` and old/new Creation as theological interpretation following arithmetic; preserve the direct-dependence ceiling
-- Author decisions integrated: Jeconiah overlap; six intervening / seven elapsed / eighth inclusive; universal six-year node forwarding; Jeconiah as new first-Kenan / second-Cainan-like count-clutch; primary and companion `+110` center translations
-- Unresolved blocking issues: none
-- Downstream work: control registration, reciprocal-source refresh, Repository Change Archive, Manifest/index/landing regeneration, deployment, and archival recapture remain separate
-- Status disposition: Final; pressure tested; no publication blocker
-
-### C.5 August 20 cumulative-substrate Finalization record
-
-- Frozen parent: August 18 Final File_69; SHA-256 `9b6988f27176295ec90bb56b8084f92e5579e672c89f39ed240dd353431f8348`.
-- Immediate new parent: Final File_09; SHA-256 `4bb1ce7ffe3d445a92f8863992df67e42e59271757b29af967e85d72731d06d5`.
-- Revision class: High-risk substantive reopening; additive §5A module.
-- Pass 0: complete; `317/317` arithmetic rows and `57/57` critical-chain checks PASS; eight protected regions frozen.
-- Pass 1A: structure, terminology, modal states, node classes, ten new guards, and downstream appendix routing integrated.
-- Pass 1B: complete; the exact arithmetic and argument are integrated in §5A, §6.6, §7.6, §8.1, Appendix A.7, and Appendix B.7.
-- Arithmetic integration: all `317` canonical manifest row IDs and expressions appear exactly once in Appendix A.7 and re-execute under exact integer/rational arithmetic.
-- Full-source arithmetic: `760/760` parseable or controlled slash-pair equations re-execute; `20/20` adversarial substitutions fail as required.
-- Protected baseline: all inherited §§1–5.12, §6, §7, §8, Appendices A–C, and all inherited `36` Machine Guards remain byte-identical and unique.
-- Pass 2 and pressure test: complete; primary suite `1544/1544 PASS`; independent secondary suite `1003/1003 PASS`; four bounded non-proof corrections applied.
-- Finalization: author-invoked Finalization complete August 20 2026; focused Finalization-diff verification confirms metadata/workflow-only change scope.
-- Current status: Final; no source-level publication blocker; no new full post-final pressure test claimed.
-- Finalization scope: header status, workflow disposition, §8.1 release framing, and this August 20 revision record only; proof-bearing arithmetic, coordinate tables, count logic, carriers, rails, node classes, guards, and argument conclusions remain unchanged.
-- Verification retained: primary suite `1544/1544 PASS`; independent secondary suite `1003/1003 PASS`; `317/317` new arithmetic rows; `760/760` source equations; `46/46` Machine Guards; `71/71` Markdown tables; `43` non-Primary node-class rows; `0` Primary-anchor promotions.
-- Publication handling: coordinated reciprocal/control closure is complete at Register v1.43 / Capsule v11.42. Manifest v23 and the August 18 File_69 package remain undeployed intermediate source history; the next stage is regeneration of the joint File_09/File_69 archive, manifest, indexes, landing pages, deployment package, and external recapture.
-
-### C.6 August 20 coordinated reciprocal/control closure
-
-- Canonical sources: Final File_09 and Final File_69 retained without proof-bearing change.
-- Required reciprocal sources: File_18, File_22, and File_63 received bounded notes/guards and focused verification.
-- Central controls: State Vocabulary Register advanced to v1.43; Restart Capsule advanced to v11.42.
-- Guard registration: all `27` active File_09 guards and all `46` File_69 guards are centrally routed; the three reciprocal-source guards are registered.
-- Affected-only review: Files 14, 20, 53, 61, 62, and 68 were reviewed; their existing proof-burden and dependency language remains sufficient, so no source amendment was made.
-- Anchor-tier result: no File_09/File_69 generated coordinate was added to the repository Primary-anchor inventory.
-- Publication boundary: Repository Change Archive, Publication Manifest, indexes, sitemap, landing pages, deployment, and external archival recapture are intentionally deferred to the next coordinated release stage.
-
-### C.7 August 21 Genesis *Toledot–Shemot* Pass-1B record
-
-- Frozen parent: August 20 2026 Final File_69; SHA-256 `44c252f8377b670567c991ebc9f6bacb8ddfcf21e946209865dabc35e67e7917`.
-- Immediate working parent: `File_69.Enoch_Centered_Genealogical_Accordion_Pass_1A_Toledot_Shemot.md`; SHA-256 `331fd3d71f647cf899cd63bd65712c84e24fadfa000e85fc0ddd8420ec4e3087`.
-- Revision class: High-risk substantive reopening; additive Genesis literary / regular-MT Atonement module.
-- Pass 0: complete; `201/201` external arithmetic-manifest rows PASS; nine inherited regions frozen.
-- Pass 1A: complete; structure, terminology, modal states, node classes, fourteen local Machine Guards, receiving sections, and appendix routing integrated.
-- Pass 1B: complete; §5B arithmetic and argument, §6.7 synthesis, §7.7 claim ceiling, §8.2 reopening state, Appendix A.8 exact ledger, and Appendix B.8 compact tables integrated.
-- Arithmetic integration: all `201` canonical manifest row identifiers and expressions appear exactly once in Appendix A.8; exact integer/rational re-execution passes `201/201`.
-- Proof weights: `112` primary; `38` secondary; `45` appendix-only; `6` quarantined.
-- Principal theorem: `2296 BC` generates `6/7→13/14→27/28→41/42`; `2296→1876 BC=140+140+140=420=42×10=6×70`.
-- Isaac center: `2166→2026→1886 BC=140+140`; parallel `2156→2016→1876 BC=140+140`; matrix `270/280/290`.
-- Cross-modal seal: `4851/4391−2300=2551/2091 BC`; `2300=5×460`; Creation/Jacob rectangle `4306/4176−2300=2006/1876 BC` with bilateral `130`.
-- Module-1 disposition: regular/cumulative Enoch and Shem–Isaac remain secondary and appendix-routed; `980+280=1260` supplies the body-level cross-scale closure.
-- `−215` disposition: six equations retained in a visibly quarantined Appendix A.8 family; no shifted date supplies a node to the principal corridor.
-- Protected inherited regions: required to remain exact through Independent Pass 2.
-- Inherited Machine Guards: all `46/46` remain verbatim; new local guards `14/14` remain unchanged; central Register/Capsule registration deferred until renewed Finalization.
-- Primary-anchor result: no promotion.
-- Finalization status: working Pass-1B source only; not Final.
-- Next stage at this historical checkpoint: Independent Pass 2 Verification coupled with the combined pressure test.
-
-### C.8 August 21 Independent Pass 2 and combined pressure-test record
-
-- Immediate source tested: Pass-1B verified working source; SHA-256 retained in the external verification package.
-- Independent method: a separately built arithmetic/parser harness, first-principles modal substitutions, source-to-manifest identity audit, protected-region hash verification, guard inventory, node-class pressure test, argument pressure test, and Markdown/publication-structure audit.
-- Arithmetic result: all `201` inherited Pass-1B equations remain exact; seven explicit Gear controls added; canonical Pass-2 manifest `208/208 PASS`.
-- Proof-weight correction: body-used Module-1 rows reclassified as `secondary`; technical Gear/intersection rows retained `appendix-only`; CR014 moved out of the primary Creation family.
-- Bounded source corrections: Acts 7:4 death-before-departure warrant; traditional-ten-section wording; explicit MT Standard-Normal / `+215` meaning of “unshifted”; Gear-1 Noah/Shem labels; interleaved cross-state ladder warning; corrected Isaac dependency routing; base/interleaved Isaac-rail distinction; explicit Gear-2/Gear-3 co-registration table and guard; precise `14466 BC` cumulative Adam/Year-6 node classification.
-- Protected inheritance: all nine Pass-0 protected regions remain exact; all `46` inherited File_69 guards remain verbatim.
-- Guard result: fifteen new local guards; `61` total source guards; all present and unique.
-- Adversarial result: wrong-state substitutions, `−215` leakage, Gear collapse, Cainan `+130/+460` interchange, person/year collapse, and Module-1 proof-burden promotion all rejected.
-- Primary-anchor result: no promotion.
-- Blocking defect: none.
-- Pre-Finalization trust disposition at this checkpoint: pressure-tested Pass-2 working source; renewed Finalization had not yet been invoked.
-
-
-### C.9 August 21 renewed Finalization record
-
-- Author instruction: renewed Finalization explicitly invoked August 21 2026.
-- Immediate pre-Finalization source: `File_69.Enoch_Centered_Genealogical_Accordion_Pass_2_Toledot_Shemot_Pressure_Tested.md`; SHA-256 `b2aba9b384d8ac83d6d5a7716589bc75084c2d8e66aac53f72c5b153dd1fa27f`.
-- Revision class: High-risk substantive reopening; additive Genesis literary / regular-MT Atonement module under the protected August 20 Final.
-- Proof trust retained: canonical arithmetic `208/208` in two independent engines; full-source equalities `876/876`; integrated controls `57/57`; critical chains `25/25`; adversarial substitutions `27/27`; genealogy seams `5/5`; literary controls `16/16`; protected regions `9/9`; source Machine Guards `61/61`.
-- Finalization scope: status, workflow disposition, source-history framing, current section labels, File-map ledger count, and this C.9 record only.
-- Proof preservation: no arithmetic expression, coordinate table, count, carrier, rail, node-class, dependency boundary, Machine Guard, argument conclusion, or Primary-anchor tier changed.
-- Finalization-diff verification: complete; all changed hunks fall within the declared Finalization scope; Appendix A.8 remains an exact `208`-row mirror of the canonical arithmetic manifest.
-- Current status: Final; no source-level publication blocker; no new full post-Finalization pressure test claimed.
-- Control boundary: the fifteen August 21 guards remain Final-local pending separate State Vocabulary Register / Restart Capsule registration; no control document or reciprocal source was changed during Finalization.
-- Subsequent work: affected-only reciprocal-source review, control registration, Repository Change Archive, Publication Manifest, indexes, landing pages, deployment, and external archival recapture remain separate author-directed stages.
-
-### C.10 August 21 control registration and affected-only reciprocal review
-
-- Control registration: State Vocabulary Register advanced to v1.44 and centrally registers the fifteen August 21 Genesis *Toledot–Shemot* / regular-MT Atonement guards, completing `61/61` File_69 source guards.
-- Capsule routing: Restart Capsule advanced to v11.43 with compact §10.22 and Appendix AA routing to Register §D.35.
-- Pointer controls: Style Guide v2.5 and Project Procedures v3.5 receive pointer-only current-control refreshes; no rule, procedure, invariant, Machine Guard format, or dependency boundary changes.
-- Affected-only reciprocal review: Files 01, 04, 07, 11, 14, 15, 16, 18, 20, 22, 29, 43, 53, 54, 63, and 68 were reviewed against the Final File_69 module.
-- Reciprocal disposition: no content-source amendment is required. Existing controls already preserve Abraham/Sarah and Jacob biographies, Creation-day claim ceilings, Gear distinctions, biological-fractal and authorized-generation firewalls, `1876 BC` / Cainan routing, cumulative source data, Reconciliation/Atonement claim hierarchy, Luke/Matthew locks, Isaac's `2026 BC` wedding node, and File_68 parent-proof boundaries.
-- Proof preservation: File_69 arithmetic `208/208`, full-source equalities `876/876`, integrated controls `57/57`, critical chains `25/25`, adversarial substitutions `27/27`, genealogy seams `5/5`, literary controls `16/16`, protected regions `9/9`, and source guards `61/61` remain the trust basis.
-- Anchor-tier result: no generated or co-registered File_69 coordinate is added to the repository Primary-anchor inventory.
-- Publication boundary: Repository Change Archive, Publication Manifest, indexes, sitemap, landing pages, deployment, and external archival recapture are not altered in this control-registration stage.
+Section 3.4B counts 41 figures across Matthew’s two blocks of 27 after removing the shared 13. Counting Jeconiah on both sides of the exile supplies 42 places. Adding the 21 preceding places gives 62 or 63. The arithmetic shows how this reading fits the model. It cannot establish direct literary dependence. In §5A.6 the actual 8132–8125 BC yields 5879 years, with 5880 requiring the one-year completion. All 848 arithmetic rows in Appendix A agree, including the six inactive comparisons in §A.8.11.

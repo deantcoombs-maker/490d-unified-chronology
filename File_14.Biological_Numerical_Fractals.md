@@ -1,25 +1,34 @@
 File: File_14
+
 Title: Biological and Numerical Fractals
-Legacy source title: ENTITY_BIOLOGICAL_FRACTALS.md
-Entity: Biological and Numerical Fractals
-Classification: Micro-Chronology / Biological Validation
-UUID: SYS_BIO_FRACTAL
-Status: Final; post-final pressure tested; consecutive-birth interval application bounded update applied (July 2026); gestation-triad non-collision confirmation applied (July 2026); bounded File_62 half-clutch birth-law reciprocal pointer applied July 23 2026; bounded Final File_69 August 18 thematic reciprocal extension applied and focused verified August 18 2026.
-Pressure-test status: Current; publication-clean verification complete; post-final pressure-tested status retained. Focused check complete for the consecutive-birth interval application bounded update. Focused check complete for the gestation-triad non-collision confirmation. Focused reciprocal-routing check complete for the bounded File_62 birth-law pointer; no local proof-bearing arithmetic was reopened; focused reciprocal-routing verification complete August 18 2026 for the bounded File_69 August 18 extension; no new full pressure test claimed.
-Reciprocal-routing verification status:bounded Final File_69 August 18 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 18 2026; no new full pressure test.
-Register Agreement status: Checked against State_Vocabulary_Register v1.31 and Restart Capsule v11.30; bounded File_62 reciprocal-routing pointer and corrected File_61 handoff only. File_14 remains controlling for the male `7 + 33 = 40`, female `14 + 66 = 80`, and normative `270 / 280` biological-fractal vocabulary; Files 61–62 control their derived cumulative coordinates, clutch operators, Joseph inheritance, Mosaic-phase application, and Joshua closure. No pre-existing File_14 arithmetic, anchor, modal-state logic, node-class, operator, sign convention, slash-pair, range, envelope, Mirror protocol, Machine Guard, claim-status label, theological claim, or dependency boundary changed. The prior consecutive-birth and gestation-triad bounded updates remain retained; File_69 August 18 reciprocal guard registered at State_Vocabulary_Register v1.42 Part D §D.33 and routed through Restart Capsule v11.41; no pre-existing proof-bearing state or Primary anchor changed.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive; bounded File_69 August 18 reciprocal replacement incorporated into the Publication Manifest v23 release package; no live deployment or external archival capture claimed.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Regular; Comparative; Calendar; Prophetic; Theological
+
 Traditions: MT; SP; LXX; NT / Pauline; Levitical; Exodus; Creation; BJ / Jubilees by dependency
+
 Canonical source: Markdown
-Primary anchors: 270; 275; 276; 280; 400; 144000; 30; 32; 40; 80; 4186 BC; 4146 BC; 4106 BC; 1486 BC; 1446 BC; 1406 BC; 4181 BC; 4176 BC; 4176n BC; 4175n BC; 3906 BC; 3901 BC; 3901n BC; 3900n BC; 2166 BC; 2156 BC; 1886 BC; 4174 BC; 3899 BC; 4474 BC; 4199 BC; 5554 BC; 5279 BC; 5555 BC; 2243 BC; 587 BC; 586 BC; 5556 BC; 1876 BC; 3680; 4000; 320; 1919 BC
-Related files: File_00; File_01; File_02; File_04; File_05; File_07; File_08; File_13; File_15; File_16; File_17; File_20; File_51a; File_54; File_51b; File_03; File_61; File_62; Restart Capsule v11.30; 490d Repository Style Guide v2.5; Project Procedures v3.5; State Vocabulary Register v1.31; File_69
-Major operators: `9 × 30`; `7 × 40`; `144000 ÷ 360 = 400`; `30 days = 30 years`; `+30 Apparent Age`; `+2`; `7 + 33 = 40`; `14 + 66 = 80`; `2 × (7 + 33) = 14 + 66 = 80`; half-clutch midpoint `H7(C) = C − 7` by Files 61–62 dependency; full clutch `T14(C) = C − 14` by Files 61–62 dependency; `60 + 155 + 60 = 275`; diagonal Year-0 / Year-6 measurement; Year-6 full-year boundary `4176n BC → 3900n BC = 276`; `275 + 1 = 276`; `276 × 70/69 = 280`; `1656`; `1656 × 3 = 4968`; `25/23`; `70/69`; precessional-day `72`; same-side BC subtraction; `8 × 40 = 320`; `9 × 40 = 360`; `280 + 40 = 320` and `280 + 80 = 360` by File_51b dependency
-Major modal states: biological-fractal state; gestation axiom state; purification state; Creation `40 + 40` state; Exodus `40 + 40` state; Incarnation male-purification state; variant-gap gestation state; sequential `60 + 155 + 60` display; compressed `60 + 215` boundary display; diagonal Year-0 / Year-6 measurement state; Year-6 full-year boundary pair state; `276` full-year boundary-extension state; Abraham-Sarah completion state; tri-manuscript witness state; LXX Maximum node-label state; Triple-1656 Spine; `587 BC` allowed Fall of Jerusalem / exact Triple-1656 terminus state; `586 BC` primary Fall of Jerusalem / schematic endpoint state; LXX source-reconstruction witness state; Sarah-Eve typology state; typological mirroring state; no-formal-Mirror-protocol state; consecutive-birth interval application state; File_61/File_62 half-clutch/full-clutch birth-law interface dependency state; Jubilees explicit birth-law reception witness by File_62 / File_20 / File_53 dependency
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.30; State Vocabulary Register v1.31; Project Procedures v3.5; corrected Final File_61; Final post-final pressure-tested File_62; prior finalized File_14 source; Repository_Change_Archive (non-controlling history); Final File_69 August 18 thematic reopening; State Vocabulary Register v1.42; Restart Capsule v11.41; Repository Change Archive v1.51; Publication Manifest v23.
-Current refresh note: Bounded File_62 reciprocal routing aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.30, State_Vocabulary_Register v1.31, and Project Procedures v3.5. File_14 remains the controlling source for biological-fractal and Levitical birth-law vocabulary. The corrected File_61 controls the concise cumulative half-/full-clutch application; Final File_62 controls the detailed Joseph, Mosaic-phase, Joshua-`216`, and BJ comparative synthesis. No File_14 proof-bearing arithmetic, anchor, modal-state logic, node-class, operator, sign convention, slash-pair, range, envelope, Mirror protocol, Machine Guard, claim-status label, theological claim, or dependency boundary changed. Prior consecutive-birth and gestation-triad bounded updates remain retained; detailed change history is routed to Repository_Change_Archive; Bounded File_69 August 18 reciprocal routing applied; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary.
+
+Revision basis: Repository_Change_Archive · File_14
 
 # File_14 — Biological and Numerical Fractals
+
+**Reading the study.** File_14 §§3.1–3.4 and 4.1 compares the 275 years between selected Creation dates with gestation counts and then follows three intervals of 1656 years to Jerusalem.
+
+Section 3.3 counts 275 years from 4176n BC to 3901n BC, the two openings of Year 6. Extending the second year to its close at 3900n BC gives 276. Section 4.1 likewise distinguishes the sequence from 5555 BC to 587 BC from the one from 5554 BC to 586 BC. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -65,9 +74,6 @@ A shared number, date-label, span, tradition, or theological term does not creat
 Argument-control rule:
 Arithmetic facts and textual data carry the base layer. Structural inferences explain repeated state-controlled alignment. Typological and theological notes explain why a structure matters, but they do not replace arithmetic or dependency control.
 
-Publication-cleanup note:
-This public-clean source preserves the Final and post-final pressure-tested status in the header. Detailed finalization and pressure-test records are archived rather than repeated in the public body.
-
 ### 0.1 Working state register
 
 The following states are active in `File_14`. They are simultaneous, non-competing states unless a local section explicitly narrows the working state.
@@ -75,7 +81,7 @@ The following states are active in `File_14`. They are simultaneous, non-competi
 | State | Primary values / forms | Node-class / function | Handling in `File_14` |
 |---|---:|---|---|
 | Biological-fractal state | `270`; `275`; `276`; `280` | gestation / viability / full-term field | Core file state. Preserve biological language and chronological application without collapsing values. |
-| Gestation axiom state | `270 = 9 × 30`; `280 = 7 × 40` | viability and generation | Source-retained biological interpretation. Pass 3 verifies the factorization. |
+| Gestation axiom state | `270 = 9 × 30`; `280 = 7 × 40` | viability and generation | Source-retained biological interpretation. The factorization is exact. |
 | Count-to-chronology state | `144000 ÷ 360 = 400` | sealed-count to affliction span | Preserve as count-to-chronology axiom. |
 | Priestly fractal state | `30 days = 30 years`; Year `32` | priestly month / priestly generation / Temple foundation | Preserved as scale-state; do not generalize without local operator. |
 | Creation 40 + 40 state | `4186 → 4146 BC`; `4146 → 4106 BC`; total `80` | Creation purification encoding | Preserve as Creation-side purification structure. |
@@ -85,8 +91,8 @@ The following states are active in `File_14`. They are simultaneous, non-competi
 | Incarnation male-purification state | `40` days | Christ / Luke 2 purification field | Controlled by `File_13`; do not expand into full Christological Matrix unless File_13 is opened. |
 | Variant-gap gestation state | `60 + 155 + 60 = 275`; diagonal `270` and `280`; average `275` | MT / SP / LXX variant-gap field | Preserve all values and diagonal measurements. |
 | Abraham-Sarah completion state | Abraham `2166 BC → 1886 BC = 280`; Sarah `2156 BC → 1886 BC = 270` | patriarchal transfer of gestation pattern | Preserve as biographical completion state. |
-| Year-6 full-year boundary pair state | `4176n BC → 4175n BC`; `3901n BC → 3900n BC`; `4176n BC → 3900n BC = 276` | full-year Creation-day boundary envelope | Author clarification before Pass 3: `275` remains the start-to-start or end-to-end variant gap; `276` appears when one full Creation year is included from the start of the year in one variant to the end of the corresponding year in the other variant. |
-| `276` full-year boundary-extension state | `275 + 1 = 276`; `276 × 70/69 = 280` | operator-local full-year boundary display / prophetic expansion | Preserved as a boundary-extension state. It is not a new manuscript gap and not a correction of the `275` variant gap. Pass 3 checks the exact-rational conversion. |
+| Year-6 full-year boundary pair state | `4176n BC → 4175n BC`; `3901n BC → 3900n BC`; `4176n BC → 3900n BC = 276` | full-year Creation-day boundary envelope | Author clarification: `275` remains the start-to-start or end-to-end variant gap; `276` appears when one full Creation year is included from the start of the year in one variant to the end of the corresponding year in the other variant. |
+| `276` full-year boundary-extension state | `275 + 1 = 276`; `276 × 70/69 = 280` | operator-local full-year boundary display / prophetic expansion | Preserved as a boundary-extension state. It is not a new manuscript gap and not a correction of the `275` variant gap. The conversion uses the exact ratio. |
 | Tri-manuscript witness state | MT; SP; LXX each display `275` gap | multi-tradition witness field | Preserve traditions as distinct witness states, not competing literal chronologies only. |
 | LXX Maximum node-label state | `5561 BC`; `5560 BC`; `5556 BC`; `5555 BC`; `5554 BC` | Creation-week wrapper / Year-1, Year-6, Year-7 start, and Year-7 end display labels | Preserve node labels by section. `5554 BC` is the LXX Maximum endpoint display; `5555 BC` is the local Year-7-start boundary; `5556 BC` is the LXX Maximum Year-6 / Adam-state display used for the `3680` span. |
 | Triple-1656 Spine | `5555 BC → 3899 BC → 2243 BC → 587 BC`; `5554 BC → 3898 BC → 2242 BC → 586 BC` | Year-7-boundary and end-to-end reckoning states | Preserve both states. Do not collapse `587 BC` into `586 BC` or `586 BC` into `587 BC`. |
@@ -108,7 +114,6 @@ The following states are active in `File_14`. They are simultaneous, non-competi
 | §5 | Records the LXX Maximum-to-Entry span and Sarah-Eve typology | `3680 × 25/23 = 4000`; Sarah `280` |
 | §6 | Preserves synthesis and AI-processing note | structural inference; theological note; dependency control |
 | §7 | Lists cross-references and dependency notes | source-control and cross-file dependencies |
-| Revision and archive note | Records public-clean archive routing and preservation controls | public-clean source |
 
 ### 0.3 Terminology controls
 
@@ -147,7 +152,7 @@ Machine Guard [FILE_14 VARIANT-GAP DISPLAYS]:
 
 `60 + 155 + 60 = 275` is the sequential variant-gap anatomy. `60 + 215 = 275` is the compressed boundary display used in the Triple-1656 section. The two displays are related but not interchangeable. Do not use the compressed `60 + 215` display to erase the `155` middle gap, and do not use the sequential anatomy to erase the boundary display.
 
-Pass 3 author clarification:
+Author clarification:
 `275` remains the gap between variants. `276` appears only when the full twelve months of a Creation year are included. Example: MT Maximum Year 6 begins at `4176n BC` and runs to `4175n BC`; MT Minimum Year 6 begins at `3901n BC` and runs to `3900n BC`. The start-to-start gap is `4176 − 3901 = 275`, but the start of Maximum Year 6 to the end of Minimum Year 6 is `4176 − 3900 = 276`.
 
 Machine Guard [FILE_14 DIAGONAL MEASUREMENTS]:
@@ -242,7 +247,7 @@ Machine Guard [FILE_14 FILE_15 DEPENDENCY]:
 | Same-side BC span | higher BC value minus lower BC value | All BC-to-BC spans in the main file | Do not use cross-axis formula for same-side spans. |
 | Cross-axis civil span | `BC + AD − 1` | Not active in the main argument | Do not import unless a BC/AD span is explicitly opened. |
 | Direction display | arrows such as `4186 → 4146 BC` | Chronological descent forward in time | Treat as same-side BC subtraction when checked later. |
-| Gestation factorization | `9 × 30`; `7 × 40` | biological-fractal values | Pass 3 verifies factorization; state labels govern interpretation. |
+| Gestation factorization | `9 × 30`; `7 × 40` | biological-fractal values | State labels govern interpretation. |
 | Count-to-chronology | `144000 ÷ 360 = 400` | sealed-count / affliction state | 360-day rounded-calendar state is active for this axiom. |
 | Priestly scaling | `30 days = 30 years` | priestly month / generation | Scale-state only; do not generalize outside local section. |
 | Levitical purification | `7 + 33 = 40`; `14 + 66 = 80` | Leviticus 12 structure | Textual / typological operator; not a generic arithmetic transform. |
@@ -273,20 +278,20 @@ Machine Guard [FILE_14 FILE_15 DEPENDENCY]:
 
 ### 0.9 Arithmetic-control summary
 
-Arithmetic Pass scope:
-Pass 3 checks the locally executable arithmetic in `File_14`: same-side BC spans, exact factorization, exact-rational Key-of-23 conversions, variant-gap displays, Triple-1656 spans, LXX Creation Week projection spans, and full-year boundary displays.
+Scope of the arithmetic
+The ledger checks the locally executable arithmetic in `File_14`: same-side BC spans, exact factorization, exact-rational Key-of-23 conversions, variant-gap displays, Triple-1656 spans, LXX Creation Week projection spans, and full-year boundary displays.
 
-Cross-axis civil arithmetic is not active in the main argument. No Residue Protocol is active. No pressure test is performed in this pass.
+Cross-axis civil arithmetic is not active in the main argument. No Residue Protocol is active. This arithmetic check did not include pressure testing.
 
 Arithmetic-control result:
-The main locally executable calculations check cleanly under the stated operators. The Pass 3 author clarification is integrated into the `276` boundary state: `275` remains the variant gap, while `276` is the full-year boundary envelope created by adding one full Creation year.
+The variant gap is `275`. Adding one full Creation year gives the full-year boundary envelope of `276`.
 
 Display correction:
 The precessional-day table in §4.4 normalizes the source's compressed display `72 × 2 = 2 days` into exact component form: `144 = 72 × 2`, yielding `2` precessional days. The same display correction is applied to the `432` and `72` rows. This does not change the source claim or operator.
 
 ### 0.10 Arithmetic ledger
 
-| Section | Calculation | Result | Pass 3 status |
+| Section | Calculation | Result | Status |
 |---|---:|---:|---|
 | §1.1 | `9 × 30` | `270` | checks |
 | §1.1 | `7 × 40` | `280` | checks |
@@ -357,26 +362,26 @@ The precessional-day table in §4.4 normalizes the source's compressed display `
 
 ### 0.11 Claim-status and argument-control register
 
-Argument Pass scope:
-Pass 4 clarifies the evidential role of the file's claims. It reduces overstrong source or AI-inherited wording, classifies theological and typological readings, and preserves arithmetic facts without changing anchors, modal states, node-classes, operators, sign conventions, or theological content.
+Scope of the argument
+Distinguish the arithmetic from the structural, theological and typological readings of the same numbers.
 
 | Claim-status label | Function in `File_14` |
 |---|---|
 | Textual datum | Direct biblical datum or cited textual frame, such as Leviticus 12, 1 Corinthians 11, Luke 2, Genesis 5:29, Jeremiah 4, or Exodus 4:22. |
 | Source-retained chronology datum | Date, span, or node-class preserved from the repository source or its controlling dependency. |
-| Arithmetic fact | Direct calculation checked in Pass 3 under same-side BC subtraction or exact-rational conversion. |
+| Arithmetic fact | Direct calculation checked under same-side BC subtraction or exact-rational conversion. |
 | Structural inference | Pattern inferred from repeated state-controlled alignments, such as the `270/275/280` matrix, the Triple-1656 Spine, or the LXX Maximum-to-Entry bridge. |
 | Typological reading | Theological-literary correspondence, such as Adam / Eve, Israel's birth, Sarah-Eve, or Christ's male purification. |
 | Theological note | Theological meaning preserved without making theology carry the arithmetic burden. |
 | Providential synchronization | Multi-tradition or precessional coherence beyond what this file establishes as demonstrable human authorial intent. |
 | Dependency-controlled | Claim retained because another file controls the full derivation, especially `File_07`, `File_13`, `File_16`, or `File_17`. |
 | Source-reconstruction witness | Smith as external LXX reconstruction witness. This supports the LXX chronological layer but does not supply the repository's interpretation. |
-| Audit note | Value, operator, dependency, or wording that requires further review. No blocking author-decision audit note remains after Pass 4. |
+| Audit note | Value, operator, dependency, or wording that requires further review. |
 
 Argument-control rule:
 Arithmetic facts and textual data carry the base layer. Structural inferences may support the file's argument when the active state, tradition, node-class, and operator are explicit. Typological, theological, and providential readings explain the meaning of the arithmetic field, but they do not replace arithmetic verification or dependency control.
 
-Pass 4 wording control:
+Wording control:
 Use measured expressions such as `supports`, `is consistent with`, `functions as`, `is preserved as`, and `is treated as`. Avoid `proves`, `validates`, `demonstrates beyond doubt`, `cannot be coincidental`, or similar force unless a later file supplies an explicit proof category.
 
 587 / 586 wording control:
@@ -388,11 +393,11 @@ Use measured expressions such as `supports`, `is consistent with`, `functions as
 
 | Value | Factorization | Biological state | Repository application |
 |---|---:|---|---|
-| `270` days | `9 × 30` | viability | Isaac (`25` years); John / Jesus (`500` Days Grace Harmonic); biological-fractal comparison |
-| `280` days | `7 × 40` | generation / full term | Isaac (`25` years); John / Jesus (`500` Days Grace Harmonic); biological-fractal comparison |
+| `270` days | `9 × 30` | viability | Isaac (`25` years) · John / Jesus (`490` days to the Temple offering) · biological-fractal comparison |
+| `280` days | `7 × 40` | generation / full term | Isaac (`25` years) · John / Jesus (`500` days to the Temple offering) · biological-fractal comparison |
 
 Claim-status note:
-The factorization of `270` and `280` is an arithmetic fact. The biological labels are source-retained interpretation. The Isaac and John / Jesus applications remain dependency-aware comparisons unless their full local derivations are opened.
+The factorizations of `270` and `280` are arithmetic facts. The biological labels preserve the source interpretation. In File_13 §7.3a, count from John’s conception through his birth, then 180 days to Jesus’ birth and 40 more to the Temple offering. The two counts are `270 + 180 + 40 = 490` and `280 + 180 + 40 = 500` days. “500 Days Grace Harmonic” is the earlier title retained for the 500-day comparison. The Isaac example retains its separate source dependency.
 
 Cross-file confirmation note (bounded addition):
 `File_20` §8A.5 registers `273 = 3 × 91 = 39 × 7` as the Enochian 364-frame member of a gestation-triad `270 / 273 / 280` display state (Isaac's conception-to-birth span on the 364-day calendar, Jubilees 16:12–13). Non-collision confirmed: the `270 / 280` axiom pair in this section remains normative; `273` is a calendar-frame member controlled by `File_20`, not a correction of this axiom. Registered in State_Vocabulary_Register v1.21 §D.20.
@@ -421,7 +426,7 @@ Under this scale-state, a priestly month scales to a priestly generation.
 | Rabbinic harmony | Adam created on Tishri 1 | Day-6 / New-Year tradition-state |
 
 Dependency note:
-The `+30 Apparent Age` state is controlled by `File_00` and `File_07`. The `+2` Year Shift remains a state-specific local display. Pass 3 verifies only the local arithmetic expression `30 + 2 = 32`; it does not broaden the `+2` operator beyond this priestly-fractal context.
+The `+30 Apparent Age` state is controlled by `File_00` and `File_07`. The `+2` Year Shift remains a state-specific local display. The calculation verifies only the local arithmetic expression `30 + 2 = 32`; it does not broaden the `+2` operator beyond this priestly-fractal context.
 
 ## 2. The `40 + 40` Purification Structure
 
@@ -503,7 +508,7 @@ The 40-ladder:
 
 Gestation, male completion, and female completion stand as consecutive rungs of one `40`-ladder (arithmetic fact; the ladder reading is structural inference), alongside the `270 = 9 × 30` form of the `30`-unit (§1; `File_07` controls the `270 + 40` Adamic template).
 
-Application — Leah's four consecutive sons (Gen. 29:31–35; Reuben, Simeon, Levi, Judah): the minimum spacing between consecutive sons of one mother is the male-completion interval, `320` days, so four births in strict succession require no less than `3 × 320 = 960` days — under three years. Within the Jacob-at-Haran marriage frame this makes the Regular-page year-label for Levi, `1919 BC`, feasible on the minimum ladder; the interval arithmetic supports the label but does not derive it (the label is table-controlled; Levi / Judah span material is `File_03`'s). Gen. 29:14 — "stay with me a month" — supplies the month-unit note preceding the marriage contract (typological reading).
+Application — Leah's four consecutive sons (Gen. 29:31–35; Reuben, Simeon, Levi, Judah): in this model the minimum spacing between consecutive sons of one mother is the male-completion interval, `320` days, so four births in strict succession require no less than `3 × 320 = 960` days — under three years. Within the Jacob-at-Haran marriage frame this makes the Regular-page year-label for Levi, `1919 BC`, feasible on the minimum ladder; the interval arithmetic supports the label but does not derive it (the label is table-controlled; Levi / Judah span material is `File_03`'s). Gen. 29:14 — "stay with me a month" — supplies the month-unit note preceding the marriage contract (typological reading).
 
 Claim-status: textual datum (Gen. 29; Lev. 12); arithmetic fact (the ladder and the `960`); structural inference (the minimum-spacing application); typological reading (the month-unit note); dependency-controlled (`File_51b` §14; `File_07`; `File_03`).
 
@@ -517,7 +522,9 @@ The `275`-year gap between Maximum and Minimum variant positions is expressed as
 
 $$60 + 155 + 60 = 275.$$
 
-The source interprets this as a biological-fractal encoding. Pass 4 classifies that interpretation as structural inference supported by checked arithmetic and repeated state-controlled recurrence across MT, SP, and LXX witness states.
+The source interprets this as a biological-fractal encoding. The study classifies that interpretation as structural inference supported by checked arithmetic and repeated state-controlled recurrence across MT, SP, and LXX witness states.
+
+In the tables below, Year 0 means zero years elapsed at the opening of Year 1. Thus the five years from 3906 BC to 3901 BC reach the opening of Year 6.
 
 | Position | Year 0 / start | Year 6 / Adam | Gap |
 |---|---:|---:|---:|
@@ -623,6 +630,8 @@ The pattern holds across the three manuscript traditions because all share the s
 Modal-state note:
 This table displays endpoint / Year-7-end Maximum and Minimum states. It does not by itself display the Year-0 / Year-6 diagonal nodes for SP and LXX. The diagonal `270/280` claim remains tied to the same Year-0 / Year-6 measurement state defined in §3.1.
 
+For the SP row, the selected comparison adds 215 to 4199 BC for the full Sojourn and then 60 for Terah, giving 4414 and 4474 BC respectively. The separate 4200 BC comparison and the one-year alternatives for Noah and Shem play no part here.
+
 Each tradition is read as encoding the `270/280` gestation pattern through diagonal measurement, provided the same Year-0 / Year-6 node-class is maintained.
 
 Claim-status note:
@@ -634,7 +643,7 @@ As an arithmetic fact, each displayed Maximum-to-Minimum gap is `275`. As a stru
 
 Active state: Triple-1656 Year-7-boundary comparison.
 
-The `275`-year variant gap is also displayed as `60 + 215` in the compressed boundary setup. Pass 3 author clarification controls the arithmetic: `275` remains the gap between variants. The `276` value appears when the full twelve months of a Creation year are included, as in the Year-6 display `4176n BC → 3900n BC = 276`.
+The `275`-year variant gap is also displayed as `60 + 215` in the compressed boundary setup. Author clarification controls the arithmetic: `275` remains the gap between variants. The `276` value appears when the full twelve months of a Creation year are included, as in the Year-6 display `4176n BC → 3900n BC = 276`.
 
 The Triple-1656 Spine then applies the same boundary logic to the Year-7 chain. The table below preserves the source's Year-7-boundary reckoning and keeps it distinct from the end-to-end display.
 
@@ -761,7 +770,7 @@ The source notes scholarly variation in the siege duration, especially Jeremiah'
 
 Active state: precessional expansion of the Triple-1656 Spine.
 
-The source reads the triple-`1656` as Creation / de-creation at the cosmic precessional scale. Pass 4 preserves this as structural inference and providential synchronization, not as a replacement for the ordinary historical Jerusalem chronology.
+The source reads the triple-`1656` as Creation / de-creation at the cosmic precessional scale. The study retains this as structural inference and providential synchronization, not as a replacement for the ordinary historical Jerusalem chronology.
 
 | Base span | Expansion | Calculation | Added | Precessional days |
 |---:|---:|---:|---:|---:|
@@ -844,7 +853,7 @@ Sarah's birth to the Entry into Egypt is:
 
 $$2156 - 1876 = 280.$$
 
-The source reads Sarah as a “new Eve” figure who gives birth to the covenant nation at the Entry. Pass 4 preserves this as typological reading supported by the checked `280` span, not as a separate arithmetic proof.
+The source reads Sarah as a “new Eve” figure who gives birth to the covenant nation at the Entry. The study retains this as typological reading supported by the checked `280` span, not as a separate arithmetic proof.
 
 | Eve pattern | Sarah pattern |
 |---|---|
@@ -933,7 +942,7 @@ Audit note [FILE_14 LXX MAXIMUM LABELS]:
 The LXX Maximum labels remain separated by node-class. `5554 BC` is endpoint / Year-7-end display, `5555 BC` is local Year-7-start boundary, `5556 BC` is Year-6 / Adam-state display, and `5561 BC` is Creation-week opening / Year-1 display. Finalization changes no LXX label.
 
 Audit note [FILE_14 MIRROR STATUS]:
-The `40 + 40` section uses typological mirroring and Pauline reciprocal-dependence language. No formal repository Mirror target-generation protocol is active in `File_14` after Finalization.
+The `40 + 40` section uses typological mirroring and Pauline reciprocal-dependence language. No formal repository Mirror target-generation protocol is active in `File_14`.
 
 Dependency note [FILE_14 LXX SOURCE CONTROL]:
 LXX chronology remains materially active. Smith remains an external LXX source-reconstruction witness only; he does not supply the local biological-fractal interpretation.
@@ -941,16 +950,6 @@ LXX chronology remains materially active. Smith remains an external LXX source-r
 Dependency note [FILE_14 FILE_15 DEPENDENCY]:
 `File_15` supplies finalized Generational Axiom terminology where opened by dependency. `File_14` may cite its Abrahamic `100`, Jacobean `70`, Mosaic `40`, fourth-generation scaling, and `1400` LCM material as dependency vocabulary without importing the full File_15 proof burden.
 
-## Unresolved issues
+## Scope of the argument
 
-None. Non-blocking dependency boundaries are preserved in the audit and dependency notes above.
-
-## Revision and archive note
-
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
+The two diagonal spans in §3.1 equal 275 plus or minus the five years to the opening of Year 6. The common difference used by the three witnesses in §3.4 therefore entails the same diagonals when the same boundaries are chosen. The gestation interpretation is a further step. The full-year count of 276 goes to 280 by a different operation. Both Jerusalem sequences span 4968 years, and each corresponding Temple and Fall pair gives 380. The interpretation of the siege as a reversal of Creation belongs to §§4.3–5.

@@ -1,30 +1,34 @@
 File: File_17
+
 Title: Prophetic Time Span Anatomy
-Entity: Prophetic Time Span Anatomy
-Classification: Foundational Axiom / Internal Structure Reference
-UUID: AXIOM_TIMESPAN_COMPONENTS
-Status: Final; Priestly 336-day Ledger cross-file update applied; File_14 Biological Fractals cross-file update applied; File_15 Generational Axiom cross-file update applied; File_19 Hezekiah / Temple 430 cross-file update applied; 1876 Cainan macro-vector cross-file update applied; File_26 precessional-season cross-file update applied; Samaria Node cross-file update applied; Ezekiel Date-String cross-file update applied; bounded cross-file updates focused pressure tested under current Register Agreement; Ezekiel endpoint-derivation / siege-frame / SP year-mirror bounded update applied (July 2026); File_59 Judah dual-Key instance pointer applied and focused checked July 16 2026; bounded File_62 dual-`490` reciprocal pointer applied (July 2026); bounded Final File_66 common-`2580` / `1150→1250` reciprocal update applied August 4 2026; bounded File_67 reciprocal pointer applied August 10 2026; bounded Final File_68 reciprocal pointer applied August 13 2026; bounded Final File_69 reciprocal pointer applied August 17 2026; October 6 2026 bounded 2 Esdras supportive-literature integration applied to this source; inherited Final baseline retained; focused verification only, no new full-file pressure test.
-Pressure-test status: Current; prior full and focused pressure-test results retained; focused verification complete August 4 2026 for the bounded Final File_66 reciprocal update; no new full pressure test is claimed and no publication blocker remains; focused reciprocal-routing verification complete August 10 2026 for the bounded File_67 pointer; no new full pressure test claimed; focused reciprocal-routing verification complete August 13 2026 for the bounded File_68 pointer; no new full pressure test claimed; focused reciprocal-routing verification complete August 17 2026 for the bounded File_69 pointer; no new full pressure test claimed.
-Reciprocal-routing verification status: File_62 and Final File_66 pointers applied and bounded machine-diff, exact-arithmetic, dependency, Machine-Guard, Markdown-structure, and publication-clean checks completed through August 4 2026; no new full pressure test was performed for either bounded update; bounded Final File_68 pointer applied and focused machine-diff, dependency, guard, and Markdown checks completed August 13 2026; no new full pressure test; bounded Final File_69 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 17 2026; no new full pressure test.
-Register Agreement status: Checked against State_Vocabulary_Register v1.37 Part D §D.30 and Restart Capsule v11.36; the common-`2580`, `1150/1250`, and Precession-Square dependency guards are registered. File_17 retains control of the ordinary ratio and precessional-day grammar; no File_17 Primary anchor, ratio definition, calendar state, or prior proof spine is changed; File_67 reciprocal guard registered at State_Vocabulary_Register v1.39 §D.31 and routed through Restart Capsule v11.38; no pre-existing proof-bearing state or Primary anchor changed; File_68 reciprocal guard registered at State Vocabulary Register v1.40 Part D §D.32 and routed through Restart Capsule v11.39; no pre-existing proof-bearing state or Primary anchor changed; File_69 reciprocal guard registered at State_Vocabulary_Register v1.41 Part D §D.33 and routed through Restart Capsule v11.40; no pre-existing proof-bearing state or Primary anchor changed.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive; bounded File_69 reciprocal replacement incorporated into the Manifest v22 non-archive release package; no live deployment or external archival capture claimed.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Prophetic; Calendar; Comparative; Theological
+
 Traditions: MT; SP; LXX; Enochian; Jubilee; Second Temple; 4 Ezra / 2 Esdras — supportive literature
+
 Canonical source: Markdown
-Primary anchors: 931/930 BC; 736/735 BC; 701 BC; 686 BC; 671/670 BC; 606/605 BC; 541/540 BC; 1878–1871 BC; 1876–1871 BC; 1876 BC; 726–721 BC; late 722 BC ±1; 1846 BC; 1662/1661 BC; 1661 BC; 1446 BC; 1406 BC; 1399 BC; 606 BC; 587/586 BC; 967/966 BC; 537/536 BC; 516 BC; 490 BC; 2166 BC; 2091 BC; 2556 BC; 168–165 BC; 4116 BC; 4114 BC; 4176 BC; 4176n BC; 3901n BC; 3900n BC; 1476 BC; 1366 BC; AD 60; AD 29515; 168; 270; 275; 276; 280; 336; 364; 1260; 1274; 2150; 2160; 25800; 25920; 8600; 8640; 593 BC; 585 BC; 588 BC
-File_66 dependency-controlled comparison values: 841 BC; 1150; 1250; 184900; 185000; 185150; 2580; 25921; 1296050
-Related files: `File_00`; `File_04`; `File_05`; `File_07`; `File_08`; `File_10`; `File_12`; `File_13`; `File_14`; `File_15`; `File_16`; `File_18`; `File_19`; `File_22`; `File_26`; `File_30`; `File_51a`; `File_59`; `File_61`; `File_62`; `File_66`; Restart Capsule v11.55; 490d Repository Style Guide v2.5; Project Procedures v3.5; State Vocabulary Register v1.56; File_67; File_68; File_69; `File_46`
-Major operators: same-side BC span; Key of 23; `25/23`; `70/69`; File_62 half-scale instances `40.25 × 25/23 = 43.75` and `80.5 × 25/23 = 87.5`; File_62 dual-`490` routes `402.5 + (80.5 × 25/23) = 490` and `483 × 70/69 = 490`; File_62 calendar-equivalent closure `483 × 25/23 = 525` and `525 × 336 = 490 × 360 = 176400`; prophetic year `360`; Enochian year `364`; Cainan macro-vector B6 by dependency; audit-controlled `2307` companion; Priestly 336-day Ledger; `24 × 7 = 168`; `168 + 168 = 336`; `24 × 14 = 336`; `4 × 7 = 28`; `336 + 28 = 364`; leap month `30`; purification/testing `40`; Jubilee `49`; Danielic `490`; Sojourn `430`; Affliction `400`; Canaan/Egypt division `215 + 215`; `1260`; `1274`; `1290`; `1335`; `1334`; `1150`; File_66 local application `1150 × 25/23 = 1250`; Samaria Node `1876–1871 BC → 726–721 BC`; `2300`; `2340`; `2520`; `2700`; `2730`; `1656`; `1800`; standard precessional day `72`; alternate precessional day `71⅔ years = 215/3`; standard precessional month `2160 = 30 × 72`; alternate precessional month `2150 = 30 × 71⅔`; standard precessional season `8640 = 120 × 72`; alternate precessional season `8600 = 120 × 71⅔`; common File_19/File_66 count `430² = 2580 × 71⅔` and `430 × 432 = 2580 × 72`; File_10-controlled square root `161 × 25/23 = 175`; File_15 authorized generational units; call-to-death generational-span register; exact normalized triad `100:70:40 = 10:7:4`; Abrahamic-base fractions `10/10`, `7/10`, `4/10 = 2/5`; generational LCM `LCM(40, 70, 100) = 1400`; File_19 Hezekiah `720`; File_19 `185000`; `2150 = 5 × 430 = 10 × 215`; `36 + 394.5 = 430.5`; `967 BC` second month → `537 BC` second month = `430`; `1446 BC → 586 BC = 860 = 2 × 430 = 4 × 215`; `391 = 17 × 23`; Ezekiel day-quartet `5 | 7 | 10 | 12 = 2 + 3 + 2`; `2550 = 1260 + 1290`; `2730 = 430 + 2300`; `1075 = 2.5 × 430`; `2580 = 430 + 2150 = 430 × 6`; inclusive close `1655 / 1656`; leap-month scheme-instance by File_12 §7A dependency
-Major modal states: prophetic component state; File_62 half-scale / dual-`490` dependency state; File_66 common-`2580` precessional-day interface state; File_66 `1150/1250` Priestly application state; File_10/File_66 Precession-Square dependency state; textually explicit span state; inferred component state; Cainan macro-vector B6 state; audit-controlled `2307` / solar companion state; MT Ezekiel state; LXX Ezekiel state; SP Sojourn state; Sojourn / Affliction offset; Samaria Node `1150` half-cycle state; precessional display state; File_26 precessional month / season dependency state; File_19 Hezekiah prophetic complex state; Immanuel 65/49 crossing state; Temple 430.5 month-state bridge; literal post-exilic 430 coreference state; AD 29515 actual Pillar state by File_10 / File_19 dependency; Priestly 336-day Ledger state; Priestly-Enochian bridge corollary state; Priestly-Enochian half-week straddle state; Enochian half-week state; Jubilee register; Key-of-23 conversion state; purification-extension state; biological-fractal state; variant-gap gestation state; `276` full-year boundary-extension state; Triple-1656 Spine; `587/586 BC` adjacent Fall of Jerusalem date-state; File_15 authorized generational-unit state; call-to-death generational-span register; exact normalized generational triad; generational LCM state; ordered endpoint-pair display state; decree-average state; slash-pair / range / envelope state; Creation-week / Year-6 state; typological reading; theological note; exploratory note; dependency-controlled cross-reference state; Ezekiel date-string state; siege-frame derivation state; SP year-mirror display state; leap-month scheme-instance state; File_59 Judah `1380 → 1400 / 1500` dual-Key instance state
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.36; State Vocabulary Register v1.37; Project Procedures v3.5; prior finalized source; corrected Final File_61; Final File_62; Final File_66 with author-invoked Finalization August 4 2026; Repository_Change_Archive (non-controlling history); bounded File_59, File_62, and File_66 reciprocal routing; Final post-final pressure-tested File_67; State Vocabulary Register v1.39; Restart Capsule v11.38; Final File_68 after the August 13 2026 Finalization refresh; State Vocabulary Register v1.40; Restart Capsule v11.39; Final File_69; State Vocabulary Register v1.41; Restart Capsule v11.40; Publication Manifest v22 non-archive release package.
-Current refresh note: The August 4 2026 bounded Final File_66 update adds two downstream applications of existing File_17 grammar: the common `2580` precessional-day count in the File_19 `430²/430×432` pair, and the `1150 × 25/23 = 1250` Abrahamic comparison at `841 BC`. File_10 remains controlling for `25921`; File_66 controls the Hezekiah chronology, `185150`, and the celestial capstone. No File_17 Primary anchor, ratio definition, calendar state, or prior proof spine is changed; Bounded File_69 reciprocal routing applied August 17 2026; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary.
-Source-history status: Version 5.3
 
-September 8 2026 bounded Lamech routing: §8 explicitly retains MT `777`; §13A.4 labels the `4026` LXX endpoint as a generated, non-operative comparison under File_18 §4A. No span, ratio, calendar, or pre-existing arithmetic changes. Register v1.53 §D.43 / Capsule v11.52 §10.30; focused verification only; no new full pressure test.
+Revision basis: Repository_Change_Archive · File_17
 
-Current integration controls (October 6 2026): State_Vocabulary_Register v1.56 §D.45; Restart Capsule v11.55 §10.32; Style Guide v2.5; Project Procedures v3.5; Repository_Change_Archive v1.58; Publication Manifest v30.
-Revision / Register Agreement note (October 6 2026): the bounded additions and reciprocal routes were checked for exact payload fidelity, declared-state arithmetic, verbatim guard agreement, heading placement, and preservation of inherited proof bodies and primary table coordinates. Earlier revision bases and certifications remain historical to their source editions. Local release candidate prepared; public deployment has not been verified.
 # File_17 — Prophetic Time Span Anatomy
+
+**Reading the study.** Sections 5, 7 and 12–14 compare alternative decompositions of prophetic spans. Section 13A tests the pattern against Ezekiel’s dates and Appendix A distinguishes the readings of 2 Esdras.
+
+The 2520, 2550 and 2580 in §13A.3 compare month positions on a 360-day scheme. The siege calculation in §13A.3a also uses the numbered days, so moving from day 5 to day 9 adds four days to the month span. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 File_59 Judah dual-Key note:
 `File_59` supplies the local exact instances `496800 × 70/69 = 504000 = 1400 × 360` and `496800 × 25/23 = 540000 = 1500 × 360`. The Prophetic and Priestly Keys remain distinct operators; File_59’s Judah interpretation and Christological synthesis do not redefine File_17’s ratio families.
@@ -50,7 +54,7 @@ and:
 
 File_17 now registers these as downstream applications. File_19 controls the Hezekiah endpoints; File_10 controls `25921`; File_66 controls the A7 chronology, `185150`, and the theological synthesis.
 
-### File_67 Key-family application reciprocal note
+## File_67 Key-family application reciprocal note
 
 Final `File_67` applies File_17's established exact-rational grammar to the flanking-kings field: `161×25/23=175`, `483×70/69=490`, `828×70/69=840`, and appendix-only `33120×70/69=33600`. It also uses the established alternate/standard precessional-day pair `71⅔/72` in the `215/216` and `1075/1080` companion displays. File_17 remains controlling for the Key families and precessional components.
 
@@ -77,9 +81,6 @@ Final File_69 may apply `180/182`, `600/614`, `1260/1274`, and `13/13.5/14×360/
 The file treats prophetic spans as composite structures rather than monolithic integers. Some components are textually explicit, such as `1260 = 360 + 720 + 180` in the “time, times, and half a time” formula. Other components are inferred from repeated chronological, calendrical, and typological usage.
 
 This file functions as a span-component reference. It does not replace the anchor-specific arguments in `File_00`, `File_04`, `File_14`, `File_15`, `File_16`, `File_18`, `File_19`, or the later Rounded Scaffold files. When a span is tied to an anchor such as `1876 BC`, `1846 BC`, `1446 BC`, `587/586 BC`, `1406 BC`, `701 BC`, `686 BC`, `967/966 BC`, `537/536 BC`, or `4176 BC`, the local state and node-class must be preserved.
-
-Publication-cleanup note:
-This public-clean source preserves the Final status and the later cross-file-update caution label in the header. Detailed pass logs, pressure-test records, bounded update ledgers, and replacement-workflow notes are archived rather than repeated in the public body.
 
 ### 0.1 Working state register
 
@@ -346,7 +347,9 @@ Modal-state note: The paired labels `931/930 BC`, `736/735 BC`, `671/670 BC`, `6
 | `931/930 BC`, Jeroboam | `195 = 3 × 65` | `736/735 BC` | Immanuel conceived |
 | `736/735 BC` | `65` | `671/670 BC` | Samaritans established |
 | `736/735 BC` | `130 = 2 × 65` | `606/605 BC` | first exile |
-| `606/605 BC` | `65` | `541/540 BC` | Fall of Babylon |
+| `606/605 BC` | `65` | `541/540 BC` | Paired endpoints. The 540 BC member marks Babylon’s last full Feast of Tabernacles in this comparison. |
+
+Subtract corresponding labels, `606 − 541 = 605 − 540 = 65`. From 606 BC to the feast year 540 BC the count is 66 years (File_33 §3.2). The fall of Babylon is placed in 539 BC (§2.4 and File_38 §5.6).
 
 Arithmetic retained from source:
 
@@ -372,6 +375,7 @@ Active state: Immanuel 65/49 crossing state by `File_19` dependency.
 
 State-control note:
 `735/734 BC` is a conception/birth slash-pair and must not be collapsed. The `391 = 17 × 23` macro-chiasm may support the Immanuel `65/49` crossing field, but `930 BC` and `539 BC` remain monarchy / return endpoints and must be supplied by the active Kings / Exile dependency when the argument becomes proof-bearing.
+
 ## 3. The `190` family: LXX Ezekiel / Metonic interface
 
 Active state: LXX Ezekiel / Metonic comparison state. The textual LXX burden structure and the astronomical Metonic cycle are parallel component witnesses, not the same node-class.
@@ -402,15 +406,14 @@ Active state: closing-cycle / leap-month component state. The `390` value may be
 
 `390` represents the final year of an era: the `360`-day year plus the intercalary month of `30` days that closes the old cycle before a new one begins.
 
-The Adam / Creation application:
+**Creation week and Apparent Age.** In Regular MT the literal week runs from Nisan 1 to Nisan 7 and Adam is created on Nisan 6. The alternative Adar 25 opening belongs to the SOR comparison. Its application outside SOR is exploratory only (Restart Capsule §§1.3a and 1.20.1).
 
-| Day / date | Event |
-|---|---|
-| 2nd Adar 25 | “Let there be light,” Day 1 |
-| Leap month, 30 days | Days of Creation before Adam |
-| Nisan 1 | Adam created, Day 6 |
+| Creation day | Regular MT | SOR spring comparison |
+|---|---|---|
+| Day 1, “Let there be light” | Nisan 1 | Adar 25 (second Adar in the intercalary example) |
+| Day 6, creation of Adam | Nisan 6 | Nisan 1 |
 
-The `30` days before Adam equal the full leap month, converting to `30` years for Adam’s apparent age.
+Five days elapse between the two openings in each column. The SOR example counts the dates Adar 25 through 29 before Nisan 1. The proposed `+30` for Adam’s Apparent Age uses a separate measure, the full schematic intercalary month of `390 − 360 = 30` days read as 30 years. Only the last five days of the preceding month enter the Day 1 to Day 6 comparison.
 
 ### 4.3 Levitical confirmation
 
@@ -574,6 +577,7 @@ Arithmetic checks:
 
 State-control note:
 The literal `967 BC` second-month → `537 BC` second-month line demonstrates a foundation-to-foundation `430` alongside the schematic `1016 BC` → `586 BC` route. It does not correct the ordinary `966 BC → 536 BC` display and does not collapse the historical ledger into the schematic Kings ledger.
+
 ## 6. The `400` family: affliction
 
 Active state: Sojourn / Affliction offset. `1876 BC` and `1846 BC` are related by the `30`-year offset, but the Sojourn state and Affliction state remain distinct.
@@ -646,7 +650,7 @@ The “three weeks” (`21` days) delay in Daniel 10 builds directly upon Daniel
 
 | Calculation | Result | Meaning |
 |---|---:|---|
-| `70 − 21 = 49` | `49` | gap between the two readings, `70 × 7` versus `49 + 434 + 7` |
+| `70 − 21 = 49` | `49` | first 49 years of the Temple interval in §7.3. Both `70 × 7` and `49 + 434 + 7` total 490 |
 | `70 − 49 = 21` | `21` | delay period / human failure |
 
 The Providence Protocol demonstrated:
@@ -1047,7 +1051,7 @@ Ordinal-state note: `1335` is the stated blessing endpoint, while `1334` is the 
 | `1260 + 75 = 1335` | half-week + 2.5 months | calculated |
 
 The `1334` hidden component:
-The phrasing “waits for and reaches the 1335th day” carefully includes the entirety of day `1335`, thereby touching the end of day `1334`.
+The phrasing “waits for and reaches the 1335th day” places the opening of day `1335` after `1334` complete days. At the close of that day `1335` days have elapsed.
 
 | Number | Factorization | Significance |
 |---:|---|---|
@@ -1180,7 +1184,7 @@ This section registers a bounded day-level date-string. It does not modify the y
 |---|---|---|---|
 | Call vision date | Ezek. 1:1–2 | 5th year of Jehoiachin's exile, 4th month, 5th day = `593 BC` | textual datum |
 | "In the thirtieth year" | Ezek. 1:1 | opening signal; see §13A.5 | textual datum |
-| Seven days overwhelmed | Ezek. 3:15 | 4th month, days `5–12` | textual datum |
+| Seven days overwhelmed | Ezek. 3:15 | seven days, placed here from day 5 to day 12 of month 4 | stated duration and inferred placement |
 | Siege-posture spans | Ezek. 4:5–6 | `390 + 40 = 430` (§4; §6; `File_07` §8 Ezekiel Harmonic) | textual datum |
 | Fall of Jerusalem, day forms | 2 Kgs. 25:8; Jer. 52:12 | 5th month, `7th` and `10th` days, `586 BC` | textual datum |
 | The 9th toward evening | Rabbinic tradition (Tisha B'Av reconciliation) | 5th month, `9th`, night | traditional datum |
@@ -1192,7 +1196,7 @@ This section registers a bounded day-level date-string. It does not modify the y
 
 ### 13A.2 The day-quartet
 
-The four attested day-numbers divide one seven-day scheme:
+The four day positions in this comparison divide one seven-day scheme:
 
 ```markdown
 5 | 7 | 10 | 12  →  2 + 3 + 2 = 7
@@ -1206,6 +1210,8 @@ Claim-status: structural inference over textual data. The mapping of both date-s
 
 Declared mapping: months of `30`, years of `360`, same-side inclusive month arithmetic; day-level display only.
 
+For the rows naming a fall month, compare the same day of each month. From month 4 day 5 to month 4 day 5 seven years later gives 2520. Day 9 is four days later. Month 5 day 5 gives 2550, while the temple dates on days 7 and 10 add two and five days respectively. The leap month adds 30 to each comparison. Section 13A.8 uses the month comparison.
+
 | Span | Count | Form |
 |---|---:|---|
 | Call (4/5, `593 BC`) → call anniversary, `586 BC` | `2520` | `1260 + 1260`; the bare seven years |
@@ -1213,7 +1219,7 @@ Declared mapping: months of `30`, years of `360`, same-side inclusive month arit
 | Call → the news (Ezek. 33:21) | `2700` | `7.5 × 360` |
 | The same span, with one leap month | `2730` | `2700 + 30`; placement declared: one cycle-end crossed (`File_12` §7A) |
 | The same span, Enochian register | `2730` | `7.5 × 364` |
-| Call → fall of the city (4/9) | `2520 / 2550` | `1260 + 1260` without, `1260 + 1290` with the leap month |
+| Call → fall of the city (4/9) | `2524 / 2554` | The anniversary on month 4 day 5 gives `2520 / 2550` days (`1260 + 1260` without a leap month or `1260 + 1290` with one). Add four days to either count for day 9. |
 | Call → fall of the temple (5th month) | `2550 / 2580` | `1260 + 1290` without, **`1290 + 1290`** with — the four Danielic forms complete in both orders |
 
 The `2700 / 2730` pair in this table is day-scale. The §13 `2700 / 2730` family is year-scale. Same integers, distinct states; do not collapse. The `2730` itself carries two readings — leap-month form (`2700 + 30`) and Enochian-register form (`7.5 × 364`) — arithmetically identical, conceptually distinct; dual-reading note, no collapse. The `+30` throughout is scheme-licensed by the `File_12` §7A intercalation cycle, not a bare device.
@@ -1228,6 +1234,8 @@ Siege → city (11th yr, 4/9) ≈ 899;   city → refugee ≈ 176 ≈ six months
 ```
 
 The siege-to-refugee span is the sides' `430` at the `2.5` scale; the call stands `1656` inclusive before the siege — and the glory of the call-vision appears "like a rainbow in the clouds on a rainy day" (Ezek. 1:28), the Flood's own sign, as Creation stood `1656` from the Flood (typological reading). The city-to-refugee six months carries the Ezra 7:9 journey warrant. The siege duration is read at `2.5` years — an author ruling on the `1.5 / 2.5` question, on the ground that the pattern belongs to Ezekiel's frame (historical-critical inference). The week-window recurs: the city's `9th` day sits within a `5–12` window as the temple's days sit within the fifth month's, and the night-divider slot recurs three times — the call-week's mid-night, the city taken by night on the `9th`, the temple fired on the `9th` toward evening. Claim-status: textual data (all dates); arithmetic fact (all spans under the declared mapping); author ruling / historical-critical inference (the siege duration); typological reading (the rainbow and night-divider lines).
+
+For the adopted siege duration count 30 months from the tenth month to the fourth, then subtract one day for the change from day 10 to day 9. The next six months lose four days from day 9 to day 5. The eleventh year in Jeremiah refers to Zedekiah, while the year of the report in Ezekiel counts exile.
 
 ### 13A.4 The `2730 = 430 + 2300` decomposition
 
@@ -1257,7 +1265,7 @@ Claim-status: structural inference; method note.
 
 ### 13A.8 The `1290 + 1290` endpoint — derived; open item closed
 
-The endpoint is the fall of the temple, intercalated form: call → temple `= 2580 = 1290 + 1290` with the leap month (§13A.3). The former open item is discharged (July 2026); the four-form family `2520 / 2550 / 2550 / 2580` stands complete in both orders — the day-scale sibling of the `File_20` §7A.3 three-combination completion.
+The endpoint is the fall of the temple, intercalated form: call → temple `= 2580 = 1290 + 1290` with the leap month (§13A.3). The four-form family `2520 / 2550 / 2550 / 2580` stands complete in both orders — the day-scale sibling of the `File_20` §7A.3 three-combination completion.
 
 ### 13A.9 The SP year-mirror
 
@@ -1575,16 +1583,6 @@ Final File_62 supplies the local phase chronology and the exact downstream insta
 Dependency note [FILE_17 FILE_66]:
 Final File_66 supplies the Hezekiah/Judah dates, the `185150` companion, and the theological/statistical synthesis. File_17 registers only the component interfaces `430² = 2580 × 71⅔`, `430 × 432 = 2580 × 72`, and `1150 × 25/23 = 1250`. File_10 remains controlling for `25921 = 161²`.
 
-## Unresolved issues
+## Scope of the argument
 
-None. The former §13A.8 open item is closed (endpoint derived, July 2026). Later local pressure testing may still be requested by the author, but no current source blocker remains.
-
-## Revision and archive note
-
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No pre-existing arithmetic, anchors, modal states, node-classes, sign conventions, operator definitions, slash-pairs, ranges, envelopes, Mirror protocols, claim-status labels, theological claims, or dependency boundaries are changed. The bounded Final File_66 update adds two downstream component applications, three non-collapse Machine Guards, reciprocal routing, and focused arithmetic clarification without redefining the parent span families.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
+The seven-year interval gives 2520 days at the same month and day. With the declared leap month and one more month the result is 2580. Counting to month 4 day 9 itself gives 2524 or 2554. The 899 and 176 in the siege calculation retain the day offset and sum to 1075 under the adopted two-and-a-half-year scheme. The larger narrative identification remains interpretive.

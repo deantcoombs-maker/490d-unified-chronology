@@ -1,22 +1,34 @@
 File: File_25
-Title: The Law of Decimal Invariance
-Status: Final; post-final pressure tested; File_26 Decimal Invariance cross-file citation update applied; 5366/536 restoration Decimal Invariance update applied and focused pressure tested; 910-cycle Mirror / File_29 cross-reference update applied and focused pressure tested; x1 910-gear corroboration update applied and focused pressure tested; bounded Final File_69 reciprocal pointer applied August 17 2026; bounded Final File_69 August 18 thematic reciprocal extension applied and focused verified August 18 2026.
-Pressure-test status: Current; focused pressure test complete for the 5366/536 restoration update, 910-cycle Mirror / File_29 update, x1 910-gear corroboration update, and public-clean cleanup; prior post-final pressure-tested status retained; focused reciprocal-routing verification complete August 17 2026 for the bounded File_69 pointer; no new full pressure test claimed; focused reciprocal-routing verification complete August 18 2026 for the bounded File_69 August 18 extension; no new full pressure test claimed.
-Reciprocal-routing verification status: Bounded Final File_69 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 17 2026; no new full pressure test was performed for this pointer-only update; bounded Final File_69 August 18 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 18 2026; no new full pressure test.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed; File_69 reciprocal guard registered at State_Vocabulary_Register v1.41 Part D §D.33 and routed through Restart Capsule v11.40; no pre-existing proof-bearing state or Primary anchor changed; File_69 August 18 reciprocal guard registered at State_Vocabulary_Register v1.42 Part D §D.33 and routed through Restart Capsule v11.41; no pre-existing proof-bearing state or Primary anchor changed.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive; bounded File_69 reciprocal replacement incorporated into the Manifest v22 non-archive release package; no live deployment or external archival capture claimed; bounded File_69 August 18 reciprocal replacement incorporated into the Publication Manifest v23 release package; no live deployment or external archival capture claimed.
-Primary domain: SKL; Cumulative; Comparative; Prophetic; Mirror; Theological
-Traditions: MT; LXX; SKL; Danielic / biblical restoration field
-Canonical source: Markdown
-Primary anchors: 27366 BC; 20916 BC; 20886 BC; 18766/18756 BC; 1876.6/1875.6 BC; 14466 BC; 5586 BC; 5556 BC; 5496 BC; 5486 BC audit note; 5426 BC; 5366 BC; 536.6 BC; 4116 BC; 2736 BC; 2091 BC; 1446 BC; 606 BC; 586 BC audit note; 4646 BC; 4586 BC; 4516 BC; 445 BC; 445.6 BC; 4456 BC; 536 BC; 666 BC; 466 BC; AD 445; AD 536; AD 586 audit note; AD 606; AD 1446; AD 4456; AD 4516; AD 4586; AD 4646; AD 5366; AD 5426; AD 5496; AD 5556; 29516 BC; 2856 BC; AD 2856; AD 2736; 434886 BC; AD 27366; AD 29515
-Related files: File_00; File_01; File_02; File_05; File_07; File_08; File_17; File_18; File_21; File_22; File_23; File_24; File_26; File_29; File_51a; File_54; Restart Capsule v11.15; 490d Repository Style Guide v2.5; Project Procedures v3.2; File_69
-Major operators: decimal scaling `÷ 10`; 10x scale-state; same-side BC subtraction; BC-coordinate variant addition; civil cross-axis span `BC + AD − 1` where exact civil span is opened; biblical 10x Mirror-scale display; SKL / Rounded mod-10 display where that state is explicitly opened; source-labeled Mirror mod-10 display `BC + AD − 2` where explicitly opened; File_26 bounded 10x Nexus rail comparison; `18766 ÷ 10 = 1876.6`; `18756 ÷ 10 = 1875.6`; `5496 − 130 = 5366`; `5366 ÷ 10 = 536.6`; `5366 − 536 = 4830 = 10 × 483`; `4830 × 70/69 = 4900`; `5366 − 466 = 4900`; `5366 − 1446 = 3920 = 80 × 49`; `1446 − 466 = 980 = 2 × 490`; `5496 − 666 = 4830`; `5366 − 4456 = 910 = 70 × 13 = 7 × 130`; `536 − 445 = 91 = 7 × 13`; `5366 + 60 = 5426`; `5426 + 70 = 5496`; `5496 + 60 = 5556`; `5556 + 5366 − 2 = 10920 = 910 × 12 = 30 × 364`; `5586 + 5366 − 2 = 10950 = 30 × 365`; `4586 − 4456 = 130`; `5496 − 4586 = 910`; `4646 + 4456 − 2 = 9100`; `4586 + 4516 − 2 = 9100`; `4516 + 4586 − 2 = 9100`; `4456 + 4646 − 2 = 9100`; `1446 − 536 = 910`; `536 − 445 = 91`; `536 + 445 − 1 = 980 = 2 × 490`; `AD 536 → AD 1446 = 910`; `1446 − 606 = 840`; `606 − 536 = 70`; `AD 536 → AD 606 = 70`; `AD 606 → AD 1446 = 840`; `70 + 840 = 910`; `606 − 586 = 20` audit row; `29516 − 18766 = 10750`; `29516 − 14466 = 15050`; `1446 + 29515 − 1 = 30960`; `434886 + 29515 − 1 = 464400`; `434886 + 27366 − 2 = 462250`; `91`; `130`; `430`; `483`; `490`; `910`; `1290`; `2150`; `4300`; `4830`; `4900`; `9100`; `10920`; `10950`; SKL Long `24510`
-Major modal states: explanatory reference-file state; decimal-shadow display state; finite-decimal display state; historical Abraham Call state; historical Exodus state; Artaxerxes / Nehemiah historical wall-decree state; Daniel 9 four-decree weave state; restoration-decree weave state; LXX Year-6 / 2Cainan-removed restoration coordinate state; Daniel 4830 restoration 10x branch state; 2Cainan-included / 666 fallen-man branch state; LXX 910-cycle Mirror corroboration state; LXX `60 + 70 + 60` Terah / 2Cainan variant-rail state; LXX `10920 / 10950` days-years Mirror display state; Artaxerxes 10x decree-rail Mirror display state; x1 Exodus-to-restoration 910-cycle corroboration state; x1 Babylonian `70 + 840` Kenan echo state; File_29 7/13 harmonic weave dependency state; LXX Shem death witness-state; MT Shem-death comparison state; SKL shifted Flood / upper Deep Time state; SKL `+30` / rail-30 Abrahamic coordinate state; cumulative MT + restored 2nd Cainan Exodus-shadow state; biblical 10x Mirror-scale display state; SKL / Rounded mod-10 display-state; SKL Long `24510` terminal state; BC/AD counterpart display-label state; File_26 18766/18756 Nexus rail comparison state; File_26 Pillar / 10x extension state; File_26 remote `434886 BC` circuit state; Rounded Scaffold non-retrojection state
-Major claim-status labels: source-title / local axiom language; arithmetic fact; structural inference; providential synchronization; explanatory reference protocol; dependency-controlled; audit note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; prior finalized File_25 source; author-supplied Decimal Invariance update notes; File_26 and File_29 dependency updates; Repository_Change_Archive (non-controlling history); Final File_69; State Vocabulary Register v1.41; Restart Capsule v11.40; Publication Manifest v22 non-archive release package; Final File_69 August 18 thematic reopening; State Vocabulary Register v1.42; Restart Capsule v11.41; Repository Change Archive v1.51; Publication Manifest v23.
 
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive; Bounded File_69 reciprocal routing applied August 17 2026; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary; Bounded File_69 August 18 reciprocal routing applied; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary.
+Title: The Law of Decimal Invariance
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
+Primary domain: SKL; Cumulative; Comparative; Prophetic; Mirror; Theological
+
+Traditions: MT; LXX; SKL; Danielic / biblical restoration field
+
+Canonical source: Markdown
+
+Revision basis: Repository_Change_Archive · File_25
+
 # File_25 — The Law of Decimal Invariance
+
+**Reading the study.** File_25 §§2–5 compares the spans preserved by dividing selected dates by ten with the intervals among Shem, Abraham, the Exodus and the restoration.
+
+In §§3.1–2 dividing 27366, 20916 and 14466 by ten gives 2736.6, 2091.6 and 1446.6. Removing the common 0.6 leaves the two differences of 645 unchanged. File_18 supplies the separate LXX date of 2736 BC for Shem’s death. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -70,15 +82,13 @@ The term `Law` is preserved as source-title / local axiom language. In this Fina
 
 The current bounded updates add Mirror-corroboration and x1-corroboration layers to the `5366 / 536` restoration example. The Mirror layer treats the LXX no-2Cainan coordinate as mechanistically linked to the Nehemiah `4456` coordinate by a `910`-year cycle. The x1 layer shows the same `910` and `91` gear operating from the Exodus through the restoration / Nehemiah field and its AD-side counterpart, cross-referenced to `File_29`'s 7/13 harmonic weave.
 
-Publication-cleanup note:
-This public-clean source preserves the Final, post-final pressure-tested, focused-pressure-tested, and current publication-clean status labels in the header. Detailed pass notes, pressure-test records, bounded update records, and replacement-workflow notes are archived rather than repeated in the public body.
 ### 0.1 Working state register
 
 The following states are active in `File_25`. They are simultaneous, non-competing states unless a local section explicitly narrows the working state.
 
 | State | Primary values / forms | Node-class / function | Handling in `File_25` |
 |---|---:|---|---|
-| File identity state | `File_25`; The Law of Decimal Invariance | explanatory reference file | Current source is Final; post-final pressure tested. |
+| File identity state | `File_25`; The Law of Decimal Invariance | explanatory reference file | See the current header. |
 | Explanatory reference-file state | whole file | later-reference protocol | The file explains the Decimal Invariance / 10x Mirror-scale phenomenon for later citation. It does not attempt to prove the full holographic-like nature of the chronology. |
 | Decimal-shadow display state | `20916 ÷ 10 = 2091.6`; `14466 ÷ 10 = 1446.6`; `5366 ÷ 10 = 536.6`; `445.6 × 10 = 4456` | 10x / 1/10 visual echo | Decimal-shadow values are display values. They do not replace historical event anchors unless a later pass opens an exact date-state. |
 | Finite-decimal display state | `445.6`; `2091.6`; `1446.6`; `536.6`; source-retained `445.(6)` | local decimal print-state | `445.6` remains the executable finite-decimal source display. The repeating form `445.(6)` is retained as source-history only and is not converted into a new operator. |
@@ -131,7 +141,6 @@ A shared numeral, date-label, Mirror label, decree label, SKL coordinate, decima
 | §6 | Distinguishes local display states and operators | biblical 10x display; SKL / Rounded mod-10; civil-span background; Rounded Scaffold non-retrojection |
 | §7 | Records dependency and source-control boundaries | cross-file dependency tracking |
 | §8 | Preserves final audit and dependency notes | resolved author-decision items; non-blocking audit notes; dependency-controlled |
-| Revision and archive note | Records publication-clean archive routing | archive-routing control |
 
 Machine Guard [FILE MAP RESTRAINT]:
 The File map is a retrieval aid only. Do not expand it into a prose table of contents or make it duplicate the heading hierarchy.
@@ -191,12 +200,12 @@ The axis marker is part of the node-class. For example, `2856 BC` and `AD 2856` 
 
 ### 0.4 Operator and display-state register
 
-| Operator / display state | Active form | Scope in `File_25` | Pass 2 / Pass 3 handling |
+| Operator / display state | Active form | Scope in `File_25` | Handling |
 |---|---|---|---|
-| Decimal scaling | `÷ 10`; `× 10` | Core Decimal Invariance examples, including `5366 ÷ 10 = 536.6` | Pass 3 verifies the executable finite-decimal rows. The values remain display values, not replacement event dates. |
-| Finite-decimal print state | `.6` in `2091.6`, `1446.6`, `445.6` | Source-display values | Pass 3 verifies the finite-decimal rows. Repeating-decimal `445.(6)` remains source-history only because it would not yield the displayed `4456`. |
-| Same-side BC subtraction | higher BC date minus lower BC date | SKL bridge, historical shadow bridge, SKL Long terminal span | Pass 3 verifies the locally executable same-side spans. |
-| Biblical 10x Mirror-scale display | `445 BC → AD 4456`; `5366 BC → 536 BC`; `536 BC → AD 445`; `1446 BC → AD 2856` | Local biblical examples | Pass 3 checks exact civil background where it is naturally available and preserves display-state rows where exact civil counting is not the active burden. The SKL / Rounded `BC + AD − 2` operator is not imposed on the biblical rows. |
+| Decimal scaling | `÷ 10`; `× 10` | Core Decimal Invariance examples, including `5366 ÷ 10 = 536.6` | The calculation verifies the executable finite-decimal rows. The values remain display values, not replacement event dates. |
+| Finite-decimal print state | `.6` in `2091.6`, `1446.6`, `445.6` | Source-display values | The calculation verifies the finite-decimal rows. Repeating-decimal `445.(6)` remains source-history only because it would not yield the displayed `4456`. |
+| Same-side BC subtraction | higher BC date minus lower BC date | SKL bridge, historical shadow bridge, SKL Long terminal span | The calculation verifies the locally executable same-side spans. |
+| Biblical 10x Mirror-scale display | `445 BC → AD 4456`; `5366 BC → 536 BC`; `536 BC → AD 445`; `1446 BC → AD 2856` | Local biblical examples | The ledger checks exact civil background where it is naturally available and preserves display-state rows where exact civil counting is not the active burden. The SKL / Rounded `BC + AD − 2` operator is not imposed on the biblical rows. |
 | LXX `5366 / 536` restoration 10x branch | `5366 − 536 = 4830 = 10 × 483`; `4830 × 70/69 = 4900` | Bounded §4.3 example | Visible arithmetic checks; same-side BC subtraction governs spans. The local burden is the `5366 BC → 536 BC` 10x restoration display. |
 | 2Cainan `130` branch shift | `5496 − 130 = 5366`; `5496 − 666 = 4830`; `666 − 536 = 130` | Bounded §4.3 symbolic branch | Preserves the author-supplied Watcher / fallen-man branch without replacing the `536 BC` restoration node. |
 | LXX 910-cycle same-side relation | `5366 − 4456 = 910`; `910 = 70 × 13 = 7 × 130`; `536 − 445 = 91 = 7 × 13` | Bounded §4.4 Mirror-corroboration example | Checks by same-side BC subtraction and multiplication. `File_29` controls the 7/13 harmonic interpretation. |
@@ -206,13 +215,13 @@ The axis marker is part of the node-class. For example, `2856 BC` and `AD 2856` 
 | Artaxerxes 10x rail Mirror display | `4646 + 4456 − 2 = 9100`; `4586 + 4516 − 2 = 9100`; `4516 + 4586 − 2 = 9100`; `4456 + 4646 − 2 = 9100` | 10x decree rail / counterpart display | Checks under the explicitly opened mod-10 Mirror display. Historical decree labels remain dependency-controlled. |
 | x1 Exodus-to-restoration 910-cycle | `1446 − 536 = 910`; `536 − 445 = 91`; `536 + 445 − 1 = 980`; `AD 536 − AD 445 = 91`; `AD 1446 − AD 536 = 910` | normal-scale counterpart to the 10x `910 / 9100` gear | Uses same-side BC subtraction, civil cross-axis span, and same-side AD subtraction under their own operators. |
 | x1 Babylonian `70 + 840` Kenan echo | `1446 − 606 = 840`; `606 − 536 = 70`; `AD 606 − AD 536 = 70`; `AD 1446 − AD 606 = 840`; `70 + 840 = 910` | captivity decomposition of the x1 `910` cycle | Executable with `536`, not `586`, as the 70-year endpoint. `586` remains an adjacent Fall of Jerusalem / audit-controlled source-display conflict in this section. |
-| Civil cross-axis background | `BC + AD − 1` where exact civil span is opened | Background verification only | Pass 3 uses it only as a background check. It does not override local biblical 10x Mirror-scale display intent. |
-| SKL / Rounded mod-10 display | `BC + AD − 2` only where SKL / Rounded state is explicitly active | SKL / Rounded exemplars, especially `6 BC → AD 6 = 10` and `27366 BC → AD 2736` | Pass 3 verifies the `27366 BC → AD 2736` row only under this SKL / Rounded display-state. It is not imposed on the Nehemiah / Daniel 9 biblical rows. |
-| SKL `+30` / rail-30 state | `20886 → 20916` by dependency | `20916 BC` node-class control | Pass 3 verifies the local `20886 + 30 = 20916` relation only as a dependency-controlled rail display. Full SKL date-generation remains unopened. |
-| SKL Long terminal state | `27366 → 2856`; `24510` | First Dynasty of Kish / SKL Long display | Pass 3 verifies the local `24510` factors and offset displays under the File_24 dependency. |
+| Civil cross-axis background | `BC + AD − 1` where exact civil span is opened | Background verification only | Use it only as a background check. It does not override local biblical 10x Mirror-scale display intent. |
+| SKL / Rounded mod-10 display | `BC + AD − 2` only where SKL / Rounded state is explicitly active | SKL / Rounded exemplars, especially `6 BC → AD 6 = 10` and `27366 BC → AD 2736` | The calculation verifies the `27366 BC → AD 2736` row only under this SKL / Rounded display-state. It is not imposed on the Nehemiah / Daniel 9 biblical rows. |
+| SKL `+30` / rail-30 state | `20886 → 20916` by dependency | `20916 BC` node-class control | The calculation verifies the local `20886 + 30 = 20916` relation only as a dependency-controlled rail display. Full SKL date-generation remains unopened. |
+| SKL Long terminal state | `27366 → 2856`; `24510` | First Dynasty of Kish / SKL Long display | The calculation verifies the local `24510` factors and offset displays under the File_24 dependency. |
 | Rounded Scaffold state | File_51a Rounded Scaffold | Not opened locally | Clean, mod-10, 10x, and harmonically regular values remain local display states unless this state is explicitly opened. |
 | File_26 dependency-controlled extension | `18766/18756 BC`; `29516 BC`; `434886 BC`; `AD 27366`; `AD 29515` | File_26 citations only | Cited as a downstream Decimal Invariance extension. Local File_25 examples remain the original proof-bearing rows. |
-| Claim-status classification | arithmetic fact / structural inference / providential synchronization | Completed for local Argument Pass | Pass 4 classifies proof burden without changing arithmetic, anchors, modal states, node-classes, sign conventions, operators, Mirror protocols, or theological claims. |
+| Claim-status classification | arithmetic fact / structural inference / providential synchronization | Local claims | Distinguish the calculation from its interpretation. |
 
 Sign-convention note:
 Same-side BC spans use subtraction. Cross-axis exact civil spans, where opened, use `BC + AD − 1`. Biblical 10x Mirror-scale display is a local display-state and is not reduced to either exact civil counting or SKL / Rounded `BC + AD − 2` unless the local row explicitly opens that state.
@@ -269,10 +278,10 @@ The File_26 rows cited in `File_25` are dependency-controlled extensions of Deci
 
 ### 0.6 Arithmetic check register
 
-Arithmetic Pass scope:
-Pass 3 checked visible arithmetic only under the active states and operators established in Pass 2. It did not source-check every upstream table row, mark the file Final, or pressure test the file. Pass 4 uses these checked rows only to clarify argument role and proof burden.
+Scope of the arithmetic
+The ledger checks visible arithmetic under the stated operators. Upstream data remain subject to their own source controls.
 
-| Field | Calculation | Result | Arithmetic Pass status |
+| Field | Calculation | Result | Status |
 |---|---|---:|---|
 | Abraham decimal shadow | `20916 ÷ 10` | `2091.6` | Checks as finite decimal-shadow display. |
 | Exodus decimal shadow | `14466 ÷ 10` | `1446.6` | Checks as finite decimal-shadow display. |
@@ -363,13 +372,13 @@ Pass 3 checked visible arithmetic only under the active states and operators est
 | File_26 remote civil span | `434886 + 29515 − 1` | `464400` | Checks as ordinary civil cross-axis arithmetic under File_26 / File_21 dependency. |
 | File_26 remote SKL mod-10 span | `434886 + 27366 − 2` | `462250` | Checks only under SKL rounded mod-10 display-state. |
 
-Arithmetic Pass rule:
+Arithmetic rule
 A checked calculation does not collapse states. A display row that does not check under ordinary civil arithmetic is preserved with its local display-state rather than silently corrected.
 
 ### 0.7 Claim-status and argument-control register
 
-Argument Pass scope:
-Pass 4 classifies the evidential role of the already-checked material. It does not change arithmetic, anchors, modal states, node-classes, sign conventions, operators, Mirror protocols, theological claims, or cross-file dependencies.
+Scope of the argument
+Classify each result according to the evidence it supplies for the argument.
 
 | Claim-status | Function in `File_25` | Local examples | Handling |
 |---|---|---|---|
@@ -397,7 +406,7 @@ Claim-status note:
 The definition is retained as source-title / local axiom language. The individual numeric rows are arithmetic facts where checked; the claim that these rows instantiate Decimal Invariance is structural inference; any theological meaning attached to the cross-system fit is providential synchronization.
 
 Source-scope note:
-The original definition identified the Deep Time range as `10000–20000 BC`. The expanded File_25 argument now also opens the wider SKL shifted Flood layer at `27366 BC`. Pass 1 preserves both by using the broader phrase `Deep Time / SKL range`.
+The original definition identified the Deep Time range as `10000–20000 BC`. The expanded File_25 argument now also opens the wider SKL shifted Flood layer at `27366 BC`. The study preserves both by using the broader phrase `Deep Time / SKL range`.
 
 Controlled thesis:
 Decimal Invariance names the local File_25 phenomenon in which selected Deep Time, SKL, cumulative, and biblical restoration nodes appear in 1/10 or 10x relation to historical biblical anchors. This file records the display-state and selected examples for later cross-reference. It does not require the reader to treat every example as exact civil elapsed-time proof or as a Rounded Scaffold value.
@@ -448,7 +457,7 @@ Source-retained calculation:
 6450 + 6450 = 12900 = 10 × 1290
 ```
 
-Arithmetic Pass note:
+Arithmetic note:
 All three displayed relations check under same-side BC subtraction and integer multiplication.
 
 Claim-status note:
@@ -472,7 +481,7 @@ Source-retained calculation:
 2736 − 1446 = 1290
 ```
 
-Arithmetic Pass note:
+Arithmetic note:
 All three displayed relations check under same-side BC subtraction.
 
 Claim-status note:
@@ -485,13 +494,13 @@ The source says that `2736` is 1/10th of `27366 BC`, but exact division gives:
 27366 ÷ 10 = 2736.6
 ```
 
-Pass 3 therefore preserved `2736 BC` as an LXX Shem death witness-state and integer-display shadow, not as the exact decimal quotient of `27366`.
+The study therefore retains `2736 BC` as an LXX Shem death witness-state and integer-display shadow, not as the exact decimal quotient of `27366`.
 
 ### 3.3 MT comparison note
 
 The author-supplied source also compares the LXX Shem death at `2736 BC` with an MT Shem death comparison at `1956 BC`.
 
-Arithmetic Pass note:
+Arithmetic note:
 The author-supplied comparison checks arithmetically as:
 
 ```markdown
@@ -513,7 +522,7 @@ The Nehemiah wall-decree node gives the Daniel 9 field a compact 10x backbone. I
 4900 = 10 × 490
 ```
 
-Arithmetic Pass note:
+Arithmetic note:
 The finite-decimal and civil-background checks are:
 
 ```markdown
@@ -550,7 +559,7 @@ Source-retained calculation:
 1960 ÷ 4 = 490 BC
 ```
 
-Arithmetic Pass note:
+Arithmetic note:
 The sum and average check.
 
 Structural note:
@@ -573,7 +582,7 @@ Source-retained display:
 3920 + 980 = 4900
 ```
 
-Arithmetic Pass note:
+Arithmetic note:
 The executable checks are:
 
 ```markdown
@@ -696,6 +705,8 @@ The final `5556 BC` coordinate adds the `+60 Terah` rail to the Cainan-included 
 Argument-control note:
 This is not ordinary elapsed same-side subtraction. It is BC-coordinate variant addition. The pattern records a rail sequence in which `60` and `70` interact with the 2Cainan `130` state.
 
+The middle step changes both settings. Starting from 5426 BC, remove Terah’s 60 and include second Cainan’s 130 to reach 5496 BC. Their difference accounts for the 70. The last step restores the 60 to reach 5556 BC.
+
 #### 4.4.2 The `10920` Mirror display
 
 When the mod-10 Mirror display is explicitly opened for this subsection, the LXX rail forms a fourfold cross-pair:
@@ -807,6 +818,8 @@ Executable checks:
 Argument-control note:
 The historical decree labels remain `458 BC` and `445 BC`, with `464 BC` retained as the author-supplied start-of-Artaxerxes display. The `4646/4586/4516/4456 BC` values are 10x display rails. They do not replace the historical dates.
 
+The four comparisons here use tenfold labels on both sides and explicitly subtract two. The comparison in §4 starts from 445 BC itself. Its civil check subtracts one and reaches 4900.
+
 Cross-reference note:
 `File_29` should be cross-referenced here because it supplies the larger 70 / 130 relation: `910 = 13 × 70 = 7 × 130`, with `91 = 7 × 13` as the decimal counterpart. `File_25` uses the 910-cycle Mirror rows as corroboration for Decimal Invariance; it does not re-prove the full 7/13 harmonic weave.
 
@@ -876,7 +889,7 @@ AD 606 − AD 586 = 20
 AD 606 − AD 536 = 70
 ```
 
-This revision therefore uses `606 BC → 536 BC = 70` and `AD 536 → AD 606 = 70` as the executable captivity rows. `586 BC` remains an adjacent Fall of Jerusalem date-state by `File_08` / `File_17` dependency and may still be meaningful in other files, but it is not the 70-year endpoint from `606 BC` in this local x1 insertion.
+This revision therefore uses `606 BC → 536 BC = 70` and `AD 536 → AD 606 = 70` as the executable captivity rows. `586 BC` remains the primary schematic Fall of Jerusalem date by `File_08` / `File_17` dependency and may still be meaningful in other files, but it is not the 70-year endpoint from `606 BC` in this local x1 insertion.
 
 Audit note — mixed-axis source label:
 The source phrase `AD 1446 BC` is normalized to `AD 1446`. The mixed `AD` / `BC` label is retained only as source-slip evidence and is not executable node-class language.
@@ -895,7 +908,7 @@ The Exodus node also participates in the local 10x Mirror-scale pattern:
 4300 = 10 × 430
 ```
 
-Arithmetic Pass note:
+Arithmetic note:
 The target value checks:
 
 ```markdown
@@ -908,7 +921,7 @@ If exact civil elapsed counting is opened, the background civil comparison is:
 1446 + 2856 − 1 = 4301
 ```
 
-Pass 3 therefore preserves `1446 BC → AD 2856` as a local biblical 10x Mirror-scale display rather than recasting it as an exact civil-span row or forcing the SKL / Rounded `BC + AD − 2` operator onto the example.
+The study therefore retains `1446 BC → AD 2856` as a local biblical 10x Mirror-scale display rather than recasting it as an exact civil-span row or forcing the SKL / Rounded `BC + AD − 2` operator onto the example.
 
 The AD-side `2856` display is significant because `2856 BC` is also the SKL Long terminal anchor tied to the First Dynasty of Kish `23`-kings span.
 
@@ -925,11 +938,11 @@ SKL Long terminal display:
 24510 = 24500 + 10
 ```
 
-Arithmetic Pass note:
+Arithmetic note:
 All displayed `24510` relations check under same-side BC subtraction, integer factorization, and offset arithmetic.
 
 Terminology note:
-Pass 3 verifies the neutral offset language `24510 = 24500 + 10`. The source phrase that treated `24510` as short of `24500` is no longer used as executable wording, because the arithmetic relationship is `10` above `24500`.
+The calculation verifies the neutral offset language `24510 = 24500 + 10`. The source phrase that treated `24510` as short of `24500` is no longer used as executable wording, because the arithmetic relationship is `10` above `24500`.
 
 Structural note:
 The SKL Long `24510` span allows the First Dynasty of Kish `23`-kings total to participate in both the `430` cycle and the `1290` cycle while remaining visibly adjacent to the half-`49000` Danielic field.
@@ -978,15 +991,15 @@ The displayed arithmetic facts check under the stated operators. The claim that 
 
 ## 6. Modal-State and Operator Firewalls
 
-`File_25` distinguishes related but non-identical states. Pass 3 verifies visible arithmetic under these states without collapsing the states.
+`File_25` distinguishes related but non-identical states. The calculation verifies visible arithmetic under these states without collapsing the states.
 
 | State / operator | Function in `File_25` | Handling |
 |---|---|---|
 | Decimal-shadow display | `20916 ÷ 10 = 2091.6`; `14466 ÷ 10 = 1446.6`; `445.6 × 10 = 4456` | Core local thesis. Do not convert decimal shadows into replacement event dates. |
 | Finite-decimal display | `.6` display values | Preserve as source display. `445.(6)` remains audit-controlled and does not silently replace `445.6`. |
 | Historical anchor state | `2091 BC`; `1446 BC`; `445 BC` | Historical / biblical labels remain controlled by their own files. Decimal-shadow values do not replace them. |
-| Same-side BC span | SKL bridge; historical shadow bridge; SKL Long terminal display | Same-side BC arithmetic uses subtraction. Pass 3 verifies the locally executable same-side spans. |
-| Biblical 10x Mirror-scale display | `445 BC → AD 4456`; `5366 BC → 536 BC`; `536 BC → AD 445`; `1446 BC → AD 2856` | Local mod-10 display intent for biblical examples. Pass 3 checks civil-background arithmetic where it naturally applies, but does not force `BC + AD − 2` or overwrite display-state rows. |
+| Same-side BC span | SKL bridge; historical shadow bridge; SKL Long terminal display | Same-side BC arithmetic uses subtraction. The calculation verifies the locally executable same-side spans. |
+| Biblical 10x Mirror-scale display | `445 BC → AD 4456`; `5366 BC → 536 BC`; `536 BC → AD 445`; `1446 BC → AD 2856` | Local mod-10 display intent for biblical examples. The ledger checks civil-background arithmetic where it naturally applies, but does not force `BC + AD − 2` or overwrite display-state rows. |
 | LXX `5366 / 536` restoration branch | `5496 − 130 = 5366`; `5366 − 536 = 4830 = 10 × 483`; `4830 × 70/69 = 4900` | Bounded Decimal Invariance example near the Nehemiah field. Same-side BC arithmetic governs the span; `536.6` is decimal-shadow display, not a replacement date. |
 | LXX 910-cycle Mirror corroboration | `5366 − 4456 = 910`; `910 = 70 × 13 = 7 × 130`; `536 − 445 = 91 = 7 × 13` | Cross-referenced to `File_29`. It supports the mechanistic 70 / 130 reading without replacing the `5366 / 536` decimal-shadow row. |
 | x1 Exodus-to-restoration 910-cycle corroboration | `1446 BC → 536 BC = 910`; `536 BC → 445 BC = 91`; `536 BC → AD 445 = 980`; `AD 445 → AD 536 = 91`; `AD 536 → AD 1446 = 910` | Normal-scale corroboration of the 10x gear. Same-side BC, civil cross-axis, and same-side AD operators remain distinct. |
@@ -1006,7 +1019,7 @@ SKL / Rounded exemplar retained from the source:
 27366 BC → AD 2736 = 30100 = 7 × 4300
 ```
 
-Arithmetic Pass note:
+Arithmetic note:
 This row checks only under the SKL / Rounded mod-10 display-state:
 
 ```markdown
@@ -1020,7 +1033,7 @@ If ordinary civil cross-axis arithmetic were opened, the background comparison w
 27366 + 2736 − 1 = 30101
 ```
 
-Pass 3 handling:
+Calculation:
 This row remains classified as a SKL / Rounded exemplar of cross-Mirror mod-10 display behavior. It does not require the Nehemiah / Daniel 9 biblical examples to be rewritten under the same formal SKL / Rounded operator.
 
 Operator note:
@@ -1068,9 +1081,6 @@ Claim-status boundary note:
 Dependencies supply source rows and larger derivations. `File_25` supplies a controlled reference explanation of Decimal Invariance. Where this file cites a dependency-controlled row, the local argument should not be read as independently re-proving the dependency.
 
 ## 8. Final Audit and Dependency Notes
-
-Finalization handling:
-The author directed that straightforward author-decision items be resolved by best judgment rather than held open as a separate Author-Decision Pass. The Finalization Pass therefore closes the controlled revision sequence by classifying the remaining items as source-history, display-state, dependency-controlled, or resolved author-direction items.
 
 Final note — decimal values versus historical year anchors:
 `2091.6 BC`, `1446.6 BC`, and `445.6` check as decimal-shadow / display values. `2091 BC`, `1446 BC`, and `445 BC` remain the historical anchors unless a later file opens an exact decimal-year date-state.
@@ -1206,14 +1216,8 @@ Final note — claim-status of `Law`:
 `Law` is retained as source-title / local axiom language. The repeated 10x pattern is structural inference. The larger theological meaning is providential synchronization where opened. This local classification does not require a control-file promotion of Decimal Invariance to a repository-wide foundational axiom.
 
 Final unresolved issues:
-No author-decision blockers remain after Finalization. Remaining items are dependency-boundary, source-history, display-state, or future cross-file update notes. The post-final pressure test found no publication blocker. The bounded x1 insertion retains one non-blocking audit item: the supplied `606 BC + 70 = 586 BC` / `AD 586 + 70 = AD 606` forms do not check under ordinary arithmetic and are replaced in executable rows by `606 BC → 536 BC = 70` and `AD 536 → AD 606 = 70`.
+In the x1 comparison, the supplied `606 BC + 70 = 586 BC` / `AD 586 + 70 = AD 606` forms do not check under ordinary arithmetic and are replaced in executable rows by `606 BC → 536 BC = 70` and `AD 536 → AD 606 = 70`.
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
+The common fractional part explains why the intervals scale exactly even though the individual quotients differ from the historical labels. In §4.3 moving both ends back by 130 preserves 4830. The choice of 666 as a symbolic endpoint requires interpretation. Section 4.4.2 needs 5496 for the displayed 10920. The earlier 5486 gives 10910 and remains documented. Section 5 has a target of 4300 and a civil span of 4301. The agreement between the two measures for Nehemiah in §4 cannot be assumed for every pair.

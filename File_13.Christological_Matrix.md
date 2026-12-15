@@ -1,21 +1,36 @@
 File: File_13
+
 Title: Christological Matrix
-Status: Final; pressure tested; File_15 Generational Axiom cross-file update applied; File_19 applied-prophetic cross-file update applied; File_31 Passion-date clarification applied; File_43 final cross-file update applied; conception-rail / node-classification bounded update applied (July 2026); File_59 Christological-synthesis pointer applied and focused pressure tested July 16 2026; File_59 Judah / Lion / `1260` and Jordan-Mirror synthesis pointer applied and focused verified July 16 2026; bounded Final File_69 August 18 thematic reciprocal extension applied and focused verified August 18 2026.
-Pressure-test status: Current; focused pressure test complete for later cross-file update labels in the Status field and public-clean cleanup. Focused check complete for the conception-rail / node-classification bounded update; focused pressure test complete July 16 2026 for the bounded File_59 Christological-synthesis pointer; no publication blocker; focused check complete for the bounded File_59 Judah / Lion / `1260` and Jordan-Mirror synthesis pointer; no publication blocker; focused reciprocal-routing verification complete August 18 2026 for the bounded File_69 August 18 extension; no new full pressure test claimed.
-Reciprocal-routing verification status:bounded Final File_69 August 18 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 18 2026; no new full pressure test.
-Register Agreement status: Checked against State_Vocabulary_Register v1.26 and Restart Capsule v11.25; bounded File_59 Judah / Lion / `1260` and Jordan-Mirror synthesis pointer only; no pre-existing arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed; File_69 August 18 reciprocal guard registered at State_Vocabulary_Register v1.42 Part D §D.33 and routed through Restart Capsule v11.41; no pre-existing proof-bearing state or Primary anchor changed.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive; bounded File_69 August 18 reciprocal replacement incorporated into the Publication Manifest v23 release package; no live deployment or external archival capture claimed.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Theological; Comparative; Calendar; Prophetic; Mirror
+
 Traditions: NT / Luke; NT / Matthew; NT / John; MT; LXX; SP; BJ / Jubilees by dependency
+
 Canonical source: Markdown
-Primary anchors: 5327t/5326n BC; 5321 BC; 5320t/5319n BC; 5436 BC; 4837t/4836n BC; 4830t/4829n BC; 2877t/2876n BC; 2870t/2869n BC; 2806 BC; 2801 BC; 5494 BC; 5496 BC; 5526 BC; 7t/6n BC; 1n BC; AD 1; AD 2; AD 27; AD 29t/30n; AD 30n; AD 33n/33t; AD 36t/37n; AD 64t/65n; AD 71t/72n; AD 70; AD 135–142; 7t/6n BC; 20 BC; AD 20; AD 27
-Related files: File_00; File_02; File_05; File_06; File_07; File_08; File_09; File_12; File_14; File_15; File_16; File_17; File_19; File_22; File_31; File_43; File_51a; File_54; File_20; File_59; Restart Capsule v11.25; 490d Repository Style Guide v2.5; Project Procedures v3.5; State Vocabulary Register v1.26; File_69
-Major operators: 70-year generational carrier; LukeSpan; LukeIntervals; MattSpan_BirthHinge; MattSpan_Carrier; civil cross-axis span `BC + AD − 1`; same-side BC subtraction; phase-resolved paired Mirror suffix inversion; local covenant numeric-year Mirror label; File_15 ordered endpoint-pair display; generational LCM `LCM(40, 70, 100) = 1400`; `25/23`; `70/69`; `1260`; `1290`; `490`; `1470`; `2450`; `2800`; `2870`; `5320`; `5390`; `5520`; day-year projection; inclusive day-counting
-Major modal states: dual Christ anchor; Second Adam / Jan-1 covenant hinge; Luke God Week; cumulative MT Flood Week; Incarnation Week; Conquest / New Eden week; Matthew dual Abraham placement; File_15 Christological endpoint-pair dependency state; AD 33n preferred Passion state; AD 30n possible Passion state; AD 33t non-Passion completion member; AD 34 non-Passion purification display state; birth day-year purification state; LXX actual Creation endpoint state; Source Vault source-history state; conception-anchor rail state; preincarnate / Son-of-Man node labels; SOR rod-termini classification state; temple AD-image display; File_59 census-birth / descent–lifted-up dependency state; File_59 Judah / Lion / `1260` ministry-landing dependency state; File_59 Jordan-Mirror Christological-state restraint
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.25; State Vocabulary Register v1.26; Project Procedures v3.5; prior finalized source; Repository_Change_Archive (non-controlling history); File_59 Final post-final pressure tested; July 16 2026 bounded File_59 Christological-synthesis pointer; July 16 2026 bounded File_59 Quadrant-Head / Judah / Jordan-Mirror reciprocal pointer; Final File_69 August 18 thematic reopening; State Vocabulary Register v1.42; Restart Capsule v11.41; Repository Change Archive v1.51; Publication Manifest v23.
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.25, State_Vocabulary_Register v1.26, and Project Procedures v3.5. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive. Bounded conception-rail / node-classification addition registered from the Regular / Cumulative page publication discussion record. Bounded File_59 Christological-synthesis pointer applied and focused pressure tested July 16 2026; no local proof-bearing arithmetic, anchor, modal-state logic, node-class, operator, sign convention, claim-status label, theological claim, or dependency boundary changed; Bounded File_59 Quadrant-Head / Judah / Jordan-Mirror reciprocal pointer applied and focused checked July 16 2026; no local proof-bearing arithmetic or Christological date-state control changed; Bounded File_69 August 18 reciprocal routing applied; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary.
+
+Revision basis: Repository_Change_Archive · File_13
+
+For the day-year comparison from John’s conception to the Temple offering, see §7.3a.
 
 # File_13 — Christological Matrix
+
+**Reading the study.** Sections 1–3 and 5–7 relate Luke’s and Matthew’s two starting points to the Flood, ministry, Passion, naming and purification.
+
+Section 7.1 counts seven elapsed Julian days from Day −6 to Day +1, while File_78 §1.1 counts six steps from Day 265 to Day 271. December 25 represents 6n BC or, from the preceding evening, 7t BC, while the traditional birth rounds to 1t BC and the naming to AD 1n. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -68,9 +83,6 @@ File_19 cross-file dependency note:
 File_31 cross-file dependency note:
 `File_31` cites `File_13` for AD 33 / AD 30 Passion-date vocabulary and non-Passion display-state boundaries. `File_13` is the controlling file for this vocabulary: `AD 33n` is the preferred Friday Nisan `14/15` Passion state; `AD 30n` remains a possible Friday Nisan `14/15` Passion state; `AD 33t` is a Tishri-side completion member only, not a Tishri / Tabernacles crucifixion state; and AD 34 is a completed-period purification display only, not a Passion date. This reciprocal note does not import File_31's Rod of Enoch, Pi, or AD 33 solar-synchronization argument into File_13.
 
-Publication-cleanup note:
-This public-clean source preserves the Final and pressure-tested status and the File_15, File_19, File_31, and File_43 cross-file update labels in the header. Detailed pass notes, pressure-test records, finalization records, and completed cross-file update ledgers are archived rather than repeated in the public body.
-
 Modal-state rule:
 A shared date-label, span, suffix, slash-pair, theological phrase, or Mirror label does not create identity unless state, node-class, tradition, and operator agree.
 
@@ -103,7 +115,7 @@ The following states are active in `File_13`. They are simultaneous, non-competi
 | Cut-short Christ-generation state | `7t/6n BC → AD 64t/65n = 70`; half at `AD 29t/30n` | Danielic / Isaiah 53 generation-cutting state | Preserve as the full 70-year Christ-generation start register. |
 | Rest-year Christ-generation state | `AD 1t/2n → AD 71t/72n = 70`; half at `AD 36t/37n` | naming / rest-year completion register | Preserve as the coordinated second 70-year generation state. |
 | Passion bracket within cut-short generation | `AD 29t/30n → AD 33n/33t → AD 36t/37n` | doubled Tishri/Nisan seven-year Passion / ministry bracket | Preserve. `AD 33n` is the preferred Friday Nisan `14/15` Passion state; `AD 33t` is the Tishri-side non-Passion completion member. |
-| `4830 / 4865 / 4900` Flood-Christ sequence | `4830 = 69 × 70`; `4865 = 4830 + 35`; `4900 = 70 × 70` | cumulative Flood to Christ midpoint and terminal sequence | Preserve as source-retained / author-clarified structure. Arithmetic checked locally and pressure-tested; no blocker identified. |
+| `4830 / 4865 / 4900` Flood-Christ sequence | `4830 = 69 × 70`; `4865 = 4830 + 35`; `4900 = 70 × 70` | cumulative Flood to Christ midpoint and terminal sequence | Preserve as source-retained / author-clarified structure. Arithmetic checked locally. |
 | Matthew birth-hinge state | `40 × 70 = 2800`; `2806 BC`; `2801 BC` | Matthean Abraham-to-Christ birth / naming hinge | Preserve both forms: `6 BC + 2800 = 2806 BC`; `1 BC + 2800 = 2801 BC`. |
 | Matthew carrier state | `41 × 70 = 2870`; `2806 BC → AD 65`; `2801 BC → AD 70` | full Matthean carrier when Christ generation is included | Preserve as a carrier state distinct from the 40-generation birth-hinge state. |
 | Matthew exile-bearing Abraham head | `2876 BC`; phase-expanded `2877t/2876n BC → 2870t/2869n BC` | pre-Abrahamic / exile-bearing head bracket | Preserve as a Matthean head-envelope, not Abraham’s literal birth. |
@@ -123,7 +135,8 @@ The following states are active in `File_13`. They are simultaneous, non-competi
 | Johannine Temple `46/50` state | John 2:20; John 8:57; `46 × 25/23 = 50` | Temple / Priestly expansion | Preserve as unique File_13 material. |
 | Exodus-Christ Priestly expansion | `1472 = 46 + 1380 + 46`; `1472 × 25/23 = 1600`; `1600 = 4 × 400` | Exodus / Temple / Christ expansion | Preserve with File_05 / File_17 dependency. Do not merge with File_54’s Luke/BJ `1470` state. |
 | Traditional birth datum | Dec 25, 1 BC | liturgical / traditional birth datum | Preserve as the datum used by the legacy source and article material. |
-| Day-year birth register | Dec 25, 1 BC = Day `-6`; symbolic `7 BC` | birth day-year conversion | Preserve. |
+| Day-year birth register | Dec 25, 1 BC = Day `-6`; symbolic `7 BC` | signed Julian comparison | Preserve for §§7.1–7.2. |
+| John’s conception to the Temple offering | `456 BC → AD 35` or `466 BC → AD 35` | 360-day projection from Jesus’ birth at `6n BC` | §7.3a gives 490 or 500 years. Keep the two-year shift distinct from Mod0.5. |
 | Eighth-day circumcision / naming state | Dec 25, 1 BC → Jan 1, AD 1; Day `-6` → Day `+1` | inclusive eighth-day covenant datum | Preserve. Seven full days after birth is the eighth day inclusively. |
 | Mary purification inclusive-count state | 40th day = 39 full days after birth; Day `-6 + 39 = 33` | purification / Passion day-year state | Preserve. This maps the traditional 40th-day purification to symbolic AD 33. |
 | AD 34 purification display state | Day `-6 + 40 = 34`; legacy table value AD 34 | completed-period / exclusive-end display | Preserve only as a display-state or legacy table value. It is not a Passion date. |
@@ -141,21 +154,20 @@ The following states are active in `File_13`. They are simultaneous, non-competi
 
 | Section | Function | Active state / operator |
 |---|---|---|
-| §0 | File-function, working states, File map, claim-status, terminology controls, Machine Guards, modal-state processing rules, node-class register, slash-pair / range register, Mirror protocol register, sign-convention register, arithmetic-control ledger, and argument-control ledger | file-level modal states; Arithmetic Pass controls; Argument Pass controls |
+| §0 | File-function, working states, File map, claim-status, terminology controls, Machine Guards, modal-state processing rules, node-class register, slash-pair / range register, Mirror protocol register, sign-convention register, arithmetic-control ledger, and argument-control ledger | file-level modal states; Arithmetic controls; Argument controls |
 | §1 | Luke and Matthew genealogical anchors | LukeSpan; MattSpan_BirthHinge; MattSpan_Carrier; dual Christ anchor |
 | §2 | Creation, Flood, Conquest, and Incarnation Weeks | `3 + 3 + 1`; `2 + 3 + 2`; cumulative MT Flood Week; Conquest / New Eden |
 | §3 | Luke God Week, cumulative Flood, and AD judgment-week envelope | `490 + 4900 = 5390`; local `7 + 70 = 77` envelope |
 | §4 | Matthew exile-bearing Abraham head and File_43 controls | `2806`; `2876`; `2940 = 6 × 490`; double-generational knot |
 | §5 | Mirror classifications and phase-pair rules | covenant numeric-year Mirror; phase-resolved paired Mirror; civil span `BC + AD − 1` |
 | §6 | Passion, ministry, Temple, and Gospel-calendar states | AD 30 / AD 33 parallax; Nisan `14/15`; AD 70 temple-body extension |
-| §7 | Birth day-year, circumcision, purification, and Nativity projection | Dec 25, 1 BC; Jan 1, AD 1; inclusive Day 40; AD 33 / AD 34 display distinction |
+| §7 | Birth, circumcision and purification. John’s conception and the two measures of ten jubilees (§7.3a) | Signed count at AD 33 / AD 34. The 360-day projection reaches AD 35. |
 | §8 | Johannine Temple harmonic and Exodus-Christ Priestly expansion | `46 × 25/23 = 50`; `1472 × 25/23 = 1600` |
 | §9 | Christological expansion vectors and cumulative bridge | `4114`; `4174`; `4474`; `2521`; `1260`; `1290` |
 | §10 | LXX Second Adam 6000-year lock | LXX actual `5494`; `5520 × 25/23 = 6000`; rounded-state firewall |
 | §11 | Source Vault and legacy evidence | source-history notes; authorial formulations |
 | §12 | Cross-reference index | dependency tracking |
 | Appendix A | Retained legacy schematic from original File_13 | source-retained outline |
-| Revision and archive note | Records public-clean archive routing and preservation controls | public-clean source |
 
 ## 0.3 Claim-status register
 
@@ -163,7 +175,7 @@ The following states are active in `File_13`. They are simultaneous, non-competi
 |---|---|
 | Textual datum | Direct biblical or source-text datum, such as Luke / Matthew / John / Daniel / Isaiah / Leviticus references. |
 | Source-retained chronology datum | Legacy File_13 or author-supplied chronology state preserved for later passes. |
-| Arithmetic fact | Direct calculation from stated constants under the named operator. Arithmetic Pass checked locally executable equations; the subsequent Pressure Test found no local arithmetic blocker. |
+| Arithmetic fact | Direct calculation from stated constants under the named operator. |
 | Structural inference | Pattern inferred from repeated state-controlled alignments. |
 | Typological note | Theological or literary correspondence between persons, events, or structures. |
 | Theological note | Theological meaning preserved without making theology carry the arithmetic burden. |
@@ -265,7 +277,7 @@ Machine Guard [FILE_13 SHEM / NOAH MIRROR STATE]:
 
 `5436 BC` is the cumulative MT birth of Shem / death of Noah field, 600 years before the `4836–4829 BC` Shem-death / Flood / Arphaxad-birth field.
 
-The source pivot display `536 BC/AD` is retained. Arithmetic Pass classifies it as a dual-side 4900-year display, not as the civil midpoint of `5436 BC → AD 5436`.
+The source pivot display `536 BC/AD` is retained. The study classifies it as a dual-side 4900-year display, not as the civil midpoint of `5436 BC → AD 5436`.
 
 Machine Guard [FILE_13 FRACTAL 7 + 70 CHRIST GENERATION]:
 
@@ -338,7 +350,7 @@ Machine Guard [FILE_13 LXX ACTUAL / ROUNDED FIREWALL]:
 
 `5494 BC` is the File_13 LXX actual Creation endpoint / seven-day Creation state.
 
-It stands 1380 years after MT actual Creation endpoint `4114 BC`.
+The LXX Actual Creation endpoint at `5494 BC` stands 1380 years before the MT Actual Creation endpoint at `4114 BC`.
 
 `5496 BC` is the corresponding LXX Year-6 state:
 
@@ -354,7 +366,7 @@ It stands 1380 years after MT actual Creation endpoint `4114 BC`.
 
 These states do not include `+60 Terah`.
 
-Do not replace them with File_54’s rounded comparison states `5486 BC`, `5516 BC`, or `5556 BC`. Those states remain valid only when the Rounded Scaffold or Year-6 +60 comparison state is explicitly active.
+Keep these three Actual dates distinct from the comparison dates in File_54. Its Rounded Creation is `5486 BC` and its Rounded +30 Apparent Age is `5516 BC`. The date `5556 BC` belongs to Actual LXX Year 6 with Terah +60 (`5496 + 60 = 5556`). Use each comparison only when its state is explicitly selected.
 
 Machine Guard [FILE_13 T/N SUFFIX AND DISPLAY FIREWALL]:
 
@@ -403,9 +415,8 @@ Yt/(Y−1)n BC → AD (Y−1)t/Y n
 13. `AD 34` in the birth day-year field is a purification-end completed-period display state. It is not a Passion-date state.
 14. `AD 34/35`, where retained, belongs to the post-Passion Acts expansion field, not to the Passion-date field.
 15. `5436 BC ↔ AD 5436` is now classified as the cumulative MT Shem / Noah Mirror state. The `536 BC/AD` pivot display is classified as a dual-side 4900-year display, not an ordinary civil midpoint. If later promoted beyond display / coordinate-completion, a dedicated Mirror-control dependency must define the protocol.
-16. `5494 BC`, `5496 BC`, and `5526 BC` are LXX actual states. They must not be replaced by File_54 rounded states `5486 BC`, `5516 BC`, or `5556 BC`.
+16. `5494 BC`, `5496 BC`, and `5526 BC` are LXX actual states. They must not be replaced by the File_54 Rounded states `5486 BC` and `5516 BC`, or by its Actual Year 6 with +60 Terah at `5556 BC`. In reading §0.5, 5494 BC precedes 4114 BC by 1380 years and 5556 BC comes from 5496 + 60.
 17. Source Vault and article-derived Nativity material are source-history controls. They may explain why a state is preserved; they do not replace arithmetic or dependency controls.
-18. Arithmetic-control result: locally executable arithmetic and factorization claims were checked under the stated operators. Final and pressure-tested status is preserved in the header; detailed pass and pressure-test records are archived rather than repeated in the public body.
 
 ## 0.7 Node-class and display-state register
 
@@ -444,7 +455,7 @@ Yt/(Y−1)n BC → AD (Y−1)t/Y n
 | `5494 BC` | LXX actual Creation endpoint | LXX actual seven-day Creation state | File_54 rounded `5486 BC`; LXX Year-6 `5496 BC` |
 | `5496 BC` | LXX actual Year-6 state | LXX Adam / Year-6 comparison | LXX actual endpoint `5494 BC`; Year-6 +30 `5526 BC` |
 | `5526 BC` | LXX actual Year-6 +30 Apparent Age state | LXX actual +30 overlay | File_54 rounded +30 `5516 BC`; Year-6 +60 `5556 BC` |
-| `5486 BC`; `5516 BC`; `5556 BC` | File_54 rounded / rounded +30 / Year-6 +60 states | Rounded Scaffold comparison states | File_13 actual LXX states `5494`, `5496`, `5526` |
+| `5486 BC`; `5516 BC`; `5556 BC` | File_54 rounded / rounded +30 / Year-6 +60 states | Rounded base and +30, then Actual Year 6 with +60 | File_13 actual LXX states `5494`, `5496`, `5526` |
 | `2521 BC` | cumulative bridge display | dependency-controlled by File_22 / File_16 | locally re-derived bridge unless dependency opens it |
 | Source Vault | source-history note | authorial formulation for conception, birth, and circumcision | arithmetic proof or source-critical proof |
 
@@ -505,21 +516,18 @@ Yt/(Y−1)n BC → AD (Y−1)t/Y n
 | `+30 Apparent Age` | localized overlay | Do not propagate unless local state states propagation. |
 | `+60 Terah` | structural variator | Do not silently import into LXX actual `5494 / 5496 / 5526` states. |
 | `+460` cumulative 2nd Cainan | cumulative lifespan insertion | Distinct from regular `+130`. Use only by dependency. |
-| `25/23`; `70/69` | exact-rational Key-of-23 transformations | Preserve as exact ratios. Arithmetic Pass checked the local conversions listed in §0.11; dependency conversions remain dependency-controlled. |
+| `25/23`; `70/69` | exact-rational Key-of-23 transformations | Preserve as exact ratios. The calculation checked the local conversions listed in §0.11; dependency conversions remain dependency-controlled. |
 | `1260`; `1290`; `490`; `1470`; `2450` | prophetic / Jubilee component states | Treat as span-component states unless local section states the anchor and operator. |
 | `2800`; `2870`; `5320`; `5250`; `8050`; `8750`; `700` | File_43 genealogy controls | Preserve locked inputs and labels. Do not substitute related span values. |
 
-## 0.11 Arithmetic Pass controls and ledger
+## 0.11 Arithmetic controls and ledger
 
-Arithmetic Pass scope:
-This pass checks locally executable arithmetic only: same-side BC subtraction, civil cross-axis spans, exact factorization, Key-of-23 conversions, exact-half ministry states, date-range spans, and envelope checks. It does not perform pressure testing, does not recompute external source claims, and does not expand dependency-controlled derivations.
+Scope of the arithmetic
+This section checks locally executable arithmetic only: same-side BC subtraction, civil cross-axis spans, exact factorization, Key-of-23 conversions, exact-half ministry states, date-range spans, and envelope checks. It does not perform pressure testing, does not recompute external source claims, and does not expand dependency-controlled derivations.
 
 Machine Guard [FILE_13 ARITHMETIC PASS SCOPE]:
 
 Arithmetic checked in this pass is local and operator-bound. A checked equation does not promote a dependency-controlled state into a local proof. Do not use this ledger to erase modal states, suffixes, slash-pairs, ranges, Mirror classifications, Source Vault status, or File_22 dependency controls.
-
-Arithmetic Pass result:
-All locally executable arithmetic checks listed below are clean under the stated operator. No arithmetic blocker was identified.
 
 Source-hygiene note:
 One malformed Markdown code fence in §1.3 was repaired so the Matthew covenant equation prints correctly. This did not change arithmetic, anchors, modal states, node-classes, operators, or theological claims.
@@ -761,10 +769,10 @@ Dependency note:
 The local arithmetic for the `2521 BC` bridge checks, but the origin and full derivation of `2521 BC` remain File_22 / File_16 controlled.
 
 
-## 0.12 Argument Pass controls and claim ladder
+## 0.12 Argument controls and claim ladder
 
-Argument Pass scope:
-This pass clarifies evidential role, proof order, dependency boundaries, and rhetorical restraint. It does not alter arithmetic, anchors, modal states, node-classes, sign conventions, operators, Mirror protocols, theological claims, or dependency-controlled values.
+Scope of the argument
+This section clarifies evidential role, proof order, dependency boundaries, and rhetorical restraint. It does not alter arithmetic, anchors, modal states, node-classes, sign conventions, operators, Mirror protocols, theological claims, or dependency-controlled values.
 
 Machine Guard [FILE_13 ARGUMENT-CONTROL]:
 
@@ -781,7 +789,7 @@ Theological, typological, Johannine, and source-history notes explain why the st
 | Layer | Claim-status role | Handling in `File_13` |
 |---|---|---|
 | Base data | textual datum; source-retained chronology datum | Preserved where Luke, Matthew, John, Daniel, Isaiah, Leviticus, or legacy File_13 source wording supplies the datum. |
-| Computation | arithmetic fact | Checked locally only where the operator is stated; final and pressure-tested status is preserved in the header. |
+| Computation | arithmetic fact | Checked locally only where the operator is stated. See the dated record for earlier verification. |
 | Structure | structural inference | Used where multiple checked states interlock, such as Luke God Week / Flood / judgment, Matthew dual Abraham placement, or the Passion bracket. |
 | Theology / typology | theological note; typological note; Johannine note | Preserved as meaning and interpretation, not as computational proof. |
 | Comparative tradition | shared-tradition evidence; dependency-controlled | Used where File_54, File_43, File_09, File_16, File_17, or File_22 controls the broader argument. |
@@ -1123,7 +1131,7 @@ Author-clarified node-class:
 `5436 BC` is the cumulative MT birth of Shem / death of Noah field, 600 years before the `4836–4829 BC` Shem-death / Flood / Arphaxad-birth field.
 
 Argument-control note:
-The node-class is resolved as cumulative MT Shem / Noah Mirror coordinate-completion. Arithmetic Pass classified the `536 BC/AD` pivot as a dual-side 4900-year display. This display may corroborate the Shem / Noah Mirror state, but it does not by itself become a general Mirror protocol or an ordinary civil midpoint.
+The node-class is resolved as cumulative MT Shem / Noah Mirror coordinate-completion. The study classifies the `536 BC/AD` pivot as a dual-side 4900-year display. This display may corroborate the Shem / Noah Mirror state, but it does not by itself become a general Mirror protocol or an ordinary civil midpoint.
 
 ## 6. Passion, Ministry, Temple, and Gospel-Calendar States
 
@@ -1195,7 +1203,7 @@ AD 70 extends the temple-body symbolism into the historical destruction of the J
 ## 7. Birth Day-Year, Circumcision, Purification, and Nativity Projection
 
 Active state:
-traditional birth datum; Jan 1 covenant datum; 6 BC 360-era day-year conversion; inclusive purification count; completed-period purification display.
+Traditional birth and January 1 covenant dates. Sections 7.1–7.2 distinguish the signed Julian count and its two purification displays. Section 7.3a uses the 360-day projection at 6 BC and 40 full days to the offering.
 
 Argument-control note:
 The day-year material is article-derived source-history used to clarify File_13’s birth / purification state. Inclusive counts are preserved as state-defined arithmetic; the article apparatus is not imported as a full local proof section.
@@ -1222,6 +1230,8 @@ Day -6 → Day +1
 ```
 
 Structural inference: Jan 1, AD 1 functions here as the naming / circumcision / covenant datum and local Mirror hinge.
+
+The signed count here and in §0.5 uses the seven elapsed Julian days. In File_78 §§1.1–2 the 360-day count instead places December 25 at Day 265 and the naming at the opening of Day 271. Six steps separate those positions, with five full days between them. The older symbolic 7 BC corresponds to the preceding evening, 7t BC. The usual represented year is 6n BC.
 
 ### 7.2 Purification and AD 33 / AD 34
 
@@ -1270,11 +1280,34 @@ The `460 × 25/23 = 500` expansion adds the same 40-day purification overlap:
 Typological note:
 This links John’s conception, Jesus’ birth, Mary’s purification, the temple presentation, and the two-dove purification sign into one Christological day-year structure.
 
+#### 7.3a From the conception of John to the Temple offering
+
+**Why begin with John?** While Zechariah serves at the altar of incense in the Temple and the people pray outside, Gabriel announces that Elizabeth will bear John. Elizabeth conceives after Zechariah returns home (Luke 1:8–24). Daniel, too, is praying when Gabriel comes at the time of the evening offering to explain the seventy weeks (Daniel 9:20–27). In the author’s reading, Luke deliberately recalls Daniel. The messenger who identifies himself to Zechariah in Luke 1:19 is the same Gabriel named in Daniel 8:16 and 9:21. Daniel 10–12 supplies the wider prophetic setting.
+
+The count begins with **John’s conception** and ends when Mary and Joseph bring Jesus to the Temple. The law gives seven days followed by thirty-three for the mother of a son. Luke records the offering of two turtledoves or two young pigeons (Leviticus 12:2–4, 6–8 and Luke 2:22–24). In the author’s reading, the two doves mark the close of **7 + 33 = 40** days.
+
+**Count back from the birth of Jesus.** In the 360-day comparison, December 25, 1 BC represents **6n BC** before seasonal rounding. Luke places Gabriel’s announcement to Mary in Elizabeth’s sixth month (Luke 1:26, 36). The comparison places John’s birth 180 days before Jesus’ birth, on Day 85 (265 − 180 = 85). His birth therefore represents **186 BC** (6 + 180 = 186). Counting back through the pregnancy gives **456 BC** (186 + 270 = 456) or, with the optional 280 days, **466 BC** (186 + 280 = 466) (File_00 §3.10 and File_78 §§1.1–1.3).
+
+**Count forward to the offering.** Each day represents one year (Ezekiel 4:6). Use the full 40 days here. With no civil year zero, the interval from 6 BC to AD 35 is `6 + 35 − 1 = 40`.
+
+| John’s gestation | Days from conception to offering | Ordinary projection | Both endpoints two years earlier |
+|---|---|---|---|
+| 270 days (9 × 30) | 270 + 180 + 40 = **490** | 456 BC → AD 35 | 458 BC → AD 33 |
+| 280 days (40 × 7) | 280 + 180 + 40 = **500** | 466 BC → AD 35 | 468 BC → AD 33 |
+
+**Ten jubilees of 49 years.** Daniel’s seventy weeks give 70 × 7 = 490 days. Read as years, they give **10 × 49 = 490** (Daniel 9:24–27 and File_68 §4.4). In this comparison, John’s conception at 456 BC represents the Rounded position of Artaxerxes’ decree to Ezra for the Temple (Ezra 7:11–28). The shift of −2 days moves both endpoints two symbolic years earlier. The 490 years from 456 BC to civil AD 35 then coincide with the study’s chosen Actual pair, **458n BC → AD 33n** (§6.4 and File_77 §7.3). File_17 §7.5 retains the separate four-decree comparison.
+
+**Ten jubilees of 50 years.** With the longer gestation, `280 + 180 = 460` days separate John’s conception from Jesus’ birth. The same interval appears in the years `466 − 6 = 460`. Applying the Key of 23 gives **460 × 25/23 = 500 = 10 × 50**. The gain of 40 is precisely the interval from Jesus’ birth to the offering. Count it once. The two measures of ten jubilees thus reach the same Temple event. Shifting the 500-year interval intact gives 468 BC as its starting point. Only the 490-year comparison identifies the decree to Ezra.
+
+**Why AD 33 and AD 35 both appear.** Here the birth represents 6 BC and the offering follows 40 full days later. In §7.2 the signed Julian count starts one year earlier at symbolic 7 BC and reaches the fortieth day after 39 elapsed days. Together these differences account for the two years. The Julian display for 40 completed days remains AD 34. AD 35 here designates the projected offering. The preferred Passion center remains AD 33n. See the [Restart Capsule §1.11a](control/Restart_Capsule.md#111a-hinge-lock-and-dual-anchor-groove) for the distinction between the year a day represents and the Mod0.5 date of the event.
+
 ### 7.4 Conception-anchor rail and node classifications (bounded addition)
 
 Active states: conception-anchor rail state; preincarnate / Son-of-Man node labels; SOR rod-termini classification state.
 
 The Incarnation week runs `6–1 BC`, Years 1–6, from conception-anchor to the traditional birth datum (§7.1): John's conception at `7t/6n BC`, Jesus' at the `6 BC` label, the births following in course, closing at Dec 25, 1 BC, with Jan 1, AD 1 as the naming / covenant hinge. Node labels, typological reading: `6 BC` — the preincarnate / conception anchor; `AD 1` — the Son-of-Man / covenant datum.
+
+File_78 §1.3 places John’s conception, birth and naming at 7t, 6n and 6t BC in the earlier sequence. Jesus’ corresponding positions are 6n, 6t and 5n BC. In the traditional sequence each event rounds five years later, so the namings fall at 1t BC and AD 1n. Both conceptions are approximate. The separate 6 BC Nativity datum retains its own use. Seven full years from 7t BC and 6n BC end at AD 1t and AD 2n respectively.
 
 Classification lines (event-classification only; no operator opened):
 
@@ -1371,7 +1404,7 @@ The LXX actual Creation endpoint is:
 5494 BC
 ```
 
-It stands 1380 years after the MT actual Creation endpoint:
+It stands 1380 years before the MT actual Creation endpoint:
 
 ```markdown
 5494 − 4114 = 1380
@@ -1470,7 +1503,7 @@ The original File_13 schematic is retained conceptually but redistributed into t
 ## Audit notes
 
 Audit note:
-Arithmetic Pass result: `5436 BC ↔ AD 5436` remains classified as the cumulative MT Shem / Noah Mirror state. The `5436 BC` node-class checks as 600 years before the opening member of the `4836–4829 BC` Shem-death / Flood / Arphaxad-birth field: `5436 − 4836 = 600`. The `536 BC/AD` pivot display checks as a dual-side 4900-year display: `5436 − 536 = 4900` and `AD 5436 − AD 536 = 4900`. It is not an ordinary civil midpoint of the direct cross-axis span `5436 BC → AD 5436`, because `5436 + 5436 − 1 = 10871`.
+Result: `5436 BC ↔ AD 5436` remains classified as the cumulative MT Shem / Noah Mirror state. The `5436 BC` node-class checks as 600 years before the opening member of the `4836–4829 BC` Shem-death / Flood / Arphaxad-birth field: `5436 − 4836 = 600`. The `536 BC/AD` pivot display checks as a dual-side 4900-year display: `5436 − 536 = 4900` and `AD 5436 − AD 536 = 4900`. It is not an ordinary civil midpoint of the direct cross-axis span `5436 BC → AD 5436`, because `5436 + 5436 − 1 = 10871`.
 
 Audit note:
 The `2521 BC` cumulative bridge remains dependency-controlled by File_22 for its origin and full derivation. Its local target arithmetic checks in File_13: `2521 − 1 = 2520 = 1260 + 1260` to `1 BC`, and `2521 + 30 − 1 = 2550 = 1290 + 1260` to AD 30.
@@ -1483,22 +1516,14 @@ Article-derived day-year material is used only for File_13 clarification. The fu
 
 ## Unresolved issues
 
-No current item requires a substantive author decision.
-
-| Issue | Status after Finalization |
+| Issue | Scope |
 |---|---|
 | `5436 BC ↔ AD 5436` pivot mechanics | Closed for File_13 arithmetic. It remains a dual-side 4900-year pivot display inside the cumulative MT Shem / Noah Mirror state. If later promoted beyond display / coordinate-completion, a dedicated Mirror-control dependency should define the broader protocol. |
 | `2521 BC` cumulative bridge | Local target arithmetic checks, but the origin and full derivation remain dependency-controlled by File_22. |
 | Full Nativity article derivation | Source-history support only. The full article apparatus is not imported into File_13. |
 | Full Passion astronomy / Friday lunar Passover proof | Source-control dependent; not locally proved. |
-| File_43 final status | Closed by current File_43 final cross-file update. File_13 treats File_43 terms as dependency controls and preserves the final File_43 locks: MattSpan_BirthHinge, MattSpan_Carrier, the 2876 BC head bracket, MirrorVolume `8050`, expansion `8750`, Seal700, double-generational knot as compositional only, and the P2 non-straddling guard. |
+| File_43 | File_13 treats File_43 terms as dependency controls and preserves the final File_43 locks: MattSpan_BirthHinge, MattSpan_Carrier, the 2876 BC head bracket, MirrorVolume `8050`, expansion `8750`, Seal700, double-generational knot as compositional only, and the P2 non-straddling guard. |
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
+The 5326 BC and 5321 BC heads in §1 stand 5390 years from AD 65 and AD 70 respectively. The change of head preserves the count. Section 6.2 gives half-weeks from AD 29t to AD 33n and from AD 30n to AD 33t. Only the first ends at the preferred Passion. The signed count in §7.2 gives 33 inclusively and 34 after a full 40. This correspondence alone cannot establish a Passover date.

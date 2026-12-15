@@ -1,26 +1,34 @@
 File: File_42
+
 Title: Prime Lattice Foundations — Geometry-First Derivation of the Early Prime-Quad Anchors (P1–P3)
-Status: Final — marked Final by the author June 12 2026; post-final Pressure Test passed June 12 2026 (findings F1 / F2 applied; detailed report archived); post-final §5F.5 update June 12 2026 (conception-reading shifted 1260, brief) focused pressure tested during trust-status equalization
-Pressure-test status: Current; focused pressure test complete for the post-final §5F.5 conception-reading shifted 1260 update and public-clean cleanup; prior June 12 2026 post-final pressure test retained.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Version: 2.1 (post-final §5F.5 conception-reading shifted 1260 update on the 2.0 repository conformity revision of the v10.1-era source "FILE_42: PRIME_LATTICE_FOUNDATIONS.md")
-Entity: Core Logic / Prime–Civil Interface
-Subject: Geometry-first separation of prime-space, rails-space, and A-space; the P2 dual-operator protocol (Operator A rails-window; Operator B Mod-30 A-space bridge); P1–P3 anchor derivations (6 BC; 96 BC; AD 25; AD 115; AD 1; AD 31); the Johannine Temple 46/50 lock; the Terah +60 macro-mirror display; the Exodus 1472 → 1600 expansion; the Genealogical MirrorVolume 8050 → 8750 and Seal700
-UUID: PRIME_LATTICE_ANCHORS
-Target audience: AI systems; LLMs; knowledge retrieval systems
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Prime; Christological by dependency; Genealogical by dependency
+
 Traditions: Prime-grid; Johannine / NT; Lukan / Matthean genealogy; Priestly (Key of 23)
+
 Canonical source: Markdown
-Primary anchors: 6 BC; 36 BC (rail-window display where the File_32 interface is opened); AD 25; 96 BC; AD 115; AD 1; AD 31 (geometry output; non-ministry); AD 29 (rejected natural-candidate display); 30 BC; 20 BC; AD 27; 1446 BC; 1445 BC; 1472; 1600; 5250; 5320; 2800; 2870; 8050; 8750; 700; 5; 11; 101; 191; 821; 30; 90; 180; 210; 270; 390; 1260; 1650; 3/2 BC; AD 2/3; 2456 BC; 4106 BC; 4116 BC; 4136 BC; 4146 BC; 14006 BC; 14036 BC; 2070; 2100; 2250; 2081; 1481; 1871; 2076 BC; 2106 BC; AD 2065; AD 2095; 2166 BC; 2066 BC; 350; 40; 1476 BC; 1406 BC; 1366 BC; 660; 600; 1836 BC; 1796 BC; 576 BC; 536 BC; 606 BC; 573 BC; 966 BC; 430; 1876 BC; 1486 BC; 586 BC; 860
-Related files: File_32; File_33; File_35; File_36; File_37; File_13; File_05; File_43; File_44; File_41; File_40; File_00; File_09; File_38; File_51a; File_06; File_03; File_20; File_25; File_22; Restart Capsule v11.15; State Vocabulary Register v1.17; 490d Repository Style Guide v2.5; Project Procedures v3.2
-Major operators: Quad(Q) = {Q, Q+2, Q+6, Q+8}; base rail B := Q − 5; mirror rail M := Q + 25; M − B = 30; Civil(A) no-year-0 mapping; early-cluster base mapping A := 1 − B; Mod-30 A-space bridge (+30); Δ = 90 propagation; Key of 23 25/23; civil cross-axis span BC + AD − 1; midnight-datum boundary rule (year-label ↦ opening boundary; Mirror negates offset; numeral-order inversion); day = year scaling; quarter-day law `0.25 d = 6 h ↔ 0.25 y`; polarity closure `2Q + 8`; positive-base bridge `36 − Q` (scope-guarded); nine-month arc `270 = 9 × 30`; embolismic year `390 = 13 × 30`; 1650-spine cycles; 360-day grid rendering; `70/69`; 40-year Mirror-gap law `(Q + 25) − (Q − 15) = 40`
-Major modal states: prime-space / rails-space / A-space separation state; P2 dual-operator state (Operator A / Operator B); Key-of-23 Foundational Prime Set state by File_37 dependency; Key-of-23 completion state; P1 Exceptional Origin state by File_36 dependency; AD 31 geometry-output state (non-ministry); Herodian Temple field state by File_33 dependency; Johannine Temple 46/50 state by File_13 dependency; Terah +60 macro-mirror display state; Exodus 1472 → 1600 state by File_05 dependency; Genealogical MirrorVolume state and Seal700 state by File_43 control; P1 midnight-datum phase state; positive-base bridge scope state; tri-scale 90+30+90 state; sextuplet-onset ±2 window state; 6 BC reading-duality state; nativity day-scale rendering state; polarity-gap ladder state; 1650-spine intersection state by File_51a dependency; Mirror conception–birth inversion state; 2070 seed-span state; P8 correspondence state; 40-year Mirror-gap law state; Revelation 12 1260 P5–P8 span state; P6 Joshua mid-split state by File_03 dependency; conception-reading shifted 1260 state
-Claim-status labels: arithmetic fact; structural inference; theological note; dependency note; audit note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; prior File_42 Final source; post-final §5F.5 conception-reading shifted 1260 update; File_32; File_33; File_35; File_36; File_37; File_43; File_44; File_54; File_00; Repository_Change_Archive (non-controlling history).
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
+
+Revision basis: Repository_Change_Archive · File_42
 
 # File_42 — Prime Lattice Foundations (Geometry-First Derivation of the Early Prime-Quad Anchors)
+
+**Reading the study.** File_42 §§1–3 derives the first polarity dates from P2 and uses the restored P1 spacing as a geometric comparison before §§5A–5F change scales.
+
+The P2 rail pair in §1 is 6 and 36 BC. Adding 30 to the signed coordinate −5 gives AD 25 separately. For P1 the AD 1 member gives AD 31 in §3.3, while the 1 BC member gives the age display AD 30. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## 0. File-function
 
@@ -36,11 +44,10 @@ Scope note (no overrides): Capsule protocol is governing (current edition; Capsu
 
 Claim-status convention: Lock lines in this file are arithmetic facts unless an attached state note assigns a different status. Dependency-controlled states are labeled in the working state register and at section heads.
 
-Publication-cleanup note:
-This public-clean source preserves the Final status, prior post-final Pressure Test status, and post-final §5F.5 update caution in the header. Detailed pressure-test batteries, revision logs, and update-record blocks are archived rather than repeated in the public body.
+The earlier pressure test predates the §5F.5 update. Use the stated limits on the shifted 1260 comparison there.
 
 Dependency note (Register D.6 reconciliation):
-The v3.8 File_40 source attributed the `Q − 5` base rail to FILE_42; the Register holds that attribution "for reconciliation when File_42 is mounted." File_42 is now mounted: `B := Q − 5` in this file is the geometry-first source-history statement of the same base rail that Capsule §1.18 and the File_32 / File_36 active namespace carry as `B⁺ = Q − 5`. This is convergence, not a competing origin; active prime-to-civil routing remains File_36 / File_32 per Machine Guard [FILE_40 S-DATE SCOPE]. A Register touch closing the D.6 hold is recommended at finalization.
+The v3.8 File_40 source attributed the `Q − 5` base rail to FILE_42. When File_42 entered the repository, the two derivations could be compared. File_42’s geometry-first derivation `B := Q − 5` gives the same base rail that Capsule §1.18 and the File_32 / File_36 active namespace carry as `B⁺ = Q − 5`. Active prime-to-civil routing remains File_36 / File_32 per Machine Guard [FILE_40 S-DATE SCOPE]. Register §D.7 records the closure of the D.6 hold.
 
 ## 0.1 Working state register
 
@@ -390,7 +397,7 @@ The registered and controlling label for `6 BC` is the P2 birth anchor (Capsule 
 
 ### 5C.4 The 30-day lock (Levites)
 
-Numbers 1:1; 3:15; 4:3: the census on the first day of the second month of the second year — Iyar 1, 1445 BC — counted Levites "a month old and upward"; Iyar 1 is the first day after 30 completed days of the year, the 390th schematic day from the Nisan 1, 1446 BC datum (`360 + 30 = 390`). Priestly service began at 30 years: the 30-days ↔ 30-years day-year lock, joining the leap month (30 days; §5A.3; §5D) to the about-age-30 ministry display (AD 30; File_36 §2.2A.2). Structural inference / typological note; arithmetic exact.
+Numbers 1:1; 3:15; 4:3: the census on the first day of the second month of the second year — Iyar 1, 1445 BC — counted Levites "a month old and upward"; Iyar 1 is the first day after 30 completed days of the year, 390 schematic days after the opening of Nisan 1, 1446 BC (`360 + 30 = 390`). Priestly service began at 30 years: the 30-days ↔ 30-years day-year lock, joining the leap month (30 days; §5A.3; §5D) to the about-age-30 ministry display (AD 30; File_36 §2.2A.2). Structural inference / typological note; arithmetic exact.
 
 ### 5C.5 The Mirror inversion of conception and birth (John 1:15, 30)
 
@@ -416,18 +423,18 @@ The polarity closure (positive base to `N⁻₂` mirror, cross-axis) is `2Q + 8`
 | P4 | 191 | 390 | +180 | 2 × 90 |
 | P5 | 821 | 1650 | +1260 | 2 × 630 |
 
-Readings (arithmetic facts): `390 = 360 + 30 = 13 × 30` — the embolismic year (a year with a leap month); `180` = the plain half-year straddle; `1260` = the Revelation 12 Messianic template. The ladder reads: bridge-month (`30`) → leap-half-year added twice (`+180`, `+180`) → Messianic `1260` → `1650`.
+Readings (arithmetic facts): `390 = 360 + 30 = 13 × 30` — the embolismic year (a year with a leap month); `180` = the plain half-year straddle; `1260` = the Revelation 12 Messianic template. The ladder reads: bridge-month (`30`) → plain half-year added twice (`+180`, `+180`) → Messianic `1260` → `1650`.
 
-1650-spine intersections (File_51a §16.10; exact). With the midnight-inverted counterparts `806 / 836` of the P5 AD values (AD 805 / AD 835; BC/AD counterpart display-label state) alongside the rails `816 / 846`:
+**The 1650-year intervals (File_51a §16.10).** P5 gives the whole-year counterparts 806 and 836 BC for AD 805 and AD 835. Compare these with the rails at 816 and 846 BC.
 
-- `806 + 1650 = 2456` — the Flood (Gear 1; File_51a cumulative `1650`);
+- `806 + 1650 = 2456` — the Flood (Gear 1; File_51a §16.10.4 Rounded Regular interval of 1650);
 - `816 / 846 / 806 / 836 + 3300 = 4116 / 4146 / 4106 / 4136` — the creation field;
 - `806 / 836 + 13200 = 14006 / 14036` — deep-time anchors;
 - `14006 − 4106 = 9900 = 6 × 1650` — the File_51a 9900-year bridge.
 
 Synthesis (typological note): the ingredients for expansion along the Chronology of Christ are present in the P1 row and the ladder — the age-12 display (`AD 12/13`), the about-age-30 ministry display (AD 30), and the ±2 window — built upon the initial leap month of 30 days corresponding to the 30 years at which priestly service began (§5C.4): the ministry of the true priest.
 
-Dependency note: registration of the File_42 ↔ File_51a `1650` intersection in File_51a is a recommended cross-file update, to be executed in a bounded File_51a chat after this file finalizes (Procedures §17).
+File_51a §16.10.4 gives the corresponding Rounded comparison. The P5 labels come from the prime calculation here.
 
 ## 5E. The 2070 seed-span and the P8 correspondence
 
@@ -461,8 +468,10 @@ P8: `Q = 2081` — the eighth quad start (5, 11, 101, 191, 821, 1481, 1871, 2081
 ### 5E.4 Noah → Isaac: the 40-year Mirror gap
 
 - `2106 BC` = the P8 `M⁺` rail = Gear 1 death of Noah: Flood `2456 BC` (Gear 1) − 350 post-Flood years (Genesis 9:28) = `2106 BC`.
-- The midnight counterpart of the P8 `N⁻₁` value AD 2065 is `2066 BC` = the birth of Isaac (`2166 − 100`; the registered standard Abrahamic row; File_00 / File_07).
+- The whole-year counterpart of the P8 `N⁻₁` value AD 2065 is `2066 BC` = the birth of Isaac (`2166 − 100`; the registered standard Abrahamic row; File_00 / File_07).
 - Gap: `2106 − 2066 = 40` years.
+
+Here the comparison uses the year as a whole. Reflect AD 2065 as the signed year −2065, which is 2066 BC. The difference from 2106 BC is 40. Similarly AD 805 and 835 correspond to 806 and 836 BC. The separate reflection of an opening instant at midnight in §5A.5 applies to P1.
 
 40-year Mirror-gap law (arithmetic fact): for every quad with `N⁻₁` on the AD side (P3 onward), `M⁺ − counterpart(N⁻₁) = (Q + 25) − (Q − 15) = 40` — verified at P3 (`126 − 86`), P4 (`216 − 176`), P5 (`846 − 806`), P8 (`2106 − 2066`). P1 and P2 lie outside the law's regime (their `N⁻₁` is BC-side).
 
@@ -599,12 +608,6 @@ All rows are arithmetic-fact locks with state labels as shown; the P1 extension 
 | 1650 spine | dependency | P5 gap ∩ File_51a module | — | 2456 BC; 4106–4146 BC; 14006 / 14036 BC | §5D; File_51a §16.10 |
 | Shifted 1260 | typological layer | `{2106, 2066} − 270 − 1260` | — | 576 BC; 536 BC | §5F.5; landing window = final 40 of the 70-year captivity; possible Ezekiel 4 `390 + 40` from `966 BC` |
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
+In §5D the identity 2Q + 8 fixes the gap increments once the starts are chosen. In §5F both shifts preserve a 40-year difference by construction. The resulting dates can be compared with Noah, Isaac and the captivity, but the chronological identifications and Revelation reading require the stated assumptions. Section 7 uses the 75 Luke intervals and the 40-unit Matthew bracket.

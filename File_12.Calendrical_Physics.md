@@ -1,29 +1,34 @@
 File: File_12
+
 Title: Calendrical Physics
-Legacy source title: CALENDRICAL_PHYSICS.md
-Entity: TIME PHYSICS
-Classification: Advanced Mechanics / Solar-Lunar Synchronization
-UUID: SYS_PHYSICS
-Status: Verification-complete bounded amendment working copy — September 6 2026; inherited Final source preserved; Sothic additions centrally registered at State Vocabulary Register v1.52 §D.42 / Restart Capsule v11.51 §10.29; new material not separately author-Finalized or full-file pressure tested.
-Inherited Final status: Final; post-final Solstice Mirror, Tishri Recess, Priestly 336-day Ledger, priestly source-control, and focused pressure-test patches applied; File_34 post-final citation-control update applied and focused pressure tested June 3 2026; File_56-routed bibliography-vector update applied (July 6 2026); 360-day intercalation cycle bounded update applied (July 6 2026); bounded File_61 / File_62 Mosaic-phase and dual-`490` reciprocal pointer applied July 23 2026; bounded Final File_68 reciprocal pointer applied August 13 2026; bounded Final File_69 reciprocal pointer applied August 17 2026.
-Amendment trust scope: New sections, state rows, and guards are amendment-local pending separate author Finalization; central registration is complete at State Vocabulary Register v1.52 §D.42 / Restart Capsule v11.51 §10.29. All inherited Finalization, pressure-test, and publication assertions below refer to the frozen pre-amendment source unless expressly dated September 6 2026. No new full-file pressure test or live deployment is claimed.
-Pressure-test status: Current; publication-clean verification complete; prior focused patches retained; File_34 post-final citation-control update focused pressure tested June 3 2026. Focused checks complete for the bibliography-vector and intercalation-cycle bounded updates; §7A focused pressure test PASS July 6 2026 (15/15 with File_17 §13A), the §7A.4 exact-closure note added at test; focused reciprocal-routing verification complete August 13 2026 for the bounded File_68 pointer; no new full pressure test claimed; focused reciprocal-routing verification complete August 17 2026 for the bounded File_69 pointer; no new full pressure test claimed.
-Reciprocal-routing verification status: Bounded corrected-File_61 / Final-File_62 calendrical pointers applied and focused machine-diff checked July 23 2026; no new full pressure test was performed for this pointer-only update; bounded Final File_68 pointer applied and focused machine-diff, dependency, guard, and Markdown checks completed August 13 2026; no new full pressure test; bounded Final File_69 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 17 2026; no new full pressure test.
-Register Agreement status: Inherited File_12 controls remain as previously registered; the September 6 Sothic/365-day amendment adds three centrally registered guards and companion states at State Vocabulary Register v1.52 §D.42 / Restart Capsule v11.51 §10.29. No inherited arithmetic, Primary anchor, calendar definition, Mirror protocol, source datum, or prior proof spine changes.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive; bounded File_69 reciprocal replacement incorporated into the Manifest v22 non-archive release package; no live deployment or external archival capture claimed.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Calendar; Prophetic; Comparative; Theological
+
 Traditions: biblical calendar; Enochian; New Testament / Christological
+
 Canonical source: Markdown
-September 7 2026 calibration clarification: Author-approved bounded addition at §5.1A keeps `S_K / 7.475` dominant and adds `S_E / 7.5` as a supportive file-local companion. A bounded follow-up designates the later Simon/FITS expression as the primary epoch comparison, retains Laskar/NASA as an older independent check, and adds the Enoch–Moses midpoint as providential / typological corroboration only. Exact-rational, epoch-computation, dependency, and diff checks complete. The inherited Final and September 6 amendment trust scopes are unchanged; no new full-file pressure test, central registration, or deployment is claimed.
-Primary anchors: Nisan / Spring = 06:00; Tebeth / Winter = 00:00; Christ's Birth; 0.5-unit offset; 7 / 7.5; rounded Null Zone display 6 BC to AD 6 as 10 under mod-5 / mod-10 chronology; precise cross-axis 6 BC to AD 6 = 11; File_00 related exact Null Zone 6 BC → AD 5 = 10; 6480 / 6450 / 30; legacy 299/300 source label; author-resolved 300/299 Enochian Key-of-23 ratio; 365.2422 true-solar reference; 365.24 display; 364; 91 days; Day 91; 6-month offset; 3.5 years; 336-day Priestly Ledger; 24 priestly courses; 168 + 168; four festival-week / epagomenal-week corollary; 360-day Prophetic Year; 1 Enoch 75:1–2 / source shorthand 75:2; 1 Enoch 82; Enoch 80; Matthew 24:22
-Related files: File_00; File_01; File_02; File_04; File_06; File_07; File_08; File_09; File_16; File_17; File_34; File_51a; File_54; File_61; File_62; Restart Capsule v11.30; 490d Repository Style Guide v2.5; Project Procedures v3.5; State Vocabulary Register v1.31; File_68; File_69
-Major operators: 24-hour year; Solar/Lunar Straddle; 0.5-unit day-start offset; 7 / 7.5 duality; 10x Null Zone; rounded mod-5 / mod-10 Null Zone display; precise civil cross-axis span; Dual-Precession Drive; 6480 versus 6450; 30-year difference; Enochian Gearbox; legacy 299/300 source label; author-resolved 300/299 Enochian Key-of-23 operator; 91-day seasonal leader; Nisan Rule; Tishri Recess dependency fork; 6-month phase offset; Aaron/Moses `L = 3.5`; 3.5-year half-week state; Priestly 336-day Ledger; `24 × 7 = 168`; `168 + 168 = 336`; `24 × 14 = 336`; `4 × 7 = 28`; `336 + 28 = 364`; Priestly-Enochian liturgical half-week projection; Solstice Mirror; File_09 phase-resolved Mirror coordinate-completion; Julian Jan-1 phase-coordinate proof; Mirror suffix inversion; paired-versus-single Mirror distinction; epagomenal exclusion; 360-day Prophetic Year; theological shortening; claim-status control; argument-control rule; `6 × 360 + 30 = 2190 = 6 × 365`; `4 × 360 + 30 = 1470 = 3 × 490`; `14610 = 40 × 365.25`; leap-month counted-or-not option; File_62 proposed Jacob/Aaron/Moses phase pairs, quarter- and half-scale `25/23` expansion, distinct dual-`490` routes, and `525 × 336 = 490 × 360 = 176400` day-volume closure by downstream dependency
-Major modal states: Nisan default; Tishri dual-date state; Creation-side Nisan/Tishri suffix state by File_07; File_09 phase-resolved Mirror suffix-inversion dependency where Mirror coordinate-completion is opened; File_09 Julian Jan-1 phase-coordinate proof state; File_09 paired-versus-single Mirror distinction; Solar / Lunar Straddle; EnvNorm 7; EnvSpread 7.5; 0.5-unit phase state; Tishri/Nisan 6-month phase-offset state; Aaron/Moses terminal `L = 3.5` straddle state; Priestly 336-day Ledger state; Priestly half-year `168` state; Priestly two-week shift variant; epagomenal festival-week corollary state; Priestly-Enochian liturgical projection state; File_34-controlled `3 months and 3.5 days` dependency state; File_34 post-final citation-control state; Appendix B phase-chain dependency state; 10x scale-state; symbolic Null Zone state; rounded mod-5 / mod-10 Null Zone state; precise 11-year cross-axis state; File_00 exact 10-year dependency state; Enochian year; Solar year; Prophetic Year; precessional standard / alternate display state; legacy relation-label state; author-resolved Enochian Key-of-23 ratio state; arithmetic-control state; argument-control state; source-retained datum state; verified source-text anchor state; arithmetic-fact state; architectural-axiom state; corollary state; structural-inference state; dependency-controlled Solstice Mirror state; theological-note state; punitive Enochian shortening; gracious Christological shortening; 360-day intercalation cycle state; counted-or-not option principle; `1260 / 1290` same-half-week corollary state; year-scale instantiation display; File_61 / File_62 half-clutch, proposed Mosaic phase-pair, quarter-/half-scale Key, dual-`490`, and Priestly/Prophetic day-equivalence downstream dependency state
-Major claim-status labels: source-retained calendrical datum; author-resolved source control; verified source-text anchor; arithmetic fact; dependency-controlled arithmetic fact; architectural axiom; corollary; structural inference; dependency-fork clarification; dependency-controlled Mirror coordinate-completion; local Mirror source-label; theological note; source-text anchor; audit note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.30; State Vocabulary Register v1.31; Project Procedures v3.5; prior finalized source; corrected Final File_61; Final File_62 post-final pressure tested; bounded reciprocal-routing update of July 23 2026; Repository_Change_Archive (non-controlling history); Final File_68 after the August 13 2026 Finalization refresh; State Vocabulary Register v1.40; Restart Capsule v11.39; Final File_69; State Vocabulary Register v1.41; Restart Capsule v11.40; Publication Manifest v22 non-archive release package.
-Current refresh note: Bounded corrected-File_61 / Final-File_62 reciprocal routing aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.30, State_Vocabulary_Register v1.31, and Project Procedures v3.5. Register Agreement status is recorded in the header; the downstream Mosaic-phase and dual-`490` pointers change no File_12 arithmetic, anchors, source data, modal-state logic, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, pre-existing Machine Guards, claim-status labels, theological claims, or dependency boundaries. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive; Bounded File_69 reciprocal routing applied August 17 2026; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary.
+
+Revision basis: Repository_Change_Archive · File_12
 
 # File_12 — Calendrical Physics
+
+**Reading the study.** File_12 §§5.1–5A.3 and 6.3–7A distinguishes the calendar standards behind the three Keys, priestly service and intercalated prophetic periods.
+
+In §5.1A, 299 years at 336023/920 days exceed 300 Enochian years by 7.475 days. Applying 300/299 to this remainder displays 7.5 days, while 218415/598 days per year gives 7.5 directly. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -45,7 +50,7 @@ Current refresh note: Bounded corrected-File_61 / Final-File_62 reciprocal routi
 | `File_61` | Corrected downstream cumulative–regular root system. It applies File_12's `3/3.5`, `7/7.5`, Tishri/Nisan, Priestly `336`, and Prophetic `360` controls to the `H7/T14` birth-law interface, Joseph's inherited translations, and Joshua's fixed-endpoint `230 → 216`. File_12 remains controlling for the calendrical vocabulary and non-collapse rules. |
 | `File_62` | Final; post-final pressure-tested detailed companion for the proposed `1930t/1929n`, `1530t/1529n`, and `1527t/1526n` phase pairs; `40.25 → 43.75` and `80.5 → 87.5`; distinct Priestly and Prophetic routes from `483` to `490`; and `525 × 336 = 490 × 360 = 176400`. These are downstream applications and do not become File_12 source anchors or local calendrical proofs. |
 | `File_68` | Downstream Final derivation of `70+110=180=360/2`, `72+110=182=364/2`, and fully stretched `1260/1274` weeks. File_12 retains control of the Prophetic `360`, Enochian `364`, rounded `365`, and calendar-state firewalls. |
-| File_22; File_70 Supplement A | Coordinated September 6 working additions: matched-Cainan/Pillar applications and SKL Sothic symmetry; centrally registered bounded amendment; no inherited definition replaced. |
+| File_22; File_70 Supplement A | Coordinated September 6 additions: matched-Cainan/Pillar applications and SKL Sothic symmetry; centrally registered bounded amendment; no inherited definition replaced. |
 
 Dependency note:
 `File_07` is controlling for the Creation-side Tishri/Nisan dual date. Where `File_12` opens Creation-side Nisan/Tishri forms, it must preserve `n` and `t` as state labels, preserve Creation-week endpoint slash-pairs, and keep endpoint states distinct from Year-6 / Adam states.
@@ -84,9 +89,6 @@ Final File_69 may apply `180/182`, `600/614`, `1260/1274`, and `13/13.5/14×360/
 ## 0. File-function
 
 `File_12` defines the repository's calendrical-physics control layer. It records the seasonal clock, the Solar/Lunar Straddle, the 10x Null Zone, precessional comparison states, the Enochian Gearbox, the Nisan / Tishri seasonal directive, the epagomenal exclusion principle, and the theological contrast between punitive Enochian shortening and gracious Christological shortening.
-
-Publication-cleanup note:
-This public-clean source preserves the Final status, prior focused patch status, and File_34 focused pressure-test status in the header. Detailed finalization and focused pressure-test ledgers are archived rather than repeated in the public body.
 
 This file does not replace the Creation matrices in `File_07`, the span-component dictionary in `File_17`, the Flood/SKL Enochian rails in `File_02`, or the foundational Calendrical Engine in `File_00`. It functions as a compact operator and state-control file for later calendar arguments.
 
@@ -205,8 +207,7 @@ This register identifies values most likely to be misapplied by future retrieval
 | §7 | Records the Epagomenal Exclusion Principle | 1 Enoch 75:1–2 / source shorthand 75:2; Enochian reckoning state; 360-day Prophetic Year |
 | §8 | Records Enochian and Christological shortening | Enoch 80; Matthew 24:22; theological states |
 | §9 | Lists cross-reference index | dependency tracking |
-| Revision and archive note | Records public-clean archive routing and preservation controls | public-clean source |
-| §5A | 365-day completion grammar; Sothic H and exact-K G; calibration and scope guards | September 6 bounded comparison addition; not Final |
+| §5A | 365-day completion grammar; Sothic H and exact-K G; calibration and scope guards | September 6 comparison included in this Final edition |
 
 ### 0.3 Terminology controls
 
@@ -425,6 +426,8 @@ Winter / Tebeth = 00:00.
 Theological note:
 The source identifies the Winter / Tebeth `00:00` anchor with Christ's Birth. This claim is preserved as a calendrical / theological anchor and does not carry civil-date proof burden in this file.
 
+For the separate day-year reading in File_78 §§1.1–3, December 25, 1 BC represents 6n BC or, from the preceding evening, 7t BC. The birth rounds to 1t BC and the naming to AD 1n. The winter clock alone supplies none of these dates.
+
 Display-state note:
 The `06:00` and `00:00` labels are seasonal-clock display states inside the 24-hour year. They are not treated here as ordinary civil clock times, date stamps, or proofs of a civil-year hinge.
 
@@ -641,7 +644,7 @@ This Enochian seasonal-leader claim is preserved. The 91-day seasonal dominion i
 
 ## 5A. The 365-day civil-year and Sothic companions
 
-**Amendment state:** Bounded September 6 2026 working addition; arithmetic verified, centrally registered at State Vocabulary Register v1.52 §D.42; not separately author-Finalized. The original three Keys remain the default inventory. The two 365-day ratios below are locally opened comparison operators with different preserved quantities.
+See Register §D.42 and File_70 Supplement A §§13.6 and 13.9. Remote SKL propagation remains unproved, and the fixed Long/Moses field lacks 4383. For the 4.5 residual see File_22 §9B. The original three Keys remain the default inventory. The two 365-day ratios below are locally opened comparison operators with different preserved quantities.
 
 ### 5A.1 One-extra-year completion and the half-23 grammar
 
@@ -781,7 +784,7 @@ Rule:
 Regular / Cumulative dates default to Nisan / Spring.
 
 State-control note:
-Nisan is the default state for Regular / Cumulative dates unless a local section explicitly opens a Tishri state, suffix, phase-pair, or Mirror-coordinate rule.
+Nisan is the default for all chronologies unless a local section explicitly opens a Tishri state, suffix, phase-pair, or Mirror-coordinate rule.
 
 Suffix rule:
 An unsuffixed date should not be retroactively assigned a Tishri state. A suffixed date must preserve its suffix unless the active section explicitly converts it into a phase-resolved state.
@@ -808,6 +811,8 @@ This table imports only the state-control precedent needed for `File_12`. It doe
 
 Mirror dependency note:
 Where a later section opens phase-resolved Mirror coordinate-completion, `File_09` controls the suffix-inversion form. That dependency may use displays such as `4115t/4114n BC → AD 1406t/1407n`. This is a Mirror-state dependency and does not replace the File_07 source endpoint display inside ordinary Creation-side state control.
+
+In that comparison AD 1406t/1407n reflects the Conquest pair 1407t/1406n BC. Measuring from Creation gives 4115 + 1406 − 1 = 5520 for Tishri and 4114 + 1407 − 1 = 5520 for Nisan.
 
 Claim-status note:
 This subsection is dependency note / state-control material. It imports no new Creation arithmetic and makes no new local claim beyond preserving File_07 and File_09 roles.
@@ -887,7 +892,7 @@ The historical / textual source-control status for the 24-course architecture an
 | Josephus confirmation | Josephus, Antiquities 7.365–366 | Confirms 24 courses, 16 from Eleazar and 8 from Ithamar, with Sabbath-to-Sabbath service. | External Second Temple / postbiblical confirmation of the weekly course architecture. |
 | Rabbinic mishmarot witness | Mishnah Taanit 4:2; Mishnah Sukkah 5:7–8 | Preserves mishmarot / watch language, festival sharing, incoming / outgoing watch logic, and showbread distribution. | Rabbinic operational witness; useful for source-control, not a replacement for the biblical roster. |
 | Qumran Mishmarot witness | 4Q320–4Q330, especially 4Q320 / Mishmarot A | Maps priestly courses into 364-day calendrical registers and longer cycles. | Confirms ancient scribal use of priestly courses as a mathematical calendrical engine. |
-| Modern source-control scholarship | Jaubert; Talmon; VanderKam; Elior; Ben-Dov; Wacholder; Ratzon and Johnson | Documents the Mishmarot / 364-day calendar field, Qumran calendar mechanics, and priestly-course synchronization. | Bibliography vector. Use page-level citations if later files make specific historical claims proof-bearing. Divided-witness note (File_56 routing, applied July 6 2026): on the antiquity of the 364-day calendar, the Jaubert / VanderKam line argues pre-exilic priestly roots; the Ben-Dov / Wacholder line argues Second Temple / Mesopotamian derivation; the File_56 Tier-2 hypothesis is classified as historical-critical inference inside that divided field. |
+| Modern source-control scholarship | Jaubert; Talmon; VanderKam; Elior; Ben-Dov; Wacholder; Ratzon and Johnson | Documents the Mishmarot / 364-day calendar field, Qumran calendar mechanics, and priestly-course synchronization. | Bibliography vector. Use page-level citations if later files make specific historical claims proof-bearing. Divided-witness note (File_56): on the antiquity of the 364-day calendar, the Jaubert / VanderKam line argues pre-exilic priestly roots; the Ben-Dov / Wacholder line argues Second Temple / Mesopotamian derivation; the File_56 Tier-2 hypothesis is classified as historical-critical inference inside that divided field. |
 
 Primary-source note:
 The source-control map establishes the 24-course / seven-day / Sabbath-transition architecture. It does not prove that the four epagomenal or festival weeks were always executed by one historical administrative mechanism. That bridge remains a corollary: `4 × 7 = 28`; `336 + 28 = 364`.
@@ -1013,7 +1018,7 @@ Six cycles of six years, each closed by a leap month, and a seventh cycle of fou
 
 ### 7A.2 The option principle and the calibration pair
 
-As the Enochian intercalary days "render service but are not reckoned" (§7), so the 360-calendar's leap months may be counted or not — an option, not a necessity. The two schematic calendars thereby each carry a real year-length in secret: the 364-day reckoning yields the tropical year (`294 × 364 = 293 × 365.2423`; `File_53` §14A.2), and the intercalated 360 yields the Julian (`365.25`). Guard: this Julian-mean equivalence is not the `File_09` Julian Jan-1 phase-coordinate proof; distinct objects sharing a word; do not collapse. Claim-status: structural inference; the calibration observations are arithmetic facts.
+As the Enochian intercalary days "render service but are not reckoned" (§7), so the 360-calendar's leap months may be counted or not — an option, not a necessity. The two schematic calendars thereby each carry a real year-length in secret: the 364-day reckoning yields the tropical year (`294 × 364 = 293 × (107016/293) ≈ 293 × 365.2423`; `File_53` §14A.2), and the intercalated 360 yields the Julian (`365.25`). Guard: this Julian-mean equivalence is not the `File_09` Julian Jan-1 phase-coordinate proof; distinct objects sharing a word; do not collapse. Claim-status: structural inference; the calibration observations are arithmetic facts.
 
 ### 7A.3 The `1260 / 1290` corollary
 
@@ -1028,7 +1033,7 @@ Any 3.5-year window contains zero or one cycle-end: the same half-week is `1260`
 | Covenant `1876 BC` → `586 BC` | `1290` | with the opening `30` — |
 | Bondage `1846 BC` → `586 BC` | `1260` | — and without: the heads sit `30` apart |
 
-Both `+30` members close on `AD 25n`, the conception-count "about 30" (`File_13` §7.4) — and exactly: `2166 + 25 − 1 = 2190` and `1446 + 25 − 1 = 1470`, the ministry node standing the precise cycle-value from each covenant head (exact-closure note, pressure test July 6 2026). The `1876 / 1846 → 586` pair was registered in `File_17` before this scheme existed; the scheme retrodicts it. Claim-status: arithmetic fact (all spans); structural inference (the instantiation reading); dependency-controlled (`File_13`; `File_16`; `File_17`; `File_22` §9A.5).
+Both `+30` members close on `AD 25n`, the conception-count "about 30" (`File_13` §7.4) — and exactly: `2166 + 25 − 1 = 2190` and `1446 + 25 − 1 = 1470`, the ministry node standing the precise cycle-value from each covenant head. The `1876 / 1846 → 586` pair was registered in `File_17` before this scheme existed; the scheme retrodicts it. Claim-status: arithmetic fact (all spans); structural inference (the instantiation reading); dependency-controlled (`File_13`; `File_16`; `File_17`; `File_22` §9A.5).
 
 ## 8. Enochian Shortening: the physics of sin versus grace
 
@@ -1085,19 +1090,6 @@ The gracious shortening view is a theological note / source-text anchor. It rema
 
 Cross-reference addition (§7A): `File_53` §14A.2 (tropical calibration); `File_13` §7.4 (`AD 25n`); `File_16` (`1876 / 1846` heads); `File_17` §13A (day-scale instances); `File_22` §9A.5.
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, source data, modal-state logic, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, pre-existing Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. The new File_62 guard is a bounded non-collapse control for the reciprocal-routing state.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
-
-
-## September 6 2026 bounded Sothic amendment record
-
-Prepared under the author's explicit consolidation/update instruction and delegated implementation choice. Intake, additive structure/state preparation, arithmetic/argument review, and bounded verification were performed within the current response. The complete earlier Final parent is preserved, and all pre-existing proof equations, node classes, and guard bodies remain unchanged. The new additions are verification-complete bounded working text, centrally registered but not separately author-Finalized or full-file pressure tested. Active controls are Capsule v11.51 / Register v1.52 / Style Guide v2.5 / Procedures v3.5.
-
-Open scope and adoption: explicit Finalization; registration of the new local states/guards; remote SKL source-chain test; the absent fixed-field `4383`; the actual-Apparent-Adam `4.5` residual. Source/control review proposals and complete diffs are supplied in the consolidation package. No publication manifest, archive replacement, deployment, or external preservation capture is claimed.
+The common schematic length in §5A.2 supports exact count conversions. Neither this equality nor the approximate solar epochs in §5.1A establishes a historical synchronism. In §§6.3.2–4 four festival weeks bridge 336 to 364 days conditionally, and 3.5 years follow by projecting a half-week of days. Section 7A.3 allows one leap month in a half-week only where a cycle closes.

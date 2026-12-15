@@ -1,23 +1,34 @@
 File: File_16
+
 Title: The 1876 BC Nexus
-Status: Final; bounded September 13 2026 Terah-inclusive `−33` scope pointer applied; post-final pressure tested; File_18 section-label, 2nd Cainan variant-boundary clarification, Pentateuchal Funnel structural-harmony clarification, File_19 Sundial Mirror cross-file update, 1876 Cainan macro-vector update applied, File_26 18766/18756 Nexus rail cross-file update applied; 1876 Cainan macro-vector update focused pressure tested; 60-multiple Shelah / Plenty-Famine note, Mirror 60-spine addendum, File_26 Nexus rail note, and Samaria Node cross-file update focused pressure tested under current Register Agreement; four-roads shared-label display bounded update applied (July 2026); File_20 §8A corruption-symmetry corroboration pointer applied (July 2026); File_59 Judah `1500`-year / `AD 25–30` bracket pointer applied and focused checked July 16 2026; bounded File_62 male `7+33` / localized `−33` reciprocal pointer applied (July 2026); bounded File_64 lesser Judges–Sanctuary Nexus reciprocal pointer applied July 26 2026; bounded File_64 expanded Nexus / Jacob–Daniel reciprocal pointer applied July 27 2026; bounded Final File_65 reciprocal pointer applied August 3 2026; bounded File_66 reciprocal pointer applied August 8 2026
-Pressure-test status: Current; focused pressure test complete for later File_26 Nexus rail, 60-multiple Shelah / Plenty-Famine, Mirror 60-spine, and Samaria Node bounded updates and public-clean cleanup; prior post-final and 1876 Cainan macro-vector focused tests retained. Focused check complete for the four-roads shared-label display bounded update. Focused check complete for the File_20 §8A corroboration-pointer bounded update; focused check complete for the bounded File_59 Judah `1476 BC → AD 25 = 1500` application pointer; bounded File_62 reciprocal pointer machine-diff checked; focused reciprocal-routing verification complete July 26 2026 for the original File_64 pointer; focused reciprocal-routing verification refreshed July 27 2026 for the expanded File_64 Nexus / Jacob–Daniel pointer; no new full pressure test claimed; no publication blocker. Bounded File_65 pointer received focused diff, guard, dependency, and Markdown checks only; no new full pressure test and no File_65 pressure-tested status claimed.
-Reciprocal-routing verification status: File_62 and File_64 pointers applied and bounded machine-diff, arithmetic, dependency, Machine Guard, Markdown-structure, protected-section, and publication-clean checks completed through July 27 2026; no new full pressure test was performed for these pointer-only updates. Final File_65 pointer applied August 3 2026 and focused machine-diff checked; no new full pressure test.
-Register Agreement status: Existing File_16 states and Machine Guards retain their prior control basis. The exact File_65 reciprocal guard is registered at State Vocabulary Register v1.36 Part D §D.29 and routed through Restart Capsule v11.35. The bounded File_65 pointer imports no File_65 coordinate as a File_16 Primary anchor, adds no Bullseye witness, and changes no pre-existing arithmetic, modal-state logic, node-class, operator definition, sign convention, slash-pair, range, envelope, Mirror protocol, claim-status label, theological claim, or dependency boundary. Current bounded reciprocal routing is aligned to State_Vocabulary_Register v1.38 / Restart Capsule v11.37; no pre-existing proof-bearing arithmetic or Primary anchor is changed.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive; File_65 reciprocal replacement prepared in the August 3 2026 release package.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Regular; Cumulative; Rounded; Comparative; Prophetic; Theological; Mirror; Inverse
+
 Traditions: MT; SP; LXX
+
 Canonical source: Markdown
-Primary anchors: 1876 BC; 1878–1871 BC; 1885–1878 BC; 18766/18756 BC; 1876.6/1875.6 BC; 726–721 BC; late 722 BC ±1; 725–722 BC ±1; 1670/1663/1656 BC; AD 1656/1663/1670; 1936 BC; 1816 BC; 1846 BC; 1661 BC; 1446 BC; 1231 BC; 1016 BC; 966 BC; 586 BC; 2091 BC; 4398–4391 BC; 4396 BC; 4391 BC; 4278–4271 BC; 4825–4818 BC; 4858–4851 BC; 2551 BC; 2336 BC; 3136 BC; 2458/2456 BC; 3058/3056 BC; 2558/2556 BC; 1843/1845 BC; AD 1843/1845; AD 1876/1878; 4106 BC; 5486 BC; AD 1875; 5096 BC; 14006 BC; AD 25; AD 30
-Related files: `File_00`; `File_01`; `File_02`; `File_04`; `File_05`; `File_07`; `File_08`; `File_09`; `File_10`; `File_11`; `File_12`; `File_13`; `File_14`; `File_16`; `File_17`; `File_18`; `File_19`; `File_22`; `File_26`; `File_51a`; `File_51b`; `File_52a`; `File_54`; `File_20`; `File_59`; `File_61`; `File_62`; `File_64`; Restart Capsule v11.30; 490d Repository Style Guide v2.5; Project Procedures v3.5; State Vocabulary Register v1.31; File_65; File_66
-Major operators: same-side BC span; civil cross-axis span `BC + AD − 1`; Protocol 1 Mirror target generation; base-10 inverse-number operator; Rounded inverse axiom; File_26 bounded 10x Nexus rail comparison; `18766 ÷ 10 = 1876.6`; `18756 ÷ 10 = 1875.6`; `18766 − 18756 = 10`; `430`; `400`; `215`; `645`; `860`; `1260`; `1274`; `1290`; `1335`; `1900`; `2300`; audit-controlled inclusive companion `2307`; `2400`; `2520`; `2730`; `2940`; `60 × 42`; `60 × 40`; `60 × 49`; `60 × 59`; `60 × 99`; `60 × 101`; `60 × 108`; `6 × 490`; `3540`; `5940`; `6060`; `6480`; `7.5 × 364`; `1260 → 1290 → 1260`; Samaria Node schematic envelope; `1876 → 726 = 1150`; `1871 → 721 = 1150`; `726 → 586 = 140`; Triple `430`; `1876 → 1446 → 1016 = 430 + 430`; `+50` Jubilee Offset; `+60 Terah`; `+130` regular 2nd Cainan; `+460` cumulative 2nd Cainan; `±2`; `−33`; `+30 Apparent Age`; `25/23`; `70/69`; `10x` scaling; `364 × 3.5`; `400 + 1500`; `400 + 3900`; `990` transfer delta; `9900` cumulative-to-regular bridge; File_64 downstream `430/450/490` opening–joint–closure convergence, Jacob final-`70` triple-`430` lattice, and uniform `860` Cainan–Judges translation by dependency; File_62 downstream generational male form `H→K=7`, `K→V=33`, `H→V=40` by dependency
-Major modal states: `1876 BC` shared year-label; bidirectional prophetic span / sundial mirror state; `1878/1876 BC` paired target field; File_26 `18766/18756 BC` Nexus 10x rail comparison state; primary `1446 BC` Exodus state; subordinate `1231 BC` Ramesside Exodus state; MT `430` Egypt state; SP/LXX `215 + 215` Sojourn-division state; LXX `−33` / `33 + 397` family-unit state; Sojourn 215; Exodus 215; Ramesside radius state; `+60 Terah`; SP-145 Terah state; regular restored 2nd Cainan; cumulative restored 2nd Cainan; 2nd Cainan variant-boundary state; Pentateuchal Funnel / all-even structural harmony state; Cainan death-window state; Cainan / Famine envelope-to-envelope state; cross-tradition 60-multiple Shelah / Plenty-Famine alignment state; Mirror 60-spine / Terah-Cainan death-rail state; regular-Cainan 460-year cross-modal symmetry state; Cainan triple-target matrix state; Cainan-to-Exile Daniel 12 sandwich state; Samaria / Jerusalem twin-city judgment vector state; Samaria Node actual / schematic firewall state; Famine window; Famine Year 1 / Year 2 display states; Affliction start; Triple-430 schematic ledger; historical Temple ledger; File_64 expanded great-/lesser-Nexus synthesis dependency state; File_64 Jacob final-`70` / Daniel `1290` closure dependency state; File_64 Cainan–Terah / Judges translated-rail dependency state; localized `−33` Mirror state; global `−33` exploratory Mirror state; Protocol 1 `AD 1875` Mirror target for `1876 BC`; MT/LXX deep-time Mirror vector; appendix-only inverse-number state; `990` transfer-delta state; Flood-epoch slash-pair states; Christological bracket; `AD 25/30` display field; Daniel Quadruple Lock; four-roads shared-label display state; File_59 Judah `1476 BC → AD 25 = 1500` application state; File_62 male `7+33` hybrid application state
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.30; State Vocabulary Register v1.31; Project Procedures v3.5; prior finalized source; corrected Final File_61; Final File_62; Final full post-final pressure-tested File_64 including the July 27 substantive Nexus amendment; Repository_Change_Archive (non-controlling history); July 16 2026 bounded File_59 Judah / ministry-bracket reciprocal pointer; bounded File_62 reciprocal routing (July 2026); bounded File_64 reciprocal routing July 26 2026; bounded expanded File_64 reciprocal routing July 27 2026; Final File_65 and its August 3 2026 reciprocal-control package; State Vocabulary Register v1.36; Restart Capsule v11.35; Repository Change Archive v1.45 (non-controlling history).
-Current refresh note: Bounded reciprocal routing preserves File_16's existing control basis while recognizing the original File_64 registration at State_Vocabulary_Register v1.34 / Restart Capsule v11.33 and the July 27 amendment's Final-source control status. The expanded File_64 pointer records three downstream uses of File_16-controlled material: the great / lesser frame `1876 → 1446 → 1016 = 430 + 430`; the localized-LXX Jacob rail carried through three `430` descents to `606/586/536 BC`; and the lower Cainan–Terah `1936/1876/1816 BC` rail translated by `860` to `1076/1016/956 BC`. These additions create no Category A or Category B Bullseye witness, promote no File_64 coordinate to the File_16 Primary-anchor inventory, and do not alter the historical `966 BC` Temple state, Kings `+50`, File_08's Northern `+33`, or any File_16 operator. Detailed history remains in Repository_Change_Archive. File_16 remains controlling for the great `1876 BC` Nexus, Triple-`430` architecture, localized LXX `−33` / `33+397` family-unit state, Cainan macro-vectors, and Bullseye inventory; Final File_64 controls its Judges ledgers, Jacob–Daniel synthesis, translated rails, and lesser-Nexus interpretation. The August 3 2026 bounded File_65 pointer adds only the exact reciprocal dependency and non-collapse guard; no Primary anchor, source duration, historical chronology, operator, or existing proof spine changed.
-Source-history status: Finalized (Version 5.1)
-Source UUID: ANCHOR_1876_NEXUS
+
+Revision basis: Repository_Change_Archive · File_16
 
 # File_16 — The 1876 BC Nexus
+
+**Reading the study.** File_16 §§1–3 and 6 tests which narrative dates and projected intervals meet at 1876 BC and distinguishes the seven direct entries from six supporting comparisons.
+
+In §2A the same 1876 BC label marks MT Entry, the SP Call, the SOR Covenant between the Parts and the return from Haran in the LXX family reading. In §7.1 the five years from Entry to 1871 BC yield the 726–721 BC Samaria comparison inside the longer 728–721 BC window. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -104,9 +115,6 @@ The file argues that `1876 BC` is:
 9. extended downstream by File_64 through Jacob's final `70`, three `430` descents to the `606/586/536 BC` restoration field, and the Jacob–Daniel last-days closure without adding a Bullseye witness.
 
 The source classifies this convergence as the Bullseye Protocol. The arithmetic base is the state-tagged convergence inventory. The argument layer is structural inference and providential synchronization supporting the file’s theological claim of unified divine authorship across textual transmission.
-
-Publication-cleanup note:
-This public-clean source preserves the Final, post-final pressure-tested, focused-pressure-tested, and now-current bounded-update labels in the header. Detailed pass logs, bounded update ledgers, pressure-test repetition, and replacement-workflow notes are archived rather than repeated in the public body.
 
 Argument-control result:
 Arithmetic facts and textual data carry the base layer. Structural inference, Mirror corroboration, statistical / convergence language, and providential synchronization may support the Bullseye Protocol, but they do not replace the arithmetic or dependency controls.
@@ -443,7 +451,7 @@ Historical verification retained from source:
 Babylonian Chronicle BM 21946; Egyptian synchronisms; 2 Kings 25:8–9, Av 7–10, `586 BC`.
 
 Claim-status note:
-The historical fixed-point claim is source-retained chronology data. Full external historical corroboration is outside this pass.
+The historical fixed-point claim is source-retained chronology data. Full external historical corroboration is outside this study.
 
 ### 1.2 The `1290`-year backward span
 
@@ -887,9 +895,9 @@ The MT Cumulative + 2nd Cainan Shelah envelope projects to the Famine window by 
 
 | Tradition | Cumulative Shelah / Arphaxad-Cainan boundary envelope | Operator | Historical seven-year target | Function |
 |---|---:|---:|---:|---|
-| MT + 2nd Cainan | 4398–4391 BC | `−2520 = 60 × 42` | 1878–1871 BC | Famine window; core `4396 BC → 1876 BC` |
-| SP | 4278–4271 BC | `−2400 = 60 × 40` | 1878–1871 BC | Famine window |
-| LXX | 4825–4818 BC | `−2940 = 60 × 49 = 6 × 490` | 1885–1878 BC | seven years of Plenty immediately before Famine |
+| MT + 2nd Cainan | 4398–4391 BC | subtract `2520 = 60 × 42` | 1878–1871 BC | Famine window; core `4396 BC → 1876 BC` |
+| SP | 4278–4271 BC | subtract `2400 = 60 × 40` | 1878–1871 BC | Famine window |
+| LXX | 4825–4818 BC | subtract `2940 = 60 × 49 = 6 × 490` | 1885–1878 BC | seven years of Plenty immediately before Famine |
 
 Arithmetic verification:
 
@@ -938,6 +946,8 @@ When the `−215` companion triad is placed on the AD side in reversed endpoint 
 
 Audit note:
 The constant `3540` requires reversed endpoint order on the AD side. Same-order pairing of `1885/1878/1871 BC` with `AD 1670/1663/1656` does not produce `3540` in all three rows.
+
+These are elapsed civil spans between Nisan dates in two different sets. Reflection of a Nisan member within a phase pair gives a Tishri member. The separate single-date comparison in File_09 keeps the original suffix.
 
 The same `60`-multiple base then combines with the three Shelah-vector spans:
 
@@ -1173,7 +1183,7 @@ The source reads Adam’s `+30` as maturity before the curse takes effect and th
 Mirror role note:
 This section contains Mirror material in a non-Mirror file. Cross-axis span counts use `BC + AD − 1`. The localized `−33` Mirror rows are classified as Mirror corroboration because they stress-test textual states already established by Genesis 11:10 and the LXX `33 + 397` Sojourn reading. The global `−33` rows are classified as an Exploratory Mirror note because they are coherent but not tracked in standard tables.
 
-Author scope clarification (September 2026): repository-wide localized `−33` now includes Terah as the upstream hinge, while remaining bounded before Noah/Shem. This section does **not** reinterpret its existing Mirror rows as Terah biography rows. `File_60` controls the detailed Terah states `2296→2091`, `2236→2031`, `2203→1998` and the qualified composite `2263→2058`; `File_00` controls the scope rule.
+Repository-wide localized `−33` includes Terah as the upstream hinge, while remaining bounded before Noah/Shem. This section does **not** reinterpret its existing Mirror rows as Terah biography rows. `File_60` controls the detailed Terah states `2296→2091`, `2236→2031`, `2203→1998` and the qualified composite `2263→2058`; `File_00` controls the scope rule.
 
 Two chronological variants are treated as native baselines within their respective epochs. The local numeric-year Mirror corroborates their architectural coherence by connecting them across time.
 
@@ -1218,7 +1228,7 @@ The `1878–1876 BC` and `1845–1843 BC` labels are target-window endpoint form
 Slash-pair note:
 The following pairs are ordered `±2` state-pairs, not ranges to be averaged or collapsed. Each member must be handled component-wise when paired with an AD target.
 
-| Event | Date with `±2` range |
+| Event | Selected dates, G2 then G1 |
 |---|---:|
 | Noah birth | 3058/3056 BC |
 | Shem birth | 2558/2556 BC |
@@ -1587,7 +1597,7 @@ Both anchors exhibit a five-year flex window targeting Christ.
 
 | Anchor | Date range | Flex | Span | Target range | Christ event |
 |---|---|---:|---|---|---|
-| Creation | `4306 → 3901 BC` | approximately 405 years | `+3900` / `+4300` | 6 BC → 1 BC | Conception → Year 1 |
+| Creation | `4306 → 3901 BC` | 405 years between starts | `4306 − 4300 = 6` and `3901 − 3900 = 1` | 6 BC → 1 BC | Conception → Year 1 |
 | `1876 BC` | `1876 → 1871 BC` | 5 years | `+1900` | AD 25 → AD 30 | Ministry → Death |
 
 Structural requirement retained:
@@ -1608,10 +1618,12 @@ Cross-reference retained:
 | Creation variants | 6 BC, Birth | 1 BC, Naming / Year 1 | Incarnation window, about five years |
 | `1876 BC` + Famine | AD 25, Ministry begins | AD 30, Death | Public ministry, about five years |
 
+Sections 5.2.4–5.2.5 use different event labels for the same five-year comparison. File_07 uses MT Year 6 for both spans, ending at the 6 BC and 1 BC labels. The traditional birth falls on December 25 of 1 BC and naming on January 1 of AD 1. At Mod0.5 these round to 1t BC and AD 1n respectively. The separate conception comparison appears in File_13 §7.4.
+
 #### 5.2.6 Internal subsets explained
 
 At Creation, `4300` span:
-The LXX’s `190` appears as the Menorah Arms pattern, `60 + 70 + 60`, doubled. This `190` is embedded within the MT-derived `4300` span.
+The Menorah pattern has two arms of `60 + 70 + 60 = 190` separated by 25 years. Together they span `190 + 25 + 190 = 405` years. Each `190` is embedded within the MT-derived `4300` span.
 
 Cross-reference retained:
 `File_07`, §8B.
@@ -1911,6 +1923,8 @@ In that File_00 state, `726 BC` is the idealized siege / collapse label for Sama
 Arithmetic note:
 `1878 − 1871 = 7`. No exact midpoint claim is made by the revised wording.
 
+The projected 604 BC opening marks an early phase of Daniel’s exile. File_66 uses 606/605 BC for the first deportation and 537/536 BC for the vision in Cyrus’ third year.
+
 ### 7.2 Four prophetic spans
 
 | Daniel number | Derivation | From, Famine | To | Event |
@@ -1931,7 +1945,7 @@ Arithmetic note:
 | `1878 − 1290` | 588 BC | Jerusalem siege begins |
 | `1871 − 1290` | 581 BC | post-destruction period |
 | `1878 − 1335` | 543 BC | Return preparation |
-| `1871 − 1335` | 536 BC | Return complete, Cyrus decree |
+| `1871 − 1335` | 536 BC | Return endpoint, also the Rounded Cyrus date in File_77 §7.3 |
 
 ### 7.4 Seven-year bracket mapping
 
@@ -2227,22 +2241,8 @@ Final, full post-final pressure-tested File_64 independently derives the schemat
 
 ## Unresolved issues
 
-No local source blocker remains. The `2307` inclusive companion and solar comparison remain audit-controlled; later bounded update caution labels remain preserved in the file header.
+The `2307` inclusive companion and solar comparison remain audit-controlled.
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No pre-existing File_16 arithmetic, Primary anchors, source states, node-classes, sign conventions, operator definitions, slash-pairs, ranges, envelopes, Mirror protocols, claim-status labels, theological claims, Bullseye inventory, or dependency boundaries are changed. The previously applied File_62 and original File_64 guards remain; this bounded update expands only the File_64 dependency description, reciprocal note, state row, arithmetic audit row, §1.4A synthesis, and the existing great-/lesser-Nexus non-collapse guard.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
-
-## August 3 2026 File_65 reciprocal-control update
-
-- Added Final File_65 as a bounded reciprocal dependency.
-- Added the exact non-collapse Machine Guard registered at State Vocabulary Register v1.36 §D.29.
-- Routed current control pointers through Restart Capsule v11.35 and Repository Change Archive v1.45.
-- Changed no pre-existing arithmetic, Primary anchor, source duration, operator, historical chronology, or dependency boundary.
-- Focused replacement checks performed; no new full pressure test.
+The three spans of 430 in §1.4 use a schematic 1016 BC pivot after the first span. Section 3.3A translates both endpoints of each seven-year window. The selected 4396 BC date supplies one interior comparison. The 13 entries in §6.8 share inputs and cannot be treated as independent trials. The same-numeral AD dates in §4.3 and the AD 1875 target of Appendix B arise from different operations.

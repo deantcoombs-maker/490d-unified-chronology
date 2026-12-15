@@ -1,51 +1,37 @@
 File: File_70_Supplement_A
-Title: The Key-of-23 Fine Resolution of the `720/30` Rail
-Subtitle: The Four-Node Enochian–SKL Reconciliation, the `4346 BC` MT Common-Parent, and the Cumulative–Danielic Completion
-Status: Verification-complete bounded amendment working copy — September 6 2026; inherited Final source preserved; Sothic module centrally registered at State Vocabulary Register v1.52 §D.42 / Restart Capsule v11.51 §10.29; new material not separately author-Finalized or full-file pressure tested.
-Inherited Final status: Final; renewed author-invoked Finalization complete August 28 2026; Reopened Pass 0, Reopened Pass 1A, Reopened Pass 1B, the bounded LXX Terah-parallel / conjectural-leveling refinement, Independent Pass 2 Verification, and the combined pressure test complete; central registration of all `53/53` Machine Guards, affected-only no-change reciprocal review, and the expanded File_70 reciprocal route complete at State Vocabulary Register v1.51 Part D §D.41 / Restart Capsule v11.50 §10.28; frozen parents preserved; no source-level blocker remains
-Current canonical-filename note: The September 6 2026 publication/source filename is `file_70-supplement-a-key-of-23-fine-resolution-720-30-rail.md`. Earlier `File_70_Supplement_A...` names below are retained as historical frozen-parent, pass-source, or archive identifiers and are not current canonical URLs.
-Amendment trust scope: New sections, state rows, and guards are amendment-local pending separate author Finalization; central registration is complete at State Vocabulary Register v1.52 §D.42 / Restart Capsule v11.51 §10.29. All inherited Finalization, pressure-test, and publication assertions below refer to the frozen pre-amendment source unless expressly dated September 6 2026. No new full-file pressure test or live deployment is claimed.
-Risk level: High-risk Final reopened technical supplement; independently verified and pressure tested under the Reopened Pass-1A state, node-class, proof-weight, and claim-ceiling controls; the August 28 registration refresh changes trust-state and routing text only, preserves the frozen prior Final, and promotes no parent Primary anchor
-Frozen Final Supplement parent: `File_70_Supplement_A.Final_Pre_Dual_Reconciliation_Danielic_Reopening.md`; SHA-256 `8e7431c3cfbd76a06fa263a7278e8072659289c1847689816c8b7dc463e92cc8`
-Frozen reciprocal File_70 parent: `File_70.Final_Pre_Supplement_A_Dual_Reconciliation_Danielic_Reopening.md`; SHA-256 `08aa940bd061ed4102d0370d752ae03628258629f0f8c60472cc66931aaf665b`
-Pre-registration Final source: `File_70_Supplement_A.Final_Pre_Central_Registration.md`; SHA-256 `3d2a7e540b9f60e0a4d8fb773f6f8097cb34712be5a21c1683a5b77bcbd11b75`
-Immediate pre-Finalization source: `File_70_Supplement_A.Key_of_23_Fine_Resolution_720_30_Rail_Reopened_Pass_2_Pressure_Tested.md`; SHA-256 `1760fff0f36005d479c309ce301aeba6207d9028d892a890d59d9a37565b4199`
-Finalization status: Complete August 28 2026 by explicit author instruction. Finalization changed no proof equation, arithmetic row, coordinate, operator, node class, dependency boundary, Machine Guard, evidence weight, claim ceiling, Primary-anchor tier, or principal conclusion. The subsequent central-registration refresh changes only status, control pointers, dependency/routing disposition, §0.9, §12.2, Appendix E.4, Appendix G.4, the Revision basis, and the Revision Log; the combined pre-Finalization pressure test remains the current proof trust basis
-Focused Finalization and registration verification status: Complete — all `446/446` canonical arithmetic rows, `53/53` Machine Guards, `27/27` dependency hashes, `14/14` mounted dependency assertions, the File_52e read-only assertion, proof-bearing equations, evidence weights, and publication-source structures remain intact; the `17` reopening guards and expanded File_70 reciprocal guard are reproduced verbatim at Register §D.41; no new full post-Finalization pressure test is claimed
-Immediate Pass-1A parent: `File_70_Supplement_A.Key_of_23_Fine_Resolution_720_30_Rail_Reopened_Pass_1A.md`; SHA-256 `be612e79f693f6ba016260df5dc0b56b475795ac5da9365b880af9a4b39757d5`
-Immediate pre-LXX Pass-1B parent: `File_70_Supplement_A.Key_of_23_Fine_Resolution_720_30_Rail_Reopened_Pass_1B.md`; SHA-256 `050e354ff7b1efbdf8a96dafd79c333311c3bbf2c117dfa52bf48fc26ff6cd7e`
-Immediate LXX-amendment parent: `File_70_Supplement_A.Key_of_23_Fine_Resolution_720_30_Rail_Reopened_Pass_1B_LXX_Amended.md`; SHA-256 `3a44e19b2116696a1a49493e21893d302854c22a98e4fbd9d041117592c1ac77`
-Reopened Pass-0 controller: `File_70_Supplement_A.Reopened_Pass_0_Dual_Reconciliation_Danielic_Intake.md`
-Reopened Pass-1A status: Retained — structure, terminology, modal states, node classes, proof hierarchy, dependencies, claim ceilings, appendix routing, and all `52` Pass-1A Machine Guards remain active and unchanged; the one bounded LXX guard is superseded in place by an expanded Terah-pair / conjectural-leveling guard, leaving `53` current guards
-Reopened Pass-1B status: Complete with bounded LXX Terah-parallel / leveling refinement — the original `193`-row intake remains partitioned without overlap into `97` admitted canonical rows, `33` dependency-reference executions, `42` control-only executions, and `24` existing/reweight references; the LXX branch contains `20` Secondary and `5` Appendix rows, giving `122` newly admitted rows in the refined source; all execute exactly
-Independent Pass-2 status: Complete — `446/446` canonical rows independently rebuilt and re-executed in Fraction and SymPy; `326/326` full-source parseable equality chains pass, including the conservative `269/269` body-equality ledger; source/manifest identity, inherited-row preservation, dependency hashes, guard bodies, and proof-region preservation pass
-Combined pressure-test status: Complete — `446/446` one-token arithmetic mutations rejected; `60/60` critical theorem and claim controls pass; `42/42` arithmetic wrong-state/operator/anchor attacks are rejected; `4/4` LXX claim-ceiling assertions, `27/27` dependency hashes, `14/14` mounted dependency assertions, and the File_52e read-only assertion pass; no arithmetic, state, node-class, dependency, proof-weight, or claim-ceiling defect identified
 
-Protected-region status: Existing §§1–7 and §§8.1–8.9 remain byte-exact against the frozen Final parent and Pass-1A parent; all `324` inherited equations, results, and IDs remain unchanged; seven inherited function-cell backticks are restored to frozen-parent wording; `22` inherited row weights remain promoted from Secondary to Primary without changing arithmetic
-Arithmetic status: Independently verified — consolidated manifest `446/446 PASS` in rebuilt exact Fraction and SymPy engines; `324` inherited rows plus `122` newly admitted rows; `269/269` additional parseable body equalities pass; dependency and control executions remain outside the evidence count; no arithmetic correction required
-Proof-weight status: Independently confirmed — consolidated manifest remains `176` Primary, `229` Secondary, and `41` Appendix; `22` inherited rows remain promoted without arithmetic change; the exact LXX family remains Principal corroboration, while the proposed `5846→5816` level-state interpretation remains Appendix-led conjecture
-Machine-Guard status: The inherited August 28 Final remains `53/53` registered guards across State Vocabulary Register §§D.40–D.41. The September 6 Sothic module adds six guards registered verbatim at v1.52 §D.42, yielding `59/59` current source guards; inherited guard bodies and evidence weights remain unchanged.
-Register Agreement status: State Vocabulary Register v1.52 Part D §D.42 / Restart Capsule v11.51 §10.29 register and route the September 6 Sothic module in addition to the inherited §§D.40–D.41 Supplement state. Supplement A is centrally registered at `59/59`; File_70 remains `58/58` and unchanged. No inherited proof equation, evidence weight, generated coordinate, source chronology, or Primary-anchor inventory item changes.
-Publication-cleanup status: Public-clean Final canonical Markdown. Central registration, affected-only no-change reciprocal review, the expanded File_70 reciprocal full replacement, and trust-state source refresh are complete. WordPress, HTML, PDF, DOCX, manifest, archive, index, sitemap, deployment, and external archival capture remain separate
-Canonical source: Markdown
-Canonical filename: `file_70-supplement-a-key-of-23-fine-resolution-720-30-rail.md`
-Canonical raw-source URL: `https://490d.com/source/490d-unified-chronology/file_70-supplement-a-key-of-23-fine-resolution-720-30-rail.md`
-Classification: Technical Supplement / Harmonic Fine-Resolution Protocol / Four-Node Enochian–SKL Reconciliation / MT Common-Parent / LXX Terah-Parallel Corroboration / Danielic-Seam Synthesis
-UUID: PROTOCOL_KEY_OF_23_FINE_RESOLUTION_720_30_RAIL
+Title: The Key-of-23 Fine Resolution of the `720/30` Rail
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Regular; Rounded; Cumulative; SKL; Enochic Genealogical; Calendar; Prophetic; Priestly; Enochian; Precessional; Comparative; Christological; Danielic; Theological by bounded interpretation
+
 Traditions: MT regular; MT Rounded Scaffold by explicit comparison; LXX actual and LXX Maximum Creation states; cumulative MT; Sumerian A / SKL Short; Sumerian B / SKL Long; Prophetic `360`; Priestly `336`; `361=19²` calendrical-body comparison; Enochian `364`; common solar `365`; Matthew/Luke genealogical schematics; Daniel 9 by pattern-template; NT Christological comparison
-Primary textual corpus: Genesis 1:1–2:4; Genesis 5; Genesis 11:26–32; Exodus 12; Numbers 33; Joshua 1–5; 2 Kings 17–21 by schematic comparison; Matthew 1–4; Luke 2–4; Daniel 9–12 by calendar and pattern comparison; 1 Enoch 91–93 by File_68 dependency
-Primary dependency-controlled anchors and states: Rounded MT `4106/4136/4296/4326 BC`; regular-MT endpoint/Year-6/apparent states `4114/4116/4144/4146 BC`, matched `+60 Terah` endpoint/Year-6 states `4174/4176 BC`, and expanded variant `4304 BC`; LXX actual endpoint/Year-6 `5494/5496 BC`; LXX Maximum endpoint/Year-6 `5554/5556 BC`; File_22/File_69 common `4346 BC` generated head; regular Creation phase envelope `4312t/4311n–4305t/4304n BC`; cumulative Creation `14006/14466 BC`; cumulative Flood/Enoch pivot `4836 BC`; SKL/MT comparison `3656/3606/3576 BC`; Short source total/anchors/Floods `17980`, `2936/2906`, `20916/20886 BC`; Long source total/anchors/Floods `24510`, `2886/2856`, `27396/27366 BC`; Enoch schematic `2947t/2946n–2877t/2876n BC`; Projective Pillars `AD 29465/29515`; File_68 schematic/co-registered `2216 BC`; Abraham/Sarah/Noah `2166/2156/2106 BC`; primary Exodus `1446 BC`; inherited `1476/1436/1407t/1406n BC`; Christ `7t/6n BC`, `AD 25/30/35/65/70`; scalar interface `12558/12600/12740`
-Local or provisional supplement-generated coordinates: Long-corridor center `2872t/2871n BC`; Short-ladder center `2922t/2921n BC`; upper translated-bracket center `2952t/2951n BC`; Enoch-generation center `2912t/2911n BC`; phase brackets `2889t/2888n–2855t/2854n`, `2892t/2891n–2852t/2851n`, `2972t/2971n–2932t/2931n BC`; generated pure-`720` landing `2916 BC`; upstream reconciliation companion `2946 BC`; co-registered File_68 schematic / Supplement-generated Short endpoint `2216 BC`; five-year companions `4341/2871/1401 BC` and `AD 70`; upper-MT partition seams `2648/2666 BC` under distinct local states; generated outer heads `7286/14146/14846/15346 BC`; LXX generated `+30` companions `5584/5586 BC`, generated Priestly head `5846 BC`, and conjectural leveled companion `5816 BC`, independently co-registered as a Secondary preparatory node in File_52e; generated companions `3626/3608/2136/724/2196/2866/27356 BC`, `1409t/1408n`, `1405t/1404n`, `1402t/1401n BC`, `AD 720`, and scalar `24500`; none enters the repository Primary-anchor inventory
-Primary and provisional values: `0.5`; `2`; `2.5`; `3`; `3.5`; `4.5`; `5`; `7`; `10`; `13`; `15`; `20`; `21`; `23`; `25`; `25.5`; `26`; `30`; `34`; `34.5`; `35`; `37.5`; `40`; `42`; `49`; `50`; `60`; `62`; `63`; `68`; `69`; `70`; `72`; `75`; `80`; `90`; `120`; `130`; `140`; `147`; `176`; `190`; `232`; `336`; `360`; `361`; `364`; `365`; `390`; `434`; `460`; `490`; `670`; `672`; `690`; `700`; `720`; `722`; `724.5`; `728`; `730`; `735`; `737.5`; `750`; `760`; `780`; `810`; `1242`; `1260`; `1380`; `1400`; `1410`; `1440`; `1470`; `1475`; `1500`; `1656`; `1680`; `17980`; `18000`; `24500`; `24510`; `24480`; `25200`; `2898`; `2900`; `2940`; `32400`; `33810`; `34300`; `36750`; `4048`; `4340`; `4400`; `4410`; `4830`; `4900`; `5816`; `5880`; `6480`; `6530`; `9660`; `9800`; `10120`; `10500`; `11000`; `12558`; `12600`; `12740`; `13440`; `241200`; `241920`; `259200`; `259920`; `365.25`; `458640`; `4586400`
-Major operators: same-side BC subtraction; civil cross-axis `BC + AD − 1`; exact Priestly Key `25/23` and inverse `23/25`; exact Prophetic Key `70/69` and inverse `69/70`; exact Enochian completion `300/299`; anchored expansion and contraction about fixed `1446/1406 BC` targets; native coefficient completion `69u→70u/75u`; fixed-Pillar span execution with `AD 29465` unmoved; File_11 absolute `+0/+2/+4`; Shem-centered local `−2/0/+2`; SKL macro dilation `−720/0/+720`; optional nested local subrail; orthogonal applied-last `+30`; exact phase coordinate `coord(Xn)=X`, `coord(Xt)=X−0.5` for BC labels; provisional `PhaseNorm40`; midpoint by corresponding suffix; uniform translation `T_1470(x)=x−1470`; declared `×72` precessional and `×360` SKL day-year scalars; Danielic `×10/÷10` scale translation; `+50` source-gap/compensation state, not a ratio operator
-Major modal states: subordinate File_70 supplement state; frozen-parent reopening state; coarse carrier; crossed-core fine resolution; Long-corridor center; Short-ladder center; Enoch-generation center; upper translated-bracket center; scalar half-field closure; phase-and-Gear coordinate envelope; PhaseNorm40; `70=35+35` generation state; `120=60+60=40+40+40` state; Key-completed `25|35|35|25` composition; SKL Short/Long source-state pair; pure-`720` reconciliation pair; bilateral complementary-Key state; Primary four-node Enochian–SKL reconciliation field; direct-Key-convergence versus field-completion state; MT standard/expanded/common-parent field `4114/4304/4346 BC`; anchored expansion/contraction duality; candidate pre-contraction Creation-head state; LXX Maximum/actual/apparent outer-register corroboration state; matched LXX–MT Terah-pair `1380=690+690` state; dual-Key-ready `1380→1400/1500` dependency state; generated LXX–Exodus Priestly head state; conjectural LXX `+30`-facing / leveled-companion state; File_52e Secondary `5816 BC` co-registration state; reconciliation-of-reconciliations ladder; first-arm `20+1` Enoch anatomy; carrier-close/five-year-companion ladders; native `69×140/69×490` coefficient state; Cumulative–Pillar co-registration; fixed-Pillar completion state; cumulative `35×360/35×364/40×336` comparison state; Danielic seam; `7|62|½|½` and refined `7|20|1|21|20|½|½` generation states; upper-MT raw/transformed Flood-seam state; generated-head non-promotion state; Christological quartet restraint; `90×72/90×360` scalar pair; `720/722/728/730` calendar-double spectrum; Projective Pillar state; appendix-only `361`/Baháʼí reception-history state; Enoch BC-fulcrum state; Christ full-axis fulcrum state; source `24510` / generated `24500` state
-Major claim-status labels: source-retained chronology datum; dependency-controlled chronology datum; inherited verified arithmetic fact; Pass-1B verified arithmetic fact; generated companion; co-registered node; common operator-parent; candidate compositional archetype; structural inference; calendrical structural inference; fractal inference; Danielic pattern-template; shared-tradition evidence; principal corroboration; secondary structural support; reception-history note; providential synchronization; theological synthesis; appendix-only; audit note
-Revision basis: author discussion through August 28 2026; frozen Final Supplement A and reciprocal File_70 parents; Reopened Pass-0 through Pass-2 artifacts; bounded LXX Terah-parallel / conjectural-leveling refinement; author-invoked Finalization; central registration of the `17` reopening guards; affected-only no-change reciprocal review; expanded reciprocal File_70 full replacement; 490d Repository Style Guide v2.5; Project Procedures v3.5; Restart Capsule v11.50; State Vocabulary Register v1.51 Part D §D.41; frozen Files 00, 05, 06, 08, 09, 12, 13, 14, 18, 20, 21, 22, 43, 45, 46, 53, 68, and 69; File_52e by read-only File-Library assertion
+
+Canonical source: Markdown
+
+Revision basis: Repository_Change_Archive · File_70_Supplement_A
 
 # File_70 Supplement A — The Key-of-23 Fine Resolution of the `720/30` Rail
 
+**Reading the study.** File_70 Supplement A §§1–11 tests how the 30-year separation changes a 720-year interval, then traces the resulting comparisons through Enoch and the Flood to AD 65. Section 13 tests a separate Sothic symmetry.
+
+In §9.9 the midpoint of 5816 and 2876 BC is 4346 BC. Moving both ends thirty years earlier moves the midpoint to 4376 BC, while the proposed assignment of the 5846 BC date remains conjectural. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
+
 *The Four-Node Enochian–SKL Reconciliation, the `4346 BC` MT Common-Parent, and the Cumulative–Danielic Completion*
+
 ## Related Repository Files
 
 | File / control | Function for `File_70 Supplement A` |
@@ -69,17 +55,18 @@ Revision basis: author discussion through August 28 2026; frozen Final Supplemen
 | `File_12`; `File_17` | Control exact Key grammar, inverse/ratio restraint, `336/360/364` non-collapse, civil span execution, and Residue Protocol boundaries. |
 | `File_10`; `File_67`; `File_01`; `File_16`; `File_29` | Control the Precession Square/Pillar restraint, Hezekiah seam, Abraham/Sarah states, `+60/+130` variant vocabulary, and bounded Atonement/typological language. |
 | `File_36` / P19 | File-Library-only dependency for the `361×50` and Baháʼí reception-history display. It remains appendix-only and is not re-executed here. |
-| State Vocabulary Register v1.51 §§D.38–D.41 | Controls nested `±2/±720`, orthogonal `+30`, inherited File_70 firewalls, all `53/53` Supplement guards, and the current expanded File_70 reciprocal guard. |
-| Restart Capsule v11.50 | Governs repository-wide anchors, operators, modal states, the Primary-anchor inventory, and compact §10.28 routing for the expanded Supplement/File_70 state. |
-| 490d Repository Style Guide v2.5 | Governs canonical Markdown, exact states, phase suffixes, node-class language, claim labels, and source/publication separation. |
-| Project Procedures v3.5 | Governs the High-risk split. Pass 1A fixes structure, terminology, states, node classes, proof weight, and guards; Pass 1B executes arithmetic and argument. |
+| State Vocabulary Register §§D.38–D.42 | Controls nested `±2/±720`, orthogonal `+30`, the File_70 limits and reciprocal guard, and the separate Supplement guards including §13. |
+| Restart Capsule | Governs repository-wide anchors, operators, modal states, the Primary-anchor inventory, and compact §10.28 routing for the expanded Supplement/File_70 state. |
+| 490d Repository Style Guide | Governs canonical Markdown, exact states, phase suffixes, node-class language, claim labels, and source/publication separation. |
+| Project Procedures | High-risk workflow and division of the proof burden. |
 
 Dependency rule:
 
 `File_70 Supplement A` is locally controlling only for its fine-resolution synthesis, newly integrated terminology, state architecture, node classes, proof-weight hierarchy, common-parent interpretation, continuous coordinate assembly, and later locally executed arithmetic. It does not replace any parent chronology, source datum, calendar definition, Gear operator, SKL derivation, Enochic source-critical result, cumulative theorem, Danielic template, Christological date-state, Projective Pillar, or repository Primary anchor.
+
 ## 0. File-function
 
-`File_70 Supplement A` is the technical fine-resolution companion to File_70. It preserves the inherited `720/30/690` proof and now integrates five additional exact structures under the Pass-1A state and Machine-Guard architecture:
+`File_70 Supplement A` is the technical fine-resolution companion to File_70. It preserves the inherited `720/30/690` proof and integrates five additional exact structures under the stated Machine Guards.
 
 1. the full four-node Enochian–SKL reconciliation across `2946–2876 BC`;
 2. the regular-MT common operator-parent at `4346 BC`;
@@ -87,7 +74,7 @@ Dependency rule:
 4. the Cumulative–Pillar co-registration around the same hinge;
 5. the continuous Danielic seam from cumulative Flood to the Christological carrier close.
 
-Pass 1B executes the arithmetic and completes the argument. The theorem is not that one chronology replaces another, but that distinct source and generated states converge under declared operators while preserving their node classes.
+The theorem shows how distinct source and generated states converge under declared operators while preserving each chronology and its node classes.
 
 The proof hierarchy is:
 
@@ -96,7 +83,7 @@ The proof hierarchy is:
 3. **Primary MT common-parent theorem:** the two File_22 expansion routes meet at `4346 BC`; inverse execution confirms one exact operator-parent without proving composition order.
 4. **Primary reconciliation ladder:** `4346→2876→1406 BC→AD 65`, with the first arm resolved as `20+1` seventy-year units.
 5. **Principal Cumulative–Pillar corroboration:** native `69×140` and `69×490` spans admit the same `70/75` coefficient completions around the common hinge.
-6. **Principal LXX cross-tradition corroboration:** matched endpoint and Year-6 states with and without `+60 Terah` preserve `1380=690+690`; the outer registers repeat `30\|1410\|30`; `4836 BC` bisects the unshifted `5556/4116 BC` pair by `720|720`; the actual LXX endpoint generates a bounded Priestly route to the Short SKL field. A possible `5846→5816` leveling remains Appendix-led conjecture.
+6. **Principal LXX cross-tradition corroboration.** Matching the Terah setting in LXX and MT gives `1380 = 690 + 690` years for either the Creation endpoints or the Year 6 dates. The outer registers repeat `30|1410|30`. For the `720 + 720` comparison, the Cumulative Flood at `4836 BC` lies midway between LXX Year 6 at `5556 BC` with Terah +60 and MT Year 6 at `4116 BC` without +60. The Actual LXX endpoint gives a bounded Priestly route to the Short SKL field. The proposed `5846→5816` leveling remains a conjecture in the appendix.
 7. **Primary Danielic capstone:** `4836→4346→6 BC→AD 30→AD 65` executes `490|4340|35|35=4900`, the `10×` form of the File_45 pattern-template.
 8. **Principal five-year companion:** `35|35|5`, with center status restricted to `2871 BC` and carrier status retained at `AD 65`.
 9. **Secondary and appendix continuations:** the upper-MT Flood partition, transformed seam, generated remote heads, and Cainan continuation.
@@ -105,24 +92,24 @@ Arithmetic fact, structural inference, candidate compositional hypothesis, typol
 
 ### 0.1 Scope hierarchy and proof burden
 
-| Layer | Material | Weight | Reopened Pass-1A disposition |
+| Layer | Material | Weight | Location and limits |
 |---|---|---|---|
-| Primary inherited local proof | Native `30\|690`; center/phase mechanics; Creation–Conquest–Christ corridor; cumulative `12558→12600/12740` | inherited principal spine | §§1–7 remain byte-exact |
-| Primary Enochian–SKL theorem | `2946\|2916\|2906\|2876`; `30\|10\|30`; `10\|50\|10`; `35\|35`; full lattice | Primary structural family | §8 promoted; §§8.1–8.9 equations remain byte-exact |
-| Primary MT theorem | `4114/4304/4346 BC`; anchored expansion/contraction; compensation identities | Primary common-parent family | new §9; exact execution complete in Pass 1B |
-| Primary integrative theorem | `4346→2876→1406 BC→AD 65`; first arm resolved through `2946 BC` | Primary reconciliation ladder | new §9; parent proof burdens preserved |
-| Primary Danielic synthesis | `4836→4346→6 BC→AD 30→AD 65`; `7\|62\|½\|½`; refined middle body | Primary capstone | new §11; File_45 pattern-template remains controlling |
-| Principal corroboration | Native `69×140/69×490`; fixed-Pillar `70/75`; cumulative `35×360/35×364/40×336` | Principal Cumulative–Pillar co-registration | new §10; existing File_22/File_46/File_53 equations cited by dependency |
+| Primary inherited local proof | Native `30\|690`; center/phase mechanics; Creation–Conquest–Christ corridor; cumulative `12558→12600/12740` | inherited principal spine | §§1–7 |
+| Primary Enochian–SKL theorem | `2946\|2916\|2906\|2876`; `30\|10\|30`; `10\|50\|10`; `35\|35`; full lattice | Primary structural family | §8, especially §§8.1–8.9 |
+| Primary MT theorem | `4114/4304/4346 BC`; anchored expansion/contraction; compensation identities | Primary common-parent family | §9 |
+| Primary integrative theorem | `4346→2876→1406 BC→AD 65`; first arm resolved through `2946 BC` | Primary reconciliation ladder | §9; parent proof burdens preserved |
+| Primary Danielic synthesis | `4836→4346→6 BC→AD 30→AD 65`; `7\|62\|½\|½`; refined middle body | Primary capstone | §11; File_45 pattern-template remains controlling |
+| Principal corroboration | Native `69×140/69×490`; fixed-Pillar `70/75`; cumulative `35×360/35×364/40×336` | Principal Cumulative–Pillar co-registration | §10; existing File_22/File_46/File_53 equations cited by dependency |
 | Principal corroboration / Appendix conjecture | matched LXX–MT `+60` and no-`+60` endpoint/Year-6 `1380` bodies; `30\|1410\|30`; `4836 BC` as `±720` midpoint; generated `5846→2906=2940`; conjectural leveling `5816→4346→2876` | exact cross-tradition corroboration plus quarantined level-state hypothesis | §9.9; Files 11/13/14/18 retain source-state control |
 | Principal corroboration | `35+35+5`; carrier-close and five-year companion ladders | Principal structural companion | §§9 and 12; no `75`-year carrier introduced |
 | Secondary structural support | `4304→2648→1406`; scalar conversion to `1680+1260`; transformed seam `2666 BC` | Secondary | end of §9 and Appendix C; collision guards mandatory |
-| Appendix-led | `7286/14146/14846/15346 BC`; Cainan `460→500`; further remote symmetries | Appendix / exploratory | Appendix C only; exact appendix execution complete in Pass 1B |
+| Appendix-led | `7286/14146/14846/15346 BC`; Cainan `460→500`; further remote symmetries | Appendix / exploratory | Appendix C only |
 | Reception-history | `361` body and Baháʼí Era display | appendix-only | inherited Appendix C routing retained |
 | Excluded | literal `434`-year lock; unqualified “original MT Creation date”; generated nodes as Primary anchors; prior excluded palindrome catalogues | outside scope | barred from re-entry |
 
 ### 0.2 Working state register
 
-| State | Primary values / form | Node-class / function | Handling in Reopened Pass 1A |
+| State | Primary values / form | Node-class / function | Handling |
 |---|---:|---|---|
 | Subordinate File_70 companion | separate Supplement A | technical companion | File_70 remains a separate frozen parent. |
 | Coarse carrier / orthogonal rail / crossed core | `720`; `30`; `690` | inherited carrier grammar | Existing proof retained. |
@@ -163,7 +150,7 @@ Arithmetic fact, structural inference, candidate compositional hypothesis, typol
 | Refined seventy-generation anatomy | `7\|20\|1\|21\|20\|½\|½` | internal resolution of `7\|62\|½\|½` | Structural synthesis; arithmetic executed in Pass 1B. |
 | Upper-MT raw Flood partition | `4304→2648→1406 BC` | generated partition using `1656\|1242` | Secondary; `2648 BC` collides with BJ Ham label. |
 | Transformed Flood seam | `2666 BC` | generated coordinate after scalar conversion with `1406 BC` fixed | Not the raw `2648 BC` seam or any genealogical `2666 BC`. |
-| Generated outer-head state | `7286/14146/14846/15346 BC` | remote Key continuations | Appendix-only; Pass-1B arithmetic and Pass-2 node-class roles verified; no promotion. |
+| Generated outer-head state | `7286/14146/14846/15346 BC` | remote Key continuations | Appendix-only; no promotion. |
 | Christological quartet state | `6 BC\|AD 25\|AD 35\|AD 65`; midpoint `AD 30` | translated `30\|10\|30` field and center | AD `25/35` comparison only; `AD 65` remains close. |
 | `90` carrier pair | `90×72=6480`; `90×360=32400` | precessional-quarter / SKL day-year-Pillar states | Units remain distinct. |
 | Calendar-double spectrum | `720/722/728/730` | `2×360`, `2×361`, `2×364`, `2×365` | No calendar definition is replaced. |
@@ -227,7 +214,7 @@ Arithmetic fact, structural inference, candidate compositional hypothesis, typol
 | `5584/5586 BC` | generated LXX `+30` apparent-age companions | `5554/5556+30` under the opened comparison state | Principal corroboration only; not transmitted LXX labels. |
 | `5846 BC` | generated LXX–Exodus Priestly head | `5494→1446` span expanded by `25/23` with Exodus fixed | Row-level Secondary; candidate `+30`-facing role remains conjectural. |
 | `5816 BC` | conjectural leveled LXX Priestly companion / File_52e Secondary co-registration | proposed removal of a positional `+30` from generated `5846 BC`; independently retained in File_52e as a preparatory inverse node | Appendix-only structural hypothesis in this Supplement; File_52e corroborates the coordinate but not the rail assignment; not a Primary anchor. |
-| `7286/14146/14846/15346 BC` | provisional generated outer heads | fixed-Pillar or cumulative completion routes | Appendix-only until later verification. |
+| `7286/14146/14846/15346 BC` | provisional generated outer heads | fixed-Pillar or cumulative completion routes | Appendix C only. Arithmetic and classification verified. |
 | `AD 35` | generated Christological quartet comparison node | translation of `2906 BC` by the admitted double-`1470` field | Does not replace `AD 30` or `AD 65`. |
 | `33810/34300/36750` | Pillar-facing scalars | native/Prophetic/Priestly coefficient states | Scalar objects, not dates. |
 | `9660/9800/10500/10120/11000` | cumulative-facing scalars | native/completed/Cainan continuation states | File_46/File_53 dependency; no independent witness inflation. |
@@ -293,7 +280,7 @@ Arithmetic fact, structural inference, candidate compositional hypothesis, typol
 | Source-retained chronology datum | SKL `17980/24510`; source anchors/Floods; biblical and cumulative parent anchors |
 | Dependency-controlled chronology datum | Enoch generation, MT Creation states, `4346 BC`, Pillars, cumulative heads, Christological states |
 | Inherited verified arithmetic fact | one of the frozen parent’s `324` exact rows; prior Final trust retained |
-| Pass-1B verified arithmetic fact | admitted canonical row or exact non-counted dependency/control execution |
+| Verified arithmetic fact | admitted canonical row or exact non-counted dependency/control execution |
 | Generated companion / center | local coordinate produced by declared operation or midpoint |
 | Co-registered node | one label carrying parent and Supplement-generated classes without collapse |
 | Common operator-parent | exact common anchored preimage under the declared inverse maps |
@@ -307,13 +294,13 @@ Arithmetic fact, structural inference, candidate compositional hypothesis, typol
 | Providential synchronization / theological synthesis | Enoch BC fulcrum and Christ full-axis completion after arithmetic and dependency control |
 | Not admitted as fact | literal `434`-year lock; proven compositional priority; generated heads as source dates; `AD 70` as the `70`-year carrier close |
 
-Family-level promotion controls argument order. Pass 1B promotes `22` inherited rows from Secondary to Primary without changing any equation or result; equivalent decompositions remain one evidence family.
+Family-level promotion controls argument order. The expanded study promotes `22` inherited rows from Secondary to Primary without changing any equation or result; equivalent decompositions remain one evidence family.
 
 ### 0.7 File map
 
 | Section | Function | Reopened proof burden |
 |---|---|---|
-| §0 | states, terms, nodes, operators, proof weights, claims, guards | current Pass-1A control layer |
+| §0 | states, terms, nodes, operators, proof weights, claims, guards | guard scope and source controls |
 | §1 | inherited native `30\|690` grammar plus Long-centered algebra | byte-exact inherited proof |
 | §2 | calendar-double spectrum and intercalary/Atonement grammar | byte-exact inherited proof |
 | §3 | Rounded/Actual carrier | byte-exact governing input |
@@ -325,17 +312,20 @@ Family-level promotion controls argument order. Pass 1B promotes `22` inherited 
 | §9 | SKL–MT common-parent reconciliation, two companion ladders, and bounded LXX corroboration in §9.9 | Primary theorem plus Principal cross-tradition corroboration; arithmetic and argument complete |
 | §10 | Cumulative–Pillar co-registration at `4346 BC` | Principal corroboration; arithmetic and argument complete |
 | §11 | the `4346 BC` Danielic seam | Primary capstone; arithmetic and argument complete |
-| §12 | integrated synthesis and fulcrum hierarchy | current Pass-1A argument architecture |
-| Appendix A | frozen parent `324`-row manifest plus `122` newly admitted Pass-1B rows | `446`-row working manifest; exact LXX rows are Secondary and leveling rows Appendix |
+| §12 | integrated synthesis and fulcrum hierarchy | order of the argument |
+| Appendix A | `324` base rows plus `122` additional rows | `446`-row consolidated manifest; exact LXX rows are Secondary and leveling rows Appendix |
 | Appendix B | expanded node/common-parent/center matrix | machine-ingestion support |
 | Appendix C | bounded echoes, collisions, remote heads, exclusions | cannot carry principal proof |
-| Appendix D | frozen-parent/dependency hash ledger | proves no source edit outside target |
-| Appendix E | Reopened Pass-1B arithmetic verification plus bounded LXX amendment | current pre-Pass-2 working trust record |
-| Appendix F | Pass-1B family/weight map and Pass-2 handoff | no evidence-total inflation |
-| §13 | Sothic whole-field symmetry; Mosaic–Joshua selection; Long-variant phase audit | Bounded September 6 structural companion; inherited proof unchanged |
-| Appendix H | Sothic verification scope and unresolved applications | Separate from inherited 446-row evidence inventory |
+| Appendix D | Dependency functions | source ownership |
+| Appendix E | Evidence boundaries | restrictions on counting |
+| Appendix F | Family and weight map | evidence totals |
+| Appendix G | LXX corroboration and leveling | separate exact relations from the conjectured state |
+| §13 | Sothic whole-field symmetry; Mosaic–Joshua selection; Long-variant phase audit | Bounded structural companion; inherited proof unchanged |
+| Appendix H | Sothic arithmetic and unresolved applications | Separate from inherited 446-row evidence inventory |
 
 ### 0.8 Machine Guards
+
+> **Verification of the generated outer heads.** The reference to future checks in the original non-promotion guard dates from the reopening of Supplement A. The arithmetic and classification checks are complete. The four values remain generated comparisons in Appendix C. See File_70 Supplement A §§0.2–0.3 and Register §D.41.3.
 Machine Guard [FILE_70 SUPPLEMENT A RENEWED FROZEN-PARENT / NON-REPLACEMENT]:
 The current Final Supplement A and current reciprocal Final File_70 are separate reopening parents. During Renewed Passes 1A–2, File_70 and every other Final/control source remain frozen. The Supplement may cite and recompute admitted data but may not alter a parent equation, source state, anchor, node class, operator, guard, claim ceiling, or dependency boundary.
 
@@ -495,21 +485,11 @@ File_22 retains the dual `4346 BC` MT expansion paths and cumulative scalar cont
 Machine Guard [FILE_70 SUPPLEMENT A LXX TERAH-PAIR / CONJECTURAL-LEVELING NON-COLLAPSE]:
 For `1380` comparisons, pair like node classes: LXX endpoint `5554/5494 BC` with MT endpoint `4174/4114 BC`, and LXX Year-6 `5556/5496 BC` with MT Year-6 `4176/4116 BC`, under `+60 Terah` / no-`+60` in parallel. Do not mix endpoint labels with Year-6 labels. Each matched body is `1380=690+690=60×23=20×69`; its `1400/1500` completions remain dependency-reference executions of existing Key grammar, not new independent witnesses. `5846 BC` remains a generated Priestly head; its proposed `+30`-facing status and the derived `5816 BC` leveled companion are conjectural structural inferences only. File_52e independently retains `5816 BC` as a Secondary preparatory node and thereby corroborates the coordinate, but it does not prove the `5846→5816` rail assignment. `5816 BC` is not a transmitted LXX date or Primary anchor; `2906 BC` remains the Short physical source anchor even though it stands `30` above the `2876 BC` reconciliation node; `4346 BC` remains the MT common operator-parent. The conjectural `5816→4346→2876 BC` ladder may not reclassify any source state.
 
-### 0.9 Final trust disposition
+### 0.9 Evidence accounting
 
-Reopened Pass 1B remains complete, and Independent Pass 2 Verification with the combined pressure test is now complete for the bounded LXX Terah-parallel, File_52e co-registration, and conjectural-leveling refinement.
+Within the `324` base rows, the four-node theorem raises `22` rows from Secondary to Primary. Equivalent component rows form one evidence family. Appendix F shows how the `122` additional rows give a total of `446`.
 
-- Existing §§1–7, §§8.1–8.9, and pre-amendment §§9.1–9.8 remain byte-exact against their immediate parents.
-- All `324` inherited equations, results, functions, and IDs remain unchanged.
-- `22` decisive inherited rows are promoted from Secondary to Primary within the four-node theorem; equivalent component rows remain one evidence family.
-- The original `97` admitted rows are retained; the LXX branch now contributes `20` Secondary and `5` Appendix rows, giving `122` newly admitted rows and a consolidated `446`-row manifest.
-- `33` dependency-reference, `42` control-only, and `24` existing/reweight rows remain outside the evidence count.
-- The consolidated row distribution is `176` Primary, `229` Secondary, and `41` Appendix.
-- All `446/446` canonical rows and all non-counted executions pass exact Fraction and SymPy execution.
-- The MT common-parent maps, compensation identities, repeated-`1470` ladder, five-year companion, matched LXX `1380` Terah-pairs, LXX `30\|1410\|30`/`±720` corroboration, quarantined LXX leveling hypothesis, Cumulative–Pillar completions, Flood partition, Cainan continuation, and Danielic seam are fully argued in §§9–11.
-- All `52` Pass-1A guard bodies remain byte-exact; the one bounded LXX guard is superseded in place, leaving `53/53` unique current guards. No parent source, control file, Primary anchor, calendar definition, operator, or Christological date hierarchy is modified.
-
-Independent Pass 2 Verification and the combined pressure test are complete. The source is Final by explicit author instruction. The combined pre-Finalization pressure test remains the current proof trust basis. Central registration of all `53/53` guards, the affected-only no-change reciprocal review, and the expanded File_70 reciprocal route are complete at Register v1.51 §D.41 / Capsule v11.50 §10.28; publication replacement remains separate.
+The MT common-parent maps, compensation identities, repeated-`1470` ladder, five-year companion, matched LXX `1380` Terah-pairs, LXX `30\|1410\|30`/`±720` corroboration, quarantined LXX leveling hypothesis, Cumulative–Pillar completions, Flood partition, Cainan continuation, and Danielic seam are fully argued in §§9–11.
 
 ## 1. The native `30|690` rail
 
@@ -1064,6 +1044,8 @@ The component and civil checks agree:
 
 Thus the Exodus-to-ministry field is another complete `1470=3×490` cell.
 
+The 696 BC label here is Hezekiah’s death in File_66’s Verbatim sequence. The Actual death label is 686 BC. Section 11.6 treats AD 25 as a ministry comparison and AD 30 as the schematic midpoint, with AD 33n the preferred Passion date.
+
 ### 5.3 The Christologically centered `750`
 
 The inner bracket is:
@@ -1252,6 +1234,7 @@ The `2886/2856 BC` terminal is not merely centered between coarse `720` members.
 
 Active state:
 Primary Enochian–SKL theorem; source-state non-collapse; direct-Key-convergence versus field-completion distinction; pure-`720` generated nodes; bilateral complementary Keys; Pillar and scale restraint.
+
 ### 8.1 The two transmitted source states
 
 | State | Whole-year total | Physical anchor | `+30` anchor | Physical Flood | `+30` Flood |
@@ -1608,7 +1591,7 @@ The companion may be placed at either declared boundary:
 
 The Short/Long module carries Primary structural weight because the bilateral Key convergences, orthogonal `+30` rail, source `+50`, and common `2911 BC` center cover the complete `2946–2876 BC` Enoch generation.
 
-Pass 1B promotes the following inherited rows from Secondary to Primary without changing arithmetic:
+The following inherited rows move from Secondary to Primary with their arithmetic unchanged.
 
 ```text
 VAR005–VAR007; VAR009; VAR022–VAR023;
@@ -1963,7 +1946,7 @@ The parallel Year-6 register does the same:
   30      1410      30.
 ```
 
-The lower Year-6 member is `4116 BC`, not the Rounded `4106 BC` state. The unshifted LXX/MT Year-6 pair is bisected by the cumulative Flood/Enoch pivot:
+For the midpoint comparison, take LXX Year 6 at `5556 BC` with Terah +60 and MT Year 6 at `4116 BC` without +60. The Rounded MT date of `4106 BC` belongs to a different comparison. The Cumulative Flood/Enoch pivot at `4836 BC` lies 720 years from each Year 6 date.
 
 ```text
 5556−4836 = 720,
@@ -2047,7 +2030,7 @@ with:
 5816−2876 = 2940.
 ```
 
-Under this hypothesis, the observed `5846→2906 BC = 2940` relation is a common `+30` translation of the leveled `5816→2876 BC = 2940` pair, and `4346 BC` is its exact midpoint. This is a **candidate positional explanation only**: `5816 BC` is not a transmitted LXX date, `5846 BC` is not thereby proven to carry an ancient apparent-age state, and no source node is reclassified.
+Under this hypothesis, the observed `5846→2906 BC = 2940` relation is a common `+30` translation of the leveled `5816→2876 BC = 2940` pair, with `4346 BC` the midpoint of the leveled pair and `4376 BC` the midpoint of the translated pair. This is a **candidate positional explanation only**: `5816 BC` is not a transmitted LXX date, `5846 BC` is not thereby proven to carry an ancient apparent-age state, and no source node is reclassified.
 
 File_52e independently retains `5816 BC` as a Secondary LXX inverse/preparatory node and records:
 
@@ -2057,7 +2040,7 @@ File_52e independently retains `5816 BC` as a Secondary LXX inverse/preparatory 
 
 That independent occurrence strengthens the coordinate-level co-registration and decomposes naturally as the three existing `1470` arms from `5816 BC` through `4346 BC` and `2876 BC` to the Conquest. It does **not** establish that `5846 BC` belongs to the applied `+30` rail; the rail assignment remains conjectural.
 
-**Argument weight.** The matched `1380=690+690`, dual-Key readiness, `30|1410|30`, `±720`, and Priestly-route results are Principal cross-tradition corroboration. File_52e supplies read-only coordinate corroboration. The `5846→5816` leveling remains Appendix-led conjecture retained for Pass-2 attack, not another Primary proof spine.
+**Argument weight.** The matched `1380=690+690`, dual-Key readiness, `30|1410|30`, `±720`, and Priestly-route results are Principal cross-tradition corroboration. File_52e supplies read-only coordinate corroboration. The `5846→5816` leveling remains an appendix-level conjecture as explained in Appendix G.
 
 ## 10. Cumulative–Pillar Co-registration at `4346 BC`
 
@@ -2382,7 +2365,7 @@ The Danielic pattern explains the architecture; it does not alter the parent Chr
 
 ## 12. Integrated Fine-Resolution Synthesis
 
-Pass 1B establishes the following ordered theorem:
+The theorem proceeds in the following order.
 
 1. **Native carrier:** `720`, orthogonal `30`, and crossed `690` establish the fine-resolution grammar.
 2. **Enochian–SKL reconciliation:** the full `2946|2916|2906|2876 BC` field resolves Enoch’s complete `70` years through `30|10|30`, `10|50|10`, and `35|35`.
@@ -2402,25 +2385,14 @@ Pass 1B establishes the following ordered theorem:
 
 Enoch’s centrality does not compete with Christ’s. Enoch resolves the BC mechanism; Christ receives and completes it across the civil epoch boundary.
 
-### 12.2 Final argument status
+### 12.2 Limits of the argument
 
-The arithmetic, argument, and independent verification are complete:
-
-- `446/446` canonical rows execute exactly in two exact engines;
-- `33/33` dependency-reference, `42/42` control-only, and `24/24` existing/reweight rows execute exactly outside the evidence count;
-- the inherited `324` equations/results/IDs remain unchanged;
-- `22` inherited rows are reweighted without changing arithmetic;
-- `122` rows are newly admitted—`96` original new relations, `KEY019`, `20` exact LXX corroboration rows, and `5` Appendix-level LXX leveling rows;
-- dependency ownership and node-class ceilings are preserved;
-- no generated node is promoted to the Primary-anchor inventory;
-- all `52` Pass-1A Machine Guard bodies remain unchanged and the one superseding LXX guard leaves `53/53` unique current guards.
-
-The source is Final by explicit author instruction. The combined pre-Finalization pressure test remains the current proof trust basis. All `53/53` guards are centrally registered; the affected-only no-change review and expanded File_70 reciprocal route are complete; publication work remains separate.
+The comparisons preserve each parent’s control of its own evidence. No generated node becomes a Primary anchor.
 
 ## 13. Sothic–Mosaic anchored symmetry of the SKL terminal field
 
 
-**Amendment state:** Bounded September 6 2026 working addition; exact finite-set, phase, and anchor relations verified, centrally registered at State Vocabulary Register v1.52 §D.42; not separately author-Finalized. This module imports File_12 §5A's locally opened Sothic companions and leaves the inherited 446-row manifest, 53 guards, evidence weights, and Enoch-centered proof unchanged. The new rows form one correlated structural family, not an additional external witness tally.
+**Scope.** This module imports File_12 §5A's locally opened Sothic companions. Its rows form one correlated structural family. The `446`-row manifest, evidence weights and Enoch-centered proof stand separately.
 
 ### 13.1 Coordinate convention
 
@@ -2434,7 +2406,7 @@ x(Bn\text{ BC})=-B+\tfrac14,\quad x(Bt\text{ BC})=-B+\tfrac34,
 x(\text{AD }An)=A-1+\tfrac14,\quad x(\text{AD }At)=A-1+\tfrac34.
 \]
 
-Nisan and Tishri are represented by April 1 and October 1 for phase arithmetic. This is not a claim about reconstructed ancient lunar month dates. The paired Mirror is the set reflection `M(x)=−x`, rendered in chronological order as:
+Nisan and Tishri are represented by April 1 and October 1 for phase arithmetic. This is not a claim about reconstructed ancient lunar month dates. For BC dates, the conversion from §4.1 is `x = 0.25 − coord`. Thus 2939t BC gives `coord = 2938.5` and `x = −2938.25`. The paired Mirror is the set reflection `M(x)=−x`, rendered in chronological order as:
 
 \[
 Yt/(Y-1)n\text{ BC}\longmapsto\text{AD }(Y-1)t/Y n.
@@ -2468,7 +2440,7 @@ The exact generator is:
 X=\{-2921+15r+2g+p/4\}.
 \]
 
-The `±15` produces the two 30-separated rails, `g∈{−1,0,1}` produces the `−2/0/+2` local Gears, and `p∈{−1,1}` supplies the two phases. There are twelve distinct nodes.
+Taking `r∈{−1,1}` in `15r` produces the two 30-separated rails, `g∈{−1,0,1}` produces the `−2/0/+2` local Gears, and `p∈{−1,1}` supplies the two phases. There are twelve distinct nodes.
 
 ### 13.3 One uniform translation, one affine involution
 
@@ -2725,11 +2697,11 @@ For the exact six-source Long field `2859t/2858n`, `2857t/2856n`, `2855t/2854n B
 Machine Guard [SOTHIC SUPPLEMENT INHERITED PROOF]:
 The new Sothic module leaves the inherited 446-row manifest, evidence weights, registered 53 guards, and earlier Enoch-centered theorems unchanged. The `2921 BC` common center is an existing generated-center co-registration, not a new Primary anchor. Appendix H's arithmetic inventory is separate from the inherited evidence count, and the six new local Sothic guards are centrally registered at State Vocabulary Register v1.52 §D.42, bringing the Supplement to `59/59` registered guards.
 
-# Appendix A. Consolidated `446`-Row Arithmetic Manifest
+## Appendix A. Consolidated `446`-Row Arithmetic Manifest
 
-Pass 1B preserves all `324` inherited equations, results, functions, and IDs, promotes `22` decisive inherited rows, and appends `122` newly admitted rows (`96` original new relations, `KEY019`, `20` exact LXX corroboration rows, and `5` Appendix-level LXX leveling rows). Parent-owned equations and control checks remain in separate non-counted ledgers.
+The expanded manifest preserves all `324` inherited equations, results, functions, and IDs, promotes `22` decisive inherited rows, and appends `122` newly admitted rows (`96` original new relations, `KEY019`, `20` exact LXX corroboration rows, and `5` Appendix-level LXX leveling rows). Parent-owned equations and control checks remain in separate non-counted ledgers.
 
-## A.1 Family inventory
+### A.1 Family inventory
 
 | Family | Function | Rows | PASS |
 |---|---|---:|---:|
@@ -2759,7 +2731,7 @@ Pass 1B preserves all `324` inherited equations, results, functions, and IDs, pr
 | `DAN` | Danielic seam and refined anatomy | `15` | `15/15` |
 | `LXX` | LXX–MT Terah-pair, outer-register, Priestly-route, and conjectural leveling family | `25` | `25/25` |
 
-## A.2 Inherited legacy `132`-row manifest
+### A.2 Inherited legacy `132`-row manifest
 
 | ID | Weight | Equation | Result | Function |
 |---|---|---:|---:|---|
@@ -2896,7 +2868,7 @@ Pass 1B preserves all `324` inherited equations, results, functions, and IDs, pr
 | `S008` | `appendix` | `1260×364` | `458640` | Enochian factorization |
 | `S009` | `appendix` | `1274×360` | `458640` | Prophetic factorization |
 
-## A.3 Inherited renewed `192`-row manifest
+### A.3 Inherited renewed `192`-row manifest
 
 The equations, results, functions, and IDs are unchanged. The `22` targeted weight promotions occur within this block.
 
@@ -2984,7 +2956,7 @@ The equations, results, functions, and IDs are unchanged. The `22` targeted weig
 | `VAR002` | `secondary` | `18000−20` | `17980` | Short source total |
 | `VAR003` | `secondary` | `34×720` | `24480` | pure Long post-Flood multiple |
 | `VAR004` | `secondary` | `24480+30` | `24510` | Long source total |
-| `VAR005` | `primary` | `24510−17980` | `6530` | difference of transmitted Short/Long totals |
+| `VAR005` | `primary` | `24510−17980` | `6530` | transmitted Long summary less the sum of the 23 selected Short reigns (File_34 §4.1) |
 | `VAR006` | `primary` | `9×720` | `6480` | nine macro gears / precessional quarter |
 | `VAR007` | `primary` | `6480+50` | `6530` | source-total difference decomposed by anchor gap |
 | `VAR008` | `secondary` | `2906−2856` | `50` | physical-anchor separation |
@@ -3095,7 +3067,7 @@ The equations, results, functions, and IDs are unchanged. The `22` targeted weig
 | `SCL042` | `secondary` | `29515−29490` | `25` | upper Pillar half-gap |
 | `SCL043` | `secondary` | `90×360` | `32400` | SKL day-year/Pillar projection |
 
-## A.4 Newly admitted Pass-1B `122`-row manifest
+### A.4 Additional `122`-row manifest
 
 The `122` rows comprise `99` main-body rows, `22` appendix-weight rows, and the omitted forward-convergence body equation `KEY019`.
 
@@ -3224,15 +3196,15 @@ The `122` rows comprise `99` main-body rows, `22` appendix-weight rows, and the 
 | `LXX024` | `appendix` | `5816−4346` | `1470` | conjectural leveled upper carrier arm |
 | `LXX025` | `appendix` | `5816−2876` | `2940` | conjectural leveled LXX-to-Enoch/SKL pair |
 
-## A.5 Evidence-weight summary
+### A.5 Evidence-weight summary
 
-| Weight | Inherited after promotion | New Pass-1B | Consolidated |
+| Weight | Inherited after promotion | Additional | Consolidated |
 |---|---:|---:|---:|
 | `primary` | `153` | `23` | `176` |
 | `secondary` | `152` | `77` | `229` |
 | `appendix` | `19` | `22` | `41` |
 
-## A.6 Non-counted execution ledgers
+### A.6 Non-counted execution ledgers
 
 | Ledger class | Rows | Evidence count |
 |---|---:|---|
@@ -3240,9 +3212,7 @@ The `122` rows comprise `99` main-body rows, `22` appendix-weight rows, and the 
 | control-only | `42` | excluded |
 | existing/reweight reference | `24` | excluded |
 
-All non-counted equations execute exactly and remain available in the machine-readable Pass-1B ledgers.
-
-# Appendix B. Pass-1B Node-State, Common-Parent, and Center Matrix
+## Appendix B. Node-State, Common-Parent, and Center Matrix
 
 | Field | Upper / first state | Center / joint | Lower / last state | Node-class control |
 |---|---|---|---|---|
@@ -3278,9 +3248,10 @@ All non-counted equations execute exactly and remain available in the machine-re
 | transformed Flood partition | generated upper head | local `2666 BC` seam | `1406 BC` | transformed coordinate state; not genealogy |
 | source/companion SKL close | `27366 BC` | `24510 / 24500` | `2856/2866 BC` | source duration / generated Jubilee companion |
 | Projective Pillar pair | `AD 29465` | `AD 29490` | `AD 29515` | Projective Boundaries, not historical chronology |
-# Appendix C. Bounded Echoes, Generated Heads, Collision Routing, and Exclusions
 
-## C.1 `2700=7.5×360`
+## Appendix C. Bounded Echoes, Generated Heads, Collision Routing, and Exclusions
+
+### C.1 `2700=7.5×360`
 
 The fuller Creation-to-Exodus/Conquest argument remains controlled elsewhere. The compact crossed pair remains:
 
@@ -3292,7 +3263,7 @@ The fuller Creation-to-Exodus/Conquest argument remains controlled elsewhere. Th
 
 It is corroborative only.
 
-## C.2 Physical residue
+### C.2 Physical residue
 
 The optional calibrated solar comparison remains appendix-only:
 
@@ -3302,7 +3273,7 @@ The optional calibrated solar comparison remains appendix-only:
 
 The exact main proof uses whole-number Key conversions and does not feed the residue back into civil chronology.
 
-## C.3 Remote `458640`
+### C.3 Remote `458640`
 
 The retained remote echo is:
 
@@ -3313,7 +3284,7 @@ The retained remote echo is:
 
 It remains one scale echo inside the same evidence family.
 
-## C.4 Mirror continuation
+### C.4 Mirror continuation
 
 ```text
 AD 30+690 = AD 720.
@@ -3321,11 +3292,11 @@ AD 30+690 = AD 720.
 
 This is an ordinary continuation only; no formal Mirror operator is opened.
 
-## C.5 `90×360` Pillar routing
+### C.5 `90×360` Pillar routing
 
 The exact Projective-Pillar spans are executed in §8.7. Files 21/10 remain controlling, and the civil `BC+AD−1` operator is mandatory.
 
-## C.6 `361` and Baháʼí reception history
+### C.6 `361` and Baháʼí reception history
 
 File_36/P19 supplies the repository precedent for:
 
@@ -3339,11 +3310,11 @@ File_36/P19 supplies the repository precedent for:
 
 The Supplement uses **361-day calendrical body**, not “361-day solar year.” This is reception-history/providential corroboration only. It does not prove historical SKL use of the modern Baháʼí calendar.
 
-## C.7 Wider `+50` family
+### C.7 Wider `+50` family
 
 Kings, Berossus, SKL Short/Long, Jubilee `49/50`, Pillar, and local `25+25` displays form a comparison family. Their source states and operators remain distinct.
 
-## C.8 Explicit exclusions
+### C.8 Explicit exclusions
 
 The following remain outside the canonical proof:
 
@@ -3354,9 +3325,10 @@ The following remain outside the canonical proof:
 - any claim that `120` is one Key-ratio output;
 - any claim that `361` proves historical SKL use of the Baháʼí calendar;
 - any remote factorization catalogue that obscures the Creation–Conquest–Christ spine.
-## C.9 Generated outer heads and Cainan continuation
 
-Pass 1B verifies:
+### C.9 Generated outer heads and Cainan continuation
+
+The local calculation gives the following results.
 
 ```text
 4346+2940 = 7286 BC,
@@ -3368,7 +3340,7 @@ Pass 1B verifies:
 
 These exact appendix-generated heads cannot carry the main proof, enter the Primary-anchor inventory, or duplicate File_53 evidence.
 
-## C.10 Collision register for `2648/2666 BC`
+### C.10 Collision register for `2648/2666 BC`
 
 | Label | Existing parent use | Local proposed use | Control |
 |---:|---|---|---|
@@ -3376,135 +3348,57 @@ These exact appendix-generated heads cannot carry the main proof, enter the Prim
 | `2666 BC` | genealogical/Enochic translated labels | transformed upper-MT coordinate seam | generated-coordinate and parent-proof firewall |
 
 The safest public wording always includes the local state: **generated upper-MT raw Flood seam `2648 BC`** or **generated transformed seam `2666 BC`**.
-# Appendix D. Reopened Pass-1B Frozen-Parent and Dependency Ledger
 
-All sources and controls below remain read-only. Hashes are those recorded by Reopened Pass 0; no dependency or control source is modified in Pass 1B.
+## Appendix D. Dependency functions
 
-| Class | Dependency | SHA-256 | Function | Handling |
-|---|---|---|---|---|
-| `TARGET` | `File_70_Supplement_A.Key_of_23_Fine_Resolution_720_30_Rail (2).md` | `8e7431c3cfbd76a06fa263a7278e8072659289c1847689816c8b7dc463e92cc8` | Current Final Supplement A reopening target | frozen/read-only |
-| `RECIPROCAL-PARENT` | `File_70.Genesis_Toledot_Atonement_Weave(9)(1).md` | `08aa940bd061ed4102d0370d752ae03628258629f0f8c60472cc66931aaf665b` | Current reciprocal Final File_70 reopening parent; remains frozen | frozen/read-only |
-| `CONTROL` | `490d_Repository_Style_Guide_v2.5(6)(1).md` | `037e9094d1cba56928db23168e3ad951bf462c502efaf1c135629ea3fe1469a4` | Canonical source/style and state-safe revision rules | frozen/read-only |
-| `CONTROL` | `Project_Procedures_v3.5(4)(1).md` | `a460b3efc90ccb02125b15d6576d4f0a3905a073aa66f07fc650f4d648e1c128` | Pass workflow; Pass 0 intake/lint only | frozen/read-only |
-| `CONTROL` | `Restart_Capsule_v11.49(1).md` | `7bf6ff07c6069b2672cfea4d269f53b71afc3f84f396b5417b4dddc9af564c61` | Repository-wide current anchor/operator/state control | frozen/read-only |
-| `CONTROL` | `State_Vocabulary_Register_v1.50 (1).md` | `f420286122cd622063b552d41c6649fb9a13c68f75f9e45625590e8f49edcbdc` | Current Supplement A §D.40 registration and Machine Guards | frozen/read-only |
-| `FOUNDATION` | `File_00.Repository_Foundation_Axiom_Engine_Source_Map(2).md` | `6b4cc688ab995f23574f9f7422bd38acfd659130347f1d14ce47220fa919b5b3` | Foundational state, node-class, Key, and source-map control | frozen/read-only |
-| `EXEMPLAR` | `File_51a.Rounded_Scaffold_Mod5_Architecture(6).md` | `31dfe17ef8b50bf583503af256cbae4e29a75b30613548047f4dc233473bacb4` | Procedural/state-register and Rounded/Actual firewall precedent | frozen/read-only |
-| `EXEMPLAR` | `File_54.Luke_70_Year_Genealogical_Lattice(5).md` | `1ff1914fa180de2aba3e8bf1bb81a3478dc1f8b0153dc722019ff392c3c87899` | Later-file claim-status and comparative restraint exemplar | frozen/read-only |
-| `SKL` | `File_21.SKL_Unified_Protocol(4).md` | `e42eb010a7fa499a08cc16249679f1069c8080a3beb4d2cf05ed5e0b728f27f8` | SKL Short/Long, +30, Pillars, scale state | frozen/read-only |
-| `SKL` | `File_34.Unified_Chronology_SKL_Berossus_Bible(4).md` | `4fa811c80332e002497ea326ba5e5ac273b3d35f4491383c0e721fb3ab17793b` | Full SKL/Berossus source-state and corridor controller | frozen/read-only |
-| `TABLE` | `File_18.Chronological_Data_Tables(20260825-214608).md` | `9f35b1e1915517052def2d490c113974aa324a7cad7e137bae1d93c86ad4a4a2` | Raw source tables; also controls existing 2648 BC BJ Ham label | frozen/read-only |
-| `LXX-MAX` | `File_14.Biological_Numerical_Fractals(5).md` | `8b65ac5e4538c36d9c873595597f8f92fd544b404126d885b7a2ce93ca12dcf2` | Controls LXX Maximum `5554/5555/5556 BC` endpoint/Year-7/Year-6 node classes | frozen/read-only |
-| `MT-CUMULATIVE` | `File_22.Cumulative_MT_Harmonics(10).md` | `bb722b0df2161a74911097f81c30e8cb51cc6a3e4ec76d0ca22f9d3112befc7c` | Dual 4346 BC MT convergence; cumulative 12600/12740 controls | frozen/read-only |
-| `CUMULATIVE` | `File_09.Cumulative_Architecture(8).md` | `a7910c13c2d1f471fbdc47d46ad0494c5f8f8c78951f74feb804173f04d40594` | Cumulative Creation/Flood/Cainan endpoint anatomy | frozen/read-only |
-| `ENOCH` | `File_68.Enochic_Seven_Week_Core(20260819-145634).md` | `2fb72e6c1267ac3e4f82549c0202cfe3c277131af7c07a4f7326f514adc8f303` | Enoch 70/72 carriers; 2946/2876 and 2666 comparison states | frozen/read-only |
-| `GENEALOGICAL` | `File_69.Enoch_Centered_Genealogical_Accordion(20260823-145801).md` | `e415d58136a6e9bcc5af3a34074a16c0a8a5925822349584fe5e37ad75c26efc` | 4346/2876/1406/AD 65 ladder and Enoch/Christ states | frozen/read-only |
-| `DANIELIC` | `File_45.Superstructure_14000_1400_Fractal.md` | `b2fcad8dd16316ccf82329e34e02b4c180631205af5f6085d3f5c3616af5d610` | Daniel 9 pattern-template and no-434-year-lock control | frozen/read-only |
-| `OPERATOR` | `File_46.Harmonic_Expansion_Protocols (1).md` | `aee775e8f23a477411d69ed3f009bc9232cafba7d27e982b58a99e123aeefb0d` | 4830/9660, 70/69, 25/23, 4900 operator mechanics | frozen/read-only |
-| `JUBILEES` | `File_53.Jubilees_22Fold_Creation_Genealogy_Witness(4).md` | `9f0e41022cab59a43c090c98224e55fe45e622a15e094dacad6721bea0aee8f3` | Pre-existing 4346/9660/9800/10120 ladder; non-overcount dependency | frozen/read-only |
-| `JUBILEES` | `File_20.Jubilees_Fourth_Witness(2).md` | `c8822cb5bb81a7ac72eac44774c0aba5e1470c1b1ba63b612a1364a393a440fe` | Controls existing 2648 BC BJ Ham birth node-class | frozen/read-only |
-| `GENEALOGICAL` | `File_43.Genealogical_Bridge(2).md` | `dde4eca7c1f64eaef93f1084cd6aef99776b38c7673c680e8ff8185c0fc5a987` | Controls existing 2666 BC genealogical interval labels | frozen/read-only |
-| `CALENDAR` | `File_12.Calendrical_Physics(5).md` | `89e3af8692c36cb3251880bc62db013441668dd3eabb3b8fd7770be96b6208fe` | 336/360/364 calendar-body non-collapse | frozen/read-only |
-| `ANCHOR` | `File_05.Exodus_Target_Fulcrum_Anchor(4).md` | `4f1b1d870a98eb23439df482bd3aa6956c8fbc5affbf1c10b90aae2a04dc8860` | Primary 1446 BC Exodus and Christological target controls | frozen/read-only |
-| `ANCHOR` | `File_06.Judges_Bridge(9).md` | `74c4c76b599f2af3759133a7c45da2bd7a0320ceb244b401956cddff9b3eb551` | 1406 BC Conquest and land-rest controls | frozen/read-only |
-| `CHRIST` | `File_13.Christological_Matrix(4).md` | `9d6543955ac330676fa8eca9d5db6bffdfef7c675106921f0ac15b99a8823d0c` | AD 30/65/70 and Passion-date hierarchy | frozen/read-only |
-| `KINGS` | `File_08.Kings_Resolution(20260815-183558).md` | `09ec95a5cf8e23c3fd55214065a2dc613a5d1f67e9623dca510f327851ad5640` | AD 70 historical Temple-destruction node | frozen/read-only |
+| Source | Function |
+|---|---|
+| `File_70` | Parent study of the Genesis narrative and Atonement Weave |
+| `File_00` | Foundational state, node-class, Key, and source-map control |
+| `File_51a` | Procedural/state-register and Rounded/Actual firewall precedent |
+| `File_54` | Later-file claim-status and comparative restraint exemplar |
+| `File_21` | SKL Short/Long, +30, Pillars, scale state |
+| `File_34` | Full SKL/Berossus source-state and corridor controller |
+| `File_18` | Raw source tables; also controls existing 2648 BC BJ Ham label |
+| `File_14` | Controls LXX Maximum `5554/5555/5556 BC` endpoint/Year-7/Year-6 node classes |
+| `File_22` | Dual 4346 BC MT convergence; cumulative 12600/12740 controls |
+| `File_09` | Cumulative Creation/Flood/Cainan endpoint anatomy |
+| `File_68` | Enoch 70/72 carriers; 2946/2876 and 2666 comparison states |
+| `File_69` | 4346/2876/1406/AD 65 ladder and Enoch/Christ states |
+| `File_45` | Daniel 9 pattern-template and no-434-year-lock control |
+| `File_46` | 4830/9660, 70/69, 25/23, 4900 operator mechanics |
+| `File_53` | Pre-existing 4346/9660/9800/10120 ladder; non-overcount dependency |
+| `File_20` | Controls existing 2648 BC BJ Ham birth node-class |
+| `File_43` | Controls existing 2666 BC genealogical interval labels |
+| `File_12` | 336/360/364 calendar-body non-collapse |
+| `File_05` | Primary 1446 BC Exodus and Christological target controls |
+| `File_06` | 1406 BC Conquest and land-rest controls |
+| `File_13` | AD 30/65/70 and Passion-date hierarchy |
+| `File_08` | AD 70 historical Temple-destruction node |
 
-File-Library-only dependencies remain read-only:
+File_36 supplies an appendix-only comparison. File_52e independently supports the Secondary coordinate `5816 BC` and `5816→1406=4410`. The suggested rail assignment remains open (Appendix G).
 
-| Dependency | Reference | Handling |
-|---|---|---|
-| `File_36 current Final` | `File Library reference: File_36_Final_Post_Final_Pressure_Tested.md` | appendix-only/read-only |
-| `File_33/File_36 P19 source-history` | `File Library reference: File_33_File36_Target_Mirror_Dependency_Update_Full_Replacement.md` | source-history/read-only |
-| `File_52e — The Subordinate LXX Inverse` | `File Library reference: Pasted text (9).txt / File_52e source-history copy` | read-only dependency for the independent Secondary `5816 BC` node and `5816→1406=4410`; does not control or prove the conjectural `5846→5816` rail assignment |
-# Appendix E. Reopened Pass-1B Arithmetic and Argument Verification
+## Appendix E. Evidence boundaries
 
-## E.1 Protected-region result
+The four-node theorem raises `22` base rows from Secondary to Primary without changing their arithmetic. Count `KEY019` once. Exclude repeated, dependency-owned and control equations from the additional evidence count. Generated coordinates remain outside the Primary-anchor inventory.
 
-| Protected object | Pass-1B result |
-|---|---:|
-| frozen Final Supplement parent | hash exact |
-| frozen reciprocal File_70 parent | hash exact |
-| immediate Pass-1A parent | hash exact |
-| inherited §§1–7 | byte-exact |
-| inherited §§8.1–8.9 | byte-exact |
-| inherited `324` equations/results/IDs | exact |
-| inherited `52` Pass-1A Machine Guards | exact and unique |
-| superseding LXX Terah-pair / leveling guard | `1/1`; total `53/53` unique |
+## Appendix F. Family and weight map
 
-## E.2 Arithmetic execution
-
-| Ledger | Rows | Result |
-|---|---:|---:|
-| consolidated evidence manifest | `446` | `446/446 PASS` |
-| newly admitted canonical rows | `122` | `122/122 PASS` |
-| bounded LXX family rows | `25` | `25/25 PASS` |
-| dependency-reference executions | `33` | `33/33 PASS` |
-| control-only executions | `42` | `42/42 PASS` |
-| existing/reweight references | `24` | `24/24 PASS` |
-| complete Pass-0 intake re-execution | `193` | `193/193 PASS` |
-
-## E.3 Evidence-accounting result
-
-| Object | Result |
-|---|---:|
-| inherited row-weight promotions | `22` Secondary → Primary |
-| inherited arithmetic mutations | `0` |
-| exact frozen-row duplicates added | `0` |
-| omitted body equation admitted | `1` (`KEY019`) |
-| parent-owned equations re-owned | `0` |
-| control equations counted as evidence | `0` |
-| generated coordinates promoted to Primary anchors | `0` |
-
-## E.4 Current trust disposition
-
-Pass 1B, including the bounded LXX Terah-parallel, File_52e co-registration, and conjectural-leveling refinement, completed arithmetic and argument integration but was not an independent verification pass. Appendix G supersedes that pending disposition: Independent Pass 2, the combined pressure test, author-invoked Finalization, central registration, the affected-only no-change reciprocal review, and expanded File_70 routing are complete. Publication replacement remains separate.
-
-# Appendix F. Pass-1B Family/Weight Map and Pass-2 Handoff
-
-| Family / source | Rows | Pass-1B disposition |
+| Family / source | Rows | Treatment |
 |---|---:|---|
-| inherited manifest | `324` | equations/results/IDs preserved; `22` targeted weight promotions |
-| original newly admitted canonical rows | `97` | `96` new relations plus `KEY019` |
+| inherited manifest | `324` | `22` rows reweighted within the four-node theorem |
+| additional rows outside the LXX family | `97` | `96` new relations plus `KEY019` |
 | bounded LXX exact corroboration rows | `20` | Principal corroboration; row-level Secondary |
 | bounded LXX leveling rows | `5` | Appendix-led conjectural corollary |
-| total newly admitted canonical rows | `122` | original Pass-1B plus bounded LXX exact/conjectural amendment |
+| total additional rows | `122` | `97 + 20 + 5` |
 | dependency-reference executions | `33` | exact; cited rather than re-owned |
 | control-only executions | `42` | exact; outside evidence count |
 | existing/reweight references | `24` | exact; outside evidence count |
 | consolidated manifest | `446` | `176` Primary; `229` Secondary; `41` Appendix |
 
-Machine-readable Pass-1B artifacts are listed in the companion report and verification package. Appendix G records the completed independent rebuild rather than a mere rereading of those ledgers.
+## Appendix G. LXX corroboration and the leveling hypothesis
 
-# Appendix G. Independent Pass-2 Verification and Combined Pressure Test
-
-## G.1 Independent arithmetic reconstruction
-
-| Object | Result |
-|---|---:|
-| canonical arithmetic rows | `446/446 PASS` in independent Fraction and SymPy engines |
-| source-manifest rows | `446/446 exact` against the consolidated TSV |
-| inherited frozen-parent arithmetic | `324/324` equations, results, and IDs preserved; seven inherited function-cell backticks mechanically restored |
-| full-source parseable equality chains | `326/326 PASS` |
-| one-token arithmetic mutations | `446/446 rejected` |
-
-## G.2 State and argument pressure test
-
-| Control family | Result |
-|---|---:|
-| critical theorem and claim controls | `60/60 PASS` |
-| arithmetic wrong-state/operator/anchor attacks | `42/42 rejected` |
-| LXX claim-ceiling assertions | `4/4 PASS` |
-| Machine Guards | `53/53` unique; first `52/52` exact against Pass 1A; superseding LXX guard retained |
-| mounted dependency hashes | `27/27 PASS` |
-| mounted dependency content assertions | `14/14 PASS` |
-| File_52e read-only assertion | `PASS` — `5816→1406 BC=4410=9×490`; no proof of the `5846→5816` rail assignment |
-| proof-bearing region | equations/results/weights/IDs exact; seven inherited function-cell backticks restored |
-| headings / tables / fences | `126` headings clean; `42/42` tables valid; `402` fence markers balanced |
-
-## G.3 LXX disposition after attack
-
-The exact LXX evidence survives as Principal cross-tradition corroboration:
+The exact LXX evidence provides Principal cross-tradition corroboration:
 
 ```text
 1380 = 690+690 = 60×23 = 20×69,
@@ -3515,7 +3409,7 @@ The exact LXX evidence survives as Principal cross-tradition corroboration:
 1446+4400 = 5846 BC.
 ```
 
-The proposed leveling also survives arithmetically:
+The proposed leveling gives the following arithmetic.
 
 ```text
 5846−30 = 5816,
@@ -3525,66 +3419,14 @@ The proposed leveling also survives arithmetically:
 
 Its **state assignment does not graduate beyond conjecture**. File_52e independently corroborates `5816 BC`, but no source establishes `5846 BC` as an applied `+30` member. Therefore `LXX021–LXX025` remain Appendix-weight, `5846 BC` remains generated, and `5816 BC` remains a provisional leveled companion rather than a transmitted LXX date or Primary anchor.
 
-## G.4 Pass-2 conclusion
+## Appendix H. Sothic arithmetic and unresolved applications
 
-Independent Pass 2 and the combined pressure test identify no proof-bearing defect. The integrated source is Final by explicit author instruction. The combined pre-Finalization pressure test remains the current proof trust basis. Central registration of all `53/53` guards, affected-only no-change review, and expanded File_70 reciprocal routing are complete; publication artifacts remain separate actions.
-
-# Appendix H. Sothic module verification and unresolved applications
-
-This appendix belongs only to the bounded September 6 2026 addition. Appendix A's inherited `446` rows and their evidence weights are unchanged. The current package verifies `116` scalar rows in Fraction and SymPy and `141` phase/set/sensitivity/rejection assertions across the coordinated File_12/File_22/Supplement amendment family. These are executable test counts, not `257` independent witnesses and not a new full pressure test of this source.
+This comparison belongs to the single correlated family in §13. It does not increase Appendix A’s `446` rows or alter their evidence weights.
 
 The compact source arithmetic is `4×1460=5840`, `4×1460.5=5842`, `4×1461=5844`, `4×1461.5=5846`, with the exact `8/12/8/4` overlap inventory. `R(x)=−5842−x` squares to identity and gives six transpositions. Opposed macro shifts preserve the sum; the full nested comparison contains `36` nodes. The fixed Long–Moses matrix in §13.9 preserves the missing `4383` as a negative result.
 
 Open scope: remote SKL Creation/Flood source-chain propagation; any separately specified adjacent-state completion of the missing Long member; historical interpretation and formal statistical evaluation. The distinct File_22 Pillar residual `4.5` remains unresolved and is not filled by this supplement's inherited similarly numbered operators.
 
-The package retains a runnable verification program, exact scalar manifest, every fixed-field image, source fingerprints, and the complete amendment diff. Historical verification assertions elsewhere in this inherited file refer to the frozen earlier Final source unless explicitly dated September 6 2026.
+## Scope of the argument
 
-## Revision Log
-
-### August 28 2026 — Central registration, affected-only reciprocal review, and expanded File_70 routing
-
-- Registered the `17` reopening guards verbatim at State Vocabulary Register v1.51 Part D §D.41; the inherited `36` guards remain byte-exact at §D.40, giving `53/53` centrally registered Supplement guards.
-- Replaced—not supplemented—the prior File_70 reciprocal guard with one expanded guard registered verbatim at §D.41; File_70 remains `58/58` current guards (`57` inherited plus one reciprocal).
-- Completed the affected-only review of the new common-parent, Danielic, cumulative, LXX, seam-collision, and File_52e interfaces. No content-source amendment is required beyond the bounded reciprocal File_70 replacement.
-- Refreshed only current trust-state, control-pointer, dependency-routing, and disposition text in this source. Appendix A, all `446` arithmetic rows, all `53` guard bodies, evidence weights, equations, node classes, claim ceilings, and Primary-anchor boundaries remain unchanged.
-- Publication layers remain separate.
-
-### August 28 2026 — Renewed author-invoked Finalization
-
-- Finalized `File_70_Supplement_A.Key_of_23_Fine_Resolution_720_30_Rail.md` by explicit author instruction.
-- Changed only active status, workflow and trust-state framing, §0.9, §12.2, Appendix E.4, Appendix G.4, the Revision basis, and Revision-Log wording.
-- Preserved all `446/446` canonical arithmetic rows, the `176/229/41` evidence-weight inventory, all `53/53` Machine Guards, all dependency boundaries, the File_52e read-only assertion, the LXX conjecture ceiling, and every proof-bearing equation and conclusion.
-- Focused Finalization-diff verification found only permitted changes; no new full post-Finalization pressure test is claimed.
-- Central registration of the `17` reopening guards, affected-only reciprocal review, reciprocal File_70 routing, and publication layers remain separate.
-- Status: Final; no source-level blocker.
-
-### August 28 2026 — Reopened Independent Pass 2 and combined pressure test
-
-- Preserved the integrated LXX endpoint/Year-6 Terah-parallel matrix, doubled `690` body, `30|1410|30` grammar, `±720` cumulative-Flood center, and Priestly `5846 BC` head.
-- Independently rebuilt and re-executed all `446` canonical rows in Fraction and SymPy.
-- Rejected `446` one-token arithmetic mutations and `42` arithmetic wrong-state, wrong-anchor, wrong-Key, year-zero, center-collapse, seam-collapse, and conjecture-promotion attacks.
-- Verified `60` critical theorem/claim controls, `4` LXX claim-ceiling assertions, all `53` guards, `27` mounted dependency hashes, `14` mounted dependency content assertions, the File_52e `5816 BC` read-only assertion, inherited-row preservation, and Markdown structure.
-- Retained `LXX001–LXX020` at Secondary row weight and `LXX021–LXX025` at Appendix weight. The `5846→5816` state assignment remains conjectural despite exact arithmetic and independent File_52e coordinate recurrence.
-- No arithmetic, anchor, node-class, operator, evidence weight, claim ceiling, or principal conclusion changed.
-- Historical stage status: Independent Pass 2 Verification and the combined pressure test complete; ready for author-invoked Finalization and not Final at that stage.
-
-### August 28 2026 — Reopened Pass 1B
-
-- Executed the arithmetic and completed the argument for the four-node Enochian–SKL, MT common-parent, reconciliation-ladder, Cumulative–Pillar, Flood-partition, Cainan-continuation, and Danielic-seam families.
-- Partitioned the original `193`-row intake into `97` newly admitted canonical rows (`96` new relations plus `KEY019`), `30` dependency references, `42` controls, and `24` remaining existing/reweight references.
-- Preserved all `324` inherited equations/results/IDs and promoted `22` inherited rows without arithmetic mutation.
-- Added `KEY019` for `3576−700=2876`.
-- Retained the correction of the discussion shorthand `4106` to the required MT Year-6 node `4116 BC`.
-- Added matched endpoint and Year-6 Terah-pair controls: `5554/5494 ↔ 4174/4114 BC` and `5556/5496 ↔ 4176/4116 BC`, each `1380=690+690`.
-- Added five Appendix-weight arithmetic rows for the conjectural positional leveling `5846→5816 BC`, yielding the candidate `5816→4346→2876 BC = 1470|1470` ladder without promoting `5816 BC` to a source date.
-- Refined the Terah-parallel body as `1380=60×23=20×69`, routed its `1400/1500` Key completions as dependency-reference executions, and registered File_52e’s independent Secondary `5816 BC` occurrence as coordinate corroboration only.
-- Established the refined working `446`-row manifest at `176` Primary, `229` Secondary, and `41` Appendix rows.
-- Preserved all `52` Pass-1A Machine Guards and superseded the prior LXX guard in place with one expanded Terah-pair / conjectural-leveling guard, leaving `53/53` current guards.
-- Historical stage status: Reopened Pass 1B with bounded LXX Terah-parallel, File_52e co-registration, and conjectural-leveling refinement complete; Independent Pass 2 and combined pressure test pending, and not Final at that stage.
-
-
-## September 6 2026 bounded Sothic amendment record
-
-Prepared under the author's explicit consolidation/update instruction and delegated implementation choice. Intake, additive structure/state preparation, arithmetic/argument review, and bounded verification were performed within the current response. The complete earlier Final parent is preserved, and all pre-existing proof equations, node classes, and guard bodies remain unchanged. The new additions are verification-complete bounded working text, centrally registered but not separately author-Finalized or full-file pressure tested. Active controls are Capsule v11.51 / Register v1.52 / Style Guide v2.5 / Procedures v3.5.
-
-Open scope and adoption: explicit Finalization; registration of the new local states/guards; remote SKL source-chain test; the absent fixed-field `4383`; the actual-Apparent-Adam `4.5` residual. Source/control review proposals and complete diffs are supplied in the consolidation package. No publication manifest, archive replacement, deployment, or external preservation capture is claimed.
+The two origins of 750 in §§1 and 5 are a multiplication of 690 and an interval of 30 + 690 + 30. The 50-year offset between the Short and Long anchors in §8 reduces a 6530 difference to 6480. All 446 inherited calculations balance. I reconstructed the §13 set in quarter years. The four translations give 8, 12, 8 and 4 matches, the opposed shifts preserve all 36 positions and none of the twelve Long to Moses spans equals 4383. The uniqueness result depends on fixing the template and requiring every point to match.

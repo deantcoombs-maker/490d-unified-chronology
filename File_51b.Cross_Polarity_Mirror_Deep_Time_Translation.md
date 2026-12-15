@@ -1,30 +1,38 @@
 File: File_51b
+
 Title: The Cross-Polarity Mirror and Deep-Time Translation Engines
-Status: Final; post-final pressure tested June 27 2026; LXX `5556 BC` actual `+60 Terah` / Year-6 state resolved; `11111` palindrome bridge retained with File_52a / File_52b inverse-control boundary; SP local scaling pruned as non-load-bearing; claim-language restraint applied; Protocol 2 guard retained; biological / Levitical calendar-scaling clarification integrated; sampled post-equalization pressure test complete; Adam-field Mirror lock bounded update applied
-Pressure-test status: Current; sampled post-equalization pressure test complete; publication-clean verification complete; post-final pressure test of June 27 2026 retained; focused check complete for the Adam-field Mirror lock bounded update; no publication blockers.
-Register Agreement status: Checked against State_Vocabulary_Register v1.18 and active companion controls; bounded Adam-field Mirror lock addition (§7A; §14 control row; §16 routing row) only; no pre-existing arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Mirror; Rounded; Deep Time; Calendar; Comparative; Theological
+
 Traditions: MT; SP; LXX; BJ / Jubilees by dependency; SKL / Berossus by dependency; NT / Christological comparison
+
 Canonical source: Markdown
-Primary anchors: 4106 BC; 4111/4106 BC; 4116 BC; 4136 BC; 4166 BC; 4174 BC; 2518.5 BC; 2519 BC; 2458.5 BC; 2459 BC; 2456 BC; 1876 BC; 1871 BC; 1846 BC; 1661 BC; 1446 BC; 1406 BC; AD 1405; AD 1445; AD 1660; AD 1875; AD 4105; AD 4106; AD 4110; AD 4115; AD 4166; 8280; 9000; 9660; 9800; 11040; 11100; 11106 BC; 11109; 11110; 11111; 11111.111…; 22200; 22222.222…; 14006 BC; 8496 BC; 8131 BC; 3546 BC; 3486 BC; 3181 BC; 3121 BC; 5556 BC; 5551 BC; 5546 BC; 5496 BC; 4146 BC; 15206 BC; 15246 BC; 16626 BC; 14925t/14924n BC; 14005t/14004n BC; 7156n/7157t BC; AD 7156t/7157n; 22080; 21160; 23000; 920
-Related files: File_00; File_02; File_11; File_12; File_13; File_14 by dependency; File_16 by dependency; File_17 by dependency; File_18; File_20; File_21; File_22; File_25 by dependency; File_31 by dependency; File_34 by dependency; File_46; File_51a; File_51c; File_52a; File_52b; File_52c; File_52d; File_52e; File_54; File_56 by dependency; Restart Capsule v11.17; State Vocabulary Register v1.18; 490d Repository Style Guide v2.5; Project Procedures v3.3; `File_52f`
-Major operators: A-space conversion `A = 1 − n`; Protocol 1 pure rounded Mirror `n BC → AD (n − 1)`; Protocol 2 Tishri/Nisan midpoint-pivot Mirror; civil cross-axis span `BC + AD − 1`; same-side BC subtraction; same-side AD subtraction; exact half-year phase state; Key of 23 `25/23`; Prophetic expansion `70/69`; Enochian / Priestly `336` display by dependency; 360-day rounded calendar / Prophetic Year; day-year and day = 1000-year scaling where explicitly opened; `+30 Apparent Age`; `+60 Terah`; `−215 Sojourn`; regular restored 2nd Cainan `+130` by dependency; cumulative restored 2nd Cainan `+460` by dependency; `11111`; `11110`; `11100`; `11109`; `11040`; `9900`; base-10 digit-reversal bridge by File_52a dependency; field-unit tiling `23 × 920` / `24 × 920`
-Major modal states: File identity state; former File_51a §14 source-history state; File_51a Rounded Scaffold dependency state; Cross-Polarity Mirror mechanics state; Protocol 1 state; Protocol 2 state; civil cross-axis span state; Circumcision Fulcrum / Jan-1 datum state; 1876 BC Nexus Mirror state; Adam-Jared / Entry mirror state; 215/430-cycle companion state; 8280-year cross-modal centricity lock state; MT / LXX 1380 textual-variance ladder state; proportional Mirror partition state; pure rounded A-space mirror state; Enoch cross-mirror bisection state; 11111 self-mirror state; 11110 mixed-modal translation span state; 11100 pure rounded corridor state; 11106 BC singularity state; 11109 fractional boundary state; 22222.222… conceptual overlap state; biological / Levitical purification arithmetic state; raw translation-engine state; cumulative transfer constant state; File_52a inverse-number architecture bridge state; File_52b technical-supplement dependency state; no-collapse MT / SP / LXX witness-state field; comparative multi-tradition witness-state field; Adam-field Mirror lock state; Shem ±2 lock-key state; providential claim-split state
-Major claim-status labels: source-retained source language; textual datum; arithmetic fact; exact-ratio arithmetic fact; structural display; structural inference; providential synchronization; dependency-controlled; source-reconstruction witness; audit note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; File_00 foundation / archive-routing precedent; File_12; File_13; File_14 by dependency; File_20 by dependency; File_51a Public Clean v1.1; File_52a Final post-final pressure tested; File_52b Final post-final pressure tested; File_54 Public Clean v1.0; State Vocabulary Register v1.17 File_51b Convention Entry; Restart Capsule v11.15 File_51b convention-entry update; prior File_51b Final post-final pressure-tested source; Repository_Change_Archive (non-controlling history).
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.17, State_Vocabulary_Register v1.18, and Project Procedures v3.3. Bounded Adam-field Mirror lock addition (§7A) registered from the Regular / Cumulative page publication discussion record. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
 
-Rounded-coordinate clarification: Author-directed September 25 2026; signed mod-5 calculations and symmetric BC/AD display labels are distinguished from literal civil counts; amendment examples and bounded diffs verified; no new full-file pressure test or central-register update claimed.
-Rounded whole-span anchor clarification: Author-directed September 25 2026; 6/1406 BC for Rounded birth/event sources ending in 6 and 1/1401 BC for those ending in 1; segmented chains retain their stated rules; bounded amendment verification only, with no new full-file pressure test or central-register update claimed.
-
-October 7 2026 bounded File_52f integration: Added a bounded File_52f downstream route preserving the separation of inverse reversal, Rounded coordinate width, and literal civil counting. Inherited Final and pressure-test status applies to the prior source; this amendment receives focused verification only, with no new full-file pressure test or deployment claimed.
+Revision basis: Repository_Change_Archive · File_51b
 
 # File_51b — The Cross-Polarity Mirror and Deep-Time Translation Engines
 
+**Reading the study.** Sections 1.1a, 2 and 6–7 distinguish the ways of obtaining 8280, then §§9–13 test the larger translations against biblical and Cumulative dates.
+
+Section 2 gives 8280 on the Mod5 grid from 4171 BC to AD 4111 and from 4116 BC to AD 4166. Either pair of printed numerals gives 8281 by civil counting, whereas the dated Year 6 pairs 4166n BC to AD 4115n and 4167t BC to AD 4114t each give 8280 elapsed years. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
+
 ## Author clarification — Rounded coordinates and civil spans (20260925)
 
-Author clarification: Dean, September 25 2026. Scope: the pure Rounded coordinate and display convention in Files 51a, 51b, 52a, and 52b. The choice to use a civil count as an input to a particular mixed inverse/expansion construction remains explicit and provisional.
+This clarification applies to the pure Rounded coordinate and display convention in Files 51a, 51b, 52a, and 52b. The choice to use a civil count as an input to a particular mixed inverse/expansion construction remains explicit and provisional.
 
 The Rounded calculation takes place on signed multiples of five. Write its coordinate as $q$:
 
@@ -95,6 +103,7 @@ For Enosh, $3871-1401=2470\rightarrow7420$ rebuilds 8821 BC. In the Rounded disp
 |---|---|
 | `File_00` | Foundational source-map discipline, civil cross-axis span `BC + AD − 1`, Mirror / civil / inverse firewalling, Machine Guard style, and claim-status restraint. |
 | `File_02`; `File_11`; `File_18` | Flood, Shem, Gear, Cainan, MT / SP / LXX / SKL data, and table-source controls where Flood, Shem, Cainan, or variant matrices are opened. |
+| `File_76` Appendix A.1, `File_77` §7.2 and `File_78` §2.1 | Year 7 seasonal pairs, literal reflection and the Nisan default, respectively. File_51b §§1.1a and 2 apply the hybrid rule. |
 | `File_12` | Tishri / Nisan phase language, rounded 360-day calendar default, Enochian / Prophetic / Priestly year distinctions, 336-day Ledger dependency, and Null Zone / phase-resolved Mirror controls. |
 | `File_13` | Christological date-state controls for `6 BC`, AD-side hinge language, circumcision / Jan-1 fulcrum, purification, and Passion / non-Passion display boundaries. |
 | `File_14` | Biological-fractal, gestation, purification, `40 / 80`, `33 / 66`, and biological-fractal and purification controls where the biological matrix is opened. |
@@ -128,30 +137,24 @@ https://paultanner.org/English%20Docs/Creation/21_Smith,%20H_Case%20for%20Gk%20S
 
 The file controls formal Mirror mechanics where rounded, actual, cumulative, and phase-resolved states are projected across the BC/AD axis. It also defines the `11111 / 11110 / 11100 / 11109` translation-engine family that bridges the Rounded Scaffold toward the inverse-number architecture of `File_52a`.
 
-This file is the dedicated form of material formerly developed as the concluding section of `File_51a`. Its present revision converts the raw inherited §14 material into a current repository file while preserving arithmetic, anchors, modal states, node-classes, sign conventions, operators, Mirror protocols, source-retained interpretive language, and dependency boundaries.
-
-Publication-cleanup note:
-This public-clean source preserves the Final and post-final pressure-tested status in the header. Detailed pass logs, pressure-test records, finalization records, pointer-refresh records, and replacement-workflow notes are archived rather than repeated in the public file body.
-
 ## 0.1 Working state register
 
 | State | Primary values / forms | Node-class / function | Handling in `File_51b` |
 |---|---:|---|---|
-| File identity state | `File_51b`; Cross-Polarity Mirror; Deep-Time Translation Engines | Mirror / translation-engine bridge file | Final; post-final pressure tested June 27 2026. |
-| Former File_51a §14 source-history state | former §14 material | source-history provenance | Preserved in the file-function note. Local numbering now belongs to `File_51b`. |
+| File identity state | `File_51b`; Cross-Polarity Mirror; Deep-Time Translation Engines | Mirror / translation-engine bridge file | See §2. |
 | Rounded Scaffold dependency state | `4106 BC`; `4111/4106 BC`; `4136 BC`; `4166 BC`; `14006 BC` | upstream mod-5 scaffold states | Controlled by `File_51a`. `File_51b` acts upon these states but does not replace them. |
 | Cross-Polarity Mirror mechanics state | BC/AD axis; A-space; cross-axis target-generation | formal Mirror mechanics | Core file state. Target-generation must be named before applying the span formula. |
-| A-space coordinate state | `A = 1 − n`; `n BC → AD (n − 1)` | no-year-0 coordinate rendering | Used for pure rounded Protocol 1. |
-| Protocol 1 state | pure rounded A-space integer Mirror | Mirror target-generation | Use only where both sides are pure rounded states. |
-| Protocol 2 state | Tishri/Nisan midpoint-pivot Mirror | phase-resolved target-generation | Use where actual dates, mixed actual/rounded states, or Tishri/Nisan phase structure are active. |
+| A-space coordinate state | `A = 1 − n` for `n` BC | Civil rendering | The positive coordinate `n − 1` was printed as AD `n − 1`. For symmetric Rounded display use AD `n`. |
+| Protocol 1 state | Signed Rounded coordinates | Integer reflection | Use for Rounded dates and for a hybrid measured on the Mod5 grid. |
+| Protocol 2 state | Tishri/Nisan midpoint-pivot Mirror | Seasonal reflection | Use for literal reflection. In a dated hybrid specify the phases of both endpoints (§1.1a). |
 | Civil cross-axis span state | `BC + AD − 1` | elapsed civil span | Universal span operator after the AD target is generated. |
 | Circumcision Fulcrum / Jan-1 datum state | Dec 31, 1 BC / Jan 1, AD 1 | historical / civil hinge | Treated as datum and civil hinge, not as a second span operator. |
 | `1876 BC` Nexus Mirror state | `1876 BC → AD 1875`; `5980`; `6000`; `5520` | Entry / Jacob / Joseph / fall-line mirror | Dependency-controlled by File_16 / File_18 / File_51a where needed. |
 | 215/430-cycle companion state | `1876/1871 BC`; `1936/1931 BC`; `2081/2076 BC`; `6391/6386 BC`; `4841/4836 BC` | Sojourn / Cainan / Flood-cycle companion | Preserve slash-pairs and node-classes. |
-| 8280-year cross-modal centricity lock state | `8280 = 23 × 360` | Rounded / Actual cross-modal Mirror lock | Asymmetrical by state; not a pure rounded self-mirror. |
+| 8280-year cross-modal centricity lock state | `8280 = 23 × 360` | Rounded boundaries and the Rounded / Actual comparison | §§2 and 6 distinguish a Mod5 width from elapsed time. The self-mirror of 4106 BC alone gives 8210. |
 | MT / LXX 1380 textual-variance ladder state | `8280`; `9660`; `11040`; `1380` | MT / LXX stepped Mirror ladder | LXX source reconstruction noted; interpretation remains repository-local. |
 | Proportional Mirror Partition state | `1656 + 6624 = 8280`; `1:4:5` | Flood-boundary partition | Phase-resolved state; exact half-year labels retained. |
-| Pure rounded A-space mirror state | `n BC → AD (n − 1)` | rounded integer Mirror display | Controls Enoch, Flood, Creation, Exile, and cumulative comparison rows where pure rounded. |
+| Pure rounded A-space mirror state | `n BC → AD (n − 1)` in the earlier civil rendering | Rounded integer display | Preserve the specified rendering for Enoch, Flood, Creation, Exile and cumulative comparisons. |
 | Enoch cross-mirror bisection state | `8496 BC`; `3546 BC`; `8131 BC`; `3181 BC`; `3121 BC`; `6665` | Enoch translation / bisection field | Dependency-controlled by File_22 / File_31 where broader Enoch meaning is opened. |
 | `11111` self-mirror state | LXX +60 Terah actual Year-6 `5556 BC`; convenient display `5556 + 5556 − 1 = 11111`; full-envelope boundary expression through AD `5555` | outer actual LXX Year-6 self-mirror state | Author-resolved: this is actual Year 6, not a rounded state. The convenient same-numeral display is retained; the full Year-6 envelope explains the `−1` and is not a fudging error. |
 | `11100` rounded corridor state | `5551 BC → AD 5550 = 11100` | pure rounded boundary-state corridor | Distinct from `11111` and `11110`. |
@@ -165,7 +168,7 @@ This public-clean source preserves the Final and post-final pressure-tested stat
 
 
 Node-class labeling note:
-The terms `actual`, `rounded`, `pure rounded`, `mixed actual / rounded`, `literal`, and `conceptual` are state labels, not synonyms. `Actual` names a source or chronology state such as actual LXX `+60 Terah` / Year-6 `5556 BC`. `Rounded` names a mod-5 or rounded comparison state controlled by `File_51a`. `Pure rounded` names the state in which Protocol 1 may be used. `Mixed actual / rounded` or Tishri / Nisan phase language requires Protocol 2. `Literal` is retained only where the source row uses it for a boundary or source-state label. `Conceptual` marks a display or overlap state and does not create a new chronological anchor.
+The terms `actual`, `rounded`, `pure rounded`, `mixed actual / rounded`, `literal`, and `conceptual` are state labels, not synonyms. `Actual` names a source or chronology state such as actual LXX `+60 Terah` / Year-6 `5556 BC`. `Rounded` names a mod-5 or rounded comparison state controlled by `File_51a`. A `pure rounded` comparison uses Protocol 1. A `mixed actual / rounded` comparison is a hybrid. It may use the Mod5 grid or dated seasonal boundaries. Name the choice (§1.1a). `Literal` is retained only where the source row uses it for a boundary or source-state label. `Conceptual` marks a display or overlap state and does not create a new chronological anchor.
 
 ## 0.2 File map
 
@@ -173,7 +176,7 @@ The terms `actual`, `rounded`, `pure rounded`, `mixed actual / rounded`, `litera
 |---|---|---|
 | §0 | File-function, dependencies, state register, File map, Machine Guards, source-control, audit controls | file-level controls |
 | §1 | Cross-Polarity Mirror Lock and 1876 BC Nexus | Protocol 1 / Protocol 2; civil span; `1876 BC` Nexus |
-| §2 | `8280` centricity lock | cross-modal Mirror state; `23 × 360` |
+| §2 | `8280` centricity lock | Rounded boundaries, hybrid Year 6, companion calculation and `23 × 360` |
 | §§3–6 | Key-of-23, LXX extension, `9800`, and summary families | `25/23`; `70/69`; MT / LXX `1380` ladder |
 | §7 | Proportional Mirror Partition | `1656 / 6624`; exact half-year states |
 | §8 | Pure rounded A-space mirrors and Enoch bisections | Protocol 1; Enochian dependency states |
@@ -183,9 +186,8 @@ The terms `actual`, `rounded`, `pure rounded`, `mixed actual / rounded`, `litera
 | §12 | Raw translation engine and biological matrix | `11040`; `11200`; `12000` |
 | §13 | Cumulative transfer constant and base-10 bridge | `9900`; `1200`; `21000`; `22200`; inverse bridge |
 | §14 | Dependency and source-control notes | resolved controls retained for interpretation |
-| §15 | Unresolved issues | publication blockers |
-| §16 | Cross-file routing status | Register / Capsule / dependency routing status |
-| Revision and archive note | Public-clean archive routing and preservation controls | publication cleanup |
+| §15 | Cross-axis examples | Choice of convention |
+| §16 | Cross-file references | Register, Capsule and dependency routing |
 
 ## 0.3 Claim-status control
 
@@ -202,10 +204,10 @@ Machine Guard [FILE_51B / FILE_52A HANDOFF]:
 `File_51b` may bridge toward inverse-number architecture, but `File_52a` controls inverse-number architecture and `File_52b` controls the technical supplement. Do not make File_51b the inverse-number control file. Whole-span inverse anchors follow the 6/1406 or 1/1401 BC source-ending rule in File_52a §2.1; this does not change the Mirror origin or its counting conventions.
 
 Machine Guard [PROTOCOL 1 / PROTOCOL 2 NON-COLLAPSE]:
-Protocol 1 is pure rounded A-space integer Mirror. Protocol 2 is Tishri/Nisan midpoint-pivot Mirror. They are not interchangeable, and Protocol 2 is not a blanket `+1` correction to Protocol 1.
+Protocol 1 is pure rounded A-space integer Mirror. Protocol 2 is Tishri/Nisan midpoint-pivot Mirror. They are not interchangeable, and Protocol 2 is not a blanket `+1` correction to Protocol 1. A hybrid may be examined under either rule. State the choice and keep it throughout the calculation (§1.1a).
 
 Machine Guard [CIVIL CROSS-AXIS SPAN]:
-After the AD target-state is generated, every executable civil cross-axis span uses `BC + AD − 1`. Do not introduce a second span operator.
+After the AD target-state is generated, every executable civil cross-axis span uses `BC + AD − 1`. Do not introduce a second span operator. The integer result measures elapsed years for matching seasons. Retain the signed half-year difference when the seasons differ.
 
 Machine Guard [AD 1406 / AD 1401 DISPLAY]:
 Use `AD 1406` and `AD 1401` as symmetric Rounded display labels for coordinates `+1405` and `+1400`. The earlier strict astronomical/civil renderings `1406 BC → AD 1405` and `1401 BC → AD 1400` remain identified as legacy renderings when their civil equations are retained. This display clarification does not assign a Tishri/Nisan phase or alter an explicitly actual AD target.
@@ -232,19 +234,9 @@ Biological and Levitical calendar-scaling material remains dependency-controlled
 Machine Guard [NO SILENT ARITHMETIC CORRECTION]:
 Do not silently correct visible arithmetic, state logic, year labels, route logic, or source-control wording. If an equation or route appears inconsistent, retain it with an Audit note until verification or author decision resolves it.
 
-## 0.5 Source-history and publication references
+## 0.5 Related studies
 
-Source-history note:
-The raw source identified this material as the bridge to inverse architecture and stated that it was originally developed as the concluding section of `File_51a`. That provenance is preserved here. The old end marker `End of File 51 (Revised)` is treated as source-history residue rather than as the current file identity.
-
-Source-history publication references retained from the raw source:
-
-```markdown
-File_51a: File-51-the-rounded-scaffold-mod-5-architecture-underlying-biblical-chronology/
-https://490d.com/file_51c-the-book-of-jubilees-as-a-macro-rounded-witness-the-49-50-dual-register/
-https://490d.com/file_52a-inverse-number-architecture-of-the-rounded-chronology/
-```
-
+`File_51a` supplies the Rounded Scaffold. `File_52a` treats its inversions. [File_51c](https://490d.com/file_51c-the-book-of-jubilees-as-a-macro-rounded-witness-the-49-50-dual-register/) is a comparative witness from the Book of Jubilees.
 
 ## 1. The Cross-Polarity Mirror Lock (Scaffold vs. Actual)
 Methodological note: The Mirror is treated as an active state only where the local file names the Mirror protocol and the target-generation rule. Multiple independent arithmetic locks may support structural comparison, but the file should state the arithmetic and dependency boundaries without using convergence language as display language.
@@ -252,9 +244,9 @@ Methodological note: The Mirror is treated as an active state only where the loc
 ### 1.1 Coordinate Systems and the A-Space Mirror
 All scaffold dates, expressed in A-space (§1.14a of the Restart Capsule), have values divisible by 5. For example, 4106 BC = A(−4105), and −4105 mod 5 = 0.
 
-The A-space mirror: The mirror of any date across the origin (A = 0 = 1 BC) is obtained by negating its A-space value. For $n$ BC, A = $1 – n$, and the mirror is A = $n – 1$, which renders in civil terms as AD $(n – 1)$. This is the legacy astronomical/civil rendering of the reflected coordinate. Under the symmetric Rounded display clarified September 25 2026, the same positive coordinate is labeled AD $n$. Specify which rendering is active; the coordinate width and the civil count between the symmetric labels differ by one year.
+The A-space mirror: The mirror of any date across the origin (A = 0 = 1 BC) is obtained by negating its A-space value. For $n$ BC, A = $1 – n$, and the mirror is A = $n – 1$, which renders in civil terms as AD $(n – 1)$. This is the legacy astronomical/civil rendering of the reflected coordinate. Under the symmetric Rounded display defined above, the same positive coordinate is labeled AD $n$. Specify which rendering is active; the coordinate width and the civil count between the symmetric labels differ by one year.
 
-Examples:
+Examples in the earlier civil rendering
 
 Mirror of 4106 BC: A = −4105, mirror = +4105 = AD 4105
 Mirror of 1406 BC: A = −1405, mirror = +1405 = AD 1405
@@ -264,7 +256,7 @@ Civil span formula: Every literal civil BC-to-AD elapsed-year count uses the fol
 
 Span = BC + AD − 1
 
-The formula is universal; what differs is the mirror-rendering protocol used to determine the correct AD target. Under Protocol 1 (pure rounded A-space mirror), the reflected date is AD (BC − 1). Under Protocol 2 (phase-resolved Tishri/Nisan mirror), the AD target is determined by the midpoint-pivot procedure of §1.1a. Thus, there is no second span operator, only two admissible ways of generating the mirrored target-state before applying the same formula. For pure, rounded mirrors, this yields clean mod-5 results directly; e.g., 8496 BC to AD 4105 (mirror of 4106 BC) gives:
+Select the AD endpoint before counting. The same-season elapsed count uses the civil formula above. With unlike seasons include the remaining half-year difference. For a Rounded width use the signed coordinates. For example, in the earlier civil rendering the span from 8496 BC to AD 4105 (the counterpart of 4106 BC) gives
 
 8496 + 4105 − 1 = 12600
 
@@ -272,17 +264,19 @@ Half-year offsets: Nisan (spring) and Tishri (fall) anchors correspond to intege
 
 ### 1.1a Mirror Protocol Distinction (Hard Rule)
 
-Two mirror protocols exist. They are not interchangeable.
+Identify what is being measured. A direct reflection takes one point to its counterpart. A cross-axis span can join two different points. This distinction matters when the years on the two sides come from different chronologies or variant settings.
 
 Protocol 1 — Pure Rounded integer mirror: Compute q = 1 − n for n BC and reflect to -q = n − 1. The symmetric Rounded display is AD n; the earlier astronomical/civil rendering is AD (n − 1). Use signed coordinate subtraction for the Rounded width, and BC + AD − 1 only for a literal civil count with its stated AD numeral. Pure Rounded coordinate widths are divisible by 5; self-mirror widths are divisible by 10. See the author clarification above for the 28015/28016 and 55015/55016 distinctions.
 
-Protocol 2 — Tishri/Nisan phase mirror (midpoint-pivot): When either side of a mirror span carries a Tishri/Nisan dual anchor (including all Actual MT dates and mixed Actual/Rounded configurations), the mirror operates on the year-boundary midpoint. Each anchor is resolved to its Dec. 31/Jan. 1 midpoint between the Tishri and Nisan expressions, and the mirror pivots at the Dec. 31, 1 BC / Jan. 1, AD 1 civil datum. In common Tishri/Nisan cases this often renders one civil year higher than the pure A-space self-mirror, but the operative result is determined by the midpoint-pivot procedure itself, not by a blanket +1 rule.
+**Protocol 2 · Tishri/Nisan phase Mirror.** Use this rule for a literal-to-literal reflection. The pivot is the turn of December 31, 1 BC to January 1, AD 1, midway between the schematic autumn and spring boundaries. A single Nisan date reflects to Tishri and a Tishri date to Nisan, retaining the numeral. File_77 §7.2 gives `6n BC ↔ AD 6t` and `7t BC ↔ AD 7n`. To reflect a whole interval, reflect its endpoints and reverse their order.
 
-Verification method: Resolve BC anchor to elapsed years-and-fraction from its Tishri expression to the Dec 31/Jan 1 datum. Resolve AD target as the complementary fraction-and-years from the datum to the corresponding Tishri expression. The two fractional parts (¼ and ¾ for Oct 1/Apr 1 solar mapping) sum to 1, guaranteeing an integer total span.
+**Hybrid · one date Rounded, one literal.** Either rule is available. On the Mod5 grid, express both positions as signed coordinates and subtract. For a dated comparison specify both seasons, then measure elapsed time. Nisan (`n`) is the default for all chronologies unless otherwise stated. This includes Mod5, Mod50 and Mod500. Keep an expressly selected Tishri (`t`) where the comparison calls for it. Section 2 shows what changes when both endpoints move to the preceding autumn.
 
-Example: Flood +60 Tishri (2519 BC, mapped to Oct 1) → datum = 2518¼ years. Datum → Rounded Creation Tishri (AD 4106, mapped to Oct 1) = 4105¾ years. Total: 2518¼ + 4105¾ = 6624.
+**Check at the pivot.** On the schematic April 1 and October 1 calendar, Nisan to the following January contributes ¾ year and January to Nisan contributes ¼. For Tishri the fractions are ¼ and ¾. They sum to one year in either same-season span. With unlike seasons keep the exact fractions.
 
-Guard (hard): Do not apply Protocol 1 to configurations involving actual dates or Tishri/Nisan phase structure. Do not apply Protocol 2 to pure, rounded integer mirrors.
+Example: Flood +60 Tishri (2519t BC, mapped to Oct 1) → datum = 2518¼ years. Datum → Rounded Creation Tishri (AD 4106t, mapped to Oct 1) = 4105¾ years. Total: 2518¼ + 4105¾ = 6624.
+
+**Guard.** A Rounded width cannot specify a literal phase. A literal reflection cannot supply a blanket one-year correction to the grid. For a hybrid keep the selected method fixed from start to finish.
 
 ### 1.1b The Circumcision Fulcrum (Historical Datum)
 
@@ -296,7 +290,7 @@ From this node the two primal fall-lines converge exactly. Adam at 4106 BC reach
 
 This same rail preserves Adam’s internal offsets. The apparent-age bracket 4136 → 4106 = 30 locks into the Entry wedge 1876 → 1846 = 30, the same two dates standing 430 and 400 years before the Exodus. Likewise Adam’s 130 to Seth yields 3976 BC, and 3976 BC to AD 2005 = 5980, the mirror of Jacob’s birth in 2006 BC. Thus the 30 and 130 around Adam are reproduced at the Jacob-Entry nexus both historically and across the mirror.
 
-The rounded Creation block itself also locks at this point. `File_51a` repeatedly preserves the rounded MT Creation pair as 4111/4106 BC. Under the same A-space mirror these map to AD 1870/1875, since 4111 + 1870 − 1 = 5980 and 4106 + 1875 − 1 = 5980. Thus the full five-year spread at rounded regular Creation lands exactly on the mirror of the famine-remnant wedge 1871/1876 BC. The significance is that the nexus reproduces not only Adam’s internal 30 and 130 structure, but also the Creation-side 5 itself: the five years built into the rounded Creation block correspond to the five years remaining in the famine at the Entry.
+The rounded Creation block itself also locks at this point. `File_51a` repeatedly preserves the rounded MT Creation pair as 4111/4106 BC. The 5980-year spans from those two dates reach AD 1870/1875, the earlier civil renderings of the reflected famine dates, since 4111 + 1870 − 1 = 5980 and 4106 + 1875 − 1 = 5980. Thus the full five-year spread at rounded regular Creation lands exactly on the mirror of the famine-remnant wedge 1871/1876 BC. The significance is that the nexus reproduces not only Adam’s internal 30 and 130 structure, but also the Creation-side 5 itself: the five years built into the rounded Creation block correspond to the five years remaining in the famine at the Entry.
 
 Once Creation remains the fixed anchor, the regularization from 5980 to 6000 advances the terminal side by 20 years while preserving all internal offsets. The pure Entry-side mirror states 2006 / 1876 / 1846 therefore open to 2026 / 1896 / 1866. These are not arbitrary expansions. They resolve directly upon the Conquest: 1896 → 1406 = 490 and 1866 → 1406 = 460. The Entry mirror thus becomes a Conquest-calibrated 490/460 pair, echoing the primal 490/460 pair from Adam’s apparent-age and rounded-Creation states 4136 / 4106 to Jared 3646. Eden lost is thereby flanked by new Eden gained.
 
@@ -374,21 +368,39 @@ A final thematic echo may also be noted. The rounded cumulative Flood pair 4841/
 The significance of these results is that the 460-cycles to 1876/1871 BC are not numerically isolated, but are paired throughout by the repository’s more familiar 215/430-cycles. The rounded chronology therefore confirms the same nexus by both grammars at once. The 430-family confirms the Entry/Sojourn identity of the nexus, while the 460-family extends that same nexus into the Jared / Watcher / giant-cleansing register. Together they show complementarity, not competition, between the two systems.
 
 ## 2. The 8280-Year Centricity Lock (23 × 360)
-The power of the Rounded Scaffold is revealed when it is crossed with the Actual MT across the BC/AD mirror. The 1 BC / AD 1 datum — the traditional Incarnation hinge — acts as the center of the geometry.
 
-When the Rounded Scaffold on the BC side is crossed with the Actual MT on the AD side (using the phase mirror protocol of §1.1a for the AD mirrors), they lock together at exactly 8280 years:
+The 1 BC / AD 1 boundary, the traditional Incarnation hinge, stands at the center of the Mirror. The same **8280 years** can be measured between two Rounded boundaries or between a Rounded date and an Actual MT boundary. The first calculation uses the Mod5 grid. For the second, a reader can use the grid or specify the dates down to their seasons.
 
-| BC Anchor (source state) | AD Mirror Target (Protocol 2) | Span (BC + AD − 1) | Factorization | State Note |
-| --- | --- | --- | --- | --- |
-| Scaffold +60 base anchor: 4166 BC | Mirror target of the 4116 BC MT Year-6 anchor: AD 4115 | 4166 + 4115 − 1 = 8280 | 23 × 360 | BC side = Scaffold +60 base anchor (Shem +2 OFF); AD side = mirror target of the 4116 BC MT Year-6 anchor (Shem +2 ON) |
-| Actual +60 state: 4174 BC | Mirror target of the 4108 BC scaffold-side comparison state: AD 4107 | 4174 + 4107 − 1 = 8280 | 23 × 360 | BC side = Actual +60 state (Shem +2 ON); AD side = mirror target of the 4108 BC scaffold-side comparison state generated by restoring Shem +2 within the scaffold layer for cross-modal matching |
-Machine Guard [CROSS-MODAL MIRROR]: The 8280 lock is asymmetrical across the axis by state. Row 1 uses the Scaffold +60 base anchor on the BC side and the mirror target of the 4116 BC MT Year-6 anchor on the AD side. Row 2 uses the Actual +60 state on the BC side and the mirror target of the 4108 BC scaffold-side comparison state on the AD side. The 4108 BC value is not a new primary scaffold anchor, but a local comparison state generated by restoring Shem +2 within the scaffold layer for cross-modal matching. The lock is therefore cross-modal, not self-modal: the arithmetic is valid under BC + AD − 1, but the engine must preserve the differing state-tags on the two sides of the mirror.
+**Rounded to Rounded.** File_51a §23.7 gives two five-year Creation blocks, 4111–4106 BC and, with +60 Terah, 4171–4166 BC. Use their upper boundaries. The signed positions of 4171 BC and AD 4111 are −4170 and +4110. The width is `4110 − (−4170) = 8280`. Section 6A also preserves the earlier civil rendering, `4171 + 4110 − 1 = 8280`.
 
-Observation: The fine-tuning adjustments (the +6 net variance between the Rounded Scaffold and the Actual MT) produce this mirror lock. Under the pure rounded A-space mirror (Protocol 1), 4106 BC mirrors to AD 4105, not AD 4107, and the span is therefore:
+**Year 6 on the Mod5 grid.** In Actual MT without +60 Terah, Year 6 opens at 4116n BC and closes at 4115n BC. The opening already falls on the grid. From 4116 BC to Rounded AD 4166 the width is `4165 − (−4115) = 8280`. Compare the two pairs by size. Taking 4116 in place of 4111 adds five, while taking 4166 in place of 4171 removes five. The usual Rounded formation date remains 4106 BC.
 
-4106 + 4105 − 1 = 8210.
+In both examples the ordinary civil count between the **symmetric printed labels** is 8281. To show 8280 **elapsed** years in the hybrid, put Rounded +60 Terah on the BC side and use the end of Actual MT Year 6 without +60 on the AD side.
 
-The 8280 lock does not arise from a pure, rounded self-mirror. It arises specifically from the cross-modal phase mirror (Protocol 2), where the Rounded Scaffold on one side is crossed with the Actual MT on the other across the Incarnation hinge. Thus, the fine-tuning layer is not decorative: it is precisely what enables the 23 × 360 lock.
+| Seasonal reading | Rounded +60 Terah | End of Actual Year 6 on the AD side | Civil years |
+|---|---|---|---:|
+| Nisan, the default | 4166n BC | AD 4115n | 4166 + 4115 − 1 = 8280 |
+| Tishri, explicitly allowed here | 4167t BC | AD 4114t | 4167 + 4114 − 1 = 8280 |
+
+The two rows describe the same duration. The autumn before 4166n BC falls in **4167t BC**. The autumn before AD 4115n falls in **AD 4114t**. The BC numeral increases by one while the AD numeral decreases by one. Each endpoint moves back **half a year**.
+
+The pivot provides an independent check. For the Nisan row the two distances are `4165¾ + 4114¼ = 8280`. For Tishri they are `4166¼ + 4113¾ = 8280`.
+
+**Which point is reflected?** AD 4115n names the Year 6 close used in the hybrid. Reflecting the single BC opening 4116n gives AD 4116t. Reflecting the single BC close 4115n gives AD 4115t. Reflect the **whole Nisan span** instead and its endpoints in chronological order are `4115t BC → AD 4166t`. Section 7 checks this result through the Flood.
+
+**Companion with Actual +60.** File_76 Appendix A.1 gives both phases of the 360 schematic comparison. Here +60 Terah applies to Actual MT. The starting point is the close of **Year 7**, the end of the full Creation week (4114 + 60 = 4174 BC). The Nisan and Tishri pairs are explicit in that study.
+
+| Season | Actual MT +60 | AD boundary | Civil years |
+|---|---|---|---:|
+| Nisan | 4174n BC | AD 4107n | 4174 + 4107 − 1 = 8280 |
+| Tishri | 4175t BC | AD 4106t | 4175 + 4106 − 1 = 8280 |
+
+From the Year 6 Nisan row to this Nisan row the BC numeral rises by eight and the AD numeral falls by eight. The earlier account of AD 4107 also used a local scaffold comparison. Restoring Shem’s two years gave `4106 + 2 = 4108 BC` and its earlier civil rendering used `4108 − 1 = 4107`. File_76 supplies the season independently. Section 7 checks it again by counting from the Flood.
+
+Machine Guard [CROSS-MODAL MIRROR]:
+Keep the original variant settings. In the Year 6 comparison, Rounded 4166 excludes Shem’s +2 and Actual Year 6 carries the ordinary MT setting. In the Year 7 comparison, Actual 4174 carries that setting and the +2 belongs to the older local scaffold calculation. The 4108 comparison supplies neither a primary Mod5 anchor nor a direct seasonal reflection to AD 4107n. Do not extend the Regular Gears to Adam.
+
+The net adjustment of six years in File_51a, together with the selected two-year difference, accounts for the eight years between 4106 and 4114. These adjustments explain how the dated MT comparison fits the Rounded structure. The self-mirror of 4106 BC alone still gives `4106 + 4105 − 1 = 8210` in the earlier civil rendering. The Rounded 8280 comparison uses **two different upper boundaries**.
 
 ## 3. The Key of 23 Expansion (25/23 Ratio)
 $$8280 \times 25/23 = 9000 = 25 \times 360$$
@@ -432,29 +444,35 @@ This occurs in more than one node-family.
 
 ### 6A. Rounded Boundary-State Family
 
-| Family Member | BC Node | AD Mirror Target | Span | Status |
-| --- | --- | --- | --- | --- |
-| MT-side | Upper Rounded MT +60 Creation boundary: 4171 BC | Mirror target of the upper Rounded MT base boundary: AD 4110 | 8280 | MT member |
-| Mixed | Upper Rounded LXX +60 Creation boundary: 5551 BC | Mirror target of the upper Rounded MT base boundary: AD 4110 | 9660 | LXX→MT |
-| Mixed | Upper Rounded MT +60 Creation boundary: 4171 BC | Mirror target of the upper Rounded LXX base boundary: AD 5490 | 9660 | MT→LXX |
-| LXX-side | Upper Rounded LXX +60 Creation boundary: 5551 BC | Mirror target of the upper Rounded LXX base boundary: AD 5490 | 11040 | LXX member |
+The upper boundaries come from the five-year blocks. The last column gives the width on the symmetric grid. The same number follows by using the earlier AD numeral with the ordinary civil formula. Use only one calculation per row.
+
+| Family | Upper +60 boundary | Symmetric Rounded target | Earlier civil rendering | Mod5 width |
+|---|---|---|---|---:|
+| MT → MT | 4171 BC | AD 4111 | AD 4110 | 8280 |
+| LXX → MT | 5551 BC | AD 4111 | AD 4110 | 9660 |
+| MT → LXX | 4171 BC | AD 5491 | AD 5490 | 9660 |
+| LXX → LXX | 5551 BC | AD 5491 | AD 5490 | 11040 |
 
 ### 6B. Anchor Year-6 Family
-| Family Member | BC Node | AD Mirror Target | Span | Status |
-| --- | --- | --- | --- | --- |
-| MT-side | Scaffold +60 base anchor: 4166 BC | Mirror target of the MT Year-6 anchor: AD 4115 | 8280 | MT member |
-| Mixed | LXX Rounded Adam +60 anchor: 5546 BC | Mirror target of the MT Year-6 anchor: AD 4115 | 9660 | LXX→MT |
-| Mixed | Scaffold +60 base anchor: 4166 BC | Mirror target of the LXX Year-6 anchor: AD 5495 | 9660 | MT→LXX |
-| LXX-side | LXX Rounded Adam +60 anchor: 5546 BC | Mirror target of the LXX Year-6 anchor: AD 5495 | 11040 | LXX member |
+
+Here the BC date is the Rounded formation date with +60 Terah. The AD endpoint uses the close of Actual Year 6 without +60. In the Nisan comparison of §2 the MT opening and close carry the numerals 4116 and 4115. Adding the stated 1380 years gives 5496 and 5495 for the parallel LXX calculation. The arrows in the first column identify the textual traditions on the two sides.
+
+| Family | Rounded +60 | Actual Year 6 close in the hybrid | Elapsed years |
+|---|---|---|---:|
+| MT → MT | 4166n BC | AD 4115n | 8280 |
+| LXX → MT | 5546n BC | AD 4115n | 9660 |
+| MT → LXX | 4166n BC | AD 5495n | 9660 |
+| LXX → LXX | 5546n BC | AD 5495n | 11040 |
 
 ### 6C. Factorizations
+
 | Span | Factorization | Expansion |
 | --- | --- | --- |
 | 8280 | 23 × 360 | ×25/23 = 9000 |
 | 9660 | 23 × 420 | ×70/69 = 9800 |
 | 11040 | 23 × 480 | ×25/23 = 12000 |
 
-Because the MT↔LXX Creation differential is fixed at 1380 = 23 × 60, each stated MT-side lock has a corresponding mixed member and LXX-side member in the displayed stepped family 8280 / 9660 / 11040. This constrains the displayed rows: rounded-to-rounded and rounded-to-actual placements must remain on the same 1380 lattice. The constraint is tighter still because the lattice is bounded not by ordinary Adam-node spans alone, but by Creation-side and conquest-side boundary-state blocks. In actual and phase-resolved form, the Creation-side admissible states occupy the 7-year and 7.5-year envelopes 4121–4114 BC and 4121.5–4114.5 BC; the conquest-side admissible states occupy the corresponding 1406–1399 BC and 1406.5–1399.5 BC complexes. In pure, rounded mod-5 space, however, the same boundary logic compresses to a 5-year rendering: the rounded Creation block 4111–4106 BC and the rounded conquest block 1406–1401 BC. This rounded 5-year form is not a rival structure to the actual 7-year Creation-week block, but its mod-5 compression. Thus, when §6 speaks of the “Creation-week block” and “Conquest-week block,” it refers primarily to the underlying actual / phase-resolved boundary-state envelopes, while allowing their rounded 5-year counterparts as the compressed mod-5 presentation of the same architecture. The displayed rows require the 7-year, 7.5-year, and rounded 5-year forms to remain state-labeled and mutually consistent. This yields exact cross-axis macro-spans of 5520 and 6900 years for representative boundary-state pairings, not as ordinary same-side Adam-node spans. For example, the MT Year-6 anchor at 4116 BC, read across the mirror to the Conquest mirror at AD 1405, gives:
+Because the MT↔LXX Creation differential is fixed at 1380 = 23 × 60, each stated MT-side lock has a corresponding mixed member and LXX-side member in the displayed stepped family 8280 / 9660 / 11040. This constrains the displayed rows: rounded-to-rounded and rounded-to-actual placements must remain on the same 1380 lattice. The constraint is tighter still because the lattice is bounded not by ordinary Adam-node spans alone, but by Creation-side and conquest-side boundary-state blocks. In actual and phase-resolved form, the Creation-side admissible states occupy the two seven-year spans 4121–4114 BC and 4121.5–4114.5 BC, with 7.5 years across the outer boundaries; the conquest-side admissible states occupy the corresponding 1406–1399 BC and 1406.5–1399.5 BC complexes. In pure, rounded mod-5 space, however, the same boundary logic compresses to a 5-year rendering: the rounded Creation block 4111–4106 BC and the rounded conquest block 1406–1401 BC. This rounded 5-year form is not a rival structure to the actual 7-year Creation-week block, but its mod-5 compression. Thus, when §6 speaks of the “Creation-week block” and “Conquest-week block,” it refers primarily to the underlying actual / phase-resolved boundary-state envelopes, while allowing their rounded 5-year counterparts as the compressed mod-5 presentation of the same architecture. The displayed rows require the 7-year, 7.5-year, and rounded 5-year forms to remain state-labeled and mutually consistent. This yields exact cross-axis macro-spans of 5520 and 6900 years for representative boundary-state pairings, not as ordinary same-side Adam-node spans. For example, the MT Year-6 anchor at 4116 BC, read across the mirror to the Conquest mirror at AD 1405, gives:
 
 4116 + 1405 − 1 = 5520.
 
@@ -465,7 +483,7 @@ Likewise, the corresponding LXX Year-6 anchor at 5496 BC, read to the same Conqu
 These are cross-axis boundary-state spans. Under the Key-of-23 ratios, the MT-side span of 5520 expands to 6000 by 25/23 and to 5600 by 70/69; the LXX-side span of 6900 expands to 7500 by 25/23 and to 7000 by 70/69. On the day = 1000 years scale, these correspond respectively to 6 and 5.6 days on the MT-side, and to 7.5 and 7 days on the LXX-side. The Rounded Scaffold does not create this architecture; it preserves and regularizes it in compressed mod-5 form.
 
 ## 7. The Proportional Mirror Partition (1656 / 6624)
-The 8280-year cross-polarity mirror lock is internally partitioned by the Flood boundary into a precise 1:4 ratio. This partition is phase-resolved: the Flood-side anchors are Tishri states (exact +0.5), while the Creation-side targets are integer Rounded Scaffold mirror states.
+The Flood divides 8280 into `1656 + 6624`, a ratio of 1 to 4. This gives a second way to check the dates in §2. Put Actual MT on the BC side. The two inherited Tishri calculations and their Nisan counterparts each preserve the phase through the Flood.
 
 1. The Flood Coordinates (phase-resolved)
 The base Actual MT Flood is 2458 BC (Nisan/base state); with +60 Terah is 2518 BC. The corresponding Tishri states are exact halves and must be preserved internally:
@@ -474,28 +492,37 @@ The base Actual MT Flood is 2458 BC (Nisan/base state); with +60 Terah is 2518 B
 | --- | --- | --- | --- |
 | Base Flood | 2458 BC | 2458.5 BC | Tishri 2459 BC |
 | +60 Terah Flood | 2518 BC | 2518.5 BC | Tishri 2519 BC |
+
 Guard: the exact half-year values (2458.5, 2518.5) are the computational states. The display labels (2459, 2519) are Tishri renderings only and must not be reified as replacement integer Flood dates.
 
 2. The 6624-Year Cross-Polarity Remainder
-Using the Protocol-2 phase mirror, the Tishri Flood states pair with the integer Rounded Scaffold mirrors to yield the post-Flood remainder:
 
-| BC Anchor (phase state) | Display label | AD Target | Span |
-| --- | --- | --- | --- |
-| +60 Terah Flood Tishri | 2519 BC | Mirror target of the Rounded Scaffold base anchor: AD 4106 | 6624 |
-| Base Flood Tishri | 2459 BC | Mirror target of the Rounded Scaffold +60 base anchor: AD 4166 | 6624 |
-The 6624-year post-Flood remainder complements the 1656-year pre-Flood span:
+The first two rows retain the original Tishri endpoints. Reflecting the whole Year 6 Nisan span in §2 gives the base Tishri row. Reflecting the Year 6 Tishri span gives the base Nisan row. The two +60 rows use the Year 7 boundaries from File_76 Appendix A.1. These are year boundaries. Preserve the finer date of the Flood event itself (File_78 §2.1).
+
+| Actual MT setting | Creation boundary | Flood boundary | AD endpoint | To Flood | From Flood |
+|---|---|---|---|---:|---:|
+| Base, Tishri | 4115t BC | 2459t BC | AD 4166t | 1656 | 6624 |
+| +60, Tishri | 4175t BC | 2519t BC | AD 4106t | 1656 | 6624 |
+| Base, Nisan | 4114n BC | 2458n BC | AD 4167n | 1656 | 6624 |
+| +60, Nisan | 4174n BC | 2518n BC | AD 4107n | 1656 | 6624 |
+
+For the last row, `4174 − 2518 = 1656`. From the Flood, `6624 − 2518 + 1 = 4107` supplies the AD numeral independently of the local 4108 comparison. Thus `2518 + 4107 − 1 = 6624`. The half-year step from Tishri to Nisan moves all three dates together.
+
+The 6624-year post-Flood remainder complements the 1656-year pre-Flood span.
 
 1656 + 6624 = 8280
 
 3. The Circumcision Fulcrum
-The cross-polarity bridge runs from a fall/Tishri Flood state on the BC side to an integer Rounded Scaffold mirror on the AD side. This vector passes through the midpoint: Dec. 31, 1 BC / Jan. 1, AD 1 — traditionally the Day-8 circumcision of Christ (Luke 2:21). In A-space this is the civil hinge.
+Each span crosses the turn of December 31, 1 BC to January 1, AD 1, traditionally the Day-8 circumcision of Christ (Luke 2:21). Section 1.1a shows the fractional contributions on either side of that pivot.
 
 4. The Key of 23 Dual-Expansion
+
 | Component | Years | = 23 × | 25/23 Expansion | = n × 360 |
 | --- | --- | --- | --- | --- |
 | Pre-Flood | 1656 | 23 × 72 | 1800 | 5 × 360 |
 | Post-Flood | 6624 | 23 × 288 | 7200 | 20 × 360 |
 | Total | 8280 | 23 × 360 | 9000 | 25 × 360 |
+
 The complementary 25/23 and 70/69 expansions are:
 
 | Component | Seed | × 25/23 | × 70/69 |
@@ -503,16 +530,19 @@ The complementary 25/23 and 70/69 expansions are:
 | Pre-Flood | 1656 | 1800 (5 × 360) | 1680 (5 × 336) |
 | Post-Flood | 6624 | 7200 (20 × 360) | 6720 (20 × 336) |
 | Total | 8280 | 9000 (25 × 360) | 8400 (25 × 336) |
+
 Note: In repository-standard nomenclature, 25/23 is the Priestly operator, and 70/69 is the Prophetic operator. In the present table, however, the emphasis falls on the resulting factorizations: the 25/23 side resolves onto 360-based totals, while the 70/69 side resolves onto 336-based totals.
 
 The 1:4:5 proportional structure is preserved across both expansions.
 
 5. The 1:4 Fractal Scaling
+
 | Component | Expanded | As × 1800 |
 | --- | --- | --- |
 | Pre-Flood | 1800 | 1 × 1800 |
 | Post-Flood | 7200 | 4 × 1800 |
 | Total | 9000 | 5 × 1800 |
+
 The 7200-year post-Flood expansion = 10 × 720, linking the post-Flood block to the SKL / Berossus structural unit of 720 years.
 
 ## 7A. The Adam-Field Mirror Lock (`23 × 920` / `24 × 920`)
@@ -554,7 +584,7 @@ Claim-split (controlling): the BC-side field, member selections, and lock-key re
 Shared-value guard [`6624`]: the §7 partition remainder `6624` (the `8280` Flood-side remainder) and the `File_46` §6A overlay span `6624` (`8070 BC → 1446 BC`) are distinct states sharing the `4 × 1656` form. Do not collapse.
 
 ## 8. The A-Space Mirror for Pure Rounded Dates
-When both sides of a mirror span are derived from pure rounded dates, the mirror label must be computed via A-space (§1.1): the mirror of $n$ BC is AD $(n-1)$, not AD $n$. All spans then use the universal formula BC + AD − 1.
+In Protocol 1 (§1.1a), $n$ BC has coordinate $1-n$. Its reflection has coordinate $n-1$. Sections 8.1–8.5 use the earlier civil label AD $(n-1)$ for that positive coordinate. The symmetric Rounded display labels it AD $n$. For a starting date $B$ BC and a displayed endpoint AD $A$, use $B+A-1$ with the civil label and $B+A-2$ with the symmetric Rounded label. Thus the Enoch example in §8.1 gives the same width in both displays, 3546 + 1405 − 1 = 3546 + 1406 − 2 = 4950 years.
 
 Verification: For any rounded $n$ BC with A = $1-n$ (divisible by 5), the mirror is A = $n-1$ (also divisible by 5). The civil label is AD $(n-1)$. The span is $n + (n-1) – 1 = 2(n-1) = 2|A|$, which is divisible by 10. Mod-5 continuity is preserved by the A-space coordinate system — no special operator is required.
 
@@ -584,6 +614,7 @@ All spans use BC + AD − 1, with mirror AD labels computed per §1.1:
 | 2456 BC (Reg Flood) | AD 2455 | 10950 | 30 × 365 |
 | 606 BC (Exile Start) | AD 605 | 9100 | 25 × 364 |
 | 536 BC (Exile End) | AD 535 | 9030 | 7 × 1290 |
+
 ### 8.4 The 150² Volumetric Mod-5 Expansion
 The 22500-year span to the Cumulative Creation Mirror:
 
@@ -607,7 +638,7 @@ D. The Flood Judgment Bisection (13330 → 6665):
 Both yield the same bisection, confirming the architecture crosses the Base and +60 variants symmetrically.
 
 ### 8.6 Conclusion
-Both Regular and Cumulative Enoch sit at the nexus of the cross-mirror lattice for pure rounded numbers. The A-space mirror definition (mirror of $n$ BC = AD $(n-1)$) combined with the universal span formula (BC + AD − 1) resolves every Enochian mirror span to an exact macro-invariant with no remainder and no ad-hoc operators. The repository’s deterministic integrity is preserved.
+Both Regular and Cumulative Enoch sit at the nexus of the cross-mirror lattice for pure rounded numbers. The earlier civil rendering of the A-space mirror (mirror of $n$ BC = AD $(n-1)$) combined with the universal span formula (BC + AD − 1) resolves every Enochian mirror span to an exact macro-invariant with no remainder and no ad-hoc operators. The repository’s deterministic integrity is preserved.
 
 ## 9. The 11110-Year Translation Engine and the Sojourn Fulcrum
 The 8280-year cross-polarity mirror lock (§2) governs the structural center of the Actual/Scaffold synthesis. When the field is widened to the outer MT–LXX manuscript boundaries, a larger translation corridor appears. This corridor is best distinguished in three related forms: 11111 as the literal self-mirror of the upper LXX actual Year-6 state, 11110 as the operational mixed-modal translation span, and 11100 as the pure rounded boundary-state span.
@@ -666,7 +697,7 @@ From the LXX manuscript maximum:
 AD 5550 – AD 1660 = 3890
 3890 + 1 = 3891 BC,
 
-yielding the MT/Seder Olam actual base state under the -215 lens.
+yielding the Rounded MT formation date under −215, since 4106 − 215 = 3891 BC. Rounded SOR gives 3886 BC. Actual SOR opens Year 1 at 3901 BC and Year 6 at 3896 BC.
 
 From the MT rounded base state:
 
@@ -722,7 +753,7 @@ Rendered back into civil notation, A−11105 = 11106 BC. This is not a second Cr
 
 Measured forward to the MT regular rounded base at 4106 BC, this singularity yields: 11106 − 4106 = 7000. Measured forward to the Exodus at 1446 BC, it yields: 11106 − 1446 = 9660.
 
-This is not a new constant. It is the same mixed LXX-to-MT mirror already established in §§4–14.6: 8280 + 1380 = 9660 = 23 × 420. Under the present configuration, that previously established mixed mirror constant is recovered directly on the BC side at the Exodus anchor. The 11106 BC singularity therefore functions as the deep-time source-point from which the Creation-side mixed mirror reappears as an Exodus-directed line.
+This is not a new constant. It is the same mixed LXX-to-MT mirror already established in §§4 and 6: 8280 + 1380 = 9660 = 23 × 420. Under the present configuration, that previously established mixed mirror constant is recovered directly on the BC side at the Exodus anchor. The 11106 BC singularity therefore functions as the deep-time source-point from which the Creation-side mixed mirror reappears as an Exodus-directed line.
 
 Under Prophetic expansion, the same recovered Exodus lock resolves exactly as before: 9660 × 70/69 = 9800 = 4900 + 4900. Thus the singularity does not add a new layer foreign to `File_51a`. It compresses into one BC-side coordinate the already established ladder 8280 / 9660 / 11040, while making explicit that the middle member of that ladder lands directly on the Exodus.
 
@@ -782,6 +813,7 @@ The 0.111… fraction derived from the translation engine manifests natively in 
 | Flood | Precessional / Judgment Boundary | Un-creation / Deluge (Gen 7:12) | The mechanism of judgment (rain) operates for exactly 40 days and 40 nights. |
 | Exodus | 9660-Year Pivot | Giving of the Law (Exod 24:18) | Moses separates from the chronological timeline atop Sinai for exactly 40 days and 40 nights. |
 | Incarnation | Micro-Fractal Hinge | Nativity / Purification (Luke 2:22) | The Messiah is presented in the Temple exactly 40 days after his birth (Lev 12:2-4). |
+
 The 40-day parameter recurs across these boundary-state examples. The table states the recurrence; interpretive reading remains dependency-controlled.
 
 ### 9.10 The Prophetic Scaling Ladder (1440 and 14400 Years)
@@ -891,6 +923,7 @@ By author decision, the `11111` boundary span is a base-10 palindrome. Under Bas
 Therefore, `11111` has no digit-reversal differential as a local bridge observation. The inverse-architecture implication remains controlled by File_52a and File_52b. In File_51b, the point is only the local palindrome fact and its boundary role in the translation-engine family.
 
 ## 10. The Deep-Time Translation Matrix and Cosmological Stretching
+
 ### 10.1 Cosmological Stretching and the 22222-Year Expanse
 
 The biblical prophets describe the architecture of time and space using the cosmological imagery of God “stretching out the heavens like a curtain” (Isaiah 40:22, Psalm 104:2). This file compares that source imagery with the `11110 / 11111` translation-engine display.
@@ -915,7 +948,7 @@ When this projection is expanded to include Adam’s `+30` apparent age (`4136 B
 
 The `11100 / 11110` engine functions here as the local geometric bridge by which the Creation bounds cross the axis and resolve into Jubilee and Priestly integer displays.
 
-Crossing the two MT Creation states backward to their respective mod-5 mirrors gives the same `19320` trunk under the stated rows:
+The following two rows retain the earlier civil rendering of the positive coordinates. Here AD 4105 and AD 4115 belong to the mod-5 translation calculation. Keep that use of AD 4115 distinct from the dated Nisan endpoint in §2. Both civil sums give the same `19320` trunk.
 
 Actual: 15216 BC to AD 4105 = 19320 years.
 Round: 15206 BC to AD 4115 = 19320 years.
@@ -969,6 +1002,7 @@ The number `40` recurs in the following Messianic comparison rows:
 Because the matrix uses the 40-year generation shift, the 11106 BC singularity and the 11066 BC singularity are not competing dates; they are the two bookends of the exact same 40-unit Messianic block, projected 11100 years into the past.
 
 ## 11. The 11109 Fractional Boundary and Route-Independence
+
 ### 11.1 The Inner Boundary and the Fractional Key-Master
 
 The 11110-year translation engine operates within a strict +/- 1 year boundary. While the outer boundary (11111) functions as the immutable palindrome bedrock, stepping one year backward yields the inner boundary: 11109.
@@ -1011,6 +1045,7 @@ Check C: The LXX Sabbatical Symmetry (15400 Convergence) The same fractional eng
 
 Textual route: The LXX deep-time textual projection creates an 11-cycle variance (11 × 1380 = 15180 years). Expanded via the Prophetic Key, this yields exactly 15400 years (15180 × 70/69 = 15400).
 Fractional route: Applying the 1380-year shift to the fully assembled MT anchor yields the LXX Assembled Anchor (4196 BC + 1380 = 5576 BC). Applying the single 11109 Prophetic expansion (11270 years) to this base replicates the identical textual expansion down to the Exodus: 5576 BC + 11270 = 16846 BC. 16846 BC – 1446 BC (Exodus) = 15400 years.
+
 ### 11.5 The Cumulative Creation Trunk and the 40+40 Macro-Fractal
 
 The fractional Sabbatical expansion (`11270`) is also compared with the Cumulative Creation trunk (`14006 BC`) through multiples of the `1380`-year textual variance.
@@ -1031,6 +1066,7 @@ The MT Prophetic Track generates `20` Sabbatical blocks of `700` (`14000`). The 
 
 
 ## 12. The Raw Translation Engine and the Biological Matrix
+
 ### 12.1 The 11040 Textual Chassis
 
 The `11100`-year translation engine is first stated before the patriarchal overlay is applied to the `1380`-year textual-variance rows. When Terah’s +60 variance is subtracted from the translation baseline (11100 – 60 = 11040), the raw structural chassis of the engine is revealed.
@@ -1067,6 +1103,7 @@ When the `11040` textual chassis is passed through the Priestly Key (`25/23`), i
 Crucially, 12000 is the exact decimal inverse of 21000. As demonstrated in the subsequent section, 21000 is the precise forward Sabbatical span measured from Cumulative Creation. The Priestly expansion supplies the `12000` value later compared with decimal-reversal architecture.
 
 ## 13. The Cumulative Transfer Constant and the Base-10 Bridge
+
 ### 13.1 The 9900-Year Transfer Constant
 
 The cumulative-transfer display is anchored by the `9900`-year gap between the Regular Creation MT trunk (`4106 BC`) and the Cumulative Creation trunk (`14006 BC`). Because `14006 BC` sits `9900` years before the `4106 BC` baseline, applying the `11100`-year translation engine produces the following spans relative to the Cumulative boundary.
@@ -1081,6 +1118,7 @@ Measuring the distance from the Cumulative Creation fulcrum (`14006 BC`) to thes
 
 The Forward Span: 9900 + 11100 = 21000 years.
 The Backward Span: 11100 – 9900 = 1200 years.
+
 ### 13.3 The 22200 Expanse and Decimal Inversion
 
 The total continuous cosmological expanse between the two translated poles (15206 BC to AD 6995) is exactly 22200 years (11100 + 11100). The 14006 BC Cumulative Creation anchor acts as an asymmetrical fulcrum inside this expanse, fracturing it into two distinct blocks: 1200 and 21000.
@@ -1093,47 +1131,34 @@ The forward and backward spans generated by the Cumulative Creation node use the
 
 ## 14. Dependency and source-control notes
 
-The following controls were resolved before public-clean cleanup and are retained only where they affect interpretation, dependency routing, or state-safe retrieval.
-
-| Control | Public-clean handling |
+| Control | Application |
 |---|---|
 | LXX `5556 BC` state label | Author-resolved as actual LXX `+60 Terah` / Year-6 state, not a rounded state. The display `5556 + 5556 − 1 = 11111` remains a same-numeral expression of the full Year-6 envelope. |
-| SP local scaling material | Pruned from the active body by author direction because it is not load-bearing for `File_51b`. No active argument depends on the pruned SP value. |
-| Protocol 2 arithmetic | Retained under midpoint-pivot / display-label logic. Protocol 2 remains distinct from Protocol 1 and is not a blanket `+1` correction. |
+| SP local scaling material | No argument in `File_51b` depends on this comparison. |
+| Protocol 2 arithmetic | Use the seasonal pivot for direct reflection. For a hybrid identify the grid width or the dated endpoints (§§1.1a and 2). Keep both procedures distinct. |
 | `File_51a` §23.7 source reference | Resolved as `File_51a`, §23.7, “The 5-Year Mod-5 Blocks.” `File_51b` may cite the boundary-state rule, but `File_51a` remains controlling for the mod-5 scaffold. |
 | `11111` inverse bridge | `11111` is retained as a local base-10 palindrome bridge observation. Inverse-number architecture remains controlled by `File_52a` and `File_52b`. |
 | Claim-language restraint | Arithmetic displays are stated as arithmetic displays. Interpretive readings remain dependency-controlled and do not carry independent argument burden. |
 | Biological / Levitical calendar-scaling | Gestation may be `270 = 9 × 30` or `280 = 40 × 7` according to active state. With the `280`-day state active, male completion is `280 + 40 = 320`, female completion is `280 + 80 = 360`, and Leviticus 12 subdivides the states as `7 + 33 = 40` and `14 + 66 = 80`. |
 | Adam-field Mirror lock (§7A) | Member selections are author-declared; the correspondence carries the providential claim-split; Protocol 1 is not applied; `File_22` / `File_46` retain the Adam-field narrative and expansion grammar. |
 
-## 15. Unresolved issues
+## 15. Cross-axis examples
 
-None.
 
-No author-decision item, source-reference residue, pressure-test blocker, or publication-cleanup blocker remains inside `File_51b`.
+For each cross-axis example, identify the applicable convention before calculating. The hybrid rule and dated examples are in §§1.1a and 2. Section 16 identifies the corresponding Register entries.
 
-## 16. Cross-file routing status
+## 16. Cross-file references
 
-| Target | Public-clean status |
+
+| Target | Reference |
 |---|---|
-| State Vocabulary Register | Completed in State Vocabulary Register v1.17, Part D §D.14. |
-| Restart Capsule | Completed in Restart Capsule v11.15 through the File_51b convention-entry update and Appendix AA routing. |
-| `File_51a` | No immediate update required. `File_51a` Public Clean v1.1 already contains the handoff guard. |
-| `File_52a` / `File_52b` | No immediate update required. `File_51b` preserves the final File_52a / File_52b inverse-control boundary. |
+| State Vocabulary Register | §§D.14 and D.46.2 distinguish the civil rendering, grid width and dated hybrid interval. |
+| Restart Capsule | See §§1.19 and 1.20.3 for the two readings and Appendix AA for cross-references. |
+| `File_51a` | See §§16.10, 20, 23.7 and Appendix A.2 for the Rounded blocks and corresponding widths. |
+| `File_52a` / `File_52b` | `File_51b` preserves the final File_52a / File_52b inverse-control boundary. |
 | LXX source-control glossary | Smith remains an external LXX reconstruction witness only; he is not promoted into an interpretive source for Mirror mechanics. |
-| Repository_Change_Archive | Public-clean routed material should be preserved there when the current archive source is supplied. |
-| §7A Adam-field Mirror lock | State Vocabulary Register and Restart Capsule registration pending in the current bounded pass. |
+| §7A Adam-field Mirror lock | Register §D.18.2 identifies File_51b §7A as the source. See also the entry for §D.18 in Capsule Appendix AA. |
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
-
-## Revision note — October 7 2026 File_52f integration
-
-One downstream route and convention-reading note; no Mirror equation, historical date, or second-order dependency changed. The newly registered whole-span report is File_52f; the existing File_52c second-order study retains its identity. This bounded source amendment is verified by the integration diff and routing checks and does not claim a new full-file pressure test.
+Each §7 Flood row partitions 8280 into 1656 and 6624. Reflecting both endpoints in reverse order explains the season of the base rows. Moving one or both textual endpoints by 1380 produces the stepped §6 totals. In §9.1 the 11111 is a same-numeral full-year display. The point reflection alone changes season. Section 13 uses the Rounded 9900, distinct from the 9890 with Actual Year 6.

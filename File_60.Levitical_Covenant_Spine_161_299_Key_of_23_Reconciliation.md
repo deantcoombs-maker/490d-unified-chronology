@@ -1,29 +1,34 @@
 File: File_60
+
 Title: The Levitical Covenant Spine — The `161/299` Key-of-23 Reconciliation
-Subtitle: The `147/161/175` Generational Lattice, Abrahamic–Mosaic Heptads, the Mirror, and Census–Restoration Confirmation of `579600/588000/458640`
-Status: Final; bounded September 13 2026 Terah-inclusive `−33` promotion and `1998 BC` lattice amendment applied; bounded September 13 sibling-assignment refinement and qualified `2106 BC` Nahor candidate applied; bounded heptadic–decimal replacement amendment applied July 21 2026; bounded File_61 downstream Joseph-double-portion pointer applied July 21 2026; bounded File_62 half-scale reciprocal-routing pointer applied July 23 2026; prior author-approved Finalization retained
-Finalization status: Replacement integration complete July 21 2026; the prior proof spine is preserved; §§2–4, §8, §11, the state register, Machine Guards, arithmetic ledger, and routing notes are expanded
-Pass 2 verification status: Prior July 19 2026 Pass 2 Verification (`168/168`) is retained as the historical baseline for the pre-amendment source
-Pressure-test status: Prior full post-final pressure test of July 19 2026 (`342/342`) is retained as the historical baseline; focused replacement-amendment verification completed July 21 2026; no full new post-final pressure test is claimed
-Focused amendment verification status: Complete July 21 2026 — `175/175` focused arithmetic, structural, modal-state, dependency, and publication checks PASS; `15/15` Markdown tables structurally valid; `19/19` Machine Guards present and unique; `60/60` arithmetic-ledger rows contiguous; code fences balanced; no proof-bearing arithmetic correction required
-Reciprocal-routing verification status: Bounded File_61 and File_62 downstream pointers applied and focused machine-diff checked through July 23 2026; no new pressure test was performed for either pointer-only update.
-Register Agreement status: Historical File_60 controls remain checked against State_Vocabulary_Register v1.31 / Restart Capsule v11.30; the September 13 Terah-inclusive promotion is registered at current State Vocabulary Register v1.55 §D.44 and Restart Capsule v11.54 §10.31. Existing File_60 controls registered at §D.24 remain preserved; corrected File_61 is routed at §D.25 and Final File_62 at §D.26. The bounded File_62 pointer changes no File_60 arithmetic, anchor, modal-state logic, node-class, operator, sign convention, Mirror protocol, claim-status label, theological claim, or dependency boundary. Broader July 21 File_60 replacement-local states remain subject to their separately stated control-routing status.
-Publication-cleanup status: Public-clean Markdown replacement source; archival amendment record and bounded control-document routing remain recommended follow-up actions
-Source-history status: New repository file generated July 2026 and expanded from the author-directed heptadic-integration discussion through July 21 2026
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Regular; Cumulative; Comparative; Calendar; Prophetic; Theological; Mirror
+
 Traditions: MT; MT Minimum / `−215`; localized LXX `−33`; cumulative MT; Enochian comparison; Hebrew Bible
+
 Canonical source: Markdown
-Classification: Chronological Synthesis / Levitical Covenant Harmonics / Heptadic–Decimal Integration / File_59 Supporting Evidence
-UUID: PROTOCOL_LEVITICAL_COVENANT_SPINE_161_299
-Primary textual corpus: Genesis 6; Genesis 11; Genesis 15–17; Genesis 21–22; Genesis 25; Genesis 28–30; Genesis 35; Genesis 46; Genesis 50; Exodus 1; Exodus 6; Numbers 3–4; Numbers 20; Numbers 26; Numbers 33; Deuteronomy 34; Joshua 24; Daniel 9–12; Ezra 1–3
-Primary anchors: 2458 BC; 2438.5/2435 BC; 2296 BC; 2263 BC; 2236 BC; 2226 BC; 2203 BC; 2166 BC; 2091 BC; 2058 BC; 2031 BC; 1998 BC; 2156 BC; 2123 BC; 2083.5/2080 BC; 2081 BC; 2006 BC; 1936.5/1933 BC; 1896 BC; 1886 BC; 1879 BC; 1866 BC; 1865 BC; 1859 BC; 1851 BC; 1826 BC; 1799.5/1796 BC; 1791 BC; 1749 BC; 1742 BC; 1728 BC; 1714 BC; 1704 BC; 1700 BC; 1666.5/1663 BC; 1661 BC; 1644 BC; 1590 BC; 1567/1566 BC; 1529.5/1529/1526 BC; 1486 BC; 1447t/1446n BC; 1407t/1406n BC; 1366 BC; 606 BC; 536 BC
-Primary values: 14; 23; 27; 40; 43; 46; 49; 60; 70; 77; 91; 100; 110; 120; 121; 131; 133; 137; 138; 147; 161; 168; 175; 180; 182; 200; 225; 270; 273; 276; 294; 299; 300; 322; 336; 343; 350; 360; 364; 400; 460; 480; 490; 500; 595; 630; 637; 700; 707; 720; 770; 777; 989; 1029; 1075; 1260; 1274; 1323; 1470; 2401; 3013; 3174; 3220; 3275; 3312; 3360; 3450; 3600; 3773; 4600; 5796; 37730; 458640; 556600; 579600; 588000; 602600; 602640
-Related files: File_00; File_01; File_03; File_04; File_05; File_06; File_09; File_12; File_15; File_16; File_17; File_18; File_20; File_22; File_29; File_55; File_58; File_59; File_61; File_62
-Major operators: same-side BC subtraction; civil cross-axis span `BC + AD − 1`; phase-resolved Mirror suffix inversion; MT Minimum / `−215` whole-biography translation; localized LXX `−33` translation; bounded Terah-inclusive `−33` comparison; cumulative lifespan stacking; Key of 23 `25/23`; Prophetic Key `70/69`; Enochian completion `300/299`; Jubilee `49`; Priestly `336`; Prophetic `360`; Enochian `364`; `10x` scale-state; `40 − 33 = 7`; same-side `1260` translation; `637 × 720 = 458640`; File_62 half-scale Priestly expansion `80.5 × 25/23 = 87.5` by dependency
-Major modal states: human-facing `161 × 3600` entry state; `100 × (6 × 161 × 6)` palindromic display state; plausible simple scribal-design state; MT `+215` comparison state; MT Minimum / `−215` Levi spine state; localized LXX `−33` Levi state; Covenant two-son state; Ishmael–Levi equal-`137` state; direct three-rail `147` lattice; Joseph double-`147` state; `147 → 161 → 175` reconciliation ladder; `161 + 161` death spine; bilateral `175 + 175 = 350` value state; Abrahamic seventh-generation state; Terah–Abraham–Sarah outer heptadic approach state; author-approved bounded Terah-inclusive `−33` state; qualified symmetric Nahor `2106 BC` candidate state; Covenant `299 + 161 = 460` partition state; Joseph `12 × 23` / Levi `13 × 23` state; transformed common `1566 BC` node; phase-resolved Mirror state; Palindromic Curse / Palindromic Blessing local terminology state; Jacob `147 → 1470` return-scale state; `588000 = 1470 × 400` state; census–Covenant–Babylon `1260` bridge; Abrahamic–Mosaic `458640 = 637 × 720` factorization state; decimal–heptadic weave state; cumulative Abraham Key-of-23 state; cumulative Levitical `270/273` state; File_62 Mosaic half-scale `80.5 → 87.5` dependency state; scribal / providential claim split
-Revision basis: 490d Repository Style Guide v2.5; Project Procedures v3.5; Restart Capsule v11.30; State Vocabulary Register v1.31; File_59 Final with the Levitical amendment and File_60 reciprocal pointer; File_22 and File_29 controlling dependencies; corrected Final File_61 as downstream cumulative–regular integration; Final File_62 as the detailed half-clutch / half-scale application; author discussion record through July 23 2026; prior independent Pass 2 verification and post-final pressure test retained as historical baselines; focused replacement-amendment verification; bounded File_62 reciprocal-routing verification; listed repository dependencies
+
+Revision basis: Repository_Change_Archive · File_60
 
 # File_60 — The Levitical Covenant Spine
+
+**Reading the study.** Sections 1, 3 and 5 test whether the factor 161 in the inherited census value 579600 recurs in the Ishmael–Levi succession and the 460-year Covenant partition.
+
+The two 161-year arms in §3.2 end at the whole-year 1406n BC boundary. Aaron’s death in Av retains its summer 1407 BC setting. The 1566 BC result in §6 belongs to a transformed comparison, while the Minimum Levi death remains 1567 BC. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -263,40 +268,6 @@ Machine Guard [FILE_60 1470 × 400 CLAIM STATUS]:
 
 Machine Guard [FILE_60 458640 FACTORIZATION CLAIM STATUS]:
 `458640 = 637 × 720` is an exact Abrahamic–Mosaic refactorization of File_59’s established `458640 = 1274 × 360 = 1260 × 364`. It is not a new census derivation, a replacement for File_59’s calendar identities, or by itself proof of conscious authorial design.
-
-### 0.7 Arithmetic-control result
-
-All principal equations in the prior Final source were independently recomputed during the July 19 Pass 2 and post-final pressure harness. The prior source retained `168/168` Pass 2 arithmetic checks and `342/342` post-final checks. The July 21 replacement amendment separately recomputed every newly added `147`, `175`, Terah–Abraham–Sarah, `1470`, `1260`, and `458640` equation. The focused verification passed `175/175` arithmetic, structural, modal-state, dependency, table, guard, fence, and section-boundary checks. No proof-bearing arithmetic correction was required.
-
-### 0.8 Historical post-final Pressure Test Record
-
-- File: `File_60`
-- Pressure-test date: July 19 2026
-- Tested source: prior Final File_60 after Pass 2 Verification, Finalization, and bounded reciprocal routing
-- Result: PASS — `342/342` checks
-- Arithmetic blockers: none
-- Source-provenance blockers: none
-- Modal-state or node-class blockers: none
-- Mirror-phase or civil-span blockers: none
-- Cumulative / regular / localized-variant collapse blockers: none
-- Census-dependency or cross-file proof-boundary blockers: none
-- Claim-status or scribal/providential overstatement blockers: none
-- Publication-clean or machine-ingestion blockers: none
-- Historical-scope note: this record applies to the pre-amendment July 19 source and is retained as baseline history.
-
-### 0.9 Focused replacement-amendment verification
-
-- Verification date: July 21 2026
-- Scope: new header and state inventory; §§2–4; §8; §§10–11; Appendix B; replacement-routing notes
-- Focused verification result: PASS — `175/175` checks
-- Markdown-table structure: PASS — `15/15` tables
-- Machine Guard inventory: PASS — `19/19` present and unique
-- Arithmetic-ledger continuity: PASS — `A01–A60`
-- Code-fence balance: PASS
-- Numbered H2 sequence: PASS — §§0–11
-- Duplicate heading or broken section boundary: none
-- Full new post-final pressure test: not claimed
-- Publication blocker identified: none
 
 ## 1. The simple entry: `579600 = 161 × 3600`
 
@@ -1932,6 +1903,8 @@ Levi 1936/1933 → Amram 1663 = 273/270
 Kohath 1799/1796 → Moses 1526 = 273/270
 ```
 
+The 273-year spans start on the integer Aaron line and end on the Moses line. The 270-year spans stay on the Moses line. Keeping the integer Aaron position at both ends likewise gives 1936 − 1666 = 270 and 1799 − 1529 = 270.
+
 The branch crossing also transforms Levi’s ordinary `137` into two Jacobean `70`s:
 
 ```text
@@ -2092,7 +2065,7 @@ The author’s interpretation is that scribal ingenuity and mathematical structu
 
 > Terah, Abraham, and Sarah govern the heptadic approach to the birth and first forty-year phase of the seventh Abrahamic generation; Ishmael, Isaac, Jacob, Joseph, and Levi govern its internal `147/161/175` structure and its Exodus–Conquest completion. Jacob’s `147` then enlarges at `10x` to the `1470` birth-to-restoration span, while the census scalar resolves as `588000 = 400 × 1470`. The same `1260` carrier translates `[1866,1796]` to `[606,536]`, and File_59’s half-week bridge refactors as `458640 = 637 × 720`, joining Abraham-to-Aaron and Abraham-to-Exodus spans. The decimal values supply scale; the heptadic values supply the cadence of completion; `70 = 7 × 10` is their principal clutch.
 
-# Appendix A. Levi chronology reference table
+## Appendix A. Levi chronology reference table
 
 | State | Levi birth / opening | Levi death / close | Lifespan | Principal lock |
 |---|---:|---:|---:|---|
@@ -2102,7 +2075,7 @@ The author’s interpretation is that scribal ingenuity and mathematical structu
 | Cumulative Moses/Nisan | `1933 BC` | `1796 BC` | `137` | `1933 → 1663 = 270` |
 | Cumulative Aaron/Tishri exact | `1936.5 BC` | `1799.5 BC` | `137` | phase branch; whole-year shorthand `1936/1799` |
 
-# Appendix B. Principal arithmetic ledger
+## Appendix B. Principal arithmetic ledger
 
 | ID | Equation | State | Status |
 |---|---|---|---|
@@ -2167,7 +2140,7 @@ The author’s interpretation is that scribal ingenuity and mathematical structu
 | A59 | `2083.5 − 1446.5 = 637` | cumulative Jacob–Exodus phase state | arithmetic fact |
 | A60 | `1446 − 536 = 910 = 13 × 70` | Exodus-to-return scale | arithmetic fact |
 
-# Appendix C. Phase-resolved Mirror ledger
+## Appendix C. Phase-resolved Mirror ledger
 
 | Source component | Target component | Civil span |
 |---|---|---:|
@@ -2180,9 +2153,9 @@ The author’s interpretation is that scribal ingenuity and mathematical structu
 | `2436t BC` | `AD 2165t` | `2436 + 2165 − 1 = 4600` |
 | `2435n BC` | `AD 2166n` | `2435 + 2166 − 1 = 4600` |
 
-# Appendix D. Local terminology
+## Appendix D. Local terminology
 
-## D.1 Palindromic Curse
+### D.1 Palindromic Curse
 
 Author-defined label for `131`, read as the `13` curse motif in a reversible palindromic display and used in:
 
@@ -2193,7 +2166,7 @@ Author-defined label for `131`, read as the `13` curse motif in a reversible pal
 
 The label reflects the recurring `13` curse motif in palindromic form. It is symbolic terminology, not standard mathematical nomenclature.
 
-## D.2 Palindromic Blessing
+### D.2 Palindromic Blessing
 
 Author-defined counterpart:
 
@@ -2211,47 +2184,16 @@ File_59 carries the tenfold Levi-boundary form:
 
 The digits `3` and `7` are treated as biblically complete / perfect symbols. This is not the technical number-theory use of “perfect number.”
 
-# Appendix E. Reciprocal routing retained from the prior Finalization
+## Appendix E. Related studies
 
-The following bounded updates were completed for the July 19 Final source and remain valid:
+File_59 controls the census figures and calendar identities. Here `458640 = 637 × 720` and the translation of `1866/1796 BC` by `1260` years to `606/536 BC` provide the chronological comparison. File_22 controls the cumulative Abraham–Moses line, including the `1796 BC` member. File_29 explains the `13/7` reconciliation in `299 + 161 = 460`.
 
-1. `File_59` points to File_60 as the independent regular, localized, Mirror, and cumulative chronological warrant for the `161/299/460` grammar underlying `579600`. File_59 remains controlling for census derivation.
-2. `File_22` points to File_60’s use of cumulative Abraham and the doubled Levitical `270/273` spans. File_22 remains controlling for cumulative harmonic architecture.
-3. `File_29` identifies `299 + 161 = 460` as a chronological embodiment of the `13/7` Reconciliation Fractal. File_29 remains controlling for the theological meaning of the `7/13` weave.
-4. State Vocabulary Register v1.29 registers the original File_60 states, operator boundaries, claim split, and ten original Machine Guards at Part D §D.24.
-5. Restart Capsule v11.28 routes the original File_60 and Register §D.24 without promoting any transformed or Mirror coordinate to the Primary anchors inventory.
-6. The Style Guide’s historical active-companion pointer at the prior Finalization remained Register v1.29 and Capsule v11.28.
-7. Corrected Final File_61 now carries the bounded `H7/T14`, Joseph-inheritance, and fixed-Joshua `216` theorem while retaining File_60 as the parent `147/161/175` synthesis.
-8. Final File_62 now points back to File_60 as controller of the full-scale `161 × 25/23 = 175` relation; File_60 points forward only to File_62's half-scale `80.5 × 25/23 = 87.5` application. Current routing is registered at State Vocabulary Register v1.31 §§D.24–D.26 and Restart Capsule v11.30.
+File_61 controls the cumulative `H7/T14`, Joseph’s inheritance and Joshua’s fixed `216` comparison. File_62 develops the half-clutch application. File_60 supplies the full-scale `161 × 25/23 = 175` relation. The proposed scribal reading applies narrowly to `161 × 3600`. The `1470 × 400` and `637 × 720` comparisons remain structural or providential without direct source-critical evidence.
 
-No File_04 amendment was required for the prior Finalization; File_60 cites the localized `−33` state by dependency and preserves File_04’s control boundary.
+## Appendix F. Limits of the localized family comparison
 
-# Appendix F. Replacement-amendment routing status
+Under File_04 and Register §D.44.1 the localized `−33` comparison extends from Terah through Levi, including `2203→1998` and `2263→2058`. Extension to Noah or Adam remains exploratory. The `2133 BC` output remains unassigned to a sibling. The `2106 BC` position is only a candidate for Nahor.
 
-The July 21 replacement adds new File_60-local states and Machine Guards. The File_62 reciprocal pointer is now complete. The following broader bounded cross-file actions remain recommended rather than claimed as completed:
+## Scope of the argument
 
-1. register the direct `147` lattice, Joseph double-`147`, bilateral `175`, outer patriarchal approach, Jacob `1470`, Covenant–Babylon `1260`, and `458640 = 637 × 720` states in the next State Vocabulary Register edition;
-2. route those states through the next Restart Capsule edition without promoting transformed or cross-modal coordinates to Primary anchors;
-3. add a bounded File_59 reciprocal pointer for `458640 = 637 × 720` and the `[1866,1796] − 1260 = [606,536]` chronological warrant, while preserving File_59 as census controller;
-4. add an optional File_22 pointer identifying `1796 BC` as the cumulative source member of the `1260` bridge;
-5. **resolved September 2026:** the author formally broadened the operative localized family field one generation upstream to Terah. The bounded Terah-through-Levi scope and the `2203→1998` / `2263→2058` states are now active; global Noah/Adam `−33` remains exploratory.
-
-# Revision Log
-
-- File: `File_60`
-- Original Finalization date: July 19 2026
-- Replacement-amendment date: July 21 2026
-- File_62 reciprocal-routing date: July 23 2026
-- Style Guide version: v2.5
-- Project Procedures version: v3.5
-- Historical replacement baseline: Restart Capsule v11.28; State Vocabulary Register v1.29
-- Current reciprocal-routing controls: Restart Capsule v11.30; State Vocabulary Register v1.31
-- Prior verification retained: Pass 2 `168/168`; post-final pressure test `342/342`
-- Replacement verification: `175/175` focused checks PASS; `15/15` Markdown tables structurally valid; original `19/19` Machine Guards present and unique; `A01–A60` contiguous; code fences balanced; no full new post-final pressure test claimed
-- File_62 reciprocal-routing verification: bounded pointer and dependency-state diff checked; `20/20` current Machine Guards present and unique; arithmetic ledger `A01–A60` unchanged; no new full pressure test claimed
-- Replacement scope: direct `147` lattice; `77 | 70 | 77` overlap; Joseph `294`; bilateral `175 + 175`; Levi `161/336/343` calibration; Terah–Abraham–Sarah heptadic approach; Noah–Terah epoch-head note; Jacob `1470`; `588000 = 1470 × 400`; second-census / Babylon route; `[1866,1796] − 1260 = [606,536]`; `458640 = 637 × 720`; updated synthesis, guards, and arithmetic ledger
-- Proof-boundary result: File_59 remains controlling for census derivation; File_22 remains controlling for cumulative arithmetic; File_29 remains controlling for `7/13` theological meaning
-- Claim-status result: immediate `161 × 3600` remains the narrow plausible-scribal claim; the new `1470 × 400` and `637 × 720` forms remain structural / providential absent direct source-critical evidence
-- Control-document status: File_62 / corrected File_61 routing current at Register v1.31 and Capsule v11.30; broader July 21 File_60 replacement-local state registration remains governed by Appendix F
-- Publication status: replacement-ready canonical Markdown; no publication blocker identified
-
+Equal 137-year lives force the displacement of the two births to equal that of the deaths. The second arm uses a separate terminal choice. Each 161 expands to 175. Recalculation of A01–A60 in Appendix B, including both members of A30, A31 and A54, agrees. The factorization may support the narrow scribal proposal of §11. The Mirror and Cumulative extensions require further interpretive choices.

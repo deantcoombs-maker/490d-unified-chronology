@@ -1,23 +1,34 @@
 File: File_55
+
 Title: The Third Structure — The Moses-Node Primer across Rounded, Regular, and Cumulative Biblical Chronology
-Description: A finalized investigation of the one-third / two-thirds operator keyed to `1486 / 1446 / 1406 BC`, integrating Adamic variants, the File_23 halving funnel, the Key of 23, Moses and Joshua, the complete paired Rounded cumulative MT ledger, the restored-Cainan `320 / 280` marker-displacement pattern, node distribution, the Enosh `8640` precessional-day component display, the Enosh Moses / Christ contrast through `7200 / 8000 / 8880`, the first-Adam / Flood-Cainan / second-Adam reciprocal pivot, and the expanded SKL / Berossus Creation–Flood–terminal-juncture sample through the `±720 / mod2160` stellar-precessional rail, including the hybrid Alulim / Berossus-aligned `275766 BC` Creation node, the standard SKL Creation `10 × 25920`, `±720 → ±480`, `+30 → +20`, nested Key-of-23, and `430 / 432` dual-precessional contractions, and the `3706 / 3226 / 2746 BC` adjacent-state robustness bracket linking the Actual-MT Creation side with the Rounded cumulative Flood / Cainan side.
-Status: Final; post-final SKL / Berossus Creation–Flood–terminal-juncture amendment, hybrid-Creation clarification, standard SKL Creation rail-contraction amendment, homogeneous Actual-MT / SKL `430`-pair clarification, and adjacent-state robustness note applied; File_59 Joshua-threshold / terminal-rail comparison pointer applied and focused pressure tested July 16 2026; File_59 terminal-pair / SKL Creation counterpart-rail pointer applied and focused checked July 16 2026
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; full pressure test complete during post-equalization sampled QA; prior full pressure test, focused SKL / Berossus and hybrid-Creation verifications, standard SKL Creation rail-contraction verification, homogeneous Actual-MT / SKL `430`-pair clarification verification, and adjacent-state robustness-note verification retained; no publication blocker; focused pressure test complete July 16 2026 for the bounded File_59 Joshua-threshold / terminal-rail comparison pointer; no publication blocker; focused check complete for the bounded File_59 `2886/2856` terminal-pair and `261366/261396` counterpart-rail pointer; no publication blocker
-Register Agreement status: Checked against State_Vocabulary_Register v1.26 and Restart Capsule v11.25; bounded File_59 terminal-pair / SKL Creation counterpart-rail pointer only; no pre-existing arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed
-Control-registration status: June 27 2026 public-clean control follow-up closed in State Vocabulary Register v1.26 and Restart Capsule v11.25; no arithmetic, anchors, active modal-state logic, node-classes, operators, sign conventions, claim-status labels, theological claims, or dependency boundaries changed. Added Machine Guard [SKL ADJACENT-STATE ROBUSTNESS RESTRAINT] is a retrieval and non-collapse control for already-present §7.16.4.6 logic.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Rounded; Regular; Cumulative; Comparative; Calendar; Prophetic; Theological; SKL; Berossus; Deep Time
+
 Traditions: MT; LXX; SP by comparison; BJ / Jubilees; 1 Enoch; SKL; Berossus
+
 Canonical source: Markdown
-Primary anchors: `466566 BC`; `465846 BC`; `311526 BC`; `311046 BC`; `275766 BC`; `269286 BC`; `268566 BC`; `262836 BC`; `262806 BC`; `262116 BC`; `262086 BC`; `261396 BC`; `261366 BC`; `184326 BC`; `180006 BC`; `179526 BC`; `175706 BC`; `175686 BC`; `175226 BC`; `175206 BC`; `174746 BC`; `174726 BC`; `39486 BC`; `34566 BC`; `27366 BC`; `23526 BC`; `20886 BC`; `18726 BC`; `16166 BC`; `15686 BC`; `14496 BC`; `14466 BC`; `14406 BC`; `14036 BC`; `14006 BC`; `10146 BC`; `10126 BC`; `9826 BC`; `9806 BC`; `8956 BC`; `8886 BC`; `8606 BC`; `7106 BC`; `6466 BC`; `5896 BC`; `5546 BC`; `5436 BC`; `5431 BC`; `5296 BC`; `5046 BC`; `4856 BC`; `4836 BC`; `4396 BC`; `4326 BC`; `4296 BC`; `4266 BC`; `4236 BC`; `4196 BC`; `4166 BC`; `4136 BC`; `4116 BC`; `4114 BC`; `4106 BC`; `4026 BC`; `3706 BC`; `3606 BC`; `3226 BC`; `3206 BC`; `2936 BC`; `2906 BC`; `2886 BC`; `2856 BC`; `2826 BC`; `2746 BC`; `2426 BC`; `2406 BC`; `2226 BC`; `2166 BC`; `2116 BC`; `1986 BC`; `1946 BC`; `1926 BC`; `1878 BC`; `1876 BC`; `1866 BC`; `1756 BC`; `1666 BC`; `1576 BC`; `1526 BC`; `1486 BC`; `1466 BC`; `1446 BC`; `1426 BC`; `1406 BC`; `1366 BC`; `966 BC`; `806 BC`; `486 BC`; `6 BC`; `AD 35`
-Related files: `File_00`; `File_02`; `File_14`; `File_15`; `File_16`; `File_17`; `File_18`; `File_21`; `File_22`; `File_23`; `File_24`; `File_26`; `File_33`; `File_34`; `File_50-series`; `File_51a`; File_59; Restart Capsule v11.25; 490d Repository Style Guide v2.5; Project Procedures v3.5; State Vocabulary Register v1.26; source working record `Primer_Third_Structure_Investigation_Working_Record (4)`
-Major operators: Moses-node primer; one-third division; remaining two-thirds contraction; same-side BC subtraction; civil cross-axis span `BC + AD − 1`; `+30 Apparent Age`; `+60 Terah`; regular restored 2nd Cainan `+130`; cumulative restored 2nd Cainan `+460`; paired no-Cainan / with-Cainan marker comparison; Cainan marker displacement `+460 → +320 / +280`; `−215 Sojourn`; ordinary Key-of-23 expansions `25/23` and `70/69`; `430`-year cycle segmentation; `2300 = 2 × 1150`; `2580 = 2 × 1290 = 6 × 430`; `8640 = 24 × 360 = 120 × 72` precessional-day component display; no-Cainan Enosh `7200 = 20 × 360` to Moses' terminal year; restored-Cainan Enosh `7360 × 25/23 = 8000` to Moses' birth; SKL / Berossus imported-anchor thirding through the `1446 BC` Exodus node; SKL / Berossus `360:1` scalar; local ordered Rail-1 / Rail-2 / Rail-3 bracket `D + 720 / D / D − 720`; `2160 = 3 × 720 = 6 × 360 = 30 × 72`; `LCM(720, 3 × 360) = 2160`; exact one-of-three `mod2160` rail selection; source-rail contraction `±720 → ±480`; `mod720 → mod480`; exact selected-rail contraction `mod2160 → mod1440`; apparent-rail contraction `+30 → +20`; `720 ± 30 → 480 ± 20`; nested Key-of-23 boundaries `690 × 25/23 = 750` and `460 × 25/23 = 500`; standard SKL Creation span `262086 − 2886 = 259200 = 10 × 25920 = 720 × 360 = 600 × 432`; contracted standard span `172800 = 480 × 360 = 400 × 432`; homogeneous alternate Creation span `262116 − 4116 = 258000 = 600 × 430 = 200 × 1290`; homogeneous contracted alternate span `175226 − 3226 = 172000 = 400 × 430`; secondary Rounded marker alignment `175206 − 3206 = 172000`; adjacent-state target bracket `175706 / 175226 / 174746 → 3706 / 3226 / 2746 BC` by `172000 = 400 × 430`; `3706 − 1406 = 2300`; `2746 − 1486 = 1260`; `4106 − 3706 = 400`; standard precessional unit `72`; alternate precessional day `71⅔ = 215/3`; optional `8600 = 120 × 71⅔` comparison; `25920 → 8640 + 17280`; `19440 → 6480 + 12960`; `33120 × 25/23 = 36000`; `269286 → 180006 → 1446`; `465846 → 311046 → 1446`; `34566 + 241200 = 275766`; `275766 → 184326 → 1446`; `184326 − 2886 = 181440 = 7 × 25920`; `3606 → 2886 → 1446`; signed reverse-direction `486 → 806 → 1446`; `490 × 360 = 420²`; `500 × 360`; `30 + 20 + 30` SKL terminal-anchor corridor; lifespan halving `960 → 480 → 240 → 120`; signed reverse-direction thirding for dates later than a primer node
-Major modal states: Rounded Regular MT; Actual Regular MT; MT Year-6 / formation-of-Adam state; LXX rounded / actual comparison state; Rounded Cumulative MT Moses-line state; Actual Cumulative MT Moses-line state; complete paired Rounded cumulative no-Cainan / restored-Cainan ledger state; restored cumulative 2nd Cainan state; Cainan `320 / 280` marker-displacement state; cumulative Flood / Shem-death reciprocal-pivot state; Flood `2300 / 2580` Daniel comparison state; Enosh `8880 / 8640` new-man / gestational / precessional-day typological state; Enosh Moses / Christ contrast state; Sumerian A / SKL Short Physical thirding state; Sumerian B / SKL Long Physical thirding state; standard SKL Creation macro-thirding state; standard SKL Creation `10 × 25920` state; SKL Creation three-rail contraction state; SKL apparent `+30 → +20` marker state; SKL nested Key-of-23 boundary state; SKL Creation `430 / 432` dual-precessional state; homogeneous Actual-MT / SKL `+30` `430`-pair state; secondary Rounded `3206 BC` marker-alignment state; SKL Creation `3706 / 3226 / 2746 BC` adjacent-state robustness state; SKL Alulim / Adam four-state rail state; SKL / Berossus `±720 / mod2160` rail state; variant SKL Alulim / Adam macro-thirding state; hybrid Berossus / SKL Alulim Creation-overlay state; hybrid `275766 → 184326 → 1446` thirding state; seven-standard-precessional-year marker-to-terminal state; Berossus computational-Flood macro-thirding state; Berossus Alorus / Adam primary 18-precessional-year pair state; Berossus Alorus / Adam Rail-3 12-precessional-year thirding state; SKL terminal `30 + 20 + 30` compression state; Berossus `486 → 806 → 1446` sub-threshold reverse-thirding state; Ubara-Tutu / Noah exception state; fourth-trumpet stellar / precessional comparison state; localized apparent-age overlay; schematic halving-table state; Psalm 90 interpretive convergence state; Temple / Christ-hinge comparison state; civil cross-axis comparison state; Watchers / Flood / giant-residue typological field; logical-sample / compression boundary state; File_59 Joshua-threshold / terminal-rail comparison state; File_59 terminal-pair / SKL Creation counterpart-rail comparison state
-Major claim-status labels: textual datum; arithmetic fact; structural inference; typological reading; providential synchronization; dependency-controlled; exploratory note; appendix-only; audit note
-Revision basis: Full source working record and author discussion through the Moses-node thirds primer, paired cumulative marker ledgers, Enosh extension, SKL / Berossus Creation–Flood–terminal sample, hybrid Alulim / Berossus clarification, standard SKL Creation rail-contraction amendment, homogeneous Actual-MT / SKL `430`-pair clarification, and adjacent-state robustness note; `File_00` foundation / archive-routing precedent; listed dependency files; 490d Repository Style Guide v2.5; Restart Capsule v11.25; State Vocabulary Register v1.26; Project Procedures v3.5; prior full and focused pressure-test records; post-equalization File_55 pressure-test record; Repository_Change_Archive (non-controlling history); File_59 Final post-final pressure tested; July 16 2026 bounded File_59 Joshua-threshold / terminal-rail comparison pointer; July 16 2026 bounded File_59 terminal-pair / SKL counterpart-rail reciprocal pointer
-Current refresh note: Public-clean trust-status equalization and post-equalization File_55 pressure testing align active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.25, State_Vocabulary_Register v1.26, and Project Procedures v3.5. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. File_00 is now explicit in the header dependency and revision-basis metadata as foundation / archive-routing precedent. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive. Bounded File_59 Joshua-threshold / terminal-rail comparison pointer applied and focused pressure tested July 16 2026; no local proof-bearing arithmetic, anchor, modal-state logic, node-class, operator, sign convention, claim-status label, theological claim, or dependency boundary changed; Bounded File_59 terminal-pair / SKL Creation counterpart-rail pointer applied and focused checked July 16 2026; File_55 thirds and rail-contraction proof burden remains unchanged
+
+Revision basis: Repository_Change_Archive · File_55
 
 # File_55 — The Third Structure
+
+**Reading the study.** Sections 1.3–4 use the three stages of Moses’ life to select a whole-number third of each interval. Sections 7.15–16 extend the test to Cumulative lives and the king lists.
+
+In §7.15 the Rounded Flood in 4836 BC and restored second Cainan in 4856 BC give the same marker at 3706 BC, using 1446 and 1406 BC respectively. The restored Flood at 5296 BC uses 1486 BC and gives 4026 BC. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 File_59 cross-file comparison note:
 `File_59` cites `File_55` for the `1476/1466/1446 BC` Joshua / census-threshold context, the `2886/2856 BC` terminal-pair comparison field, the SKL terminal `3606/2886/2166 BC` rail, and the dependency-controlled Creation source rails `261366/261396 BC`. File_55 remains the controller of the Moses-node thirds primer, rail contraction, and adjacent-state robustness. File_59’s `AD 261365/261395` labels are appendix-only civil counterpart displays and do not import the thirds operator as local proof.
@@ -823,6 +834,8 @@ the LXX-to-MT gap forms its own first third, while the MT-to-Conquest span forms
 ### 4.1 Rounded Regular MT backbone
 
 The original working record began with the Rounded Regular MT chronology at Creation `4106 BC`. The principal rows are preserved below.
+
+The final three inputs retain the years of the original comparison. Jacob’s death in 1859 BC uses his 147-year lifespan. File_51a gives 1861 BC for his Rounded death after 145 years. Levi at 1919 BC and Aaron at 1529 BC likewise use whole-year references outside the Mod5 sequence.
 
 | Anchor | Input date | Primer node | Third marker | Recorded relation |
 |---|---:|---:|---:|---|
@@ -2969,7 +2982,7 @@ The `280 / 320` marker displacements are chronological year-values. Their compar
 ### 7.16 SKL and Berossus macro-thirding in the stellar / precessional field
 
 State-control note:
-This subsection does not derive the Sumerian King List or Berossus chronologies. It imports whole-year physical, rail, and computational anchors preserved by Restart Capsule v11.25 and controlled in full by `File_21`, `File_34`, `File_24`, `File_26`, and the `File_50-series`. `File_55` applies its local thirds primer and records a logical sample of the three controlling external junctures:
+This subsection does not derive the Sumerian King List or Berossus chronologies. It imports whole-year physical, rail, and computational anchors preserved by Restart Capsule and controlled in full by `File_21`, `File_34`, `File_24`, `File_26`, and the `File_50-series`. `File_55` applies its local thirds primer and records a logical sample of the three controlling external junctures:
 
 1. Creation / the first king, Alulim or Alorus as Adam-figure;
 2. the Flood;
@@ -4522,7 +4535,7 @@ The required test is to predefine the counted operations, target-number vocabula
 ### 9.1 Open arithmetic and source items
 
 - Joseph has not yet received a complete Regular / Rounded / Cumulative thirds treatment in this file.
-- Aaron’s Rounded Regular marker `1488 BC`, derived from lifespan `123 = 41 + 82`, remains without a settled interpretation.
+- Aaron’s marker from the 1529 BC integer reference `1488 BC`, derived from lifespan `123 = 41 + 82`, remains without a settled interpretation.
 - The full Actual Regular backbone has not been tabulated alongside every Rounded row.
 - The Jared `2684 BC` value is retained only as a mixed-state diagnostic; it must not be indexed as the Actual MT death coordinate (`2692 BC`) or the Rounded death coordinate (`2686 BC`).
 - The File_23 source comparison is complete: all `31` schematic rows, all `4` arithmetic checks, the `960 → 480 → 240 → 120` stage handling, and the current Shem / Peleg boundary guards agree with the supplied Final File_23. The exact source working record `Primer_Third_Structure_Investigation_Working_Record (4)` has also been independently compared against the Final File_55 source. Its load-bearing arithmetic, anchors, operators, modal distinctions, theological framing, and methodological boundary are preserved. The prior source-control hold is closed.
@@ -4546,11 +4559,9 @@ The `25/23` and `70/69` calculations in this file are ordinary whole-year Key-of
 Machine Guard [TYPOLOGY NON-SUBSTITUTION]:
 Watchers, Nephilim, Psalm 90, Revelation 8 / 12, Temple, Christ, Conquest, SKL, and Berossus interpretations explain thematic fit. They do not substitute for the stated arithmetic or source chronology.
 
-### 9.3 Control-registration closure after the standard SKL Creation amendment
+### 9.3 Standard SKL Creation states
 
-The June 22 standard SKL Creation rail-contraction, homogeneous Actual-MT / SKL `430`-pair, and adjacent-state robustness material is now registered in State Vocabulary Register v1.26 and summarized in Restart Capsule v11.25.
-
-This closure registers the following without changing File_55 arithmetic or interpretation:
+The following states and guards govern the contraction of the standard SKL Creation chronology and the adjacent-state checks.
 
 - standard SKL Creation `10 × 25920` state;
 - `mod720 → mod480` and selected `mod2160 → mod1440`;
@@ -4561,9 +4572,7 @@ This closure registers the following without changing File_55 arithmetic or inte
 - `3706 / 3226 / 2746 BC` adjacent-state robustness bracket;
 - Machine Guards [SKL CREATION RAIL CONTRACTION], [SKL `+30 → +20` KEY-OF-23 BOUNDARY], [SKL CREATION `430 / 432` CROSS-STATE], and [SKL ADJACENT-STATE ROBUSTNESS RESTRAINT].
 
-No arithmetic replacement is required in `File_34`, `File_21`, or `File_24`. Their existing `360:1`, `+720`, `+30`, `259200`, and terminal-anchor controls remain the imported source states. `File_55` controls only the local thirding application and marker interpretation.
-
-Repository_Change_Archive still should receive the historical public-clean and control-registration records when the active Archive source is supplied.
+Files 34, 21 and 24 supply the `360:1`, `+720`, `+30`, `259200`, and terminal-anchor controls remain the imported source states. `File_55` controls only the local thirding application and marker interpretation.
 
 ## Appendix A. Master thirding ledgers
 
@@ -4641,7 +4650,7 @@ For ordinary earlier-than-node inputs, raw span, one-third amount, and remaining
 ### A.4 Imported SKL / Berossus macro-inputs
 
 Dependency note:
-These rows import their source anchors from Restart Capsule v11.25, `File_21`, `File_34`, `File_24`, `File_26`, and the `File_50-series`. The arithmetic shown here is the local `File_55` thirds application and standard Creation rail-contraction analysis only.
+These rows import their source anchors from Restart Capsule, `File_21`, `File_34`, `File_24`, `File_26`, and the `File_50-series`. The arithmetic shown here is the local `File_55` thirds application and standard Creation rail-contraction analysis only.
 
 #### A.4.1 Ordinary direct primer outputs
 
@@ -4837,12 +4846,6 @@ Shem functions through both start and death / Arphaxad-boundary coordinates (`60
 
 The main reason this appendix matters for `File_55` is not the abundance of internal mod-`120` alignments. It is that the entire schematic funnel terminates naturally in Moses’ three-forty life, which supplies the fixed thirds key used throughout the report.
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-Final, focused, and post-equalization pressure-test status is preserved in the file header. Detailed pressure-test records and post-final amendment logs are archived rather than repeated in the public file body.
+Each node represents a different remainder on division by three, so an integral third is guaranteed. All 19 rows in §4.1 and both 26-life chains in §6.3 reproduce. Counting Moses once gives 9, 7, 11 without Cainan and 11, 7, 10 with him in §7.15.3. The quarter at the middle node depends on including Adam’s +30. Section 8.9 correctly leaves the significance of individual matches open.

@@ -1,32 +1,34 @@
 File: File_67
+
 Title: The Flanking Kings of the Hezekiah Sign
-Subtitle: The Ahaziah–Athaliah `22+1=23` Fold, the Ahaz–Hezekiah–Manasseh Verbatim Chronology, and the Ramesside `480/490` Royal Field
-Status: Final; author-invoked Finalization and full post-final pressure-test baseline complete August 10 2026; bounded cumulative Creation mod-5 hub-pair amendment focused verified; State Vocabulary Register v1.39 / Restart Capsule v11.38 registration complete; seven bounded reciprocal-source replacements focused verified; Repository Change Archive v1.48 and Publication Manifest v20 release packages, raw-source index, sitemap, WordPress landing page, and publication layers prepared; no publication blocker; live deployment and external archival capture pending; bounded Final File_68 reciprocal pointer applied August 13 2026
-Finalization status: Complete August 10 2026 — temporary Draft/Pass language removed or normalized; source-state and coordinate inventories expanded; Final-local Machine Guards added for derived Ramesside coordinates and whole-year/month-ledger separation; four omitted exact companion relations integrated (`441=21²`, `1951−701=1250`, `1851−701=1150`, and `1150×25/23=1250`); bounded post-Finalization amendment adds the co-registered cumulative `14011/14006 BC` mod-5 boundary pair, its uniform `13310` translation to the central `701/696 BC` Hezekiah hub pair, the `751→696→641→586 BC = 55+55+55` terminal rail, and the `14006→586 = 13420 = 122×110` continuation without reopening the original proof spine
-Verification status: The pre-Finalization Pass 2 draft verification `208/208 PASS` is retained as source history; Finalization added four exact companion rows, giving the full post-final pressure-test baseline of `212`; the bounded cumulative Creation mod-5 hub-pair amendment and central-hub refinement add nine exact arithmetic rows, giving a current manifest inventory of `221`; the amendment received focused arithmetic, state-firewall, Machine-Guard, Markdown-structure, dependency, and publication-clean verification; no second full-file pressure test is claimed
-Pressure-test status: Prior full post-final pressure test complete August 10 2026 and retained for the unchanged baseline — `212/212` arithmetic, `116/116` formal invariants, and `14/14` targeted dependency assertions PASS. The bounded cumulative Creation mod-5 hub-pair amendment and central-hub refinement received focused verification: nine new arithmetic rows PASS; the co-registration/state firewall, Machine Guard, tables, headings, fences, display-math balance, metadata, and publication-clean source PASS; no proof-bearing correction required; no second full-file pressure test is claimed; no publication blocker; focused reciprocal-routing verification complete August 13 2026 for the bounded File_68 pointer; no new full pressure test claimed
-Reciprocal-routing verification status: Bounded Final File_68 pointer applied and focused machine-diff, dependency, guard, and Markdown checks completed August 13 2026; no new full pressure test.
-Register Agreement status: Registered at State_Vocabulary_Register v1.39 Part D §D.31 and routed through Restart Capsule v11.38. All `21` File_67 Machine Guards are reproduced verbatim; seven reciprocal guards are registered for Files 08, 17, 22, 34, 51a, 65, and 66. No File_67 derived coordinate is promoted to the repository Primary-anchor inventory; File_22/File_51a co-registration and all parent proof burdens remain preserved; File_68 reciprocal guard registered at State Vocabulary Register v1.40 Part D §D.32 and routed through Restart Capsule v11.39; no pre-existing proof-bearing state or Primary anchor changed
-Publication-cleanup status: Public-clean Final canonical Markdown; current source incorporated into the coordinated File_67 v20 release package. State Vocabulary Register v1.39, Restart Capsule v11.38, pointer-only Style Guide v2.5 and Project Procedures v3.5 replacements, seven reciprocal source replacements, Repository Change Archive v1.48 addendum/assembler, Publication Manifest v20 CSV/XLSX, raw-source index, sitemap, landing-page source, publication snippets, checksums, and deployment audit files are prepared. No live overwrite, WordPress publication, cache purge, GitHub operation, or external archival capture is claimed.
-Source-history status: New repository file generated from the author-directed File_66 continuation discussion of August 10 2026; Finalization and full post-final pressure testing completed the same day; bounded cumulative mod-5 hub-pair amendment integrated after the baseline pressure test
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Regular; Comparative; Prophetic; Calendar; Theological
+
 Traditions: MT Hebrew Bible; Kings / Chronicles regnal traditions; Isaiah; subordinate Ramesside comparison; SKL and Berossus by appendix dependency; NT / Christological comparison by appendix
+
 Canonical source: Markdown
-Classification: Chronological Synthesis / Verbatim Royal Ledger / Applied Hezekiah-Sign Extension
-UUID: PROTOCOL_FLANKING_KINGS_HEZEKIAH_SIGN
-Primary textual corpus: Genesis 12–25 and 41–49; Exodus 3–40; Numbers 18; Joshua 24; 1 Kings 6, 8, 11, and 14; 2 Kings 8, 11, 16, 18–21, and 24–25; 1–2 Chronicles, especially 2 Chronicles 21–22, 28–33, and 36; Isaiah 7–8 and 36–39; Jeremiah 25 and 52; Daniel 9; Revelation 11–12 by appendix comparison
-Primary dependency-controlled and inherited anchors: 3901 BC; 2091 BC; 1951 BC; 1876 BC; 1826 BC; 1776 BC; 1526 BC; 1496 BC; 1476 BC; 1446 BC; 1445 BC; 1406 BC; 1261 BC; 1231 BC; 1191 BC; 1016 BC; 980 BC; 967/966 BC; 930 BC; 886n BC; 885n BC; 801 BC; 701 BC; 686 BC; 606/605 BC; 587/586 BC; 537/536 BC; 486 BC; co-registered cumulative Creation mod-5 boundary pair `14011/14006 BC`
-Local Verbatim/Schematic coordinates: Rehoboam birth label `1021 BC`; Ahaziah birth label `908 BC`; Ahaz birth label `761 BC`; Hezekiah birth label `750 BC`; Hezekiah accession `725 BC`; Hezekiah sign `711 BC`; Manasseh birth label `708 BC`; Hezekiah death / Manasseh accession seam `696 BC`; Manasseh terminal boundary `641 BC`; Amon birth label `663 BC`; Josiah death boundary `608 BC`; Zedekiah birth label `618 BC`; Zedekiah accession `597 BC`; Jerusalem boundary `586 BC`
-Actual/Historical comparison coordinates: Rehoboam birth label `971 BC` by comparison; Ahaz approximately `755 BC` under the co-regency age placement or `752 BC` under the simplified sole-accession chart; Ahaz co-regency approximately `735 BC`, sole accession `732/731 BC`, terminal `715 BC`; Hezekiah birth `740 BC`, co-regency `729/728 BC`, sole accession `715 BC`, crisis `701 BC`, death `686 BC`; Manasseh birth `709/708 BC`, co-regency `697/696 BC`, death `642 BC`
-Derived comparison coordinates: Adam death member `2971 BC`; File_66-derived Isaac birth `1851 BC`; Ramesside-origin Entry member `1661 BC`; Ramesside Moses birth `1311 BC`; Moses age-40 member `1271 BC`; Ramesside-translated Tabernacle `1230 BC`; generated `1181 BC` relay; Joshua death comparison `1151 BC`; Jubilee-`50` comparison member `751 BC`; standard-precessional relay `746 BC`; 536-based Berossus Flood companion `34616 BC`
-Appendix dependency-controlled deep-time anchors: SKL Short/Long Floods `20886/27366 BC`; SKL physical terminal anchors `2906/2856 BC`; SKL `+30` rails `2936/2886 BC`; Berossus Flood `34566 BC`
-Primary values: 1; 2; 3; 5; 7; 10; 11; 12; 13; 14; 15; 20; 21; 22; 23; 25; 29; 30; 32; 33; 36; 40; 41; 49; 50; 55; 69; 70; 71⅔; 72; 77; 91; 100; 110; 115; 120; 121; 122; 125; 147; 161; 165; 175; 207; 215; 216; 240; 273; 299; 300; 322; 345; 363; 400; 430; 441; 460; 480; 483; 490; 506; 520; 529; 550; 560; 600; 605; 644; 828; 840; 860; 908; 910; 930; 1020; 1075; 1080; 1100; 1150; 1200; 1210; 1250; 1290; 1470; 1518; 1656; 1950; 2300; 2350; 2400; 2450; 3174; 3900; 6480; 13310; 13420; 19656; 26136; 33120; 33600
-Related files: File_00; File_01; File_04; File_05; File_06; File_08; File_10; File_12; File_13; File_15; File_16; File_17; File_18; File_19; File_20 by appendix dependency; File_21; File_22; File_24; File_26; File_29; File_34; File_51a; File_54; File_63; File_64; File_65; File_66; File_68
-Major operators: same-side BC subtraction; uniform translation `T_d(x)=x-d`; vector translation; symmetric rail `R_h(c)=(c+h,c,c-h)`; Priestly completion `25/23`; Prophetic completion `70/69`; Enochian completion `300/299`; Key-gain formula `23m→25m` with gain `2m`; Key-gain formula `69m→70m` with gain `m`; Jubilee `49/50`; whole-system Ramesside translation `−215`; alternate and standard precessional-day maps `n×71⅔` and `n×72`; decimal `10×` comparison; whole-year regnal execution; civil cross-axis span `BC + AD − 1` only where explicitly opened in Appendix E
-Major modal states: File_66 downstream sign-extension state; Actual/Historical comparison state; Verbatim/Schematic exact-execution state; Ahaz–Hezekiah–Manasseh flanking-kings state; righteous-center / wicked-flanks theological state; Ahaziah `22+1=23` biographical-completion state; Ahaziah `22/42` textual-control state; `886/885 BC` completed/raw head distinction; Ramesside-origin hypothesis state; primary `1446 BC` / subordinate `1231 BC` hierarchy; Ramesside `1231/1191 BC` Exodus–Conquest rail; `886–725–711` Priestly fold; `120/110/100` royal-lifespan field; Moses/Joshua `550` translation state; co-registered cumulative Creation mod-5 boundary-pair state; central `701/696 BC` five-year hub-pair state; nested dual-rail elevenfold `110→1210→13310` carrier state; triple-`55` terminal rail state; `13420=122×110` continuation state; Rehoboam first-exclusively-Judahite boundary state; Zedekiah terminal-king boundary state; fourfold `480` comparison state; Jubilee `751/750 = 50/49` pair; symmetric `50`-rail carrier; finite `1290` closure state; decimal-fractal appendix state; precessional-companion appendix state; SKL/Berossus deep-time appendix state; Christological corroboration appendix state; open Judah-continuation state
-Revision basis: 490d Repository Style Guide v2.5; Project Procedures v3.5; Restart Capsule v11.37; State_Vocabulary_Register v1.38; Final File_66 through August 8 2026; Final File_65; Final File_64; File_22 and File_51a cumulative Creation controls; controlling dependencies listed above; author-directed discussion through August 10 2026; author-invoked Finalization and post-final pressure test August 10 2026; bounded cumulative mod-5 hub-pair amendment August 10 2026; State Vocabulary Register v1.39; Restart Capsule v11.38; bounded File_67 reciprocal-source replacements; Repository Change Archive v1.48 assembly package; Publication Manifest v20; Final File_68 after the August 13 2026 Finalization refresh; State Vocabulary Register v1.40; Restart Capsule v11.39
+
+Revision basis: Repository_Change_Archive · File_67
 
 # File_67 — The Flanking Kings of the Hezekiah Sign
+
+**Reading the study.** File_67 §§2.1–3 and 4.1–3 compares the reigns on either side of Hezekiah’s sign and tests a second pattern at Ahaziah’s accession and succession.
+
+Section 2.3 uses the schematic dates 711, 708 and 696 BC to divide the fifteen years into three and twelve. In §5.6 the year 701 BC marks the historical crisis and 696 BC the schematic death. The five years between them compare two chronologies. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 *The Ahaziah–Athaliah `22+1=23` Fold, the Ahaz–Hezekiah–Manasseh Verbatim Chronology, and the Ramesside `480/490` Royal Field*
 
@@ -59,7 +61,7 @@ Revision basis: 490d Repository Style Guide v2.5; Project Procedures v3.5; Resta
 | `File_64` | Controls the lesser `1016 BC` Judges–Sanctuary Nexus and the inherited `1896/1876/1826 → 606/586/536 BC` triple-`1290` lattice. |
 | `File_65` | Controls A7/A6, the reverse Ahaziah–Athaliah `299/300` pincer, `886n/885n BC`, and the preferred comparative state boundaries. |
 | `File_66` | Immediate parent and controller of the `10`-back / `15`-forward sign engine, twin Hezekiah rails, A7 `50`, `115→125`, `185000/185150`, modulus-`11`, terminal `110`, and the Ramesside-origin hypothesis. |
-| `File_68` | Downstream Final use of File_67's finite Kings `20|50/1290` boundary, `1016/966` Temple pair, and appendix-only SKL `30×50` rectangle. File_67 retains the Verbatim/Schematic and boundary-kings proof burdens. |
+| `File_68` | Downstream Final use of File_67's finite Kings `20\|50/1290` boundary, `1016/966` Temple pair, and appendix-only SKL `30×50` rectangle. File_67 retains the Verbatim/Schematic and boundary-kings proof burdens. |
 
 ### File_68 finite `20|50` / SKL `30×50` reciprocal note
 
@@ -136,7 +138,7 @@ For vectors:
 
 \[
 T_d(x_1,x_2,\ldots,x_n)
-=
+{}={}
 (x_1-d,x_2-d,\ldots,x_n-d).
 \]
 
@@ -337,10 +339,6 @@ Appendices B–E corroborate but do not carry the principal proof. Removing them
 
 Machine Guard [FILE_67 GLOBAL JUDAH RESTRAINT]:
 File_67 does not prove that every king of Judah has been numerically resolved. Amaziah’s `25/29` remains an open clue.
-
-### 0.10 Finalization and pressure-test note
-
-The Pass 2 inventory contained `208` exact relations. Finalization integrated four omitted companion relations, producing the `212`-relation full post-final pressure-test baseline; all `212` passed together with `116/116` independently declared formal invariants. The bounded cumulative mod-5 hub-pair amendment adds nine manifest rows, giving a current manifest inventory of `221`; all nine amendment rows, the co-registration firewall, and the refined dependency routing passed focused verification. No second full-file pressure test is claimed. No pre-existing proof-bearing equation was changed.
 
 ## 1. Hezekiah between Ahaz and Manasseh
 
@@ -615,9 +613,9 @@ Therefore Hezekiah’s birth opens the tenth and final Jubilee:
 
 \[
 1191\rightarrow750\rightarrow701
-=
+{}={}
 9\times49+1\times49
-=
+{}={}
 490.
 \]
 
@@ -635,11 +633,11 @@ Therefore:
 
 \[
 1191\rightarrow708\rightarrow701
-=
+{}={}
 69\times7+1\times7
-=
+{}={}
 70\times7
-=
+{}={}
 490.
 \]
 
@@ -689,11 +687,11 @@ Therefore:
 
 \[
 3899-725
-=
+{}={}
 (24+22)\times69
-=
+{}={}
 46\times69
-=
+{}={}
 2\times23\times69.
 \]
 
@@ -800,11 +798,11 @@ Therefore:
 
 \[
 908-586
-=
+{}={}
 23+299
-=
+{}={}
 322
-=
+{}={}
 14\times23.
 \]
 
@@ -830,7 +828,7 @@ An adjacent display is:
 
 \[
 908\rightarrow885\rightarrow701\rightarrow586
-=
+{}={}
 (1|8|5)\times23.
 \]
 
@@ -961,9 +959,9 @@ Apply the Priestly Key only to the lower segment:
 
 \[
 161\times\frac{25}{23}
-=
+{}={}
 7\times25
-=
+{}={}
 175.
 \]
 
@@ -989,9 +987,9 @@ The accession route is:
 
 \[
 1231\rightarrow886\rightarrow725
-=
+{}={}
 15\times23+7\times23
-=
+{}={}
 22\times23.
 \]
 
@@ -999,13 +997,13 @@ The sign route is:
 
 \[
 1231\rightarrow886\rightarrow711
-=
+{}={}
 15\times23+7\times25
-=
+{}={}
 345+175
-=
+{}={}
 520
-=
+{}={}
 13\times40.
 \]
 
@@ -1028,7 +1026,7 @@ It admits two complementary partitions:
 
 \[
 886\rightarrow761\rightarrow586
-=
+{}={}
 125+175,
 \]
 
@@ -1036,7 +1034,7 @@ and:
 
 \[
 886\rightarrow711\rightarrow586
-=
+{}={}
 175+125.
 \]
 
@@ -1115,9 +1113,9 @@ so:
 
 \[
 761-586
-=
+{}={}
 120+55
-=
+{}={}
 175.
 \]
 
@@ -1217,7 +1215,7 @@ The Ramesside leader rail is:
 
 \[
 1311\rightarrow1261\rightarrow1191
-=
+{}={}
 50+70=120.
 \]
 
@@ -1225,7 +1223,7 @@ Uniform translation by `550` gives:
 
 \[
 T_{550}(1311, 1261, 1191)
-=
+{}={}
 (761, 711, 641).
 \]
 
@@ -1300,11 +1298,11 @@ Therefore:
 
 \[
 1191-586
-=
+{}={}
 550+55
-=
+{}={}
 605
-=
+{}={}
 11\times55.
 \]
 
@@ -1406,9 +1404,9 @@ The carrier remains:
 
 \[
 13310
-=
+{}={}
 11\times1210
-=
+{}={}
 11^2\times110,
 \]
 
@@ -1444,13 +1442,13 @@ Thus:
 \[
 \boxed{
 751\rightarrow696\rightarrow641\rightarrow586
-=
+{}={}
 55+55+55
-=
+{}={}
 165
-=
+{}={}
 3\times55
-=
+{}={}
 15\times11.
 }
 \]
@@ -1459,11 +1457,11 @@ The `14006 BC` member then continues one complete `110` beyond its `13310` landi
 
 \[
 14006-586
-=
+{}={}
 13310+110
-=
+{}={}
 13420
-=
+{}={}
 122\times110.
 \]
 
@@ -1561,6 +1559,8 @@ The Minimum Year-6/Adam state is `3901 BC`. Adam’s `930`-year lifespan gives t
 3901-2971=930.
 \]
 
+Here 3901n BC opens Year 6 in the shorter MT chronology. Section 3.4 uses the traditional date 3899 BC for the literal week. Their two years of separation are already included in the choice of date.
+
 Then:
 
 \[
@@ -1580,7 +1580,7 @@ Therefore:
 \[
 \boxed{
 3901\rightarrow2971\rightarrow1951\rightarrow1021\rightarrow1
-=
+{}={}
 930|1020|930|1020.
 }
 \]
@@ -1590,7 +1590,7 @@ The first three-node rail translates by `1950` into the second:
 \[
 \boxed{
 T_{1950}(3901, 2971, 1951)
-=
+{}={}
 (1951, 1021, 1).
 }
 \]
@@ -1665,9 +1665,9 @@ Apply the Prophetic Key:
 
 \[
 828\times\frac{70}{69}
-=
+{}={}
 12\times70
-=
+{}={}
 840.
 \]
 
@@ -1710,11 +1710,11 @@ Therefore:
 \[
 \boxed{
 1446\rightarrow606\rightarrow536
-=
+{}={}
 12\times70+1\times70
-=
+{}={}
 13\times70
-=
+{}={}
 910.
 }
 \]
@@ -1737,9 +1737,9 @@ Apply the Priestly Key:
 
 \[
 115\times\frac{25}{23}
-=
+{}={}
 125
-=
+{}={}
 5\times25.
 \]
 
@@ -1816,7 +1816,7 @@ Thus:
 
 The Ramesside result does not make `1231→966` equal `480`. It shows that the `480` measure survives on a translated Hezekiah-sign rail.
 
-### 7.3 The `751/750 = 50/49` Jubilee pair
+### 7.3 The 50 and 49 years from 751 and 750 BC to 701 BC
 
 From the Actual/Historical hinge:
 
@@ -1867,7 +1867,7 @@ The adjusted/SP and localized Jacob field gives:
 1876\rightarrow1826\rightarrow1776=50+50=100.
 \]
 
-Define:
+Here `R` places dates 50 years to either side of the stated center. The center remains fixed.
 
 \[
 R_{50}(1826)=(1876, 1826, 1776),
@@ -1951,7 +1951,7 @@ File_64/File_65 already control:
 
 \[
 1896\rightarrow1876\rightarrow1826
-=
+{}={}
 20+50,
 \]
 
@@ -1972,7 +1972,7 @@ Thus the combined corridor is:
 \[
 \boxed{
 (1896, 1876, 1826, 1776)-1290
-=
+{}={}
 (606, 586, 536, 486).
 }
 \]
@@ -2035,7 +2035,7 @@ Therefore:
 \[
 \boxed{
 1526\rightarrow1496\rightarrow1486\rightarrow1476\rightarrow1446
-=
+{}={}
 30+10+10+30.
 }
 \]
@@ -2164,7 +2164,7 @@ The remainder belongs to a later full-corpus Judah audit.
 
 ## Appendix A — Compact executed arithmetic manifest
 
-The full post-final pressure-test baseline contains `212` executable arithmetic relations: the `208` Pass 2 rows plus four Finalization-completion rows, all `212/212 PASS`. The bounded cumulative mod-5 hub-pair amendment adds nine manifest rows (`F6a–F6i`), all `9/9` focused PASS, giving a current manifest inventory of `221`. The following table retains the proof-bearing main-body rows. Appendix-only baseline rows remain in the original pressure-test report.
+The arithmetic inventory covers `221` relations, including the nine cumulative Mod5 comparisons in `F6a–F6i`. The table below contains the main proof rows. Appendix-only baseline rows remain in the original pressure-test report.
 
 ### A.1 Verbatim royal field
 
@@ -2411,7 +2411,7 @@ The localized Jacob rail gives:
 
 \[
 1896\rightarrow1876\rightarrow1826
-=
+{}={}
 20+50=70.
 \]
 
@@ -2609,7 +2609,7 @@ Using File_12’s true-solar reference:
 
 \[
 506\times365.2422
-=
+{}={}
 184812.5532\text{ days},
 \]
 
@@ -2617,7 +2617,7 @@ while:
 
 \[
 550\times336
-=
+{}={}
 184800\text{ days}.
 \]
 
@@ -2725,17 +2725,17 @@ Its distances from the SKL Floods are:
 
 \[
 34566-20886
-=
+{}={}
 13680
-=
+{}={}
 38\times360,
 \]
 
 \[
 34566-27366
-=
+{}={}
 7200
-=
+{}={}
 20\times360.
 \]
 
@@ -2794,11 +2794,11 @@ Now:
 
 \[
 33120
-=
+{}={}
 92\times360
-=
+{}={}
 69\times480
-=
+{}={}
 23\times1440.
 \]
 
@@ -2828,9 +2828,9 @@ Apply the Prophetic Key:
 
 \[
 33120\times\frac{70}{69}
-=
+{}={}
 33600
-=
+{}={}
 70\times480.
 \]
 
@@ -2884,13 +2884,13 @@ The SKL Long Flood gives:
 
 \[
 27366-1230
-=
+{}={}
 26136
-=
+{}={}
 363\times72
-=
+{}={}
 121\times216
-=
+{}={}
 66\times6\times66.
 \]
 
@@ -2898,11 +2898,11 @@ The SKL Short Flood gives:
 
 \[
 20886-1230
-=
+{}={}
 19656
-=
+{}={}
 273\times72
-=
+{}={}
 91\times216.
 \]
 
@@ -2930,6 +2930,8 @@ under the civil cross-axis convention.
 
 The fuller phase-resolved comparison uses the Ramesside Burning-Bush/plague-opening horizon and the preferred `AD 33n` Passion field by File_13 dependency. File_67 does not use either Christological result to prove the Judah chronology.
 
+File_22 places the call at 1447t BC, half a year before the Exodus at 1446n BC. Applying the same 215 years as in §3.1 gives 1232t BC and 1231n BC. From 1232t BC to AD 33n the interval is 1263.5 years. The 1260 above uses 1231n BC and AD 30n.
+
 ### E.2 Joshua and the traditional `1 BC` hinge
 
 The subordinate Joshua birth is:
@@ -2945,6 +2947,8 @@ Under the traditional `1 BC` conception/Nativity phase member:
 \]
 
 Thus Joshua’s Ramesside birth stands exactly `1260` years before the traditional BC-side Christological hinge.
+
+The 1260 compares whole years. At seasonal precision, File_78 distinguishes conception at 1n BC, birth at 1t BC and naming at AD 1n in the later sequence. From 1261n BC the first two intervals are 1260 and 1260.5 years respectively.
 
 ### E.3 The third-day solar-sign pattern
 
@@ -2987,37 +2991,6 @@ A later corpus-wide audit should predeclare:
 
 Until that audit is executed, File_67’s proof remains bounded to the kings and corridors explicitly demonstrated here.
 
-## Revision Log
+## Scope of the argument
 
-| Date | Stage | Result |
-|---|---|---|
-| August 10 2026 | Pass 1 — Unified drafting | Generated the complete File_67 source from the author-directed File_66 continuation discussion; established the flanking-kings, boundary-kings, `480/490`, `120/110/100`, `215/50`, and appendix structures. |
-| August 10 2026 | Pass 2 — Draft verification | Independently re-executed `208/208` arithmetic relations and verified the draft’s tables, headings, Machine Guards, fences, number formatting, and principal state firewalls. |
-| August 10 2026 | Author-invoked Finalization | Set `Status: Final`; removed temporary Draft/Pass language; expanded coordinate and deep-time inventories; added two Final-local Machine Guards; integrated four omitted exact companion relations without altering any prior result. |
-| August 10 2026 | Full post-final pressure test | Re-executed `212/212` arithmetic rows and `116/116` formal invariants; audited Finalization diff, source-state boundaries, dependencies, Machine Guards, Markdown structure, Hebrew/English quotation pairing, and publication cleanliness; no proof-bearing correction required. |
-| August 10 2026 | Bounded post-final cumulative Creation mod-5 hub-pair amendment | Added the co-registered `T_{13310}(14011,14006)=(701,696)` hub-pair translation, explicitly placed it on the inner `5` of the `10\|5\|10` Hezekiah field, added the `751→696→641→586 = 55+55+55` and `14006→586 = 13420 = 122×110` terminal realizations, one state Machine Guard, and nine arithmetic-manifest rows; focused verification complete; prior full pressure-test baseline retained. |
-
-## Unresolved issues and deferred work
-
-- The historical priority of `1231 BC` over the canonical `1446 BC` Exodus remains the author-proposed File_66/File_67 Ramesside-origin hypothesis; 1 Kings 6:1 remains its principal source-critical counterweight.
-- File_67 does not prove a complete numerical resolution of every Judahite king. Amaziah’s `25/29` pair remains an open continuation clue.
-- File_67-specific vocabulary and all `21` Machine Guards are registered at State Vocabulary Register v1.39 §D.31 and routed through Restart Capsule v11.38.
-- Reciprocal-source review and seven bounded reciprocal replacements are complete. Repository Change Archive v1.48, Publication Manifest v20, index, landing-page, sitemap, and release artifacts are prepared; live publication and external archival capture remain external operations.
-
-## Reciprocal-routing and release status
-
-The bounded reciprocal-routing pass is complete.
-
-1. `File_66` registers File_67 as the downstream controller of the flanking-kings extension, including the `3+12=15` Manasseh partition, Ahaziah `22+1=23`, the co-registered cumulative mod-5 `T_{13310}(14011,14006)=(701,696)` hub pair, the royal `120/110/100` field, and the translated `480` comparisons. File_66 retains control of the Dial sign engine, A7 ledger, statistics, `185000/185150`, and Ramesside-origin hypothesis.
-2. `File_65` registers the `908 BC` derived birth label and the `886/885 BC` completed/raw heads while retaining control of A7/A6 and the reverse Judah pincer.
-3. Files 08, 17, 22, 34, and 51a register only the exact File_67 applications of their inherited chronology, Key-family, cumulative, SKL/Berossus, and Rounded controls.
-
-State Vocabulary Register v1.39 §D.31 and Restart Capsule v11.38 route the current File_67 state. Repository Change Archive v1.48 and Publication Manifest v20 assembly/publication artifacts are prepared. No live raw-source overwrite, WordPress publication, cache purge, GitHub operation, or external archival capture is claimed.
-
-## Release-control note — August 10 2026
-
-- Register / Capsule: v1.39 / v11.38 complete.
-- Reciprocal sources: Files 08/17/22/34/51a/65/66 bounded replacements complete and focused verified.
-- Archive / Manifest: v1.48 addendum/assembler and v20 full CSV/XLSX + patch package prepared.
-- Index / publication: raw-source index, sitemap, File_67 landing page, landing-index link, manifest-page update, deployment runbook, and external-capture list prepared.
-- Live deployment and external preservation: pending external operation.
+Sections 4.1–2 use the Kings age of 22 with one year of rule. The Chronicler’s 42 exceeds the father’s implied 40 at death. That supports the choice of 22 for the biography, while the explanation of how 42 arose is a textual judgment. The common shift of 13310 in §5.6 preserves the original gap of five. The two resulting dates therefore represent one comparison. Section 7.2 retains 480 in four settings. The proposed Exodus at 1231 BC still gives only 265 to 966 BC. The resemblance to Amaziah in Appendix F remains a suggestion.

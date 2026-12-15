@@ -1,34 +1,34 @@
 File: File_64
+
 Title: The Jephthah–Judges Sanctuary Nexus
-Subtitle: The `300/299` East-Jordan Key, the `430/450/490` Duration Ledgers, and the Lesser `1016 BC` Jerusalem Nexus
-Status: Final; full post-final pressure tested July 27 2026; author-invoked substantive `1876/1016 BC` Nexus amendment Finalized; independent Verification Pass and bounded Jacob–Temple paired-`930` reverification retained; bounded Final File_65 reciprocal pointer applied August 3 2026; bounded Final File_68 reciprocal pointer applied August 13 2026
-Finalization status: Complete July 27 2026 by explicit author instruction — the substantive amendment is integrated as the public-clean Final source; the original Judges duration proof spine remains protected; §§8–10 and Appendices C–D carry the approved Nexus, Jacob–Daniel, dual-monarchy, triple-`460`, census-palindrome, Flood-corroboration, and paired-`930` synthesis
-Verification status: Complete July 27 2026 — independent Verification Pass refreshed after the bounded Jacob–Temple paired-`930` refinement; prior Appendix C rows `108/108` retained exactly; new rows `8/8` PASS; new visible arithmetic `19/19` PASS; `54/54` Markdown tables structurally valid; `50/50` Machine Guards present and unique; `678/678` code-fence markers balanced; `149/149` headings structurally valid; prior `16/16` protected baseline blocks remain exact; source-state and Hebrew/English checks PASS; no proof-bearing arithmetic correction required
-Pressure-test status: Complete July 27 2026 — core substantive run `3076/3076` PASS; final trust-status closure run `3078/3078` PASS; all `116` Appendix C rows and `190` atomic Appendix C operations recomputed; `318` parseable body arithmetic displays checked, including the explicitly rejected `14036 → 1406 = 12600` non-route; all eighteen Judges duration rows and running totals reverified; `54/54` Markdown tables and all `714` table rows structurally valid; `50/50` Machine Guards present and unique; `337/337` fenced blocks paired; `149/149` pre-test headings structurally valid; `67/67` protected baseline sections exact; Hebrew source text and adjacent English translation checks PASS; dependency, claim-status, cross-reference, inventory, and publication-clean checks PASS; no proof-bearing correction required; no publication blocker. Bounded File_65 pointer received focused diff, guard, dependency, and Markdown checks only; no new full pressure test and no File_65 pressure-tested status claimed; focused reciprocal-routing verification complete August 13 2026 for the bounded File_68 pointer; no new full pressure test claimed
-Reciprocal-routing verification status: Final File_65 pointer applied August 3 2026 and focused machine-diff checked; no new full pressure test; bounded Final File_68 pointer applied and focused machine-diff, dependency, guard, and Markdown checks completed August 13 2026; no new full pressure test
-Register Agreement status: The original File_64 states and Machine Guards remain registered at State Vocabulary Register v1.34 Part D §D.28 and routed through Restart Capsule v11.33. The July 27 amendment remains controlled by Final File_64 itself. The exact File_65 reciprocal guard is registered at State Vocabulary Register v1.36 Part D §D.29 and routed through Restart Capsule v11.35. No existing File_64 state, Primary anchor, operator, claim-status label, theological claim, or dependency boundary is redefined; File_68 reciprocal guard registered at State Vocabulary Register v1.40 Part D §D.32 and routed through Restart Capsule v11.39; no pre-existing proof-bearing state or Primary anchor changed
-Publication-cleanup status: Public-clean Final canonical Markdown; full July 27 2026 post-final pressure test retained; August 3 2026 control and publication package prepared; no live publication or new post-final pressure test is claimed.
-Source-history status: Original File_64 generated from the July 26 2026 Jephthah / Judges discussion; current post-final amendment generated from the author-directed `1876/1016 BC` Nexus discussion through July 27 2026
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Regular; Cumulative by appendix; Comparative; Calendar; Prophetic; Theological
+
 Traditions: MT; LXX localized comparison; Hebrew Bible; biblical Judges / Samuel / Kings; Enochian comparison; NT / Acts by canonical comparison; Roman imperial history by providential comparison
+
 Canonical source: Markdown
-Classification: Applied List–Chronology / Judges Duration Ledger / Sanctuary Reconciliation
-UUID: PROTOCOL_JEPHTHAH_JUDGES_SANCTUARY_NEXUS
-Primary textual corpus: Genesis 2:21–24; Genesis 5:5; Genesis 9:28; Genesis 11:10–11; Genesis 28–33; Genesis 46–49, especially Genesis 49:1; Numbers 1:3 and 26:2 by threshold comparison; Numbers 21; Deuteronomy 2–3; Joshua 11; Joshua 24; Judges 3:8–16:31, especially Judges 11:12–28 and Judges 12:7–15; Judges 17–21; 1 Samuel 1–7 and 16–17; 2 Samuel 5 and 21; 1 Kings 6–7, 11–12; 1 Chronicles 20; 2 Kings 17 and 25; Jeremiah 25:11–12; Jeremiah 29:10; Jeremiah 43; Ezra 1–3; Ezekiel 4:4–6 by day-year comparison; Daniel 1; Daniel 8 by outer-span comparison; Daniel 9–10; Daniel 12:11–13; Acts 13:21 by canonical comparison
-Primary dependency-controlled anchors: 2516 BC; 2456 BC; 2396 BC; 2166 BC; 2151 BC; 2091 BC; 2031 BC; 2016 BC; 2006 BC; 1936 BC; 1929 BC; 1909 BC; 1896 BC; 1876 BC; 1859 BC; 1846 BC; 1826 BC; 1816 BC; 1661 BC; 1476 BC; 1446 BC; 1407t/1406n BC; 1400n–1399n BC; 1366 BC; 1296 BC; 1231 BC; 1191 BC; 1010t/n BC; 1003 BC by rounded whole-year comparison; 967/966 BC; 930t/n BC; 722t/721n BC; 606/605 BC; 587/586 BC; 537/536 BC; 801 BC by dependency-controlled comparison
-Local schematic coordinates: 1107 BC; 1106 BC; 1101 BC; 1094 BC; 1084 BC; 1076 BC; 1056 BC; 1046 BC; 1036 BC; 1017 BC; 1016 BC; 999 BC; 996 BC; 992 BC; 979 BC; 976 BC; approximately 963t/n BC; 956 BC
-Amendment-derived comparison coordinates: 1922 BC; 1889 BC; 1466 BC; 1426 BC; 1396 BC; 1056 BC; 1046 BC; 999 BC; 992 BC; 979 BC; 963t/n BC; 959 BC; 896 BC by non-active fixed-head expansion; 861 BC; 801 BC; 741 BC
-Construction comparison coordinates: schematic `1016/996 BC`; historical-rounded `966/959/946 BC`; Northern lesser-variant `999/992/979 BC` Temple–palace sequence
-Providential comparison terminal: AD 135
-Appendix-phase coordinates: 1296t/1295n BC; 1108t/1107n BC; 1107t/1106n BC; proposed 14036t/14035n BC; `963n/963t BC`; `722t/721n BC`
-Primary values: 3; 6; 7; 8; 10; 13; 17; 18; 19; 20; 22; 23; 30; 31; 33; 39; 40; 45; 50; 60; 69; 70; 80; 90; 91; 111; 120; 147; 215; 241.5; 279; 280; 299; 300; 301; 330; 350; 370; 390; 391; 400; 410; 411; 430; 450; 460; 470; 480; 490; 500; 645; 720; 827; 860; 893; 910; 930; 980; 1000; 1150; 1260; 1290; 1335; 1380; 1400; 1440; 1500; 2300; 12600; 12740; 12900
-Related files: File_00; File_01; File_04; File_05; File_06; File_08; File_09; File_10; File_11; File_12; File_14; File_15; File_16; File_17; File_18; File_19; File_21; File_22; File_29; File_51a; File_57; File_58; File_59; File_63; Restart Capsule v11.33; State Vocabulary Register v1.34; 490d Repository Style Guide v2.5; Project Procedures v3.5; File_65; File_68
-Major operators: same-side BC subtraction; civil cross-axis span `BC + AD − 1`; source-order duration ledger; category-partition ledger; parallel category projection; declared category-major sequence; displayed-year sufficiency; one-use duration rule; Enochian completion `300/299`; Prophetic expansion `70/69`; wilderness `40` prefix; derived Joshua post-Conquest `40` overlay; completed-boundary transfer; three-position final-module placement; canonical `40 + 20` recapitulation; schematic royal `40 + 40 + 40`; Temple / palace `7 + 13 = 20`; paired Jacob / construction `7 + 13` three-node rail; uniform same-side `930` translation; `7/13` factorization; Kings of Judah dual-ledger `+50`; localized LXX Jacob translation `−33`; propagated `+60` comparison state; uniform same-side `430` and `860` translations; triple-`430` lattice; Israel literal-reign back-projection; alternative single-`33` routes; same-side Exodus complement `R₁₄₄₆(x) = 2892 − x` as appendix audit notation only; triple-`460` ladder; age-`20` threshold projection; `10x` scale-state
-Major modal states: historical-theological Judges chronology; compositional-theological duration ledger; source-order duration state; category-partition state; Jephthah east-Jordan `300` state; west-Jordan `299` state; `1107 BC` speech/accession state; `1106 BC` completed-boundary companion; post-Jephthah `91` state; complete Judges `410` state; explicit `450` state; Joshua-extended `490` state; three-position `1016 BC` state; First Samuel `40 + 20` recapitulation state; schematic royal `120` state; Judges-epilogue negative-sanctuary state; anchored schematic-ledger state; great `1876 BC` Genesis Nexus; lesser `1016 BC` Judges–Sanctuary Nexus; Triple-`430` state; standard Jacob final-`70` state; localized LXX `−33` Jacob final-`70` state; Jacob–sanctuary–restoration triple-`430` lattice state; Jacob–Daniel last-days closure state; Babylon `70/69 → 70` state; Cainan–Terah twin-`60` rail state; translated Judges twin-`60` state; central `40–20–430–430–20–40` palindrome state; historical `967/966 BC` Temple state; schematic `1016/996 BC` Temple–palace state; historical-rounded `966/946 BC` Temple–palace state; Kings of Judah principal `+50` state; Kings of Israel lesser `+33` state; Jacob–Temple paired-`930` construction state; Bethel–Adam sleep / wife typology state; land-rest / Joshua double-`400` Temple state; crossed Jacob–Temple double-`430` state; Joshua-centered triple-`460` state; Exodus-centered same-side radius-matrix state; dual census–Judges palindrome state; Flood-Gear `1016 BC` corroboration state; Joshua–David `460` state; appendix-only `111/299` parallel-projection state; providential `1150 + 1150 = 2300` state
-Major claim-status labels: textual datum; source-retained chronology datum; arithmetic fact; structural inference; plausible scribal-design hypothesis; typological reading; literary-theological synthesis; providential synchronization; dependency-controlled; appendix-only; exploratory note; audit note
-Revision basis: author-approved File_64 amendment strategy; completed Pass 0 amendment manifest; completed Unified Revision Pass and independent Verification Pass of July 27 2026; bounded Jacob–Temple paired-`930`, Bethel–Adam typology, and double-`400` refinement independently reverified; author-invoked Finalization and full post-final pressure test July 27 2026; author-directed `1876/1016 BC`, Jacob–Daniel, localized-LXX `−33`, Cainan–Terah, dual-monarchy, triple-`460`, census-palindrome, Flood-Gear, and Jacob–Temple construction discussion through July 27 2026; original July 26 2026 Final source, independent Verification, and full post-final pressure test retained as historical baselines; 490d Repository Style Guide v2.5; Project Procedures v3.5; Restart Capsule v11.33; State Vocabulary Register v1.34; File_00; File_01; File_04; File_05; File_06; File_08; File_09; File_10; File_11; File_12; File_14; File_15; File_16; File_17; File_18; File_19; File_21; File_22; File_29; File_51a; File_57; File_58; File_59; File_63; Final File_65 and its August 3 2026 reciprocal-control package; State Vocabulary Register v1.36; Restart Capsule v11.35; Repository Change Archive v1.45 (non-controlling history); Final File_68 after the August 13 2026 Finalization refresh; State Vocabulary Register v1.40; Restart Capsule v11.39
+
+Revision basis: Repository_Change_Archive · File_64
 
 # File_64 — The Jephthah–Judges Sanctuary Nexus
+
+**Reading the study.** File_64 §§2–5 derives a schematic 1016 BC from Jephthah’s territorial claim and locates that year at three different points in the last 60 years of the Judges list.
+
+Sections 2.2–4 use whole years. In Appendix B.2, 1407t BC to 1107t BC gives the eastern 300 years, while 1406n BC to 1107n BC gives the western 299. The western 300 ends at 1106n BC. The two openings labelled 1107 BC are half a year apart. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -58,20 +58,17 @@ Revision basis: author-approved File_64 amendment strategy; completed Pass 0 ame
 | `File_58` | Supplies the current applied precedent for bounded source-order and category-partition ledgers, all-rows-used-once discipline, and the distinction between referential and compositional truth. |
 | `File_59` | Supplies the existing comparison precedent for the localized-LXX Jacob `1896/1876/1826 BC` rail translated by `1290` to the Babylonian `606/586/536 BC` field and controls age-`20` threshold language where the derived `1466/1426 BC` coordinates are used. |
 | `File_63` | Controls Joshua's regular `1476 BC` birth state, the `1400n–1399n BC` land-rest field, Joshua's `1366 BC` death, the corrected royal chronology states, and the derived `959 BC` Temple-completion comparison. `File_64` locally derives the triple-`460`, the paired `930` construction rails, and the double-`400` comparison without promoting derived coordinates to historical anchors. |
-| Restart Capsule v11.33 | Controls repository-wide anchors, chronology states, operators, civil-span convention, and current routing through the original Final File_64 state. |
-| State Vocabulary Register v1.36 | Controls the original File_64 states and Machine Guards at Part D §D.28; the July 27 amendment remains controlled by Final File_64; the exact File_65 reciprocal guard is registered at Part D §D.29. |
+| Restart Capsule | Repository anchors, chronology states, operators and civil spans. |
+| State Vocabulary Register | §D.28 covers File_64 and §D.29 covers the reciprocal File_65 guard. |
 | 490d Repository Style Guide v2.5; Project Procedures v3.5 | Control canonical Markdown, claim-status calibration, High-risk split-pass workflow, state firewalls, Machine Guard form, and verification requirements. |
 | `File_65` | Final reciprocal companion controlling the reverse Judah `299/300` application at the Ahaziah–Athaliah seam and the File_65-local `886n BC` head. File_64 retains the forward Jephthah ledger and lesser `1016 BC` Nexus. |
-| `File_68` | Downstream Final synthesis using File_64's `1016 BC` Sanctuary Nexus, Triple-`430`, and finite `1896/1876/1826→606/586/536 BC` lattice inside the `20|50` Sanctuary-contraction matrix. File_64 retains the Judges proof spine. |
+| `File_68` | Downstream Final synthesis using File_64's `1016 BC` Sanctuary Nexus, Triple-`430`, and finite `1896/1876/1826→606/586/536 BC` lattice inside the `20\|50` Sanctuary-contraction matrix. File_64 retains the Judges proof spine. |
 
 File_65 reciprocal forward/reverse pincer note:
 Final `File_65` supplies a reverse Judah counterpart to File_64's forward Jephthah `299/300` movement. Its source body is the Kings duration ledger, not the eighteen-row Judges duration corpus: `292 + 7 = 292 + 6 + 1 = 299`, completed through `300/299` to the File_65-local `886n BC` head. The two files corroborate a shared numerical grammar while retaining separate texts, ledgers, node-classes, and proof burdens.
 
 Source-control note:
 The Hebrew Bible is the primary textual source for the File_64 argument. The main duration corpus is Judges 3:8–16:31. Judges 11:26 supplies the separate retrospective `300`-year key. The sequence is transcribed before it is partitioned by category. English verse numbering is used. Hebrew and Aramaic phrases are presented in the original Hebrew script rather than transliteration.
-
-Current Finalization note:
-This Final source contains §§0–10 and Appendices A–D. The arithmetic proof through the three-position `1016 BC` convergence remains the protected proof spine. The July 27 amendment expands the second half through the `1876/1016 BC` Nexus relation, Jacob's final `70`, Daniel's `1290/1335` closure, the Cainan–Terah / Judges rails, the dual-monarchy excess ledgers, the paired Jacob–construction `930` rails, the double-`400` companions, the triple-`460`, the census palindromes, and subordinate Flood corroboration. None of those additions replaces the original Judges derivation. A new full post-final pressure test, control-document registration, and publication-layer work remain separate later tasks.
 
 ### File_68 Sanctuary/Kings closure reciprocal note
 
@@ -152,7 +149,7 @@ The file's principal Nexus frame is:
 
 `1876 BC` remains the great Genesis / Pentateuchal Nexus. `1446 BC` is the repository's primary textually derived Exodus fulcrum. `1016 BC` is the lesser Judges–Kings–Jerusalem sanctuary Nexus. The first `430` is the literal Sojourn state; the second is schematic. Their equal measure does not erase their different node-classes.
 
-The July 27 Final amendment expands this second-half synthesis without reopening the Judges proof spine. Jacob's standard final-life rail is:
+Jacob's standard final-life rail gives the second half of the comparison.
 
 ```text
 1929 BC ──20── 1909 BC ──50── 1859 BC,
@@ -279,7 +276,7 @@ A shared number or date label does not establish identity unless state, node-cla
 | §10 | Consolidates the proof hierarchy, anchored-ledger principle, theological closure, nonclaims, and final Nexus theorem | bounded synthesis and claim-status closure |
 | Appendix A | Preserves the complete duration manifest, running totals, and category checks | source-order / category totals |
 | Appendix B | Tests the parallel `111/299/300` phase projections and cumulative `12740/12900` alignments | appendix-only category projection |
-| Appendix C | Preserves the original verification surface and adds the July 27 amendment arithmetic / claim-status ledger | verification surface independently checked in the Verification Pass |
+| Appendix C | Arithmetic ledger and claim-status matrix | Check each relationship under the declared state. |
 | Appendix D | Records the full radius matrix, Cainan–Terah rails, triple-`460`, census palindromes, Northern phase audit, paired Jacob–construction `930` rails, double-`400` companions, and Flood corroboration details | appendix-only audit and structural comparison |
 
 Machine Guard [FILE MAP RESTRAINT]:
@@ -2571,6 +2568,8 @@ The year-level stated reigns of Israel's kings total `241.5` years before the re
 963t BC → 721n BC = 241.5.
 ```
 
+The first span runs 241 years from Nisan to Nisan and another half year to Tishri. The second starts at Tishri, half a year after 963n BC, so it uses 242 years less half a year. Both give 241.5 before the shorter reigns are included.
+
 The whole-year comparison head is therefore approximately:
 
 ```text
@@ -3390,9 +3389,9 @@ restoration / Danielic revelation field.
 
 The schematic and historical states remain distinct. Because the schematic ledgers are tethered to textual anchors and historical termini, their complexity becomes intelligible rather than arbitrary. Jerusalem reconciles the duration ledgers; Daniel supplies their final prophetic and inheritance-oriented closure.
 
-# Appendix A — Complete Judges duration manifest
+## Appendix A — Complete Judges duration manifest
 
-## A.1 Corpus and one-use rule
+### A.1 Corpus and one-use rule
 
 The bounded main duration corpus is Judges 3:8–16:31. It includes eighteen expressly stated year-durations assigned to:
 
@@ -3403,7 +3402,7 @@ The bounded main duration corpus is Judges 3:8–16:31. It includes eighteen exp
 
 Jephthah's retrospective `300` is the interpretive key and is not added as a nineteenth serial duration. Samson's twenty years are stated twice but counted once.
 
-## A.2 Source-order manifest
+### A.2 Source-order manifest
 
 | Row | Reference | Event | Category | Years | Source-order running total | Subjugation running total | Rest/rule/judgeship running total |
 |---:|---|---|---|---:|---:|---:|---:|
@@ -3426,7 +3425,7 @@ Jephthah's retrospective `300` is the interpretive key and is not added as a nin
 | 17 | Judges 13:1 | Philistine subjugation | subjugation | `40` | `390` | `111` | `279` |
 | 18 | Judges 15:20; 16:31 | Samson judges in the days of the Philistines | rest/rule/judgeship | `20` | `410` | `111` | `299` |
 
-## A.3 Category checks
+### A.3 Category checks
 
 Subjugation:
 
@@ -3450,7 +3449,7 @@ Complete ledger:
 = 410.
 ```
 
-## A.4 Source-order milestone checks
+### A.4 Source-order milestone checks
 
 Before Jephthah's judgeship:
 
@@ -3482,7 +3481,7 @@ Through Samson:
 
 These milestones control the `450/490` placement of `1016 BC`.
 
-## A.5 Eligibility exclusions
+### A.5 Eligibility exclusions
 
 | Excluded figure | Reason |
 |---|---|
@@ -3496,9 +3495,9 @@ These milestones control the `450/490` placement of `1016 BC`.
 
 ---
 
-# Appendix B — Parallel `111/299/300` projections and cumulative alignments
+## Appendix B — Parallel `111/299/300` projections and cumulative alignments
 
-## B.1 Appendix function and evidentiary weight
+### B.1 Appendix function and evidentiary weight
 
 This appendix tests a less certain but coherent category-projection design.
 
@@ -3520,7 +3519,7 @@ may also project from the `1407t/1406n BC` Conquest phase pair toward cumulative
 
 The arithmetic is exact. The category-projection operator and proposed phase labels are structural inference. Deliberate concealment by scribes remains a plausible hypothesis, not a demonstrated motive.
 
-## B.2 Parallel category projections from the Conquest phase pair
+### B.2 Parallel category projections from the Conquest phase pair
 
 The active head is:
 
@@ -3563,7 +3562,7 @@ Then:
 
 The figures do not need to be one exact historical date to function schematically. Their precision lies in the phase-preserving arithmetic and in their alignment with already active cumulative and Jephthah states.
 
-## B.3 The cumulative Joshua overlap
+### B.3 The cumulative Joshua overlap
 
 The controlled cumulative Joshua endpoint is:
 
@@ -3594,7 +3593,7 @@ so the total bondage ledger lands on the cumulative-Joshua endpoint family.
 
 The reuse of `1296` is structurally significant, but the claim remains appendix-only because the category projection is not the source-order chronology.
 
-## B.4 `12740 = 35 × 364` and `12600 = 35 × 360`
+### B.4 `12740 = 35 × 364` and `12600 = 35 × 360`
 
 The cumulative apparent-Adam comparison is:
 
@@ -3647,7 +3646,7 @@ Do not print:
 
 without first declaring a separate `−30 Apparent Age` normalization.
 
-## B.5 The cumulative `12900` Jephthah alignments
+### B.5 The cumulative `12900` Jephthah alignments
 
 The category projection produces three coordinated labels:
 
@@ -3698,7 +3697,7 @@ The cumulative comparison therefore aligns the `299/300` Jephthah field with:
 
 This is a reasonable schematic fit with the cumulative Creation chronology.
 
-## B.6 The plausible concealment hypothesis
+### B.6 The plausible concealment hypothesis
 
 A visibly simple pair such as:
 
@@ -3728,7 +3727,7 @@ This should be stated cautiously:
 
 The arithmetic is exact. The proposed motive is not demonstrable.
 
-## B.7 Secondary category-major sequence to `1016/996 BC`
+### B.7 Secondary category-major sequence to `1016/996 BC`
 
 After the parallel projections are established, a secondary category-major sequence may be tested.
 
@@ -3798,7 +3797,7 @@ This is coherent but remains secondary because it requires:
 2. Enochian completion;
 3. placement of the completion year before Samson's `20`.
 
-## B.8 The separate `30` to the historical Temple
+### B.8 The separate `30` to the historical Temple
 
 The completed category sequence lands first at:
 
@@ -3829,7 +3828,7 @@ Therefore the route is:
 
 The second `30` is a separate cross-ledger Temple relation. It is not part of the `299 → 300` Enochian completion.
 
-## B.9 Appendix assessment
+### B.9 Appendix assessment
 
 The appendix offers four mutually reinforcing observations:
 
@@ -3842,9 +3841,9 @@ This is plausible evidence of scribal ingenuity. It remains appendix-only becaus
 
 ---
 
-# Appendix C — Arithmetic and claim-status verification surface
+## Appendix C — Arithmetic and claim-status verification surface
 
-## C.1 Main arithmetic ledger
+### C.1 Main arithmetic ledger
 
 | ID | Equation | Result | State / claim class |
 |---|---|---:|---|
@@ -3886,7 +3885,7 @@ This is plausible evidence of scribal ingenuity. It remains appendix-only becaus
 | C36 | `2166 + 135 − 1` | `2300` | outer civil span |
 | C37 | `720 + 430 + 430 + 720` | `2300` | palindromic components |
 
-## C.2 Appendix arithmetic ledger
+### C.2 Appendix arithmetic ledger
 
 | ID | Equation | Result | State / claim class |
 |---|---|---:|---|
@@ -3916,7 +3915,7 @@ This is plausible evidence of scribal ingenuity. It remains appendix-only becaus
 | C61 | `1296 − 966` | `330` | cumulative Joshua to historical Temple |
 | C62 | `996 − 966` | `30` | separate Temple shift |
 
-## C.3 Claim-status matrix
+### C.3 Claim-status matrix
 
 | Claim | Status | Proof-bearing? |
 |---|---|---|
@@ -3940,7 +3939,7 @@ This is plausible evidence of scribal ingenuity. It remains appendix-only becaus
 | Judges epilogue occurred in `1016 BC` | rejected claim | no |
 | Temple historically began in `1016 BC` | rejected claim | no |
 
-## C.4 July 27 amendment arithmetic ledger
+### C.4 Additional arithmetic ledger
 
 | ID | Equation | Result | State / claim class |
 |---|---|---:|---|
@@ -3999,7 +3998,7 @@ This is plausible evidence of scribal ingenuity. It remains appendix-only becaus
 | C115 | `999−966`; `992−959`; `979−946` | `33 / 33 / 33` | uniform Northern construction translation |
 | C116 | `1399−999`; `1366−966` | `400 / 400` | land-rest and Joshua-death Temple companions |
 
-## C.5 July 27 amendment claim-status matrix
+### C.5 Additional claim-status matrix
 
 | Claim | Status | Proof-bearing? |
 |---|---|---|
@@ -4026,92 +4025,11 @@ This is plausible evidence of scribal ingenuity. It remains appendix-only becaus
 | Flood / Noah / Shem rails demonstrate the wider importance of `1016 BC` | subordinate corroborative arithmetic | no base-proof weight |
 | Flood / Noah / Shem rails derive the lesser Nexus | rejected claim | no |
 
-## C.6 Original Final verification status — historical baseline
-
-This subsection certifies the July 26 2026 pre-amendment Final baseline only. It does not verify the July 27 amendment.
-
-Finalization, Pass 2 Verification, and the full post-final pressure test independently verified:
-
-1. all eighteen duration rows against the stated biblical references;
-2. all source-order and category running totals;
-3. every equation in the original Tables C.1–C.2;
-4. the `1016/996` and `966/946` pair controls;
-5. the precise / schematic royal chronology firewall;
-6. the `1296 BC` cumulative-Joshua label;
-7. the proposed appendix phase labels and the controlled whole-year `14006 → 1106` companion;
-8. the File_22 correction boundary:
-   ```text
-   14006 → 1406 = 12600,
-   ```
-   not undeclared:
-   ```text
-   14036 → 1406 = 12600;
-   ```
-9. all original Machine Guard names and uniqueness;
-10. all original Markdown tables, headings, and code fences;
-11. the absence of accidental historical dating of Judges 17–21 to `1016 BC`;
-12. the absence of any claim that AD 135 was consciously projected by biblical scribes.
-
-All original checks passed. No proof-bearing arithmetic correction was required during the July 26 Finalization or pressure test. Tables C.4–C.5 define the amendment verification surface and were independently executed in the July 27 Verification Pass.
-
-## C.7 Independent Verification status
-
-The July 27 2026 independent Verification Pass was refreshed after the bounded Jacob–Temple paired-`930` refinement. The recheck preserved the previously verified surface and independently tested the new arithmetic, source-state, typological-claim, and machine-ingestion additions.
-
-Results:
-
-- prior Appendix C rows C01–C108: `108/108` retained exactly;
-- new Appendix C rows C109–C116: `8/8` PASS;
-- new visible arithmetic relations in §8.10 and Appendix D.6A: `19/19` PASS;
-- full Appendix C row sequence: `116/116` present, contiguous, and unique;
-- Markdown tables: `54/54` structurally valid;
-- Machine Guards: `50/50` present and unique;
-- code-fence markers: `678/678` balanced;
-- headings: `149/149` structurally valid with no hierarchy jump;
-- prior protected baseline blocks: `16/16` remain exact against the original Final source by transitive comparison through the verified amendment source;
-- existing dependency and source-state checks remain PASS; the new `1922/1889 BC` marriage fields, `966/959/946 BC` construction rail, `1400n–1399n BC` land-rest field, and `1366 BC` Joshua-death state were checked against Files 04, 08, 18, and 63 or against the directly cited biblical text;
-- Hebrew source clauses and the added `בֵּית אֱלֹהִים` phrase all carry adjacent English translation;
-- no comma-grouped repository numbers, raw HTML, duplicate guards, malformed tables, or proof-bearing arithmetic corrections found.
-
-The refreshed Verification Pass applied no proof-bearing correction. It added a bounded, state-controlled synthesis:
-
-1. standard Jacob `1929/1922/1909 BC = 7 + 13` versus Northern `999/992/979 BC = 7 + 13`;
-2. localized-LXX Jacob `1896/1889/1876 BC = 7 + 13` versus historical-rounded `966/959/946 BC = 7 + 13`;
-3. six coordinate-wise `930` spans;
-4. uniform construction-rail `+33` translation;
-5. `1399→999=400` and `1366→966=400` companion measures;
-6. a typological, non-driver Adam–Jacob sleep / wife comparison under explicit Machine Guards.
-
-No Author-Decision item remains open. Author-invoked Finalization is complete.
-
-## C.8 Full post-final pressure-test status
-
-The July 27 2026 full post-final pressure test independently executed `3076` checks against the author-finalized pre-status source rather than relying on the prior Verification Pass. After the trust-status record was inserted, the complete current file was rerun and passed `3078/3078` checks.
-
-Results:
-
-- core substantive full-file checks: `3076/3076` PASS;
-- final trust-status closure run: `3078/3078` PASS;
-- Appendix C rows: `116/116` present, contiguous, unique, and correct;
-- atomic Appendix C operations: `190/190` PASS;
-- parseable arithmetic displays outside Appendix C: `318/318` correctly evaluated or correctly identified as an explicit rejected non-route;
-- Judges duration corpus: all eighteen rows, source references, values, categories, and three running-total columns PASS;
-- protected July 26 baseline: `67/67` subsection blocks exact;
-- Markdown tables: `54/54` valid; all `714` table rows preserve their declared column counts;
-- Machine Guards: `50/50` present and unique;
-- fenced blocks: `337/337` paired; `674` fence lines and `678` total triple-backtick tokens accounted for;
-- pre-test headings: `149/149` valid with no hierarchy jump or duplicate heading;
-- Hebrew source clauses and `בֵּית אֱלֹהִים` retain adjacent English translation; the Genesis 49:1 and Daniel 12:13 clauses were independently checked against the Masoretic wording;
-- dependencies, local section references, Appendix C row references, coordinate inventories, operator inventories, rejected-claim controls, and publication-clean checks PASS;
-- no proof-bearing arithmetic, chronology anchor, operator, modal state, node-class, claim-status boundary, or theological conclusion required correction.
-
-The pressure test changes trust-status language only. The arithmetic and argument body remain identical to the author-finalized source.
-
 ---
 
-# Appendix D — Nexus variant-radius, palindrome, and anchored-ledger audit
+## Appendix D — Nexus variant-radius, palindrome, and anchored-ledger audit
 
-## D.1 Appendix function and evidentiary weight
+### D.1 Appendix function and evidentiary weight
 
 Appendix D records exact arithmetic that clarifies the wider `1016 BC` field but is not required to derive the lesser Nexus. Its functions are:
 
@@ -4122,7 +4040,7 @@ Appendix D records exact arithmetic that clarifies the wider `1016 BC` field but
 
 No Appendix D coordinate becomes a repository Primary anchor merely by appearing in a symmetric or repeated arithmetic structure.
 
-## D.2 The Exodus-centered same-side radius matrix
+### D.2 The Exodus-centered same-side radius matrix
 
 Define the local audit complement:
 
@@ -4150,7 +4068,7 @@ This is same-side BC complement notation, not formal Mirror target-generation.
 
 The sequence of radii is not one homogeneous chronology. It is a state-controlled audit showing that the major variant coordinates occupy equal-radius positions around the Exodus fulcrum.
 
-## D.3 Cainan–Terah rails, their reflected companions, and the `215` ladder
+### D.3 Cainan–Terah rails, their reflected companions, and the `215` ladder
 
 The four-position death field produces two twin-`60` rows:
 
@@ -4199,7 +4117,7 @@ centered on the primary Exodus, and:
 
 centered on the subordinate Ramesside Exodus. The two structures must not be merged.
 
-## D.4 The complete triple-`460` ladder and expansion audit
+### D.4 The complete triple-`460` ladder and expansion audit
 
 ```text
 2396 → 1936 → 1476 → 1016
@@ -4233,9 +4151,9 @@ The second would land at:
 
 `896 BC` is an arithmetic consequence only. It is not a File_64 historical or schematic anchor.
 
-## D.5 The two `20–40–350–40–20` census–Judges palindromes
+### D.5 The two `20–40–350–40–20` census–Judges palindromes
 
-### D.5.1 First-census / explicit-`450` palindrome
+#### D.5.1 First-census / explicit-`450` palindrome
 
 ```text
 1466 → 1446 → 1406 → 1056 → 1016 → 996
@@ -4256,7 +4174,7 @@ Therefore the center is:
 2462 ÷ 2 = 1231 BC.
 ```
 
-### D.5.2 Second-census / Joshua palindrome
+#### D.5.2 Second-census / Joshua palindrome
 
 ```text
 1426 → 1406 → 1366 → 1016 → 976 → 956
@@ -4279,7 +4197,7 @@ Therefore the center is:
 
 Every coordinate in the first palindrome moves forward exactly `40` years to produce the second. The `1466/1426 BC` coordinates are birth thresholds for a person exactly age twenty at the named census anchor. Numbers counts twenty years old and upward; the threshold does not define an “under twenty” census category.
 
-## D.6 Northern-Kingdom phase audit and crossed `33`
+### D.6 Northern-Kingdom phase audit and crossed `33`
 
 The year-level Israel reign-sum is:
 
@@ -4330,7 +4248,7 @@ The control calculations are:
 
 Thus the two `33` adjustments are alternative single-variant routes, not cumulative operations.
 
-## D.6A Paired Jacob–construction `930` rails and double-`400` companions
+### D.6A Paired Jacob–construction `930` rails and double-`400` companions
 
 The standard Jacob sequence is:
 
@@ -4391,7 +4309,7 @@ The first joins land rest to the Northern lesser-variant Temple state. The secon
 
 The exact `930` arithmetic supports the Adamic typology because `930` is Adam's lifespan and both Genesis 2 and Genesis 28 place a covenantal ancestor into a significant sleep before a wife / household transition. This remains typological interpretation, not an arithmetic premise.
 
-## D.7 Flood / Noah / Shem corroboration audit
+### D.7 Flood / Noah / Shem corroboration audit
 
 The Gear-1 head gives:
 
@@ -4430,7 +4348,7 @@ The corresponding checks are:
 
 The `2166 BC` node is Abraham's regular birth in the main chronology and a Noah-death comparison only under the named `+60` state. The `2016 BC` node is a Shem-death comparison and may carry another table-state elsewhere. Neither shared label becomes one historical identity.
 
-## D.8 Appendix assessment
+### D.8 Appendix assessment
 
 Appendix D supports four conclusions:
 
@@ -4443,45 +4361,6 @@ These are arithmetic facts and structural inferences under declared states. They
 
 ---
 
-## Finalization status note
+## Scope of the argument
 
-This Final source incorporates the complete author-approved July 27 2026 substantive amendment:
-
-- the anchored `1876/1446/1016/586 BC` Triple-`430` Nexus frame;
-- Jacob's standard and localized-LXX final-`70` rails;
-- the Jacob–Daniel last-days closure and `606/605 → 536 = 70/69 → 70` distinction;
-- Cainan–Terah / Judges twin-`60` rails and the central palindrome;
-- Judah's principal `+50` and Israel's lesser `+33` excess ledgers;
-- the paired Jacob–construction `7 + 13` rails, six coordinate-wise `930` spans, Bethel–Adam typology, and double-`400` companions;
-- the Joshua-centered triple-`460`, census palindromes, and subordinate Flood corroboration;
-- the expanded arithmetic and claim-status surfaces in Appendices C–D.
-
-The original Judges duration corpus, §§1–7 except the declared §5.9 routing paragraph, Appendices A–B, and all original proof-bearing equations remain protected. The independent Verification Pass and the full post-final pressure test found no proof-bearing arithmetic correction. The substantive Final source passed `3076/3076`; the complete pressure-tested file, including the trust-status record, passed `3078/3078`.
-
-## Revision and archive note
-
-- Canonical file: `File_64.Jephthah_Judges_Sanctuary_Nexus.md`
-- Finalization date: July 27 2026
-- Authorial status: Final by explicit author instruction
-- Style Guide version: v2.5
-- Restart Capsule version: v11.33
-- State Vocabulary Register version: v1.34
-- Project Procedures version: v3.5
-- Protected baseline retained: eighteen-row Judges corpus; `111 + 299 = 410`; direct `430`; explicit `450`; Joshua-extended `490`; §§1–7 except §5.9 routing; Appendices A–B
-- Original verification status retained historically: Pass 2 `233/233`; post-final pressure test `1025/1025`
-- July 27 amendment verification status: independent Verification Pass complete; no proof-bearing arithmetic correction required
-- Pressure-test status: complete July 27 2026 — core `3076/3076` and final closure `3078/3078` PASS; no proof-bearing correction; no publication blocker
-- Final-local controls: July 27 amendment states and Machine Guards remain pending separate State Vocabulary Register and Restart Capsule routing
-- Author decisions retained: Hebrew and Aramaic source text appears in original script with adjacent English translation; Flood corroboration remains subordinate; Northern `+33` remains a lesser variant; paired Jacob–construction `930` rails and Adamic Bethel typology remain under arithmetic / typological claim separation
-- Cross-file follow-up: State Vocabulary Register; Restart Capsule; Repository Change Archive; bounded reciprocal routing where approved
-- Publication follow-up: manifest, indexes, landing page, stable publication layer, and archival deposits remain separate
-
-Detailed amendment, verification, and bounded-refinement history belongs in `Repository_Change_Archive` rather than the public-clean body.
-
-## August 3 2026 File_65 reciprocal-control update
-
-- Added Final File_65 as a bounded reciprocal dependency.
-- Added the exact non-collapse Machine Guard registered at State Vocabulary Register v1.36 §D.29.
-- Routed current control pointers through Restart Capsule v11.35 and Repository Change Archive v1.45.
-- Changed no pre-existing arithmetic, Primary anchor, source duration, operator, historical chronology, or dependency boundary.
-- Focused replacement checks performed; no new full pressure test.
+The 18 entries of Appendix A.2 add to 410, including Samson’s 20 once. Jephthah’s retrospective 300 lies outside that sum. Sections 5.2–4 place 1016 BC at the close of Samson’s 20, the start of those 20 or the opening of the Philistine 40. The last route adds a derived 40 for Joshua. These positions describe alternative ways of reading the printed periods. They do not require Samson to have begun his tenure after the Philistine oppression ended. In §8.10 a single adjustment of 33 gives 860, while applying both gives 827.

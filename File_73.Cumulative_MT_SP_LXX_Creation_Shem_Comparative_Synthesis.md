@@ -1,18 +1,34 @@
 File: File_73
+
 Title: Cumulative MT–SP–LXX Creation–Shem Comparative Synthesis
-Status: Final — author-authorized October 7 2026; registration and publication pending Spot installation
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Cumulative; Comparative; Regular interface; Theological
+
 Traditions: MT; SP; LXX
-Canonical source: Markdown; existing Repository owners retain raw rows, anchors and generic operators
-Primary anchors: Actual cumulative MT Creation 14011–14004 BC; cumulative MT Shem birth 5436–5429 BC; cumulative MT Shem death/Flood 4836–4829 BC; selected Regular G1 Shem 2556→1956 BC; Conquest 1406 BC
-Related files: Files 09/18/22/46/51a/51b/63; Final local File_71 / Report I and File_72 / Report II; bounded context in Files 00/01/02/04/05/06/07/11/12/14/15/16/17/20/53/54/60/61/68/69/70 and Supplement A
-Major operators: cumulative Cainan 460; Regular Cainan 130; exact Priestly 25/23; pointwise envelope translation; two separately declared local flattening maps
-Major modal states: Actual Nisan; normal 430 Egypt; main Terah +60 OFF and common Cainan OFF; explicitly opened native-LXX ON co-registration; cumulative seven-year envelopes; selected Regular G1/elected-line biographies; source versus generated coordinates
-Revision basis: Original Report III, September 2 2026; shared overlap-and-correction audit and consolidated intake October 7 2026; author-authorized adapted workflow; Style Guide v2.5; Procedures v3.5; Restart Capsule v11.56; State Vocabulary Register v1.57; current File_18 SP amendment
-Source review: 33 relevant public inputs refreshed October 7 2026, plus Final local File_71 and File_72 continuity sources; their Final status and public installation are recorded separately
-Registration and publication: Final File_73 prepared; control additions and public installation pending Spot; no deployment claimed
+
+Canonical source: Markdown
+
+Revision basis: Repository_Change_Archive · File_73
 
 # Cumulative MT–SP–LXX Creation–Shem Comparative Synthesis
+
+**Reading the study.** File_73 §§1.2–1.3 explains the changes in the manuscript gaps from Cumulative Creation to Shem through the lifespans, then §§3–5 compare the result with Regular chronology using two different translations.
+
+File_18 §6C puts the SP Ark warning at the same Cumulative position as the MT Flood. In the Moses line these events fall in 4831 BC, with the SP Flood in 4711 BC. The comparison in §3.2 uses the corresponding heads at 4836 and 4716 BC. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## 0. File-function and controls
 
@@ -57,12 +73,12 @@ The existing cumulative source chronology and coefficient-175 spine remain with 
 | [File_09](https://490d.com/source/490d-unified-chronology/File_09.Cumulative_Architecture.md); Register §D.44 | Cumulative lifespan architecture and week/seam ontology | Primary seven-year envelopes and head/internal/close distinctions |
 | [File_22](https://490d.com/source/490d-unified-chronology/File_22.Cumulative_MT_Harmonics.md), §1.2 and §§5/7.1; [File_63](https://490d.com/source/490d-unified-chronology/File_63.Scale_Neutral_480_483_490_Carrier.md), §§9.2–9.3 | MT 175 partition, Actual 9890 carrier and related native-LXX context | Inherited 8575+4025=12600 backbone; carrier and Cainan-bridge distinctions |
 | [File_46](https://490d.com/source/490d-unified-chronology/File_46.Harmonic_Expansion_Protocols.md) | Generic exact Priestly operator 25/23 and anchored application discipline | Selected coefficient 430/120/175/170/125/50 applications and doubled coefficient 100 connector |
-| [File_71 / Report I](https://490d.com/source/490d-unified-chronology/File_71.Regular_MT_SP_LXX_Creation_Noah_Comparative_Engine.md); [File_72 / Report II](https://490d.com/source/490d-unified-chronology/File_72.Regular_MT_SP_LXX_Genealogical_Comparative_Synthesis.md) | Final local comparative continuity parents; their checked public installation is separately pending | Regular macro geometry and named-row anatomy; these URLs are prospective installation targets |
-| [File_51b](https://490d.com/source/490d-unified-chronology/File_51b.Cross_Polarity_Mirror_Deep_Time_Translation.md), §6; File_51a | Actual 5556 native-LXX co-registration; separate Rounded Scaffold | Local generated/source coordinate comparison without state collapse |
+| [File_71 / Report I](https://490d.com/source/490d-unified-chronology/File_71.Regular_MT_SP_LXX_Creation_Noah_Comparative_Engine.md); [File_72 / Report II](https://490d.com/source/490d-unified-chronology/File_72.Regular_MT_SP_LXX_Genealogical_Comparative_Synthesis.md) | Comparative parents | Regular macro geometry and named-row anatomy |
+| [File_51b](https://490d.com/source/490d-unified-chronology/File_51b.Cross_Polarity_Mirror_Deep_Time_Translation.md), §9.1; File_51a | Actual 5556 native-LXX co-registration; separate Rounded Scaffold | Local generated/source coordinate comparison without state collapse |
 | Files 00/02/07/11/17; Files 01/04/05/06/15/16 | Anchors, Creation/Gear/event ontology and Conquest target roles | Selected G1 endpoint and corresponding Conquest/land-rest members |
 | Files 12/14/20/53/54/60/61/68/69/70 and Supplement A | Calendar, Jubilee, genealogy, cumulative/Regular and theological context | Bounded interpretive vocabulary; no complete contextual parent proof rederived |
 
-The public source snapshot and the two local Final continuity inputs are recorded separately in the package manifest. Final designation alone does not establish publication. Current source amendments are respected without treating their remaining central-registration debt as closed. This intake changes no existing source controller.
+See Register §§D.47–D.50 for Reports I–III and the SP counting rules.
 
 ### 0.4 Local non-collapse guards
 
@@ -129,6 +145,8 @@ $$
 $$
 
 Likewise, the native LXX Shem field is `(5750,5743)+600=(6350,6343)`; SP's derived field is `(4716,4709)+600=(5316,5309)`. These operations change neither the source Flood marker convention nor the seven-year envelope ontology.
+
+Follow one position through the linked lives. In the MT Moses line the sequence in BC is 14006 (Creation), 5431 (Shem), 4831 (Flood). The corresponding SP sequence is 13398, 5311, 4711, with 5311 derived as 4711 + 600. At 4831 BC SP records the Ark warning. Native LXX gives 14896, 6345, 5745. Removing Cainan once gives 14436, 5885, 5285. No new two-year adjustment enters between successive lives.
 
 ### 1.3. Creation and Shem/Flood vectors, with their source causes
 
@@ -350,7 +368,7 @@ $$
 100+120+(129+1)=100+120+130=350.
 $$
 
-The current station mechanism is local to SP Noah/Shem. In the held full-430 Cainan-OFF plane, select G1 SP Lamech `3758`, Noah primary/companion `3706/3705`, and MT G1 Noah `3056 BC`:
+The current station mechanism is local to SP Noah/Shem. For this side comparison only, extend G1 back to SP Lamech at `3758 BC` in the full-430 Cainan-OFF frame (File_18 §3.1.4). Ordinary reckoning keeps Lamech at `3760 BC`. Select G1 SP Noah primary/companion `3706/3705` and MT G1 Noah `3056 BC`:
 
 $$
 3758-52=3706,\qquad3758-53=3705,
@@ -381,7 +399,7 @@ $$
 \qquad187-67=120.
 $$
 
-One is a cumulative whole-biography displacement; the other is the Regular Methuselah begetting-age difference. Their equality is exact, and the cumulative expansion uses `120` as its coefficient, while the two source states remain distinct.
+The Cumulative comparison moves both endpoints of a 600-year life by 120 years. The Regular 120 is a difference in Methuselah’s begetting ages. The SP Shem expansion in §3.1 uses 120 as its coefficient. The MT expansion in §2.3 uses 175.
 
 ## 3. The SP Shem bridge, `600±120` rectangle, and `720` crisscross
 
@@ -449,7 +467,7 @@ $$
 \qquad\frac{720-480}{2}=120.
 $$
 
-The compact form is `600±120=720/480`. This is formally parallel to Regular Noah's `950±300=1250/650`: the biography is the center and the manuscript displacement the half-difference. The source objects and scales remain distinct.
+The compact form is the ordered pair `(600 + 120, 600 − 120) = (720, 480)`. This is formally parallel to Regular Noah's `(950 + 300, 950 − 300) = (1250, 650)`: the biography is the center and the manuscript displacement the half-difference. The source objects and scales remain distinct.
 
 The `240` Key gain equals the difference between diagonals:
 
@@ -476,7 +494,9 @@ The two additional `120` steps supplied by the expansion create a second `120`-w
 
 ### 3.3. The `5556` co-registration and `3600` closure
 
-Generated `5556 BC` also labels the independently controlled **Actual Regular native-LXX, Cainan-ON, Terah `+60`, Year-6** state in File 51b §6 and File 71's upper comparison. This local co-registration intentionally crosses the principal Cainan-OFF plane. The shared numeral joins a generated SP-cumulative expansion head and a Regular LXX Creation member; it does not identify their events or turn the latter Actual node into Rounded chronology.
+Generated `5556 BC` also labels the independently controlled **Actual Regular native-LXX, Cainan-ON, Terah `+60`, Year-6** state in File 51b §9.1 and File 71's upper comparison. This local co-registration intentionally crosses the principal Cainan-OFF plane. The shared numeral joins a generated SP-cumulative expansion head and a Regular LXX Creation member; it does not identify their events or turn the latter Actual node into Rounded chronology.
+
+In native Regular LXX the Year 7 endpoint is 5494 BC. Adding 60 for Terah and 2 to reach the Year 6 opening gives 5494 + 60 + 2 = 5556 BC. In §3.1 the same numeral comes from holding 2556 BC fixed and adding 3000 years.
 
 The generated head reaches selected Regular MT G1 Shem death by:
 
@@ -897,7 +917,7 @@ That parent construction compares corresponding actual MT cumulative and Regular
 
 ### A.4 Generated co-registrations and the `1100` landing
 
-The generated SP Shem-Key head `5556 BC` shares a civil label with the independently controlled Actual LXX native-Cainan, `+60 Terah`, Year-6 opening in File 51b §6. The first is a generated cumulative-Shem comparison head; the second is a Regular Creation node. Their co-registration preserves those different node classes and is not a Rounded-state identification.
+The generated SP Shem-Key head `5556 BC` shares a civil label with the independently controlled Actual LXX native-Cainan, `+60 Terah`, Year-6 opening in File 51b §9.1. The first is a generated cumulative-Shem comparison head; the second is a Regular Creation node. Their co-registration preserves those different node classes and is not a Rounded-state identification.
 
 The two principal gain magnitudes also give:
 
@@ -916,18 +936,16 @@ Thus the total reaches the complete selected Noah-birth→Shem-death span. A Rou
 
 ## Appendix B. Correction history and the retained reduction agenda
 
-### B.1 Historical corrections and current control boundaries
+### B.1 Common errors and current controls
 
-Original §§45–48 recorded corrections already made within the September 2 report. They are historical source provenance, not newly discovered canonical arithmetic errors.
-
-| Historical issue | Retained corrected result and active role |
+| Potential error | Result and scope |
 |---|---|
 | Native LXX `14901–14894` Creation and `5750–5743` Flood fields initially captioned Cainan OFF | Those are native cumulative ON. Common OFF is `14441–14434` and `5290–5283`; the reported `+430/+454` offsets were already the correct OFF differences. |
 | Only one lower-arm component expanded | Full `4025=2875+1150` requires both `2875→3125` and `1150→1250`; `3125+1150=4275`, while `3125+1250=4375`. |
 | Wrong factor used for `3600` | `3600=30×120=6×600=10×360=60²`. The earlier `30×60` factor gives `1800`, not `3600`. |
 | Cumulative ON versus Regular OFF `360` treated as matched-state separation | A.3 retains it as a mixed-state diagnostic; matched native/native gives `490`. |
 
-This revision additionally names the selected Actual G1 Regular Shem `2556→1956`, confines the SP adjacent person-companion to Noah/Shem, and separates it from the Flood event-year. It declares the two flattening maps as local charts, retains cumulative weeks as seven-year objects, and keeps Actual and Rounded modes distinct. These are source-state reconciliations; their integer identities do not require replacement of the cumulative source table.
+The comparison uses the selected Actual G1 Regular Shem `2556→1956`, confines the SP adjacent person-companion to Noah/Shem, and separates it from the Flood event-year. It declares the two flattening maps as local charts, retains cumulative weeks as seven-year objects, and keeps Actual and Rounded modes distinct. These are source-state reconciliations; their integer identities do not require replacement of the cumulative source table.
 
 ### B.2 The complete eight-equation candidate set
 
@@ -968,6 +986,6 @@ The `25/23`, `70/69` and `300/299` Keys retain their distinct protocols. The adj
 
 The original closing conclusion survives as the study's positive proposal: the cumulative field repeatedly reconnects to the Regular grammar through `430`, `120`, the corresponding `860/240` gains, `600±120`, `1150/2300`, the `350` lower-arm gain and the inherited coefficient-175 partition. This is the controlled comparison field from which later reduction may be drawn; it is not yet a final master reduction.
 
-## Revision Log
+## Scope of the argument
 
-October 7 2026 — Author designated Report III Final as File_73. Only identity, status and publication metadata changed from the Reviewed edition. All mathematical blocks, tables, Machine Guards, interpretations and qualifications remain unchanged. Files 71 and 72 precede this file in installation order. Registration is prepared for Spot; installation remains pending.
+Section 1.3 accounts for the changes by Lamech’s 24 years in LXX and three lifespan contractions totaling 488 in SP. Shem’s unchanged 600 carries the same offsets to both ends of his life. In §§2.2–3.2, using MT’s head gives 2880 to Regular G1 Shem, using the Moses member gives 2875 and using the derived SP head gives 2760. The 720 and 480 diagonals both follow from the same 120 displacement. The two translations in §5 preserve local distances. Their different constants rule out one uniform translation for both comparisons. The eight candidates in §B.2 retain the open status assigned in §6.3.

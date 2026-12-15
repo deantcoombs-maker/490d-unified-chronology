@@ -1,25 +1,34 @@
 File: File_57
+
 Title: The Biblical List–Chronology Template — The Davidic Census, Issachar’s Enochian Register, and the Genesis Chronology Grammar
-Status: Final; post-final pressure tested July 11 2026; File_58 routing and category-order methodology bounded update applied and focused pressure tested July 12 2026; bounded File_64 duration-ledger reciprocal pointer applied and focused verified July 26 2026; original author-invoked Finalization and Pass 2 verification retained
-Pressure-test status: Current; prior full post-final pressure test complete July 11 2026 and retained; focused pressure test complete July 12 2026 for the File_58 routing / category-order methodology bounded update; focused verification complete July 26 2026 for the pointer-only File_64 reciprocal update; no publication blocker
-Register Agreement status: File_57 vocabulary and Machine Guards remain registered at State_Vocabulary_Register v1.34 Part D §D.21; File_64 is registered separately at §D.28; Restart Capsule v11.33 routing current; the File_64 reciprocal pointer creates no new File_57 state or Machine Guard
-Source-history status: New repository file generated from the 1 Chronicles list-cipher discussion record
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Comparative; Regular; Calendar; Prophetic; Theological; SKL; Berossus
+
 Traditions: MT; Hebrew Bible; BJ / Jubilees; Enochian; SKL; Berossus; NT by comparison
+
 Canonical source: Markdown
-Classification: Comparative Corpus / Count-to-Chronology Application
-UUID: PROTOCOL_BIBLICAL_LIST_CHRONOLOGY
-Primary anchors: 1446 BC; 1406 BC; 966 BC; 726 BC; 6 BC
-Local schematic endpoint: 946 BC
-Dependency-controlled comparison anchors: 486 BC; 60486 BC; 275766 BC; AD 29515
-Primary list totals: 18200; 220800; 224000; 240000; 120000; 288000; 344000; 360000; 145600
-Derived comparison coordinates: 221766 BC; 120966 BC; AD 119515; 240486 BC; AD 239035; appendix-only 87486 BC; appendix-only AD 86035
-Related files: File_00; File_01; File_03; File_04; File_05; File_06; File_08; File_12; File_13; File_15; File_17; File_18; File_19; File_20; File_21; File_22; File_24; File_25; File_26; File_29; File_34; File_44; File_50d_50e; File_51a; File_53; File_54; File_55; File_58; File_64
-Major operators: personnel ledger; printed-number ledger; key-withheld ledger; source-order layer; category-partition layer; declared category-order operator; displayed-numeral sufficiency; count-to-chronology; same-side BC span; civil cross-axis span `BC + AD − 1`; backward same-side projection; forward cross-axis projection; Key of 23 `25/23`; Prophetic Key `70/69`; day-year scale; `1 day = 1000 years`; Priestly `336`; Prophetic `360`; Enochian `364`; SKL `360:1` by dependency; one-third / remaining two-thirds by File_55 dependency; comparison-only quarter contraction
-Major modal states: surface historical-list state; selected-list cipher state; personnel ledger state; printed-number ledger state; source-order state; category-partition state; declared category-order state; displayed-numeral sufficiency state; File_58 full-corpus routing state; Jehoiada-inclusive state; Jehoiada-additional state; Zadok-key state; western cipher-base state; Priestly-reconciled western state; Prophetic-reconciled western state; national thirds state; Issachar `200` pivot state; Issacharite scribal-coterie hypothesis state; Numbers 28–29 sacrificial-list state; Genesis list-chronology template state; 1 Chronicles 7 Issachar personnel / printed-number dual state; later Chronicles roster state; divine-year `360 × 1000` state; Temple-anchored projection state; triple-`480` Messianic rail state; Berossus-anchored eastward projection state; Enoch–Pillar bilateral state; mixed-anchor `666 × 360` bidirectional state; `18200` list-derived / rounded-motif non-collapse state; `240486 BC` shared-label non-collapse state; SKL / Berossus comparative-polemic state; providential synchronization state
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.33; Project Procedures v3.5; State Vocabulary Register v1.34; File_58 Final post-final pressure tested and Pass 2 verified; File_64 Final post-final pressure tested; author discussion record; original Pass 2 verification report; author-invoked Finalization; original post-final pressure-test report; July 12 bounded File_58 routing / methodology diff verification; July 26 bounded File_64 reciprocal-pointer verification; listed repository dependencies
+
+Revision basis: Repository_Change_Archive · File_57
 
 # File_57 — The Biblical List–Chronology Template
+
+**Reading the study.** File_57 §§1.2–1.5 and 4–8 tests how changes in counting the leaders, troops and subtotals in 1 Chronicles 12 and 7 affect the proposed calendrical patterns.
+
+Section 4 leaves open whether Jehoiada’s 3700 are within Levi, giving a western total of 217100 before the 22 chiefs. Counting the 3700 separately gives 220800, and including the chiefs gives 220822. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -38,7 +47,7 @@ Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.33; Projec
 | `File_17` | Controls prophetic span grammar, `2300`, `2520`, `430`, `460`, `480`, `490`, `1260`, `1290`, `336`, `360`, `364`, and ordinary Key-of-23 transformations. |
 | `File_18` | Supplies raw chronological data and table-source discipline. |
 | `File_19` | Controls Hezekiah’s `185000`, bidirectional count-to-chronology, sundial `720`, and the Samaria / Hezekiah field. |
-| `File_20` | Controls BJ / Jubilees as a non-canonical fourth witness, the `364`-day calendar source state, and the `273/280` gestation display. Its Recommended Cross-File Update 22 is fulfilled by File_58; File_57 retains only the compact methodological precedent. |
+| `File_20` | Controls BJ / Jubilees as a non-canonical fourth witness, the `364`-day calendar source state, and the `273/280` gestation display. See File_20 §8A.5, File_57 §3 and the full treatment in File_58. |
 | `File_58` | Controls the full Numbers 28–29 Tishri ledger, Genesis narrative-list applications, MT / LXX / SP lanes, 1 Enoch flock reception, and dependency-controlled Johannine proposal. File_57 supplies the general method and compact precedent only. |
 | `File_64` | Applies the File_57 selected-list method downstream to a bounded Judges duration sequence rather than to a genealogy, census, or sacrificial list. File_64 controls corpus delimitation, duration-ledger arithmetic, chronology classification, and the `1016 BC` Nexus; File_57 does not import those ledgers or generalize the method to every duration sequence. |
 | `File_21` | Controls the SKL `360:1` scalar, `+30 Apparent Mode`, `+720 scale-state`, Enoch / Enmendurana `60486 BC`, Pillar states, and SKL / Berossus dependency routing. |
@@ -67,13 +76,8 @@ https://490d.com/feast-of-tabernacles-as-cipher-how-numbers-28-29-encodes-jacob-
 
 `File_57` §3 preserves the compact sacrificial-list precedent within the general Biblical List–Chronology Template. `File_58` is the controlling repository source for the complete Numbers 28–29 ledger, calendar-state derivation, Genesis narrative-list applications, manuscript-comparison lanes, historical projections, reception-history evidence, and Johannine proposal.
 
-`File_20`, Recommended Cross-File Update 22, is fulfilled by `File_58`, with `File_57` supplying the governing selected-list methodology.
-
 File_64 downstream-application note:
 `File_64` applies that methodology to a bounded duration sequence. It retains proof burden for its eighteen-row Judges corpus, source and compositional ordering, duration-ledger arithmetic, and schematic `1016 BC` Nexus. This reciprocal pointer does not enlarge File_57's original proof and does not imply that every biblical duration sequence carries a secondary ledger.
-
-Post-final pressure-test status note:
-This Final file contains §§0–13 and Appendices A–E. Original Pass 2 verification, author-invoked Finalization, State Vocabulary Register §D.21 registration, Restart Capsule routing, and the full July 11 post-final pressure test are complete. The July 12 File_58 routing / methodology update is bounded, diff-verified, and focused pressure tested. No publication blocker remains. No publication blocker remains.
 
 ## 0. File-function and controls
 
@@ -565,7 +569,7 @@ matching Jacob’s lifespan.
 
 ### 3.7 Jacob’s gift to Esau
 
-Genesis 32:13–15 supplies a numbered ledger of `550` mature animals. The specified `30` nursing camels are counted as the numbered camel group; their accompanying young are unnumbered and are not added as a separate numeral. Under the clean / unclean species division:
+The figures printed in Genesis 32:13–15 total `550` animals. The `30` nursing camels count once, with no separate numeral for their accompanying young. The table groups the animals by species.
 
 | Animal group | Total | State |
 |---|---:|---|
@@ -587,7 +591,7 @@ Genesis 41:26–27 states that the seven good cows are seven years and the seven
 
 ### 3.9 BJ / Jubilees as second witness
 
-In Jubilees 16, Abraham’s first Tabernacles offering at Isaac’s conception-year festival gives:
+In the reading of Jubilees 16 used here, the 28 thank offerings recur daily during Abraham’s first Tabernacles at Isaac’s conception-year festival. The calculation below uses that reading for all seven days.
 
 ```markdown
 burnt offerings: 2 oxen + 2 rams + 7 sheep = 11
@@ -657,7 +661,7 @@ The printed cumulative column adds every numeral. It does not claim that the res
 
 ### 4.3 Two tribal heptads
 
-Counting tribal identities rather than every numbered row gives:
+The roster gives two groups of seven tribal positions, with Manasseh represented once on each bank.
 
 | First heptad | Position | Second heptad | Position |
 |---|---:|---|---:|
@@ -676,6 +680,8 @@ $$
 $$
 
 Manasseh supplies one tribal position on each side of the Jordan. Issachar stands as the seventh-position hinge before the second heptad.
+
+First Chronicles 12 gives eleven western positions including Levi, followed by three eastern positions sharing one number. In the territorial count of Register §D.34.3 the western allotments cover ten names and nine and a half shares. The eastern allotments cover two and a half shares. Manasseh holds land on both banks.
 
 ### 4.4 The four principal western totals
 
@@ -831,8 +837,8 @@ Thus the same list position toggles between:
 
 | Jehoiada state | Total through Benjamin | Grammar |
 |---|---:|---|
-| withheld | `21500` | `50 × 430` |
-| included | `25200` | `70 × 360 = 2 × 12600` |
+| counted within Levi | `21500` | `50 × 430` |
+| added separately | `25200` | `70 × 360 = 2 × 12600` |
 
 ### 5.4 Zadok as hidden completion
 
@@ -1379,11 +1385,11 @@ Therefore:
 
 $$
 220800\times\frac{25}{23}
-=
+{}={}
 480\times460\times\frac{25}{23}
-=
+{}={}
 480\times500
-=
+{}={}
 240000.
 $$
 
@@ -2486,7 +2492,7 @@ $$
 720+720=1440.
 $$
 
-`File_19` controls `726 BC` as the schematic onset / collapse label of the Samaria Node, while the actual fall remains late `722 BC ±1`.
+`File_00` §6.5.1, cited in File_19 §0.1A, controls `726 BC` as the schematic onset / collapse label of the Samaria Node, while the actual fall remains late `722 BC ±1`.
 
 The `720` field therefore joins:
 
@@ -2795,22 +2801,19 @@ The external projections are valuable because they show that the local grammar i
 
 > Some biblical lists use the same mathematical template found in biblical genealogy and chronology. Their names and numbers preserve a surface historical or ritual register while also generating secondary calendrical and chronological ledgers. First Chronicles 12 is the principal demonstration: Zadok discloses the Priestly `23`, Issachar supplies the calendrical `200`, the western total becomes `460 × 480`, and the reconciled nation becomes `360 × 1000`. First Chronicles 7 supplies independent corroboration of Issachar's `364` association. Later Chronicles rosters extend the same grammar into priestly and annual military order. The resulting system provides a plausible biblical polemic against the cosmic king-list traditions later represented by the SKL and Berossus, while leaving open the degree to which the remotest correspondences are scribal or providential.
 
-## Finalization Notes
+## Reading the ledgers
 
-1. **Final status:** author-invoked Finalization and full post-final pressure testing completed July 11 2026 after Pass 2 verification.
-2. **Arithmetic status:** `323/323` Pass 2 assertions passed before Finalization; the post-final pressure test independently rechecked the complete Appendix A ledger, cumulative census states, date projections, factorization chains, and control-file registrations with no arithmetic failure. The only Pass 2 equation repair was a malformed multiplication token; no numerical result changed.
-3. **Ledger-state decision:** Jehoiada's `3700` remains intentionally unresolved between inclusive and additional states. The ambiguity is preserved rather than forced.
-4. **Zadok decision:** named Zadok plus the printed `22` remains the primary disclosure of the operative `23`; ordinary personnel addition remains secondary.
-5. **First Chronicles 7 decision:** `87000` remains the public encompassing total. `145600` remains a printed-number ledger only and is described as independent corroboration, not a standalone proof.
-6. **Temple / palace decision:** `946 BC` remains a local schematic rounded whole-year endpoint for the `7 + 13` construction envelope, not a month-exact historical terminus.
-7. **Mixed-anchor decision:** the `666 × 360` display remains in §11.8 as secondary corroboration under explicit non-Mirror and shared-label guards.
-8. **`87000` projection decision:** the date-projection tests remain appendix-only.
-9. **Historical-language decision:** the comparative polemic is directed toward the ancient king-list grammar later represented by SKL and Berossus; direct dependence on a surviving Berossus text is not claimed.
-10. **Registration:** File_57 states, operators, and Machine Guards remain registered at State Vocabulary Register v1.34 Part D §D.21; Restart Capsule v11.33 routes File_57, companion File_58, and downstream File_64 without promoting derived coordinates to Primary anchors. The File_64 pointer creates no new File_57 state or Machine Guard.
+1. **Ledger-state decision:** Jehoiada's `3700` remains intentionally unresolved between inclusive and additional states. The ambiguity is preserved rather than forced.
+2. **Zadok decision:** named Zadok plus the printed `22` remains the primary disclosure of the operative `23`; ordinary personnel addition remains secondary.
+3. **First Chronicles 7 decision:** `87000` remains the public encompassing total. `145600` remains a printed-number ledger only and is described as independent corroboration, not a standalone proof.
+4. **Temple / palace decision:** `946 BC` remains a local schematic rounded whole-year endpoint for the `7 + 13` construction envelope, not a month-exact historical terminus.
+5. **Mixed-anchor decision:** the `666 × 360` display remains in §11.8 as secondary corroboration under explicit non-Mirror and shared-label guards.
+6. **`87000` projection decision:** the date-projection tests remain appendix-only.
+7. **Historical-language decision:** the comparative polemic is directed toward the ancient king-list grammar later represented by SKL and Berossus; direct dependence on a surviving Berossus text is not claimed.
 
 ## Residual Interpretive Limits
 
-No publication-blocking issue remains. The following limits are permanent claim-status boundaries rather than unresolved defects:
+The following limits apply throughout the argument.
 
 1. The historical identity of an Issacharite scribal coterie remains a historical-critical hypothesis.
 2. Direct Chronicler awareness of the `6 BC` Messianic hinge remains unproven.
@@ -2818,27 +2821,18 @@ No publication-blocking issue remains. The following limits are permanent claim-
 4. Deep-time projections remain secondary corroboration and do not replace the local list arithmetic.
 5. Arithmetic compatibility with SKL / Berossus does not prove textual dependence or source identity.
 
-## Cross-File Updates Required
+## Related comparisons
 
-Completed at original File_57 Finalization and the bounded File_58 update:
+File_58 controls the detailed Numbers 28–29 ledger, Genesis narrative-list applications, MT / LXX / SP lanes, reception-history evidence, and Johannine proposal. File_64 applies File_57's selected-list method to a bounded Judges duration sequence while retaining exclusive proof burden for its corpus, ledgers, chronology classification, and schematic `1016 BC` Nexus.
 
-1. State Vocabulary Register v1.24: File_57 remains registered at Part D §D.21, now with source-order / category-order and File_58 routing controls.
-2. Restart Capsule v11.23: File_57 remains in repository scope and routes the companion File_58 through Appendix AA §D.22.
-3. `File_20` Recommended Cross-File Update 22 is fulfilled by finalized File_58; File_57 §3 is retained as the compact methodological precedent.
-4. File_58 controls the detailed Numbers 28–29 ledger, Genesis narrative-list applications, MT / LXX / SP lanes, reception-history evidence, and Johannine proposal.
-5. Final File_64 applies File_57's selected-list method to a bounded Judges duration sequence while retaining exclusive proof burden for its corpus, ledgers, chronology classification, and schematic `1016 BC` Nexus.
-
-Recommended bounded content-file pointers, not required for File_57 publication:
-
-4. `File_08`: point to `220800 = 460 × 480`, the `7 + 13` construction envelope, and the census-to-Temple narrative interface.
-5. `File_12`: point to the repeated Issachar `360/364` lists and the 24-course comparison.
-6. `File_13`: point to the triple-`480` comparison, retaining historical-critical / providential classification.
-7. `File_19`: point to the `18500` seed, `185000` decimal expansion, and double-`720` rail.
-8. `File_21` and `File_34`: point to the `486 BC → AD 119515`, Enoch–Pillar bilateral, and hybrid `275766 BC` comparisons while preserving the `240486 BC` non-collapse guard.
-9. `File_29`: point to `18200 = 200 × 91` and the Issachar `130/490` pivot matrix while preserving File_44 non-retrojection.
-10. `File_53`: point to the Jacob-`22` / Levi-`23` comparison with Zadok's `22+1` completion.
-11. `File_55`: point to the `240000 / 120000` national thirds state and the `60000 / 120000` Berossus-centered comparison without importing File_57 into File_55's original proof.
-12. Repository_Change_Archive: the original File_57 record is preserved; append the July 12 File_58 routing / methodology update through the File_58 Finalization addendum or a later full Archive replacement.
+- For `File_08`, compare `220800 = 460 × 480`, the `7 + 13` construction envelope, and the census-to-Temple narrative interface.
+- For `File_12`, compare the repeated Issachar `360/364` lists and the 24-course comparison.
+- For `File_13`, compare the triple-`480` comparison, retaining historical-critical / providential classification.
+- For `File_19`, compare the `18500` seed, `185000` decimal expansion, and double-`720` rail.
+- For `File_21` and `File_34`, compare the `486 BC → AD 119515`, Enoch–Pillar bilateral, and hybrid `275766 BC` comparisons while preserving the `240486 BC` non-collapse guard.
+- For `File_29`, compare `18200 = 200 × 91` and the Issachar `130/490` pivot matrix while preserving File_44 non-retrojection.
+- For `File_53`, compare the Jacob-`22` / Levi-`23` comparison with Zadok's `22+1` completion.
+- For `File_55`, compare the `240000 / 120000` national thirds state and the `60000 / 120000` Berossus-centered comparison without importing File_57 into File_55's original proof.
 
 ## Appendix A. Arithmetic ledger
 
@@ -2900,7 +2894,7 @@ Recommended bounded content-file pointers, not required for File_57 publication:
 | A54 | `60486 − 486 = 60000`; `60000 + 120000 = 180000` | Berossus-centered thirds | arithmetic fact | `File_34`; `File_55` comparison |
 | A55 | `275766 − 221766 = 54000 = 150 × 360` | hybrid-to-west projection | dependency-controlled arithmetic fact | `File_34` |
 | A56 | `275766 − 120966 = 154800 = 430 × 360` | hybrid-to-east projection | dependency-controlled arithmetic fact | `File_34`; `File_17` |
-| A57 | `1446 − 726 = 720`; `726 − 6 = 720` | Samaria double-`720` rail | arithmetic fact under schematic node | `File_19` |
+| A57 | `1446 − 726 = 720`; `726 − 6 = 720` | Samaria double-`720` rail | arithmetic fact under schematic node | `File_00` §6.5.1 and `File_19` §0.1A |
 | A58 | `18500 × 10 = 185000` | census / Hezekiah decimal seed | arithmetic fact; structural inference | `File_19`; `File_25` |
 | A59 | `486 + 240000 = 240486`; `240486 − 726 = 666 × 360` | backward mixed-anchor bilateral | arithmetic fact | `File_34`; `File_19` |
 | A60 | `966 + 239035 − 1 = 240000`; `726 + 239035 − 1 = 666 × 360` | forward mixed-anchor bilateral | arithmetic fact | `File_08`; `File_19` |
@@ -3016,14 +3010,6 @@ A count may be projected in more than one direction only when the anchor and ope
 | `File_55` | §§7; 11 | one-third / two-thirds comparison and Key transformations |
 | `File_64` | §§0–2; §10 | downstream bounded duration-ledger application of the selected-list method; File_64 retains the local proof burden |
 
-## Revision Log
+## Scope of the argument
 
-| Date | Pass | Revision |
-|---|---|---|
-| July 11 2026 | Pass 1A | Created canonical Markdown §§0–6 from the approved File_57 architecture and the 1 Chronicles discussion record. Added header, dependencies, working-state register, File map, claim-status controls, Machine Guards, Numbers 28–29 corpus precedent, complete 1 Chronicles 12 census table, ledger-state separation, Levi / Jehoiada / Zadok Priestly Key analysis, and Issachar `200` pivot analysis. |
-| July 11 2026 | Pass 1B | Added §§7–13 and Appendices A–E: western `460 × 480` Temple chronology; `25/23` and `70/69` reconciliation branches; national thirds; independent 1 Chronicles 7 Issachar `400 × 364` witness; 1 Chronicles 24 / 27 and Revelation comparisons; `360 × 1000` national closure; Temple-anchored projections; triple-`480` Messianic rail; SKL / Berossus, Enoch, Pillar, `720`, `185000`, and mixed-anchor `666 × 360` comparisons; Davidic / Messianic theological synthesis; findings matrix; complete arithmetic, cumulative, projection, textual-control, and dependency appendices. |
-| July 11 2026 | Pass 2 | Completed machine diff, change-class audit, `323/323` scripted arithmetic assertions, Markdown/mechanical lint, exact-token novelty review, dependency audit, and consolidated author-decision handling. Corrected one malformed `\times` token; reclassified `946 BC` as a local schematic endpoint; added File_44 dependency routing and non-collapse controls for `18200`; added shared-label controls for File_57 / File_21 `240486 BC`; refreshed draft status and verification notes. No pre-existing arithmetic value, chronology anchor, modal-state logic, operator, theological claim, or controlling dependency assignment was changed; File_44 was added as a bounded comparison dependency. Finalization and pressure testing remain pending. |
-| July 11 2026 | Finalization | Author-invoked Finalization completed. Set status to Final; applied best-judgment resolutions; retained the mixed-anchor `666 × 360` display as secondary; retained `87000` projections as appendix-only; changed 1 Chronicles 7 language from confirmation to corroboration; clarified that the polemic concerns the ancient king-list grammar later represented by SKL / Berossus rather than proven direct textual dependence; registered File_57 at State Vocabulary Register v1.22 §D.21; routed File_57 through Restart Capsule v11.21. Post-final pressure test requested immediately. |
-| July 11 2026 | Post-final Pressure Test | Completed adversarial arithmetic, ledger-state, textual-source, operator, dependency, claim-status, AI-retrieval, anchor-tier, Register, Capsule, and publication-hygiene testing. All executable arithmetic and cumulative ledgers passed. Tightened the conclusion from independent confirmation to independent corroboration for 1 Chronicles 7 and clarified that the polemic concerns the ancient king-list tradition later represented by SKL / Berossus, not proven direct dependence on a surviving Berossus text. No numerical result, historical anchor, operator, theological conclusion, or primary ledger state changed. Status advanced to Final; post-final pressure tested. |
-| July 12 2026 | Bounded File_58 routing / category-order update | Added File_58 as controlling companion for the full Numbers 28–29 corpus; corrected File_20 item 22 routing; registered source-order, category-partition, declared category-order, displayed-numeral sufficiency, and local-proof controls; added four Machine Guards; retained File_57 §3 as compact precedent. Diff verification found no change to File_57 arithmetic, anchors, Davidic-census argument, theological conclusions, or dependency boundaries outside the declared routing extension. Focused pressure test complete July 12 2026. |
-| July 26 2026 | Bounded File_64 reciprocal pointer | Added File_64 as the downstream duration-ledger application of File_57's selected-list methodology; preserved File_64 control of corpus delimitation, ordering, arithmetic, and the `1016 BC` Nexus; updated current Register / Capsule pointers. No File_57 arithmetic, anchor, operator, Machine Guard, original ledger, argument, or claim-status boundary changed. Focused verification complete. |
+All 15 cumulative rows in Appendix B reproduce the four alternatives. Sections 6–7 retain the 200 chiefs of Issachar, withhold the 22 and expand only the western 220800 to 240000 before adding the joint eastern 120000. In §8 the 145600 sum adds two subtotals to the 87000 that already includes them. The arithmetic cannot identify a scribal group or establish dependence on a particular king list.

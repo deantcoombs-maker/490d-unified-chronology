@@ -1,27 +1,34 @@
 File: File_03
+
 Title: Entity: JOSEPH
-Status: Final; Levi / Judah post-Jacob span bounded update applied (July 2026)
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; prior post-final pressure test retained as source history; post-final administrative refresh verified as non-argument-bearing public-clean cleanup. Focused check complete for the Levi / Judah post-Jacob span bounded update.
-Register Agreement status: Checked against State_Vocabulary_Register v1.18 and active companion controls; bounded Levi / Judah post-Jacob span addition (§2.3A) only; the File_00 Appendix B.5.2 chiastic-overlap control is unchanged; no pre-existing arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Regular; Comparative; Entity; Theological
+
 Traditions: MT; SP; LXX; BJ; SOR
+
 Canonical source: Markdown
-Primary anchors: 1915 BC; 1805 BC; 1876 BC; 1700 BC; 1590 BC; 1661 BC; 1981 BC; 1806 BC; 1782 BC; 1476 BC; 1406 BC; 1859 BC; 1789 BC; 1919 BC; 1446 BC
-Reference-only methodological comparison dates: Joseph 1916–1806 BC (Rounded Scaffold clarity-only)
-Dependency-controlled comparison date: Joshua death 1366 BC, derived locally from `1476 − 110 = 1366` within the File_06 / Joshua-Conquest dependency field
-Related files: `File_00`; `File_06`; `File_16`; `File_51a`; `File_54`; `File_12`; `File_14`; `File_61`; Restart Capsule v11.17
-Major operators: same-side BC subtraction; 110-year ideal-life module; 3 × 110; 32 × 7; chiastic overlap; −215 Sojourn state; `343 = 7 × 7 × 7`; Priestly `336` by File_12 dependency
-Major modal states: standard 1876 BC Entry state; −215 / 1661 BC Entry state; BJ hybrid Abraham state; Rounded Scaffold Joseph clarity-only reference state; Levi comparison state; Joshua / Conquest state; minor −33 Entry variant; SOR non-active comparison state; Levi / Judah post-Jacob span state
-Major claim-status labels: textual datum; arithmetic fact; structural inference; typological reading; theological note; dependency-controlled; audit note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.17; State Vocabulary Register v1.18; Project Procedures v3.3 authorial-direction protocol; author clarifications, including Rounded Scaffold non-literal methodological clarification; `File_00`; `File_06`; `File_16`; `File_51a`; `File_54`; prior finalized source; Repository_Change_Archive (non-controlling history)
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.17, State_Vocabulary_Register v1.18, and Project Procedures v3.3. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive. Bounded Levi / Judah post-Jacob span addition (§2.3A) registered from the Regular-page publication discussion record.
-Source status: HARMONICALLY SEALED
-Entity: JOSEPH
-Classification: Patriarch / The Ideal Life
-UUID: PATRIARCH_JOSEPH
+
+Revision basis: Repository_Change_Archive · File_03
 
 # Entity: JOSEPH
+
+**Reading the study.** File_03 §§2.1–2.4 compares Joseph’s 110 years with Joshua’s life, the BJ Abraham interval and the chronology of Levi, with the Entry calculation in §6.1.
+
+In §§2 and 6 the Entry in 1876 BC divides Joseph’s life into 39 years before and 71 after, giving 1915–1805 BC. The 330 years to Joshua’s birth begin at Abraham’s BJ death in 1806 BC, a date also used for Joseph’s death in the Mod5 comparison. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## 0. File-function
 
@@ -103,7 +110,7 @@ The date `1806 BC` is shared by two distinct nodes: Abraham’s death in the BJ 
 | 110-year ideal-life module | Joseph and Joshua each live 110 years | Main typological module |
 | 3 × 110 | 330-year Abraham-to-Joshua harmonic | Structural harmonic in §2.2 |
 | 32 × 7 | 224-year famine fractal expansion | Structural harmonic in §2.4 |
-| Chiastic overlap | `77 + 70 + 77 = 224` | Dependency-controlled by `File_00`, Appendix B.5.2 |
+| Jacob–Levi sequence, center counted once | `77 + 70 + 77 = 224` | Dependency-controlled by `File_00`, Appendix B.5.2 |
 | Cross-axis civil span | Not active | No BC/AD cross-axis span is computed in this file |
 | Mirror protocol | Not active | No Mirror target is generated in this file |
 | Inverse-number operator | Not active | No inverse-number transformation is used in this file |
@@ -265,17 +272,17 @@ Frame: Regular-page labels. Jacob dies `1859 BC` (`2006 − 147`); Levi dies `17
 
 The two sons reprise the chiastic units after their father's death — Judah the `70`, Levi the `77` — and their deaths stand a bare seven apart before the Exodus: the royal line on the perfect cube of seven, the priestly line on the Priestly-Ledger numeral `336` (`File_12`). Sequential-span display of the triple: `2006 → (77) → 1929 → (70) → 1859 → (77) → 1782 BC` — Jacob's flight, Jacob's death, Levi's death.
 
-Non-collapse note: the sequential-span display and the `File_00` Appendix B.5.2 chiastic overlap `77 + 70 + 77 = 224` are two forms of one triple; `File_00` retains control of the overlap form. Interval-feasibility support for the birth-labels is `File_14` §2A.
+Non-collapse note: the sequence spans 224 years. File_00 Appendix B.5.2 also reads it as two overlapping spans of 147. Adding them gives 294 because both include the central 70. Interval-feasibility support for the birth-labels is `File_14` §2A.
 
 Claim-status: textual datum (Ex. 6:16; the Genesis frame); traditional datum (the Judah lifespan tradition behind `1789 BC`); arithmetic fact (all spans); typological reading (the royal `7³` / priestly `336` assignments); dependency-controlled (`File_00` B.5.2; `File_12`; `File_14`).
 
 ### 2.4 The Famine Fractal: Harmonic Resonance
 
 Active state:
-famine-duration state compared with the Jacob-Levi chiastic overlap.
+famine-duration state compared with the Jacob–Levi sequence.
 
 Node-class note:
-The `7`-year famine is a narrative duration. The `224`-year value is a fractal expansion. The Jacob-Levi `224` is a chiastic overlap state controlled by `File_00`, Appendix B.5.2.
+The `7`-year famine is a narrative duration. The `224`-year value is a fractal expansion. The Jacob-Levi `224` is the elapsed span controlled by `File_00`, Appendix B.5.2.
 
 Textual datum:
 The famine duration is `7` years.
@@ -285,7 +292,7 @@ Arithmetic fact:
 $$32 \times 7 = 224.$$
 
 Dependency-controlled arithmetic fact:
-The Jacob-Levi arc in `File_00`, Appendix B.5.2, gives the same `224` value by chiastic overlap:
+The Jacob-Levi arc in `File_00`, Appendix B.5.2, gives the same `224` value by counting each segment once.
 
 $$77 + 70 + 77 = 224.$$
 
@@ -462,21 +469,15 @@ Pointer confirmation note:
 `File_06` confirms the Joshua birth / Conquest dependency for `1476 BC` and `1406 BC`; `1366 BC` remains dependency-controlled through the local `File_03` calculation `1476 − 110 = 1366`. `File_16`, §7, is confirmed as `Daniel Quadruple Lock: Famine → Exile projection`.
 
 Dependency note:
-The controlling Levi source or table remains dependency-controlled. The local calculation `1805 − 1782 = 23` checks cleanly, but the full external Levi derivation is not reproduced in `File_03`. `File_61` provides the downstream cumulative Joseph–Levi and Joseph–Joshua synthesis without changing this regular-biography proof boundary.
+File_60 §1.3 gives Levi’s Regular MT dates as 1919–1782 BC, a life of 137 years. The local calculation `1805 − 1782 = 23` checks cleanly, but the full external Levi derivation is not reproduced in `File_03`. `File_61` provides the downstream cumulative Joseph–Levi and Joseph–Joshua synthesis without changing this regular-biography proof boundary.
 
 ## 9. Unresolved Issues
 
 | Issue | Status | Handling |
 |---|---|---|
 | Minor `−33` Entry date-label | Low priority | Not active in `File_03`; literal `1876 − 33 = 1843 BC`; confirm only if later activated |
-| Levi death `1782 BC` source dependency | Preserved | `1805 − 1782 = 23` checks cleanly; source dependency remains until controlling Levi file or table is supplied |
+| Levi death `1782 BC` source dependency | Preserved | `1805 − 1782 = 23` checks cleanly; File_60 §1.3 supplies the Regular MT comparison row used in §2.3A |
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
+The 23 years in §2.3 follow from the two Regular deaths in 1805 and 1782 BC. The famine calculation in §2.4 gives 224 by scaling seven years by 32. It matches the elapsed Jacob–Levi arc. Counting the shared 70 in both halves of the chiasm gives a different sum, 294. The shared age of 110 supports the comparison in §2.1 without placing the two lives in the same period.

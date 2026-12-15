@@ -1,21 +1,32 @@
 File: File_46
-Title: Harmonic Expansion Protocols — Expansion Operators on the 70-Year Genealogical Lattice
-Status: Final; Passes 0–2 complete under Project Procedures; prime-lattice section removed by author direction June 10 2026; marked Final by author June 10 2026; publication-clean verification current; deep-time overlay application bounded update applied
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; publication-clean verification complete after author-Final pass, prime-lattice section removal, and public-clean cleanup; focused check complete for the deep-time overlay application bounded update; no pre-existing argument-bearing content changed.
-Register Agreement status: Checked against State_Vocabulary_Register v1.18 and active companion controls; bounded deep-time overlay application addition (§6A; §7 scope record) only; no pre-existing arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
-Primary domain: Harmonic mechanics / expansion operators on the Matthew–Luke 70-year genealogical lattice
-Canonical source: Markdown
-Source-history identifiers: `FILE_46: HARMONIC_EXPANSION_AND_PRIME_PROPAGATION.md`; UUID `PRIME_EXPANSION_ROSETTA_MIRROR`; source status `DEFINED (v10.1-compatible)`
-Major operators: civil cross-axis span `BC + AD − 1`; Prophetic Ratio `70/69`; Priestly Ratio `25/23`; doubled base span `9660 = 2 × 4830`; Danielic wave-set `{490, 700, 1400, 4900, 7000}` by File_44 / File_45 dependency; `6624 = 1656 × 4 = 23 × 288 = 96 × 69`; twenty-of-years pair `7200 = 20 × 360` / `6720 = 20 × 336`; `920 × 25/23 = 1000`; double-expansion licensing `23² × 25/23 × 25/23`
-Major modal states: 70-year carrier display lattice (File_43); Enoch pivot state `4836 BC` (File_45); figurative God bookend label state; Daniel 9 pattern-template state; non-lock `+460` motif state; deep-time overlay application state; staged-Flood display state; Adam-field expansion state; twenty-of-years pair state; double-expansion licensing corollary state
-Related files: `File_43` (primary genealogy-lattice locks); `File_44` (cycle family / scaling-law controls); `File_45` (Daniel-9 template, Danielic wave-set, Enoch pivot, statistical proof burden); `File_22` (cumulative deep-time `14006 BC` by dependency); `File_54` (comparative Luke lattice, mediated through File_43); `File_42` (source-history support only); `File_16`; `File_17`; `File_18` (LXX cumulative overlay source-table); `File_51b`; `File_56` (`+460` rail); Restart Capsule v11.17; State Vocabulary Register v1.18; 490d Repository Style Guide v2.5; Project Procedures v3.3
-Revision basis: author-supplied `FILE_46` source; author direction of June 10 2026 removing the prime-lattice section; 490d Repository Style Guide v2.5; Restart Capsule v11.17; State Vocabulary Register v1.18; Project Procedures v3.3; File_43 Final Harmonized; File_45 Final post-final pressure tested; File_54 Final; File_00 Public-Clean precedent; Repository_Change_Archive (non-controlling history)
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.17, State_Vocabulary_Register v1.18, and Project Procedures v3.3. Bounded deep-time overlay application (§6A) registered from the Regular / Cumulative page publication discussion record. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
 
-September 8 2026 bounded Lamech routing: former §6A.1–§6A.3 `777`-overlay executions move to Appendix A; stable headings route to them. §§1–6 and §6A.4–§6A.5 proof bodies are preserved. Registered at Register v1.53 §D.43 / Capsule v11.52 §10.30. Focused verification only; no new full pressure test or separate re-Finalization.
+Title: Harmonic Expansion Protocols — Expansion Operators on the 70-Year Genealogical Lattice
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
+Primary domain: Harmonic mechanics / expansion operators on the Matthew–Luke 70-year genealogical lattice
+
+Canonical source: Markdown
+
+Revision basis: Repository_Change_Archive · File_46
 
 # File_46 — Harmonic Expansion Protocols
+
+**Reading the study.** Sections 2–4 use two exact ratios to project the 4830-year interval and its double onto specified boundaries in the Matthew and Luke displays.
+
+In §4.3 the 420 years from the Priestly expansion and the 70 years of Luke’s figurative opening row together supply the eleventh 490. The day or year assigned to the opening row is a feature of the display. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## 0. File-function
 
@@ -380,7 +391,7 @@ Heads: 14896 / 14466 / 14436 / 14006 BC = 430 + 30 + 430
 Apparent head 14926 BC: 30 + 400 + 30 + 30 + 400 + 30 = 920;   920 × 25/23 = 1000
 ```
 
-The four Adam heads (each tradition with and without Cainan) span a field whose intermediate spans are `400 / 430 / 460 / 490` and whose whole is `920 = 460 + 460`, expanding to `1000` — "a thousand years as a day" (2 Pet. 3:8; typological reading). Head-toggle: from `14926 BC` to the MT Lamech seven-span edge (`7156 BC`) is `7770 = 777 × 10` (Shem's `±2` completing); from `14896 BC`, `7740 = 430 × 18 = 1290 × 6`; Lamech's own `777` continues to `6379 BC`: `8547 = 777 × 11`. The field occupies the nine generations Adam through Lamech, a third of the twenty-seven. Narrative classification remains with `File_22` / `File_44`; `File_46` registers the `920 → 1000` expansion and the field grammar. Claim-status: arithmetic fact throughout; structural inference (field reading); typological reading as labeled.
+The four Adam positions with and without Cainan span `14896 − 14006 = 890` years. Including the apparent head at 14926 BC adds 30 years. The extended field has intermediate spans of `400 / 430 / 460 / 490` and a full width of `920 = 460 + 460`, expanding to `1000` — "a thousand years as a day" (2 Pet. 3:8; typological reading). Head-toggle: from `14926 BC` to the MT Lamech seven-span edge (`7156 BC`) is `7770 = 777 × 10` (Shem's `±2` completing); from `14896 BC`, `7740 = 430 × 18 = 1290 × 6`; Lamech's own `777` continues to `6379 BC`: `8547 = 777 × 11`. The field occupies the nine generations Adam through Lamech, a third of the twenty-seven. Narrative classification remains with `File_22` / `File_44`; `File_46` registers the `920 → 1000` expansion and the field grammar. Claim-status: arithmetic fact throughout; structural inference (field reading); typological reading as labeled.
 
 ## 7. Content-Scope and Removal Record
 
@@ -391,9 +402,9 @@ Source-history note:
 The source draft recorded that earlier `FILE_46` material containing placeholders, undefined units or endpoints, or non-deterministic content had been removed before this revision. That removal is source history; no placeholder content remains.
 
 Removal record:
-The source's prime-lattice section (P8–P12 extensions, including the P11 Exodus/Exile/Decimal spans, the P12 container span, and the "Enochian Unit" constant label) was removed in this revision by author direction of June 10 2026, as tangential to the file's harmonic-expansion subject. The prime-quadruple grid remains controlled by `File_32`, `File_33`, and `File_35`; nothing in this file depends on it.
+For the prime lattice, including P8–P12, see Files 32, 33 and 35. The harmonic expansions here are independent of that grid.
 
-Scope-record addition (bounded): §6A retains the main-chain deep-time applications and stable routing headings. September 8 2026 relocates only the LXX `777`-dependent executions to Appendix A. The Matthew–Luke lattice scope of §§1–6 and the main §6A.4–§6A.5 are unchanged; the §5 non-lock ruling remains lattice-local.
+Section 6A gives the main-chain deep-time applications. Appendix A holds the executions that depend on LXX `777`. Sections 1–6 concern the Matthew–Luke lattice. The §5 non-lock ruling applies only within that lattice.
 
 ## Appendix A. Preserved LXX `777`-overlay applications
 
@@ -427,13 +438,6 @@ The two expansions stage Genesis 6:3 in deep time: Noah's 480th year, the 120-ye
 
 Licensing corollary: a `23²`-multiple admits two successive integral `25/23` expansions; the `4232` instance closes on `5000`, ten times the `500` at which Noah begat Shem, Ham, and Japheth. Claim-status: arithmetic fact; exact-ratio arithmetic fact; the `500` resonance is a display motif.
 
+## Scope of the argument
 
-## Revision and archive note
-
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-The source-history removal record in §7 is retained because it controls the absence of the removed prime-lattice section.
-
-Inherited public-clean note: the earlier cleanup did not alter its source arithmetic or states. The September 8 amendment now changes the publication/proof hierarchy of the LXX `777` examples to appendix-only; their equations, endpoints, and stated interpretations are preserved.
+The doubled input of 9660 yields 9800 or 10500 according to the ratio, giving the two Matthew positions. The identifications depend on File_43. In §6A.4 the cross-track 2300 depends on selecting the Moses and Aaron positions separately. In §6A.5 the four physical positions span 890. Only the additional 30 gives the 920 that expands to 1000.

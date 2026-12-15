@@ -1,22 +1,34 @@
 File: File_50c
+
 Title: The Bipartite Grid Landing and SKL/Berossus Naturalization
-Status: Final; post-final pressure-tested baseline retained; bounded nested `±2 / ±720` Three-Gear control correction applied August 25 2026 and focused verified; no publication blocker
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; prior full and post-final pressure-test baselines retained. The August 25 2026 nested Three-Gear correction received focused machine-diff, guard, dependency, arithmetic-invariance, scan-inventory, Markdown-table, heading, and fence verification only; no new full pressure test is claimed; no publication blocker.
-Register Agreement status: Checked against State_Vocabulary_Register v1.47 Part D §D.38 and Restart Capsule v11.46. The former one-sided `+2 / +720` firewall is superseded by the complete nested Three-Gear control. File_50c retains the deterministic rigid `±720` bracket as its executable operator; no scan input, target matrix, hit count, arithmetic, Primary anchor, or prime-polarity boundary changes.
-Source-history status: `Verified and Locked (Zero-History / Machine-Optimized)`; source version `v3.0`
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Prime; SKL; Berossus; Comparative; Statistical; Theological; Deep Time
+
 Traditions: Prime-grid; SKL; Berossus; MT / biblical patriarchal comparison; NT / Christological comparison
+
 Canonical source: Markdown
-Repository: 490d Unified Chronology Knowledge Graph
-Primary anchors: P2 / `6 BC`; P1 / `AD 1`; `720`; `6480`; P23 / `31686 BC`; Jachin / `AD 29515`; `61200`; SKL Pre-Creation `452886/459366 BC`; SKL Flood `20886/27366 BC`; SKL end-anchor family `3606/2886/2166 BC`; Berossus Flood `34566/33846 BC`; Berossus endpoint families `16586/16566 BC` and `10056/10086 BC`; biblical restoration anchor `536 BC`; Berossus computational anchor `486 BC`
-Related files: File_00; File_11; File_18; File_21; File_32; File_33; File_34; File_41 by State Vocabulary Register dependency; File_49; File_50a; File_50b; File_50d_50e; File_51a; File_54; Restart Capsule v11.46; State Vocabulary Register v1.47; 490d Repository Style Guide v2.5; Project Procedures v3.5
-Major operators: `P_nat = P − 11`; `V_90 = round(P_nat / 90) × 90`; File_50a Civil clutch `Civil = V_90 + 6`; P1 bypass; `G = −V_90`; `M = round(G / 720) × 720`; `R = G − M`; bipartite `±720` target bracket; exact-strike signed tri-position; equivalent integer civil-bracket execution; `Civil BC = |Target| + 6`; File_11 absolute Three-Gear `+0/+2/+4`; Shem-centered local `−2/0/+2`; SKL `360:1` dilation `−720/0/+720`; optional declared local subrail `M−2/M/M+2` within an admitted macro member; orthogonal `+30 Apparent Mode`; bounded adjacent-macro `690/720/750`; same-side BC subtraction; civil cross-axis span `BC + AD − 1`; `+6480` SKL Short / Long shift
-Major modal states: File_50a naturalized-grid state; P2 naturalization-zero / Grid Origin state; P1 no-naturalization bypass / Civil Datum state; bipartite negative-catch state; bipartite positive-catch state; exact-strike signed tri-position state; rigid `±720` executable-bracket state; complete local `−2/0/+2` Three-Gear state by dependency; SKL `−720/0/+720` dilation state; nested local-on-macro comparison state; `+30` orthogonal-rail state; Sumerian A / SKL Short; Sumerian B / SKL Long; Berossus computational-anchor state; biblical restoration-anchor state; source-parenthetical admission state; coordinate-family target-identity state; target-hit multiplicity state; statistical scan state; P23 Naturalized Grid meta-anchor state; Jachin Projective Boundary / Temple-Time Pillar state; Concave Mirror / structural meta-anchor state; textual-name / computed-coordinate firewall
-Revision basis: author-supplied `File_50c` source, version 3.0; prior Final and post-final pressure-tested File_50c; 490d Repository Style Guide v2.5; Project Procedures v3.5; Restart Capsule v11.46; State Vocabulary Register v1.47 Part D §D.38; Files 11, 18, 21, and 34; File_50a Final; File_50b repository summary; File_51a; File_54; August 25 2026 bounded nested Three-Gear control correction; Repository_Change_Archive (non-controlling prior history).
-Current refresh note: The August 25 2026 correction changes only the ontology and guard language surrounding the rigid `±720` bracket. The bracket remains the sole executable File_50c gear operator. A nested local `−2/0/+2` subrail may be overlaid only when explicitly declared and does not create an additional File_50c target, list hit, coordinate-family identity, or statistical witness. All source-v3.0 scan totals and target matrices remain unchanged.
+
+Revision basis: Repository_Change_Archive · File_50c
 
 # File_50c — The Bipartite Grid Landing and SKL/Berossus Naturalization
+
+**Reading the study.** File_50c §§2–4 defines the signed Mod720 comparison and counts the matches between 100 prime quadruplet starts and four ancient-list matrices.
+
+In §4 the two parenthetical endpoint triples supply all the matches for P12 and P14–P17. The primary coordinates alone give 23 hitting indices. Including the companions gives 28, with P17 joining the same endpoint family as P14–P16. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -51,9 +63,6 @@ The file has four local functions:
 Nested Three-Gear correction note:
 The local `−2/0/+2` wheel and the cosmic `−720/0/+720` wheel are homologous under the `360:1` scalar, but they remain different units. File_50c executes the macro bracket only; any local subrail is a declared comparison overlay.
 
-Publication-cleanup note:
-This public-clean source preserves the Final and post-final pressure-tested status in the header. Detailed pass ledgers, pressure-test records, exact-token sweeps, and cross-file recommendation history are archived rather than repeated in the public file body. The verified mathematical body, target matrices, hit ledger, Audit notes, Dependency notes, and dependency boundaries remain unchanged.
-
 Source-history note:
 The inherited labels `Verified and Locked`, `Zero-History`, `Machine-Optimized`, and version `v3.0` are preserved as source-history labels. Source v3.0 totals and inventory wording are retained where comparison is needed, but they do not override the corrected executable state.
 
@@ -85,9 +94,9 @@ The statistical scan is proof-bearing only for the stated set-intersection resul
 | Bipartite positive-catch state | `R ∈ (0,+360]` | Signed target pair `{M, M + 720}` before civil conversion. |
 | Exact-strike signed tri-position state | `R = 0` | Signed target positions `{M, M − 720, M + 720}` before absolute-value conversion. |
 | Rigid `±720` executable bracket | Cosmic SKL / Berossus bracket produced by the File_50c operator | Macro realization of the centered Three-Gear topology; the operator generates no local `±2` subteeth. |
-| Local centered `±2` Three-Gear state by dependency | `−2/0/+2`, equivalent to absolute `+0/+2/+4` | Ordinary-year fine-tooth wheel | Homologous to the macro wheel but not an executable File_50c bracket unit. |
-| Nested local-on-macro comparison state | For admitted macro member `M`, optional `M−2/M/M+2` | Explicit overlay only | Does not add targets, hits, coordinate families, or source rows. |
-| `+30 Apparent Mode` orthogonal state | Selected adjacent-macro spans `690/720/750`; `690×25/23=750` | Applied-last comparison rail | Not part of the Bipartite bracket operator and not a tolerance. |
+| Local centered `±2` Three-Gear state by dependency | `−2/0/+2`, equivalent to absolute `+0/+2/+4` | Ordinary-year fine-tooth wheel. Homologous to the macro wheel but not an executable File_50c bracket unit. |
+| Nested local-on-macro comparison state | For admitted macro member `M`, optional `M−2/M/M+2` | Explicit overlay only. Does not add targets, hits, coordinate families, or source rows. |
+| `+30 Apparent Mode` orthogonal state | Selected adjacent-macro spans `690/720/750`; `690×25/23=750` | Applied-last comparison rail. Not part of the Bipartite bracket operator and not a tolerance. |
 | Sumerian A / SKL Short | Whole-year `17980` state; physical beginning `20886 BC` by dependency | Current term for source `SKL-1` / `List 1 — Standard`. |
 | Sumerian B / SKL Long | Whole-year `24510` state; physical beginning `27366 BC` by dependency | Current term for source `SKL-2` / `List 2 — +6480 Variant`. |
 | Berossus List A | Berossus target matrix | Textual names and source-retained list identity; coordinates remain computed states. |
@@ -207,7 +216,7 @@ $$R:=G-M.$$
 | `Civil BC` | absolute target magnitude plus the `+6` Civil clutch |
 
 Computational guard:
-Restart Capsule §7.2 states that `V_90` is always a multiple of `30` and that `720 = 8 × 90`, so the operator is executed with exact integer arithmetic rather than floating-point approximation.
+By §2.1, `V_90` is a multiple of 90 and `720 = 8 × 90`, so the operator is executed with exact integer arithmetic rather than floating-point approximation.
 
 Equivalent integer execution:
 For ordinary P2–P100 inputs, `V_90 ≥ 0`. If `V_90` is not divisible by `720`, let
@@ -525,6 +534,8 @@ The `536 BC` restoration-anchor row and `486 BC` computational-anchor row are co
 
 Both Sumerian matrices retain the shared end-of-23-kings coordinate family `3606 / 2886 / 2166 BC`.
 
+The shared 2886 BC comparison is the Long +30 position. For the native whole-year counts use 20886 − 17980 = 2906 BC and 27366 − 24510 = 2856 BC (File_79 §1.1). Neither native endpoint adds a target to this scan.
+
 #### A.1.1 Sumerian A / SKL Short — source `List 1 — Standard`
 
 | No. | SKL king / field | Biblical patriarch / field | +720 rail (BC) | Base (BC) | −720 rail (BC) |
@@ -544,7 +555,7 @@ Both Sumerian matrices retain the shared end-of-23-kings coordinate family `3606
 #### A.1.2 Sumerian B / SKL Long — source `List 2 — +6480 Variant`
 
 Source state:
-Pre-Flood coordinates are shifted by `+6480` relative to the preceding matrix. The post-Flood end-of-23-kings coordinate family is unchanged.
+Coordinates from Pre-Creation through the Flood are shifted by `+6480` relative to the preceding matrix. The post-Flood end-of-23-kings coordinate family is unchanged.
 
 | No. | SKL king / field | Biblical patriarch / field | +720 rail (BC) | Base (BC) | −720 rail (BC) |
 |---:|---|---|---:|---:|---:|
@@ -609,6 +620,7 @@ Both matrices retain the Berossus Flood coordinate family `35286 / 34566 / 33846
 - Part 2 note: Files_31–46 concerning Pi, Primes, and Berossus `+50` were held in a separate document because of length constraints.
 - Part 3 path stub retained from the source: `Part-3-Files_47-forward_machine-reference-document-for-490d-unified-chronology-repository/`.
 - Source end-marker retained for traceability: `End of File_50c (v3.0)`.
+
 | Source label | Preserved source reference |
 |---|---|
 | `File_49` — Prime Quadruplet Cycle Alignment Axiom and Test Protocol | https://490d.com/file_49-prime-quadruplet-cycle-alignment-axiom-and-test-protocol-ai-reference/ |
@@ -654,6 +666,8 @@ A structural target is one named matrix row plus its admitted primary and parent
 Dependency note:
 The two alternate endpoint triples are arithmetically coherent, but their `20`-year and `30`-year shifts are not derived in this file. Their historical source, precise operator, and node-class remain controlled by File_34 or later source documentation. Admission for the local scan does not resolve provenance.
 
+File_71 Appendix B.3 supplies a way to reconstruct the parentheses. A numerical comparison is possible with the shared 2886 BC endpoint. The Short and Long Floods stand 18000 and 24480 years from it. Counting those durations from 34566 BC gives 16566 and 10086 BC. This reproduces both printed companions without establishing how the source chose them. The native totals in File_79 §§1.1–2 remain 17980 and 24510 years. This comparison uses the common endpoint only.
+
 ### C.6 Nearest-multiple half-step
 
 Resolved for executable output:
@@ -677,12 +691,6 @@ The supplied File_37 Final was checked for P23 namespace and claim-status contro
 2. External source-control for the SKL / Berossus names, order, spellings, and transmitted rows.
 3. An ordered signed-`M` tie convention only if a downstream implementation requires `base` / `companion` order at half-steps. Restart Capsule v11.15 §7.2 already preserves the unordered-bracket clarification. This does not affect any current coordinate or hit total.
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, source anchor, target matrix, scan total, prime-grid input, coordinate-family identity, or dependency proof burden is changed. The only substantive update is the superseding nested Three-Gear state/guard clarification.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
+An independent sieve reproduces all 100 starts in File_50a §1.1a. After the P1 bypass there are 12 exact strikes and 13 halfway cases. Each of the 28 rows in §4.6 agrees on the generated set and its intersection. The 132 admitted coordinates reduce to 16 hit families, with the two uses of identical Berossus rows counted once per family. These counts depend on the admission rule and supply no chance probability by themselves.

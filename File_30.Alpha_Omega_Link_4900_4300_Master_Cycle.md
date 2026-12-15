@@ -1,21 +1,34 @@
 File: File_30
-Title: The Alpha-Omega Link — The 4900/4300 Master Cycle
-Status: Final; post-final pressure tested; File_31 final-status cross-file update applied; File_32 Prime Wobble appendix-control update applied; sampled post-equalization pressure test complete
-Pressure-test status: Current; sampled post-equalization pressure test complete; publication-clean verification complete; File_31 final-status and File_32 appendix-control updates verified as dependency / appendix-control only.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Primary domain: Cumulative; Prophetic; Comparative; Theological; Mirror; Calendar
-Traditions: MT; LXX; Danielic / prophetic; NT / Christological; Abrahamic; Noahic
-Canonical source: Markdown
-Primary anchors: 5436 BC; 5435 BC; 4837t/4836n BC; 4837t BC; 4837 BC; 4836 BC; 4835 BC; 4831 BC; 4830t/4829n BC; 4830 BC; 4829n BC; 3023 BC; 3025 BC; 2736 BC; 2435 BC; 2166 BC; 2165/2166 BC; 2066 BC; 1878 BC; 1876 BC; 1446 BC; 606 BC; 536 BC; 7t/6n BC; 7 BC; 6 BC; AD 1t/2n; AD 2; AD 29; AD 29t/30n; AD 33; AD 33n/33t; AD 64/65; AD 65/66; AD 65–72; AD 70; AD 71/72; AD 72; AD 1876; AD 1878; AD 2065; AD 2165; AD 2166; AD 3116n/3118n/3120n; 6386–6379n BC; 6385n/6383n/6381n BC; 6385 BC
-Related files: File_00; File_01; File_02; File_05; File_07; File_08; File_13; File_16; File_14; File_17; File_18; File_20; File_22; File_24; File_25; File_27; File_29; File_31 by source residue / Final dependency; File_32 Final by appendix-control dependency; File_51a; File_54; Restart Capsule v11.15; State Vocabulary Register v1.17; 490d Repository Style Guide v2.5; Project Procedures v3.2
-Major operators: same-side BC span; civil cross-axis span `BC + AD − 1`; calendar suffix state; slash-pair state; range / envelope state; `10 × 490 = 4900`; `10 × 430 = 4300`; `4830 + 70 = 4900`; `4830 × 70/69 = 4900`; `6900 × 70/69 = 7000`; `6900 × 25/23 = 7500`; `4600 × 25/23 = 5000`; `2401 = 49 × 49 = 7^4`; `8 × 950 = 7600`; `10 × 950 = 9500`; Shem `±2`; Aaron/Moses `+3` / `3.5`; Key of 23; Mirror coordinate display; source-compressed display state
-Major modal states: final source state; post-final pressure-test state; File_32 appendix-control dependency state; Formation Wobble final-control note state; File identity state; source theorem-status state; author-resolved Flood-to-Incarnation phase-pair state; author-resolved cumulative Shem birth-week Year-2 state; author-resolved Noahic three-Gear Mirror birth state; Daniel micro / macro fractal state; LXX cumulative First Exodus state; MT cumulative Second Exodus / Restoration state; Exilic `4830 + 70` state; Shem-Christ `600` transfer state; cumulative Shem birth-week state; cumulative Shem death / Flood Week state; Incarnation Week state; ministry / Passion phase-pair state; Roman judgment-week envelope state; Key-of-23 Prophetic Expansion state; Key-of-23 Priestly Expansion state; Abrahamic Mirror coordinate-completion state; Watcher `4600` state; harmonic overlap state; Noahic fractal state; File_25 / File_29 dependency-boundary state; File_31 source-residue state
-Major claim-status labels: source-retained theorem-status label; source-title / local theorem language; textual datum; arithmetic fact; exact-ratio arithmetic fact; structural inference; typological reading; theological note; Mirror coordinate-completion; Mirror corroboration; providential synchronization; dependency-controlled; appendix-only; audit note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; `File_00` foundation / archive-routing precedent; prior finalized File_30 source; File_31 final-status cross-file update; File_32 appendix-control update; Repository_Change_Archive (non-controlling history).
 
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
+Title: The Alpha-Omega Link — The 4900/4300 Master Cycle
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
+Primary domain: Cumulative; Prophetic; Comparative; Theological; Mirror; Calendar
+
+Traditions: MT; LXX; Danielic / prophetic; NT / Christological; Abrahamic; Noahic
+
+Canonical source: Markdown
+
+Revision basis: Repository_Change_Archive · File_30
+
 # File_30 — The Alpha-Omega Link: The 4900/4300 Master Cycle
+
+**Reading the study.** Sections 1–5 compare the 4900 and 4300 spans to the two Exodus targets, then project the MT Cumulative Flood week to the Incarnation and the Roman war.
+
+Sections 4–5 carry the Actual week forward separately from 4837t and 4836n BC. The Nisan head reaches AD 65n in 4900 years, while the interior 4831n BC member reaches AD 70n. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -34,7 +47,7 @@ Current refresh note: Public-clean trust-status equalization aligns active contr
 | `File_18` | Controls raw chronological data tables for MT cumulative, LXX Flood / post-Flood, Kings of Judah / Exile anchors, and source-table verification. |
 | `File_20` | Controls BJ / Jubilees and Noah / ark typology background where `8` souls, Watcher material, or Noahic patterns appear. |
 | `File_22` | Controls cumulative MT harmonics, cumulative Shem birth-week / death-window states, Aaron/Moses `3` and `3.5`, actual `9890/989` Decimal Bridge, Rounded Scaffold non-retrojection, and `File_30` ministry-window dependency. |
-| `File_24`; `File_27` | Control cosmic-gestation / precessional contexts where the source invokes AD 33 or `16560` by cross-reference only. |
+| `File_21`, `File_24`, `File_26` and `File_27` | File_26 §8 compares File_21’s 46000 years to the Passion with File_24’s 16560 years to the Exodus. File_27 provides the wider context. |
 | `File_25` | Controls Decimal Invariance and `10x` display vocabulary where overlap with decimal-shadow or `10x` Mirror-scale language is present. |
 | `File_29` | Controls 7/13 harmonic weave and `910` / File_25 cross-reference material if later opened. |
 | `File_31` | Appears as appended pressure-test source residue in Appendix A and now also exists as a separate Final; post-final pressure-tested file. Appendix A remains source history only and is not proof-bearing for `File_30`; cite the Final `File_31` source for Rod of Enoch / Pi / Sumerian-Danielic material. |
@@ -51,9 +64,6 @@ LXX chronology is materially active in this file. Henry B. Smith Jr.’s reconst
 
 `File_30` records the Alpha-Omega Link: the source claim that Daniel 9's `490`-year micro-prophecy is the decimal fractal of a `4900`-year macro-history from Shem / Flood-era cumulative chronology to Christ, Restoration, and Roman judgment.
 
-Publication-cleanup note:
-This public-clean source preserves the Final, post-final pressure-tested, File_31 final-status, and File_32 appendix-control labels in the header. Detailed pass logs, pressure-test records, bounded update records, Appendix A source residue, and replacement-workflow notes are archived rather than repeated in the public body.
-
 The file gathers five related structures:
 
 | Structure | Function in `File_30` |
@@ -65,7 +75,7 @@ The file gathers five related structures:
 | Mirror and Noahic fractal displays | Uses Abrahamic Mirror rows, Watcher `4600`, and Noah's `950` lifespan to extend the macro-cycle. |
 
 Author-decision control note:
-The active author-decision resolutions are retained as file logic rather than pass history. The source shorthand `4830 BC → AD 2` is retained only as compressed display language; the executable phase-paired forms remain `4837t BC → 4830t BC → 7t BC → AD 1t` and `4836n BC → 4829n BC → 6n BC → AD 2n`. `5435 BC` remains the Year-2 member of the cumulative Shem birth-week while `5436 BC` remains the main cumulative Shem birth label. AD 3116/3118 is expanded as the Noahic three-Gear Mirror birth state `AD 3116n/3118n/3120n`. The former Appendix A / `File_31` block is source residue and is routed to `Repository_Change_Archive` rather than retained as File_30 proof material.
+The source shorthand `4830 BC → AD 2` is retained only as compressed display language; the executable phase-paired forms remain `4837t BC → 4830t BC → 7t BC → AD 1t` and `4836n BC → 4829n BC → 6n BC → AD 2n`. `5435 BC` remains the Year-2 member of the cumulative Shem birth-week while `5436 BC` remains the main cumulative Shem birth label. AD 3116/3118 is expanded as the Noahic three-Gear Mirror birth state `AD 3116n/3118n/3120n`.
 Modal-state rule:
 A shared date-label, number, span, suffix, slash-pair, Mirror label, theological phrase, or theorem-status label does not create identity unless state, node-class, tradition, and operator agree.
 
@@ -79,15 +89,15 @@ Mirror material in this file is locally classified by function. Unless a later p
 
 The following states are active in `File_30`. They are simultaneous, non-competing states unless a local section explicitly narrows the working state.
 
-| State | Primary values / forms | Node-class / function | Handling in `File_30` after Finalization and Pressure Test |
+| State | Primary values / forms | Node-class / function | Handling in `File_30` |
 |---|---:|---|---|
-| File identity state | `File_30`; Alpha-Omega Link; `4900/4300` Master Cycle | file-level Danielic macro-cycle | Preserved. Current source is `Final; post-final pressure tested`. |
-| Source theorem-status state | `[ESTABLISHED]`; source terms such as “proves,” “perfectly,” “day-perfect,” and “confirms” | source theorem-status / source rhetoric | Preserved as source language, then classified in Pass 4. These labels do not replace claim-status categories and do not make any row proof-bearing beyond the local claim-status classification. |
+| File identity state | `File_30`; Alpha-Omega Link; `4900/4300` Master Cycle | file-level Danielic macro-cycle | See the current header. |
+| Source theorem-status state | `[ESTABLISHED]`; source terms such as “proves,” “perfectly,” “day-perfect,” and “confirms” | source theorem-status / source rhetoric | Preserved as source language, then classified by evidentiary role. These labels do not replace claim-status categories and do not make any row proof-bearing beyond the local claim-status classification. |
 | Daniel micro / macro fractal state | `490`; `4900`; `430`; `4300` | Danielic scale-state | Core file thesis. Preserve `10 × 490 = 4900` and `10 × 430 = 4300` as scale-state language. |
 | LXX cumulative First Exodus state | Shem birth to Exodus `1446 BC`; Flood to Exodus | LXX cumulative witness-state | Active in §1. Smith LXX source-control note applies once at file level. Do not collapse LXX cumulative with MT cumulative. |
 | MT cumulative Second Exodus / Restoration state | `5436 BC → 536 BC = 4900`; Flood to `536 BC = 4300` | MT cumulative Restoration state | Active in §§1–2. Data remains dependency-controlled by `File_18` and `File_22`. |
-| Exilic surplus state | `5436 BC → 606 BC`; `606 BC → 536 BC`; `4830 + 70 = 4900` | Exile / Restoration span-state | Preserved as the Babylonian `70` surplus or completion field of the `4900` cycle. Arithmetic checked in Pass 3 where the active operator is local and visible; source-table verification remains dependency-controlled where applicable. |
-| Shem-Christ `600` transfer state | `5436 BC → 4836 BC = 600`; `606 BC → 6 BC = 600` | typological / structural transfer | Preserved. This is not ordinary Mirror protocol unless a local row opens Mirror coordinate-completion. Pass 4 classifies the arithmetic as arithmetic fact and the transfer language as structural inference / typological reading. |
+| Exilic surplus state | `5436 BC → 606 BC`; `606 BC → 536 BC`; `4830 + 70 = 4900` | Exile / Restoration span-state | Preserved as the Babylonian `70` surplus or completion field of the `4900` cycle. Arithmetic checked where the active operator is local and visible; source-table verification remains dependency-controlled where applicable. |
+| Shem-Christ `600` transfer state | `5436 BC → 4836 BC = 600`; `606 BC → 6 BC = 600` | typological / structural transfer | Preserved. This is not ordinary Mirror protocol unless a local row opens Mirror coordinate-completion. The study classifies the arithmetic as arithmetic fact and the transfer language as structural inference / typological reading. |
 | Cumulative Shem birth-week state | `5436 BC`; `5436n BC` by dependency; `5435 BC` as Year 2 of the cumulative patriarchal birth-week; `5431 BC` by dependency where opened | cumulative Shem birth-week / upper-member and Year-2 state | Author decision: `5436 BC` remains the main source label for cumulative Shem birth in the `4830 + 70` argument. `5435 BC` is the Year-2 member used in the Noahic `7600` row. Do not collapse or correct either label; keep both as members of the cumulative Shem birth-week state. |
 | Cumulative Shem death / Flood Week state | `4837t/4836n BC → 4830t/4829n BC`; source shorthand `4837t–4829n BC`; `4837 BC`; `4836 BC`; `4835 BC`; `4831 BC`; `4830 BC`; `4829n BC` | cumulative Flood new-creation / Shem-death endpoint window | Author-decision integration preserves all labels while resolving the main transfer as the phase-paired `4837t/4836n BC → 4830t/4829n BC` state. The unsuffixed `4830 BC` member is source shorthand, not the executable AD 2 civil-span start. |
 | Incarnation transfer / terminal state | `4837t/4836n BC → 7t/6n BC = 4830`; `4830t/4829n BC → AD 1t/2n = 4830`; source shorthand `4830 BC → AD 2` | Danielic `4830 = 69 × 70` transfer | Resolved by author decision and `File_13`: the executable terminal display is `4830t/4829n BC → AD 1t/2n = 4830`, especially `4829n BC → AD 2n = 4830`. The source shorthand `4830 BC → AD 2` remains non-executable shorthand only. |
@@ -98,10 +108,10 @@ The following states are active in `File_30`. They are simultaneous, non-competi
 | Key-of-23 Priestly Expansion state | `6900 × 25/23 = 7500`; `4600 × 25/23 = 5000` | exact-rational expansion | Preserve exact ratios. Do not collapse with Prophetic `70/69`; the active operator must be named. |
 | Abrahamic Mirror coordinate-completion state | `3023 BC → AD 1878`; `2736 BC → AD 2165`; `3025 BC → AD 1876` | Mirror coordinate-completion / corroboration | Preserve civil span operator `BC + AD − 1`. These rows are local Mirror displays, not a new foundational Mirror protocol. |
 | Watcher `4600` state | `2435 BC + AD 2166 − 1 = 4600`; `4114 BC → 3654 BC = 460` | `10x` Watcher / Abrahamic Mirror state | Preserve as structural state. Broader Watcher derivation remains dependency-controlled by earlier files. |
-| Harmonic overlap state | `7000 − 6900 = 100`; `7500 − 6900 = 600`; `5000 − 4600 = 400`; `4900 − 4830 = 70` | expansion-overlap display | Preserve as overlap display. Pass 3 verifies the displayed differences and exact-ratio conversions; argument weight is classified by the Pass 4 ledger. |
+| Harmonic overlap state | `7000 − 6900 = 100`; `7500 − 6900 = 600`; `5000 − 4600 = 400`; `4900 − 4830 = 70` | expansion-overlap display | Preserve as overlap display. The calculation verifies the displayed differences and exact-ratio conversions; argument weight is classified by the claim-status ledger. |
 | Noahic fractal state | `950`; `7600`; `9500`; `4835 BC`; `5435 BC`; `6386–6379n BC`; `6385n/6383n/6381n BC`; AD 2166; AD 3116n/3118n/3120n | Noahic `950 × 8`, `950 × 10`, and three-Gear Mirror birth state | Author decision: preserve the Noahic `9500` state as a three-Gear Mirror display. Gear 1 uses `6385n BC → AD 3116n`; Gear 2 uses `6383n BC → AD 3118n`; Gear 3 uses `6381n BC → AD 3120n`. All three remain inside the cumulative Noah birth-week `6386–6379n BC`. |
 | File_25 / File_29 dependency-boundary state | Decimal Invariance; `10x`; `910`; 7/13 harmonic weave | overlap boundary / dependency control | File_30 may use local Danielic `10x` scale language. It does not import File_25 Decimal Invariance or File_29 7/13 proof burden unless explicitly opened. |
-| File_31 source-residue state | `File_31`; pi; Earth rotation; prime wobble; prime gaps | appended source residue / appendix-only source history | Author-Decision Pass handling retains Appendix A as source residue only. It remains non-proof-bearing for `File_30`; the separate Final `File_31` source now controls Rod of Enoch / Pi / Sumerian-Danielic material. |
+| File_31 source-residue state | `File_31`; pi; Earth rotation; prime wobble; prime gaps | appended source residue / appendix-only source history | The former Appendix A is archived. It remains non-proof-bearing for `File_30`; the separate Final `File_31` source now controls Rod of Enoch / Pi / Sumerian-Danielic material. |
 
 ### 0.2 Node-class and anchor register
 
@@ -142,10 +152,10 @@ The following register classifies the main shared labels used in the file. It do
 
 ### 0.3 Operator and protocol controls
 
-| Operator / protocol | Active form in `File_30` | Pass 2 classification |
+| Operator / protocol | Active form in `File_30` | Classification |
 |---|---|---|
-| Same-side BC span | `A BC − B BC` | Checked in Pass 3 where both endpoints are visible. |
-| Civil cross-axis span | `BC + AD − 1` | Checked in Pass 3 where exact BC-to-AD arithmetic is opened. It is not interchangeable with same-side subtraction. |
+| Same-side BC span | `A BC − B BC` | Checked where both endpoints are visible. |
+| Civil cross-axis span | `BC + AD − 1` | Checked where exact BC-to-AD arithmetic is opened. It is not interchangeable with same-side subtraction. |
 | Calendar suffix state | `t`; `n`; `7t/6n BC`; `AD 29t/30n`; `AD 33n/33t`; `AD 64t/65n`; `AD 71t/72n` | Suffixes are state labels, not decorative marks. Preserve and restate when the argument shifts. |
 | Slash-pair state | `2165/2166 BC`; AD 3116/3118; AD 64/65; AD 65/66 | Slash-pairs are display or modal states, not automatic ranges or corrections. |
 | Range / envelope state | AD 65–72; `4837t–4829n BC`; `538–536 BC` | Preserve as envelopes. Do not collapse to a single date without a local narrowing rule. |
@@ -186,7 +196,7 @@ A row that moves from BC to AD must name whether it is ordinary civil cross-axis
 ### 0.5 Machine Guards
 
 Machine Guard [FINAL SOURCE / PRESSURE-TEST BOUNDARY]:
-This source is Final and post-final pressure tested. Finalization closes the ordinary File_30 revision sequence, but it does not revise another repository file, promote dependency-controlled material into local proof, or convert Appendix A / `File_31` residue into File_30 evidence. Future changes require an explicit cross-file update, post-final patch, or new revision pass.
+This source is Final. The post-final pressure test applies to the earlier edition. Finalization closes the ordinary File_30 revision sequence, but it does not revise another repository file, promote dependency-controlled material into local proof, or convert Appendix A / `File_31` residue into File_30 evidence. Future changes require an explicit cross-file update, post-final patch, or new revision pass.
 
 Machine Guard [SHEM / FLOOD WINDOW NON-COLLAPSE]:
 Do not collapse `4837t BC`, `4837 BC`, `4836 BC`, `4835 BC`, `4831 BC`, `4830 BC`, and `4829n BC` into one value. They are phase labels, source shorthands, slide coordinates, or dependency-controlled nodes inside the cumulative Shem / Flood Week field.
@@ -215,11 +225,12 @@ File_30 Mirror rows are local Mirror coordinate-completion or Mirror corroborati
 
 Machine Guard [FILE_31 RESIDUE]:
 The appended File_31 pressure-test block is source residue and is not retained as a public-body proof appendix. Detailed Appendix A source-residue content is routed to `Repository_Change_Archive`. Cite the separate Final `File_31` source if Rod of Enoch / Pi / Sumerian-Danielic material is needed.
+
 ### 0.6 Arithmetic verification ledger
 
-Pass 3 verifies visible arithmetic under the Pass 2 state classifications. It does not silently correct source shorthands. When an arithmetic display requires phase-state, slash-pair, event-window, or dependency control, this ledger states that control rather than flattening the row.
+Read each calculation in its stated context. Keep source shorthand separate from the working form. Where a result depends on a phase, slash-pair, event window or source, the ledger identifies that condition.
 
-| Row / location | Arithmetic check | Pass 3 result |
+| Row / location | Arithmetic check | Result |
 |---|---:|---|
 | Danielic scale | `10 × 490 = 4900`; `10 × 430 = 4300` | Verified as `10x` scale-state. |
 | MT Second Exodus | `5436 − 536 = 4900` | Verified same-side BC span. |
@@ -265,16 +276,16 @@ Pass 3 verifies visible arithmetic under the Pass 2 state classifications. It do
 | K.2 Eight Souls harmonic | `5435 + 2166 − 1 = 7600`; `8 × 950 = 7600` | Verified. `5435 BC` is author-resolved as the Year-2 member of the cumulative Shem birth-week. |
 | K.3 Decimal fractal | `6385 + 3116 − 1 = 9500`; `6383 + 3118 − 1 = 9500`; `6381 + 3120 − 1 = 9500`; `10 × 950 = 9500` | Verified as the author-resolved Noahic three-Gear Mirror birth display. |
 | Appendix A gap constants | `15731 − 13001 = 2730`; `18041 − 13001 = 5040`; `13001 − 101 = 12900`; `25301 − 101 = 25200` | Verified as appendix-only source-residue arithmetic. Appendix A remains non-proof-bearing for `File_30`. |
-| Appendix A prime / π / rotation claims | source formulas and dataset claims | Not locally verified in Pass 3 because Appendix A is `File_31` source residue and requires its own controlling file / dataset. |
+| Appendix A prime / π / rotation claims | source formulas and dataset claims | Not locally verified because Appendix A is `File_31` source residue and requires its own controlling file / dataset. |
 
-Arithmetic Pass result:
+Result:
 No local arithmetic correction is made to the source body. The main visible integer arithmetic and exact-rational conversions check under the active states. The unsuffixed `4830 BC → AD 2` shorthand is author-resolved as compressed phase-pair display only: `4830t BC → AD 1t = 4830` and `4829n BC → AD 2n = 4830`. The AD 3116/3118 shorthand is author-resolved as the Noahic three-Gear Mirror display `AD 3116n/3118n/3120n` against `6385n/6383n/6381n BC`. Remaining arithmetic-sensitive displays include AD 65/66 event-window language, the AD 64/65–AD 71/72 Roman phase envelope as event-history vocabulary, and the AD 29/33 `3.5` source shorthand.
 
 ### 0.7 Claim-status and argument-control ledger
 
-Pass 4 classifies the role of the verified arithmetic inside the file argument. The source theorem-status label `[ESTABLISHED]` is preserved as source-history / theorem-status language, but it does not by itself determine final claim-status.
+The source theorem label `[ESTABLISHED]` alone cannot determine the evidentiary status of a claim.
 
-| Claim family | Claim-status after Pass 4 | Handling |
+| Claim family | Claim status | Handling |
 |---|---|---|
 | Danielic `490 → 4900` and `430 → 4300` scale | Arithmetic fact for multiplication; structural inference for macro-fractal role | Preserve as the file thesis. The `10x` scale-state is local to File_30 unless File_25 Decimal Invariance is explicitly opened. |
 | LXX First Exodus / MT Second Exodus pattern | Source-retained chronology datum; dependency-controlled; structural inference; theological note | Preserve the parallel witness-state language. Do not collapse LXX and MT into one literal chronology or treat Smith as the source of the 490d interpretation. |
@@ -289,13 +300,13 @@ Pass 4 classifies the role of the verified arithmetic inside the file argument. 
 | Noahic `950 × 8` and `950 × 10` rows | Arithmetic fact for factorization and exact civil spans; typological reading; providential synchronization | Preserve the Noahic fractal language. Author decision expands the `9500` row into the three-Gear Mirror display `AD 3116n/3118n/3120n`. Treat “Holographic Scaling Law” as source-title / local axiom language, not as final proof by itself. |
 | `File_31` pressure-test appendix | Appendix-only; source-retained pressure-test language; dependency-controlled | Do not use Appendix A to support the File_30 `4900/4300` thesis inside `File_30`; cite the separate Final `File_31` source if Rod of Enoch / Pi / Sumerian-Danielic material is needed. |
 
-Argument Pass result:
-The source body now distinguishes arithmetic facts from structural inference, typological reading, theological note, Mirror coordinate-completion, Mirror corroboration, providential synchronization, dependency-controlled claims, and appendix-only material. No arithmetic, anchors, modal states, node-classes, operators, Mirror protocols, sign conventions, dependency assignments, or theological claims are changed.
+Interpretation
+The study distinguishes arithmetic facts from structural inference, typological reading, theological note, Mirror coordinate-completion, Mirror corroboration, providential synchronization, dependency-controlled claims, and appendix-only material.
 
 ## 1. The Dual Exodus Pattern: LXX versus MT
 
 Source thesis:
-The source thesis is that the “Micro-Prophecy” of Daniel 9, `490` years, functions as the decimal fractal of the “Macro-History” from Shem to Christ, `4900` years. Pass 4 classifies the arithmetic relation as `10x` scale-state arithmetic and the Messianic unification claim as structural inference with theological / providential significance.
+The source thesis is that the “Micro-Prophecy” of Daniel 9, `490` years, functions as the decimal fractal of the “Macro-History” from Shem to Christ, `4900` years. The study classifies the arithmetic relation as `10x` scale-state arithmetic and the Messianic unification claim as structural inference with theological / providential significance.
 
 The source argument does not treat the two primary text traditions, LXX and MT, as contradictions. It interprets them as parallel redemptive arcs scaled by a factor of `10`.
 
@@ -314,6 +325,8 @@ LXX cumulative First Exodus state.
 
 Claim-status note:
 The `10x` arithmetic is an arithmetic fact. The physical-deliverance interpretation is a theological note attached to the LXX cumulative First Exodus state.
+
+Working back from 1446 BC gives 6346 BC for Shem and 5746 BC for the Flood. These stand one year earlier than the LXX Moses positions of 6345 and 5745 BC in File_18 §6D. The same two numerals also occur in the explicitly Rounded comparison in File_52f §D.4.1.
 
 ### 1.2 MT cumulative to the Second Exodus
 
@@ -381,11 +394,11 @@ The `4837t–4829n BC` range is retained as a source-derived date-generation win
 | Variable | Source explanation |
 |---|---|
 | Calendar suffixes | `$t = \text{Tishri-reckoning / Autumn}$`; `$n = \text{Nisan-reckoning / Spring}$`. |
-| Shem variable | `$\pm 2$` years from the ambiguity of Shem’s age relative to the Flood in Genesis 11:10, “two years after the Flood.” Source cross-reference: `File_00`, §2.H. |
-| Moses variable | `+3` years from the Aaron/Moses birth differential in Exodus 7:7, carried back through the cumulative chain. Source cross-reference: `File_22`, §5. |
+| Shem variable | `$\pm 2$` years from the ambiguity of Shem’s age relative to the Flood in Genesis 11:10, “two years after the Flood.” Source cross-reference: `File_00`, §§3.4.9–3.5. |
+| Moses variable | `+3` years from the Aaron/Moses birth differential in Exodus 7:7, carried back through the cumulative chain. Source cross-reference: `File_22`, §6.2 and `File_11`, §1.4. |
 | Result | All dates within this calculated range are treated by the source as valid coordinates, depending on the active calendar state, literal / ideal distinction, and Tishri / Nisan reckoning. |
 
-The MT cumulative source gives Shem’s full lifespan endpoint as a seven-year window, `4837–4829 BC`, due to the `±2` anomaly and manuscript variances. This seven-year period forwards directly to frame the life of Christ.
+The MT cumulative source gives Shem’s full lifespan endpoint as a seven-year window, `4837t–4830t BC` or `4836n–4829n BC`, from the linked `2 + 3 + 2` calculation. This seven-year period forwards directly to frame the life of Christ.
 
 ### 4.2 Incarnation window: `4830` years forward
 
@@ -402,7 +415,7 @@ The source line `4830 BC → AD 2` is retained only as compressed shorthand for 
 
 ### 4.3 Ministry window: the `4900`-year center
 
-The source phrase “day-perfect accuracy” is retained as source rhetoric for the ministry field. Pass 4 classifies the claim as structural inference / providential synchronization dependent on the `File_13` phase-pair controls, not as a separate arithmetic-status label.
+The source phrase “day-perfect accuracy” is retained as source rhetoric for the ministry field. The study classifies the claim as structural inference / providential synchronization dependent on the `File_13` phase-pair controls, not as a separate arithmetic-status label.
 
 | Source step | Calculation / display | Event |
 |---|---:|---|
@@ -411,11 +424,11 @@ The source phrase “day-perfect accuracy” is retained as source rhetoric for 
 | Center | `$\text{AD } 29 + 3.5 = \mathbf{AD\ 33}$` | Crucifixion; Messiah is cut off, confirming the covenant in the midst of the week |
 
 Arithmetic note:
-Pass 3 verifies `7 BC → AD 29` as `7 + 29 − 1 = 35`. The `AD 29 + 3.5 = AD 33` display is valid only as the phase-resolved ministry / Passion pair `AD 29t/30n → AD 33n/33t`, especially `AD 29t → AD 33n = 3.5`. Unsuffixed AD 29 and AD 33 remain source shorthand.
+The calculation verifies `7 BC → AD 29` as `7 + 29 − 1 = 35`. The `AD 29 + 3.5 = AD 33` display is valid only as the phase-resolved ministry / Passion pair `AD 29t/30n → AD 33n/33t`, especially `AD 29t → AD 33n = 3.5`. Unsuffixed AD 29 and AD 33 remain source shorthand.
 
 ### 4.4 Destruction window: the `4900`-year end
 
-The source states that the final week of the `4900`-year cycle targets the Roman War. Pass 4 classifies this as structural inference and providential synchronization inside the Roman judgment-week envelope.
+The source states that the final week of the `4900`-year cycle targets the Roman War. The study classifies this as structural inference and providential synchronization inside the Roman judgment-week envelope.
 
 | Source step | Calculation / display | Event |
 |---|---:|---|
@@ -430,20 +443,20 @@ Roman judgment-week envelope state.
 Modal-state note:
 The Roman judgment field is classified as an event-window state. The phase-safe dependency form is `AD 64t/65n → AD 71t/72n`; AD 70 remains the Temple-destruction climax inside that envelope. File_08 supplies the Kings / Temple event-window and Josephus / AD 70 calendar-corroboration dependency; File_30 does not locally re-prove the historical event sequence.
 
-Just as Shem has a seven-year variance, `$4837 \leftrightarrow 4829$`, the source argues that the “End of the Age” spans a seven-year collapse. The chronology slides the window to cover the War of Destruction.
+Just as Shem has a seven-year variance, `4837t–4830t BC` or `4836n–4829n BC`, the source argues that the “End of the Age” spans a seven-year collapse. The chronology slides the window to cover the War of Destruction.
 
 | Shem variant | `4900`-year target | Historical fulfillment |
 |---:|---:|---|
 | `4837 BC` | AD 64 | The spark: Rome burns; persecution begins. |
-| `4836 BC` | AD 65/66 | The revolt: Judean rebellion erupts. |
+| `4836 BC` | AD 65n (AD 65/66 event window) | The revolt: Judean rebellion erupts. |
 | `4831 BC` | AD 70 | The climax: Temple destroyed. |
 | `4829 BC` | AD 72 | The completion: fall of Masada; war ends. |
 
 Claim-status note:
-The exact civil targets in the table are arithmetic facts where Pass 3 verifies them. The seven-year Shem Slide overlay is structural inference and providential synchronization. The historical event labels remain dependency-controlled.
+The exact civil targets in the table are arithmetic facts where verified. The seven-year Shem Slide overlay is structural inference and providential synchronization. The historical event labels remain dependency-controlled.
 
 Arithmetic note:
-Pass 3 verified the exact civil `4900` targets. The focused author-decision integration refines the preferred phase-pair expression as `4837t/4836n BC → 4830t/4829n BC` and `AD 64t/65n → AD 71t/72n`. The AD 65/66 slash-pair remains event-state language: AD 65 is the exact civil target from `4836n BC`; AD 66 is adjacent revolt / event-window language. AD 70 remains an internal event-target rather than the terminal point of the whole envelope.
+The preferred phase pairs for the exact civil `4900` targets are `4837t/4836n BC → 4830t/4829n BC` and `AD 64t/65n → AD 71t/72n`. The AD 65/66 slash-pair remains event-state language: AD 65 is the exact civil target from `4836n BC`; AD 66 is adjacent revolt / event-window language. AD 70 remains an internal event-target rather than the terminal point of the whole envelope.
 
 ## 6. The Key of 23 Conversion
 
@@ -463,7 +476,7 @@ Claim-status note:
 The ratio is an arithmetic fact: `4830 × 70/69 = 4900`. The claim that `4830` and `4900` are complementary expressions of unified prophetic time is structural inference, not a claim carried by the ratio alone.
 
 Arithmetic note:
-Pass 3 verifies `4830 × 70/69 = 4900` exactly, because `4830 ÷ 69 = 70` and `70 × 70 = 4900`. It also verifies the source's Persian-decree average as `(538 + 519 + 458 + 445) ÷ 4 = 490`.
+The calculation verifies `4830 × 70/69 = 4900` exactly, because `4830 ÷ 69 = 70` and `70 × 70 = 4900`. It also verifies the source's Persian-decree average as `(538 + 519 + 458 + 445) ÷ 4 = 490`.
 
 Dependency vector:
 
@@ -471,7 +484,9 @@ Dependency vector:
 |---|---|
 | `File_17` | The average date of the four Persian decrees, `538`, `519`, `458`, and `445`, is `490 BC`; this creates the base layer for the `4900`-year fractal. |
 | `File_22` | The `4900`-year cycle here, Shem to Christ, is the macro version of Daniel’s `490`-year cycle. |
-| `File_27` | The source argues that the AD 33 date here, via `4900`, interlocks with the AD 33 date derived from the precessional cycle, via `16560` in `File_24`. Claim-status: dependency-controlled structural inference / providential synchronization. |
+| `File_27` and `File_26` §8 | The factor 46 connects two counts. File_24 §6.4 gives `18006 − 1446 = 16560 = 46 × 360`. File_21 §5.3 gives `45968 + 33 − 1 = 46000 = 46 × 1000`. |
+
+**Where AD 33 enters.** Every Berossus and SKL date has a local +2 counterpart. For the close of the SKL Long reign associated with Enoch, `45966n BC` gives AD 35n over 46000 years. Its `+2` counterpart, `45968n BC`, gives **AD 33n**. This is the Passion date within the final 70 years in §4.3. Section 5 gives the later endpoints of the full 4900 years. The author reads the correspondence as providential synchronization.
 
 ## 7. The Abrahamic Mirror: `4900`-Year Reflection
 
@@ -514,7 +529,7 @@ Mirror coordinate display:
 |---|---|
 | Target date | AD 1878 |
 | Mirror date | `1878 BC` |
-| Event at `1878 BC` | Year 1/2 of the Famine; the initiation of the descent into Egypt |
+| Event at `1878 BC` | Opening of the famine. The Entry follows in 1876 BC. |
 
 Theological note:
 The Flood, water judgment, projects by the checked `4900`-year civil span, `10` cycles of Daniel’s `490`, to the Mirror of the Famine, bread salvation. The civil span is an arithmetic fact; the water-judgment / bread-salvation pairing is typological reading.
@@ -528,8 +543,8 @@ Dependency vector:
 
 | Dependency | Source function |
 |---|---|
-| `File_18`, §4A | LXX Flood `3023 BC` |
-| `File_16`, §6A | Year 2 Famine / `1878 BC` |
+| `File_18`, §4.1 | LXX Flood `3023 BC` |
+| `File_16`, §6.2 | Famine opening in 1878 BC and Entry in 1876 BC |
 | `File_17`, §6 | `490` cycles |
 
 ### 7.2 Theorem G.2 — The Shem-to-Abraham Mirror: Passing the Torch
@@ -569,9 +584,9 @@ Dependency vector:
 
 | Dependency | Source function |
 |---|---|
-| `File_18`, §4B | LXX post-Flood data |
+| `File_18`, §4.2 | LXX post-Flood data |
 | `File_01`, §2 | Abraham birth `2166 BC` |
-| `File_00`, §2.B | Sojourn `+215` |
+| `File_00`, §3.2.2 | Sojourn `+215` |
 
 ### 7.3 Theorem G.3 — The Noahic Covenant Mirror
 
@@ -584,7 +599,7 @@ This theorem connects the birth of the “Comforter,” Noah, to the Mirror of t
 
 | Element | Value |
 |---|---:|
-| Anchor A, source | `3025 BC`, Noah’s birth, global `−33` variant |
+| Anchor A, source | `3025 BC`, Noah’s birth, exploratory global `−33` variant |
 | Derivation | MT `+215` Noah birth `3058 BC − 33 = 3025 BC` |
 | Cycle | `4900` years |
 | Anchor B, target | AD 1876 |
@@ -607,9 +622,9 @@ Dependency vector:
 
 | Dependency | Source function |
 |---|---|
-| `File_16`, Section C.6 | Global `−33` application |
+| `File_16`, §4.3.6 | Global `−33` application |
 | `File_16`, §2 | The `1876 BC` Nexus |
-| `File_00`, §2.C | Holographic Mirror principle |
+| `File_00`, §3.9 | Holographic Mirror principle |
 
 ## 8. The `2401` Trunk and the `4600` Mirror: The Watcher Key
 
@@ -689,7 +704,7 @@ Dependency vector:
 | Dependency | Source function |
 |---|---|
 | `File_20`, §11 | `10000`-year Watcher binding |
-| `File_00`, §2.H | `10x` Mirror axiom |
+| `File_00`, §3.14.5 | `10x` Mirror axiom |
 
 ### 8.3 Theorem H.3 — The Prophetic Parentage: Key-of-23 Conversion
 
@@ -724,8 +739,8 @@ Dependency vector:
 
 | Dependency | Source function |
 |---|---|
-| `File_00`, §2.A | Prophetic Expansion `70/69` |
-| `File_00`, §7 | Dual Scale Witness |
+| `File_00`, §3.1 | Prophetic Expansion `70/69` |
+| `File_00`, §8 | Dual Scale Witness |
 
 ## 9. The Harmonic Overlap: Shem and Abraham
 
@@ -733,7 +748,7 @@ Active state:
 Harmonic overlap state.
 
 Modal-state note:
-The overlap rows are expansion-overlap displays. They identify the difference between base and expanded spans inside a named operator state. Pass 3 checked the displayed differences; Pass 4 classifies their patriarchal and prophetic meaning as structural inference rather than standalone final proof weight.
+The overlap rows are expansion-overlap displays. They identify the difference between base and expanded spans inside a named operator state. The study classifies their patriarchal and prophetic meaning as structural inference rather than standalone final proof weight.
 
 Argument function:
 To record the source argument that the Key of 23 does not merely expand time but “back-fills” biographical gaps. The differences generated by the expansion equal the duration of associated patriarchal lives or prophecy spans. Claim-status: arithmetic fact for the differences; structural inference for the back-fill interpretation.
@@ -782,7 +797,7 @@ Dependency vector:
 | Dependency | Source function |
 |---|---|
 | `File_02` | Shem’s `600`-year era |
-| `File_00`, §2.A | Key of 23 / Priestly Expansion |
+| `File_00`, §3.1 | Key of 23 / Priestly Expansion |
 
 ### 9.3 Theorem I.3 — The Affliction Stretch: `4600 → 5000`
 
@@ -845,8 +860,8 @@ Dependency vector:
 
 | Dependency | Source function |
 |---|---|
-| `File_18`, §2E | Kings of Judah / `586` anchor |
-| `File_16`, §1A | The `586` fixed point |
+| `File_18`, §2.5 | Kings of Judah / `586` anchor |
+| `File_16`, §1.1 | The `586` fixed point |
 
 ### 10.2 Theorem J.2 — The Roman Overlap from Shem’s Death
 
@@ -872,7 +887,7 @@ Dependency vector:
 | Dependency | Source function |
 |---|---|
 | `File_07` | Tishri / Nisan notation and Creation Matrix notation |
-| `File_22`, §6B | `7.5`-year Shem / Aaron / Moses span |
+| `File_22`, §6.2 | `7.5`-year Shem / Aaron / Moses span |
 
 ### 10.3 Theorem J.3 — The Temple-Body Isomorphism
 
@@ -894,7 +909,7 @@ Dependency vector:
 | Dependency | Source function |
 |---|---|
 | `File_13`, §3 | Temple harmonic in the Messianic Matrix |
-| `File_00`, §2.A | John 2:20 logic / Key of 23 / `46` years |
+| `File_00`, §3.1 and Appendix B.8 | John 2:20 logic / Key of 23 / `46` years |
 
 ## 11. The Noahic Fractal: `950 × 10`
 
@@ -939,8 +954,8 @@ Dependency vector:
 
 | Dependency | Source function |
 |---|---|
-| `File_00`, §7 | Dual Scale Witness / `7000` years |
-| `File_18`, §2B | MT post-Flood Noah’s death date |
+| `File_00`, §8 | Dual Scale Witness / `7000` years |
+| `File_18`, §§2.2.1 and 2.3 | Ideal Noah death with +215 and +60 gives 1891 + 215 + 60 = 2166 BC |
 
 ### 11.2 Theorem K.2 — The Eight Souls Harmonic: `7600` Years
 
@@ -974,7 +989,7 @@ Dependency vector:
 | Dependency | Source function |
 |---|---|
 | `File_18`, §6A | MT cumulative table / Shem’s birth |
-| `File_20`, §5D | Ark typology / Levitical birth pattern |
+| `File_20`, §5.4 | Ark typology / Levitical birth pattern |
 
 ### 11.3 Theorem K.3 — The Decimal Fractal: `9500` Years
 
@@ -1015,22 +1030,22 @@ Factorization:
 ```
 
 Claim-status note:
-The span from cumulative Noah to Mirror Noah is an arithmetic fact in all three Gear rows, and `9500 = 10 × 950` is a factorization fact. The source treats this as corroboration for the Holographic Scaling Law; Pass 4 classifies that law-language as source-title / local axiom language and providential synchronization, not as final proof by itself.
+The span from cumulative Noah to Mirror Noah is an arithmetic fact in all three Gear rows, and `9500 = 10 × 950` is a factorization fact. The source treats this as corroboration for the Holographic Scaling Law; the study classifies that law-language as source-title / local axiom language and providential synchronization, not as final proof by itself.
 
 Dependency vector:
 
 | Dependency | Source function |
 |---|---|
-| `File_00`, §2.H | Holographic axiom / Decimal-Seasonal Slide |
+| `File_00`, §3.14 | Holographic axiom / Decimal-Seasonal Slide |
 | `File_02` | Noah data / Flood entity controls |
 
 ## Audit notes
 
 Audit note 1 — Shem / Flood labels:
-The source uses `4837t BC`, `4837 BC`, `4836 BC`, `4835 BC`, `4831 BC`, `4830 BC`, and `4829n BC` in related Shem / Flood contexts. Pass 2 classified these as phase labels, source shorthands, slide coordinates, or dependency-controlled nodes inside the cumulative Shem / Flood Week field. The focused author-decision integration resolves the main `AD 2` transfer as `4837t/4836n BC → 4830t/4829n BC`, forwarded to `7t/6n BC → AD 1t/2n`. The remaining labels are preserved and uncollapsed; source-table harmonization remains dependency-controlled.
+The source uses `4837t BC`, `4837 BC`, `4836 BC`, `4835 BC`, `4831 BC`, `4830 BC`, and `4829n BC` in related Shem / Flood contexts. The study classifies these as phase labels, source shorthands, slide coordinates, or dependency-controlled nodes inside the cumulative Shem / Flood Week field. The focused author-decision integration resolves the main `AD 2` transfer as `4837t/4836n BC → 4830t/4829n BC`, forwarded to `7t/6n BC → AD 1t/2n`. The remaining labels are preserved and uncollapsed; source-table harmonization remains dependency-controlled.
 
 Resolved author-decision note 2 — `5435 / 5436` cumulative Shem birth labels:
-The source uses `5436 BC` for cumulative Shem birth in the main `4830 + 70` argument and `5435 BC` in the Noahic `7600` row. Pass 3 verifies the local arithmetic for both labels: `5436 − 536 = 4900`, `5436 − 606 = 4830`, and `5435 + 2166 − 1 = 7600`. Author decision resolves `5435 BC` as the Year-2 member of the cumulative Shem birth-week rather than as a correction of `5436 BC`. Full table-source provenance remains controlled by `File_18` / `File_22`, but the File_30 state-handling issue is resolved.
+The source uses `5436 BC` for cumulative Shem birth in the main `4830 + 70` argument and `5435 BC` in the Noahic `7600` row. The calculation verifies the local arithmetic for both labels: `5436 − 536 = 4900`, `5436 − 606 = 4830`, and `5435 + 2166 − 1 = 7600`. Author decision resolves `5435 BC` as the Year-2 member of the cumulative Shem birth-week rather than as a correction of `5436 BC`. Full table-source provenance remains controlled by `File_18` / `File_22`, but the File_30 state-handling issue is resolved.
 
 Resolved author-decision note 3 — `4830 BC → AD 2` display:
 The author clarified that `4830 BC → AD 2` is compressed shorthand. Ordinary civil cross-axis counting gives `4830 + 2 − 1 = 4831`, so the executable forms are `4830t BC → AD 1t = 4830` and `4829n BC → AD 2n = 4830`. The wider paired state is `4830t/4829n BC → AD 1t/2n`. Do not cite the unsuffixed shorthand as ordinary civil arithmetic.
@@ -1039,28 +1054,28 @@ Resolved author-decision note 4 — AD 64 / AD 65 / AD 65–72 / AD 72 Roman win
 The preferred File_30 expression now follows `File_13`: the cumulative Flood Week reaches the AD judgment-week envelope as `AD 64t/65n → AD 71t/72n` by exactly `4900` years. Component checks remain: `4837 + 64 − 1 = 4900`, `4836 + 65 − 1 = 4900`, `4830 + 71 − 1 = 4900`, and `4829 + 72 − 1 = 4900`. AD 70 remains the Temple-destruction climax inside the envelope, with `File_08` controlling the Josephus / AD 70 calendar-corroboration dependency.
 
 Audit note 5 — AD 29 + `3.5` = AD 33:
-Pass 3 verifies `7 BC → AD 29 = 35` under civil cross-axis arithmetic. The `AD 29 + 3.5 = AD 33` row remains a source-compressed phase display, valid under `AD 29t/30n → AD 33n/33t`, especially `AD 29t → AD 33n = 3.5`. It is not rewritten as an unsuffixed decimal-year equation.
+The calculation verifies `7 BC → AD 29 = 35` under civil cross-axis arithmetic. The `AD 29 + 3.5 = AD 33` row remains a source-compressed phase display, valid under `AD 29t/30n → AD 33n/33t`, especially `AD 29t → AD 33n = 3.5`. It is not rewritten as an unsuffixed decimal-year equation.
 
 Audit note 6 — Mirror role:
-Pass 2 classified the Abrahamic, Watcher, and Noahic Mirror rows as local Mirror coordinate-completion or Mirror corroboration. Pass 3 verifies the visible civil cross-axis arithmetic with `BC + AD − 1`. These rows still do not automatically open `File_51a` Protocol 1, SKL / Rounded mod-10 display, File_25 Decimal Invariance, File_29 7/13 harmonic proof, or inverse-number reversal.
+The study classifies the Abrahamic, Watcher, and Noahic Mirror rows as local Mirror coordinate-completion or Mirror corroboration. The calculation verifies the visible civil cross-axis arithmetic with `BC + AD − 1`. These rows still do not automatically open `File_51a` Protocol 1, SKL / Rounded mod-10 display, File_25 Decimal Invariance, File_29 7/13 harmonic proof, or inverse-number reversal.
 
 Resolved author-decision note 7 — AD 3116/3118 Noahic slash-pair:
-Pass 3 verified `6385 BC + AD 3116 − 1 = 9500`. Author decision expands the former slash-pair into the Noahic three-Gear Mirror display: `6385n BC + AD 3116n − 1 = 9500`, `6383n BC + AD 3118n − 1 = 9500`, and `6381n BC + AD 3120n − 1 = 9500`. AD 3118 is therefore no longer merely an inactive dependency label in File_30; it is Gear 2 of the author-resolved Noahic Mirror birth state.
+The calculation verifies `6385 BC + AD 3116 − 1 = 9500`. Author decision expands the former slash-pair into the Noahic three-Gear Mirror display: `6385n BC + AD 3116n − 1 = 9500`, `6383n BC + AD 3118n − 1 = 9500`, and `6381n BC + AD 3120n − 1 = 9500`. AD 3118 is therefore no longer merely an inactive dependency label in File_30; it is Gear 2 of the author-resolved Noahic Mirror birth state.
 
-Resolved author-decision note 8 — `File_31` source-residue handling:
-The former Appendix A beginning with `File_31` pressure-test material remains outside the `File_30` thesis. Its detailed source-residue content is routed to `Repository_Change_Archive` rather than retained as a public-body proof appendix. The separate Final `File_31` source controls its own material, and current Final `File_32` controls the Prime Wobble / Formation Wobble material formerly present in that source-residue block.
+Audit note 8 — Boundaries with Files 31 and 32
+Use File_31 for the Rod of Enoch, Pi and Sumerian-Danielic material. Use File_32 for the Prime Wobble and Formation Wobble. Neither supplies a proof in File_30.
 Audit note 9 — Source theorem-status labels:
-`[ESTABLISHED]` is retained as source theorem-status language. Pass 4 classifies the related claims under repository claim-status categories, but does not delete the source theorem labels and does not convert them into Final status, final claim-status, or pressure-test status.
+`[ESTABLISHED]` is retained as source theorem-status language. The study classifies the related claims under repository claim-status categories, but does not delete the source theorem labels and does not convert them into Final status, final claim-status, or pressure-test status.
 
 Audit note 10 — Rhetorical proof language:
-Source terms such as “proves,” “perfectly,” “day-perfect accuracy,” “confirms,” “holographic,” and “law” are now classified by local function. Where arithmetic is exact, the arithmetic remains an arithmetic fact. Where the source moves from arithmetic to meaning, Pass 4 classifies the claim as structural inference, typological reading, theological note, Mirror coordinate-completion / corroboration, providential synchronization, dependency-controlled, or appendix-only.
+Source terms such as “proves,” “perfectly,” “day-perfect accuracy,” “confirms,” “holographic,” and “law” are now classified by local function. Where arithmetic is exact, the arithmetic remains an arithmetic fact. Where the source moves from arithmetic to meaning, the study classifies the claim as structural inference, typological reading, theological note, Mirror coordinate-completion / corroboration, providential synchronization, dependency-controlled, or appendix-only.
 
 Audit note 11 — Argument-weight boundary:
-Pass 4 did not promote unresolved source-table dependencies, Roman event-state labels, phase shorthands, Mirror displays, Noahic slash-pairs, or `File_31` appendix claims into final proof use. The Author-Decision Pass now resolves the File_30 handling of the `5435 / 5436` state, the Noahic three-Gear display, and Appendix A. Remaining items are dependency notes or future cross-file update candidates, not revision blockers.
+Keep unresolved source-table dependencies, Roman event-state labels, phase shorthands, Mirror displays, Noahic slash-pairs and former File_31 appendix material outside the proof unless the local argument explicitly supports their use. See the table below for the `5435 / 5436` distinction and the Noahic three-Gear display.
 
 ## Resolved author-decision items
 
-| Issue | Resolution after Author-Decision Pass |
+| Issue | Resolution |
 |---|---|
 | `4830 BC → AD 2` | Resolved as source shorthand only. The executable forms are `4830t BC → AD 1t = 4830` and `4829n BC → AD 2n = 4830`. |
 | Flood cumulative dates to Incarnation Week | Resolved as `4837t/4836n BC → 4830t/4829n BC`, forwarded by `4830` years to `7t/6n BC → AD 1t/2n`. |
@@ -1072,23 +1087,15 @@ Pass 4 did not promote unresolved source-table dependencies, Roman event-state l
 
 ## Unresolved issues and retained dependency notes
 
-No unresolved File_30 revision blockers remain after Finalization and Post-final Pressure Test. The following items remain as dependency notes or future cross-file update candidates.
-
-| Item | Current handling after Post-final Pressure Test |
+| Item | Current handling |
 |---|---|
 | `4835 / 4836 / 4837t / 4831 / 4830 / 4829n` | Primary transfer resolved as phase-pair state; source-table provenance for remaining labels remains dependency-controlled by the relevant table files. |
 | Full `5435 / 5436` table-source provenance | Local File_30 state-handling is resolved; deeper table-source indexing remains `File_18` / `File_22` controlled. |
-| AD 29 + `3.5` = AD 33 | Checked as phase-pair shorthand only; Pass 4 classifies the row as structural inference / providential synchronization dependent on `File_13` phase controls. |
+| AD 29 + `3.5` = AD 33 | Checked as phase-pair shorthand only; the study classifies the row as structural inference / providential synchronization dependent on `File_13` phase controls. |
 | LXX data rows | Arithmetic in visible rows checked; Smith source-control retained; table verification remains dependency-controlled. |
-| Mirror role | Civil cross-axis arithmetic checked; Pass 4 classifies Mirror rows as coordinate-completion / corroboration unless a later file promotes a specific row. |
-| Appendix A / `File_31` | Retained as appendix-only source residue. It is not a File_30 proof chain or local File_30 pressure-test result. The separate Final `File_31` source now controls its own material; Appendix A remains non-proof-bearing source residue in `File_30`. |
+| Mirror role | Civil cross-axis arithmetic checked; the study classifies Mirror rows as coordinate-completion / corroboration unless a later file promotes a specific row. |
+| Former Appendix A / `File_31` | File_31 controls its own material. The archived appendix supplies no local proof for File_30. |
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
+The 600-year difference in §§1–3 follows from Shem’s life. Moving both sources and target by 910 conserves the spans. The two expansions of 6900 in §§8–9 yield different increments by design. The Roman event chronology cannot be deduced from a ratio alone.

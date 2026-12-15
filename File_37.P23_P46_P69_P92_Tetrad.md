@@ -1,25 +1,34 @@
 File: File_37
+
 Title: The P23-P46-P69-P92 Tetrad — Prime-Polarity, Key-of-23 Completion, and Shem Biography Locks
-Status: Final; pressure tested; author-decision integrations complete; source-history `[LOCKED]` retained; sampled post-equalization pressure test complete
-Pressure-test status: Current; sampled post-equalization pressure test complete; final pressure test of June 7 2026 retained; no publication blockers.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Source-history status: `[ESTABLISHED] / [HIGH FREQUENCY KERNEL]`; Version 2.2; Added P92 Quadruple Witness
-Entity: Architectural Core / Fine-Tuning Mechanics
-Subject: Prime-polarity framework, Key-of-23 Foundational Prime Set, P23-P46-P69-P92 tetrad, Shem lifespan encoding, and the `1380` unification pattern
-UUID: AXIOM_VARIANCE_TETRAD_P92
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Prime; Comparative; Calendar; Prophetic; Theological; Mirror by dependency; Deep Time by dependency
+
 Traditions: Prime-grid; MT; SP; LXX; cumulative MT; Danielic / prophetic; Enochian; Priestly; SKL / Sar by dependency; Berossus by dependency
+
 Canonical source: Markdown
-Primary anchors: `5`; `7`; `23`; `25`; P23 `31721`; P23 `k+8 = 31729`; P46 `157271`; P46 `157296 BC`; P69 `295871`; P70 `299471`; P92 `420851`; P92 `420876 BC`; `4116 BC`; `4416 BC`; `5496 BC`; `14006 BC`; `2736 BC`; `3336 BC`; `189000`; `327600`; `138600`; `3600`; `1380`
-Related files: File_00; File_12; File_17; File_18; File_22; File_32; File_33; File_34; File_35; File_36; File_51a; File_54; 490d Repository Style Guide v2.5; Restart Capsule v11.15; State_Vocabulary_Register v1.17; Project Procedures v3.2
-Major operators: prime quadruple start `Q`; P23 end-value `k+8`; Key-of-23 completion `23 → 25`; Modulo `30` polarity-pair completion; positive-polarity `B⁺ = Q − 5`; positive-polarity `M⁺ = Q + 25`; negative-polarity / signed A-space `N⁻₁ = Q − 16`; `N⁻₂ = Q + 14`; Coordinate Mirror / Protocol 1 as secondary agreement; civil cross-axis span `BC + AD − 1`; same-side BC subtraction; `25/23`; `70/69`; `300/299`; `360`; `364`; `336`; `72`; `1380`; P23-P46 forward cross-rail gap `125580`; P92 quotient / factor-pair `18120 − 18060 = 60`
-Major modal states: source-history state; corrected prime-polarity foundation state; Key-of-23 Foundational Prime Set state; P23 origin / Messiah Prime state; P46 Double Witness state; P69 Shem-birth state; P92 tetrad capstone state; `189000` integer-sum state; Prophetic / Enochian synchronization state; P69 → P70 Sar state; MT / SP / LXX witness-state non-collapse field; LXX source-reconstruction witness state; qualitative probability diagnostic state; retired prime-gap boundary state
-Claim-status labels: source-retained status label; source-retained argument language; source-title / local theorem language; textual datum; arithmetic fact where listed; exact-ratio arithmetic fact where checked; arithmetic-audit note; structural inference; shared-tradition evidence; probable authorial design; theological note; providential synchronization; qualitative probability diagnostic; dependency-controlled; appendix-only; audit note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State_Vocabulary_Register v1.17; Project Procedures v3.2; File_00 foundation / archive-routing precedent; File_32 Final post-final pressure-tested Prime–Civil / Polarity Namespace controls; File_33 Final pressure-tested Ordinal Lock / Key of 23 Pillars controls; File_35 Final post-final pressure-tested Prime-Polarity Correction; File_36 Prime-Polarity / Target-Mirror dependency controls; File_18 data-table dependency; File_12 / File_17 calendar dependency; File_34 SKL / Berossus dependency control; File_51a / File_54 style precedents; prior finalized File_37 source; Repository_Change_Archive (non-controlling history).
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
+
+Revision basis: Repository_Change_Archive · File_37
 
 # File_37 — The P23-P46-P69-P92 Tetrad
+
+**Reading the study.** File_37 §§2–9 tests Creation and Shem targets at four successive ordinal multiples of 23 and relates two prime sums to calendar counts.
+
+In §2.1 the numbered rows order local dates from the larger BC value to the smaller one. Row 1 at 31718 BC adds two to the displayed number. These labels do not set the Regular MT Flood Gears or extend those Gears to Creation. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -159,7 +168,7 @@ Machine Guard [LXX SOURCE-RECONSTRUCTION WITNESS]:
 Smith is an external LXX Genesis 5 / 11 source-reconstruction witness only. Smith is not the source of File_37's prime-grid, Mirror, theological, SKL / Berossus, or providential-synthesis interpretation.
 
 Machine Guard [VERIFICATION CHECKMARKS]:
-A checkmark attached to a visible calculation means the displayed arithmetic was rechecked during the arithmetic pass. A checkmark does not by itself prove source-critical intent, external OEIS source-control, formal probability, or a disputed display protocol.
+A checkmark attached to a visible calculation means the displayed arithmetic was checked. A checkmark does not by itself prove source-critical intent, external OEIS source-control, formal probability, or a disputed display protocol.
 
 Machine Guard [ARGUMENT BURDEN]:
 Verified arithmetic may support structural inference, shared-tradition evidence, theological note, probable authorial design, or providential synchronization, but it does not by itself prove direct scribal intent, textual transmission history, external source-control, or formal probability.
@@ -582,6 +591,8 @@ The inherited source label “Mirror Anchor” is treated as positive-polarity `
 
 Architectural role:
 P46 is the “Double Witness”: it replicates all P23 alignments at `2×` scale using multiples of `23`.
+
+The doubling applies to ordinal 46 = 2 × 23. The MT and LXX Creation spans divide evenly by 23. The SP span is 420 × 364 = 152880, one less than 23 × 6647. Section 3.3 gives the SP span ratio as 28/5.
 
 ### 3.1 MT Creation Lock: Beast Number
 
@@ -1264,7 +1275,7 @@ Synthesis, qualitative probability diagnostic, theological note, and providentia
 | Ordinal | Base `k` | `×23` | Primary Target | Formula |
 |---|---:|---:|---|---|
 | P23 | `31721` | `1×` | All Creations | `12 × 2300`; `75 × 364`; `19 × 1380` |
-| P46 | `157271` | `2×` | All Creations through `23 × n` | `23 × 6660`; `420 × 364`; `23 × 6600` |
+| P46 | `157271` | `2×` | MT and LXX through 23, SP through 364 | `23 × 6660`; `420 × 364`; `23 × 6600` |
 | P69 | `295871` | `3×` | Shem Birth | `460 × 2 × 318` |
 | P92 | `420851` | `4×` | MT / LXX Creations and Shem Death | `23 × 18060`; `23 × 18120` |
 
@@ -1323,7 +1334,7 @@ The following alignments occur simultaneously from a single prime-number framewo
 | P23 → MT Creation | `4116 BC` by `12 × 2300`. |
 | P23 → SP Creation | `4416 BC` by `75 × 364`. |
 | P23 → LXX Creation | `5496 BC` by `19 × 1380`. |
-| P46 replication | All three Creation states by multiples of `23`. |
+| P46 replication | All three Creation states, with MT and LXX at multiples of 23 and SP at 420 × 364. |
 | Chronology-side `±2` rows | Retained only where tied to specific dated target rows or dependency-controlled chronology states. |
 | P23 and P46 | Both target LXX Shem Death, `2736 BC`. |
 | P69 | Targets LXX Shem Birth, `3336 BC`. |
@@ -1385,7 +1396,7 @@ This table preserves Markdown and no-comma number formatting. External OEIS A007
 | Calendar Sync | `327600` | `910 × 360` | `31729 + 295871 = 327600`; `910 × 360 = 327600` | Verified. |
 | Enochian Sync | `327600` | `900 × 364` | `900 × 364 = 327600` | Verified. |
 | P69 → P70 Sar | `3600` | `60²` | `299471 − 295871 = 3600` | Verified. |
-| P92 Base | `420851` | OEIS A007530 | Ordinal `92 = 4 × 23` | Locally verified in prime-quad sequence; OEIS source-control note retained. |
+| P92 start Q | `420851` | OEIS A007530 | Ordinal `92 = 4 × 23` | Locally verified in prime-quad sequence; OEIS source-control note retained. |
 | P92 → LXX | `415380` | `301 × 1380` | `420876 − 5496 = 415380` | Verified. |
 | P92 → MT | `416760` | `302 × 1380` | `420876 − 4116 = 416760` | Verified. |
 | P92 → Shem Death | `418140` | `303 × 1380` | `420876 − 2736 = 418140` | Verified. |
@@ -1408,7 +1419,7 @@ These rules are retrieval guards, not new operators. They do not expand File_37 
 | Key-of-23 Foundational Prime Set | The set `{5, 7, 11, 13, 17, 19, 23}` is the Key-of-23 Foundational Prime Set. Expansion `23 → 25` completes `5 + 25 = 30`. |
 | OEIS A007530 | Source-controls prime-quadruple start values only: `Q`, `Q+2`, `Q+6`, and `Q+8` all prime. It does not supply File_37's interpretation. |
 | P23 | P23 is the Messiah Prime. MT, SP, and LXX Creation witness states are reachable from P23 through distinct harmonic spans. |
-| P46 | P46 is the Double Witness. It replicates P23 alignments at `2×` scale using multiples of `23`. |
+| P46 | P46 is the Double Witness. Its ordinal is twice 23. The MT and LXX Creation spans use multiples of 23 and the SP span is 420 × 364. |
 | P69 | P69 is the third Key-of-23 ordinal member. It targets Shem's Birth while P23 and P46 target Shem's Death. The gap between P46 and P69 encodes Shem's `600`-year lifespan. |
 | P92 | P92 is the `4 × 23` tetrad capstone. It targets LXX Creation, MT Creation, and LXX Shem Death at consecutive multiples of `1380`: `301`, `302`, and `303`. |
 | P23 + P46 | The integer sum `189000` contains Daniel 12's `1290 + 1335` as structural inference built on verified arithmetic. The P23-P46 forward cross-rail span is `125580`. |
@@ -1436,20 +1447,6 @@ This index recommends and records dependency relationships. It does not revise o
 | `File_35` | Prime-Polarity Correction | Polarity-before-Mirror hierarchy and source Mirror Date / `M⁺` rail precedent. |
 | `File_36` | Prime-Polarity / Target-Mirror dependency | Target-Mirror restraint; inherited source-history terminology is not locally executed. |
 
-## Audit notes
+## Scope of the argument
 
-No unresolved audit note remains in the executable body. Resolved audit-ledger material is archived rather than repeated in the public file body.
-
-## Unresolved issues
-
-None.
-
-## Revision and archive note
-
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test records, completed audit-ledger repetition, completed cross-file recommendation tables, and replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
+In §3 the ordinal doubles, while the SP distance changes by a factor of 28/5. In §6.5 the 60 belongs to the difference after division by 23. The raw spans differ by 1380. The two §7 sums share 31729, so their difference must recover the P46–P69 gap. Its association with Shem and the calendar reading remain interpretive under §9.5.

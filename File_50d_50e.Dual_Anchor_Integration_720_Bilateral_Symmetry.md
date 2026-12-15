@@ -1,21 +1,36 @@
 File: File_50d_50e
+
 Title: Dual-Anchor Integration and ±720 Bilateral Symmetry — Repository Summary and External-Source Pointer
-Status: Final — first-generation repository summary / source-pointer file; author-decision integrations complete; final relevance-pruning pass complete; Pass 2 verified; focused pressure test complete during trust-status equalization
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; focused pressure test complete for the public-clean summary / source-pointer layer, File_50c dependency boundary, corrected File_50e polarity-count state, and active-control pointer refresh; no full raw-source regeneration performed.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
-Source-history status: File_50d source label `Verified and Locked (Zero-History / Machine-Optimized)` and File_50e source label `Verified` retained as source-history wording only
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Prime; Geometric; Statistical; Comparative; SKL; Berossus; Prophetic; Precessional; Theological; Deep Time
+
 Traditions: Prime-grid; SKL; Berossus; MT; cumulative MT; Enochian / precessional comparison; Danielic / prophetic by dependency
-Canonical source: Markdown (repository-side first-generation summary); full raw File_50d / File_50e form hosted externally — see §5
-Primary anchors: none introduced; principal inherited / derived values include `720`; `2160`; `2520`; `262086 BC`; `2886 BC`; `2166 BC`; `34566/33846 BC`; `16566 BC`; `10056/10086 BC`; `268566 BC`; `275766 BC`; `466566 BC`; `201600`; `310320`; `403200`; `433440`; `544320`
-Related files: File_00; File_12; File_17; File_21; File_24; File_32; File_33; File_34; File_35; File_36; File_37; File_50a_50b; File_50c; File_51a; Restart Capsule v11.15; State Vocabulary Register v1.17; 490d Repository Style Guide v2.5; Project Procedures v3.2
-Major operators: File_50c Bipartite Grid Landing by dependency; File_50a `P_nat` / `V_90` / Civil-clutch inputs by dependency; same-side BC subtraction; source-local same-rail subtraction; source-local cross-rail subtraction; source-local opposite-axis magnitude sum; `70/69`; `25/23`; `336`; `360`; `720`; `2160 = 6 × 360`; `2520 = 7 × 360`; sidereal comparison `25920`; anomalistic comparison `25800`
-Major modal states: File_50d dual-anchor integration state; grid-target / civil-coordinate firewall; direct versus expanded `201600` state; 336-lattice state; coordinate-family boundary-cluster state; File_50e ±720 stress-test state; matrix-row occurrence polarity-count state; coordinate-family scan state; contiguity state; SKL symmetrical-polarity state; Berossus directional-polarity state; precession-centering state; same-rail / cross-rail / opposite-axis operation state; forward `2160` creation-span state; forward `2520` creation-week state; post-Flood P3/P4 precession-scale state; source-history audit state
-Revision basis: author-supplied combined raw `File_50d and 50e — Dual-Anchor Integration: SKL ↔ Berossus Start/End Constraints (v3.0)` with appended `File_50e v1.0`; File_50a–50b Combined Summary and Source Pointer; File_50c Final post-final pressure tested; File_34 File_50c downstream activation; Restart Capsule v11.15; State Vocabulary Register v1.17; 490d Repository Style Guide v2.5; Project Procedures v3.2; Repository_Change_Archive (non-controlling history).
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
+
+Canonical source: Markdown
+
+Revision basis: Repository_Change_Archive · File_50d_50e
 
 # File_50d–50e — Dual-Anchor Integration and ±720 Bilateral Symmetry
+
+## File map
+
+File_50d_50e §§1–3 distinguishes the corrected matrix counts from two constructions of 201600 and a precessional comparison centered on 310320.
+
+In §2.1 the 198720 difference uses the smaller magnitudes of P64 and P99. The 201600 outer span instead begins at P63’s 266400 and ends at P99’s 468000, both before the civil offset. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## 0. File-function
 
@@ -27,7 +42,7 @@ File_50e tests whether the File_50c `±720` bracket is structurally constrained 
 
 This summary does not replace:
 
-- File_50a–50b for the Naturalized Master Table and Prime-system overview, with File_50a compact retrieval vocabulary now registered at State Vocabulary Register v1.17 §D.16;
+- File_50a–50b for the Naturalized Master Table and Prime-system overview, with File_50a compact retrieval vocabulary now registered at State Vocabulary Register §D.16;
 - File_50c for the executable Bipartite Grid Landing operator, admitted target matrix, hit ledger, corrected scan totals, and Machine Guards;
 - File_34 for full SKL / Berossus derivation, textual-state handling, and the `536 BC` / `486 BC` firewall.
 
@@ -90,9 +105,6 @@ Preserve the `+6` Civil clutch. Grid values such as `266400`, `34560`, and `4665
 
 Machine Guard [FILE_50D-E 536 / 486 FIREWALL]:
 `536 BC` is the biblical restoration anchor. `486 BC` is the Berossus computational anchor. Do not collapse the node-classes.
-
-Machine Guard [FILE_50D-E BER-B 430 AUDIT]:
-The raw File_50e Berossus B equations from `273606 BC` to `1876 BC`, `1446 BC`, and `586 BC` miss their printed `430` multiples by `30`. The most economical reconstruction is an omitted `+30` endpoint mode, yielding `273636 BC`. Because File_50c and File_34 do not admit `273636 BC` as the active coordinate in this state, retain it as audit-only and do not execute it.
 
 ## 1. Current scan and polarity state
 
@@ -159,7 +171,7 @@ The File_50d grid-target sets are before the `+6` Civil clutch:
 | P98 | `{464400; 465120; 465840}` — exact-strike tri-position |
 | P99 | `{467280; 468000}` |
 
-The inner P64 / P99 bounds give:
+Selecting the lower grid magnitude in each of the P64 and P99 sets gives:
 
 $$467280-268560=198720.$$
 
@@ -167,7 +179,7 @@ The Key-of-23 expansion gives:
 
 $$198720\times\frac{70}{69}=201600.$$
 
-The outer envelope independently gives:
+The outside bounds of P63 and P99 give:
 
 $$468000-266400=201600=600\times336.$$
 
@@ -268,7 +280,7 @@ The principal four-list channels are:
 | Berossus A Alorus Base | 466566 BC | 464406 BC | `466566 − 2160 = 464406`; `466560 = 18 × 25920`; `464400 = 18 × 25800` |
 | SKL-1 Adam `−720` rail | 261366 BC | 259206 BC | `259206 − 6 = 259200 = 10 × 25920` |
 | SKL-2 Adam Base | 268566 BC | 266406 BC | `V_90(P64) − V_90(P63) = 2160`; `544320 − 541800 = 2520` |
-| Berossus B Alu-lim Base | 275766 BC | 273606 BC | `275766 − 2160 = 273606`; raw `430` chain remains audit-controlled |
+| Berossus B Alu-lim Base | 275766 BC | 273606 BC | `275766 − 2160 = 273606` |
 | Berossus B Alu-lim `+720` rail | 276486 BC | 274326 BC | `274326 − 2166 = 272160 = 216 × 1260` |
 
 Berossus A further gives:
@@ -278,17 +290,6 @@ $$466560\div2160=216=6^3,$$
 $$464400\div2150=216=6^3.$$
 
 P98 exact-strike placement inside the Berossus A span is retained by File_50c as grid positions `{464400; 465120; 465840}`, corresponding to End Day 6, Day 4, and Day 2 positions in the raw File_50e reading.
-
-Berossus B audit note:
-The recurring `30`-year shortfall is most economically reconstructed by an audit-only `273636 BC` endpoint:
-
-$$273636-1876=632\times430,$$
-
-$$273636-1446=633\times430,$$
-
-$$273636-586=635\times430.$$
-
-This reconstruction is not an admitted File_50c coordinate and is excluded from executable conclusions.
 
 ### 3.5 Forward `2520` Creation-week state
 
@@ -338,7 +339,7 @@ The `10056 / 2856 BC` primary branch and `10086 / 2886 BC` source-parenthetical 
 | Double-201600 integration | Direct P29/P64 block plus expanded P64/P99 block; total `403200 = 1200 × 336` |
 | Sparse / contiguous landing structure | `72` silent; `28` hitting; `16` target families; no Base-only, outer-to-outer, or three-column hit |
 | Polarity contrast | SKL `9 : 10 : 9`; Berossus `9 : 10 : 12` |
-| Precession centering | `310320 ± 720 = 12 × 25920 / 12 × 25800` |
+| Precession centering | `310320 + 720 = 12 × 25920` and `310320 − 720 = 12 × 25800` |
 | Operation-state separation | Same-rail `432000`; cross-rail `433440`; opposite-axis center `310320` |
 | Forward Creation structure | `2160 = 6 × 360`; `2520 = 7 × 360`; four-list channels in §3.4–§3.5 |
 | Post-Flood comparison | `12960 − 12900 = 60`, joining half-sidereal and half-anomalistic branches |
@@ -375,7 +376,6 @@ The strongest theological reading remains providential synchronization built on 
 | Raw intermediate prose omitted P48 | P48 retained as the fifth intermediate target by File_50c dependency. |
 | Raw polarity `16 / 20 / 21` | Corrected to `18 / 20 / 21`; P17 occurs in two duplicate Berossus rows. |
 | P63/P64 and P64/P65 “prime gaps” | The exact `2160 / 7200` values belong to `V_90` spacing, not raw prime-start gaps. |
-| Berossus B `430` chain | Probable omitted `+30` endpoint mode; reconstructed `273636 BC` retained as audit-only. |
 | Full-miss count `25` | Complete matrix count is `26`; no special Ubara-Tutu exclusion remains active. |
 | `536/486 BC` shorthand | Split into restoration and computational node-classes. |
 | “Bayesian trajectory” | Raw qualitative confirmation language only; no Bayesian model is supplied. |
@@ -400,10 +400,6 @@ Use the raw page for the complete investigation narrative and source-history wor
 | File_34 | Ancient-list derivation; textual states; Precessional Envelope; restoration / computational-anchor firewall |
 | File_32 / File_33 / File_35 / File_36 / File_37 | Prime-polarity, signed A-space, Coordinate Mirror, Half-Step, Target-Mirror, and tetrad mechanics; not imported by File_50d / File_50e source-local polarity language |
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
+Recounting the four matrices gives 18, 20 and 21 occurrences on the positive, base and negative columns. Of 28 indices, 9 hit the positive flank and base, 6 the negative flank and base, 5 the positive flank alone and 8 the negative flank alone. Section 3.2 gives exactly 720 on each side of the midpoint of the two selected twelve-cycle totals. The midpoint identity supports this geometry, with no independent inference about historical intent or a statistical null.

@@ -1,28 +1,34 @@
 File: File_41
+
 Title: The Jachin Mirror and the Restoration Anchor
-Legacy source title: FILE_41 (Composite): THE JACHIN MIRROR & THE RESTORATION ANCHOR
-Entity: Architectural Seal / Pillar Mechanics
-Subject: The Jachin Pillar (AD 29515), the AD 535 Mirror Anchor, the Priestly Expansion to 1986 BC, and the Mosaic 460-year Link
-Classification: [ESTABLISHED] / [HIGH FREQUENCY KERNEL]
-Target audience: AI systems; Deep Time Analysis
-UUID: AXIOM_JACHIN_MIRROR_RESTORATION
-Status: Final; post-final pressure tested; source status [LOCKED] retained; File_59 Pillar-midpoint comparison pointer applied and focused pressure tested July 16 2026; File_59 Jordan-crossing `AD 1445` corridor pointer applied and focused checked July 16 2026
-Pressure-test status: Current; publication-clean verification complete; post-final pressure test of June 8 2026 retained; focused pressure test complete July 16 2026 for the bounded File_59 Pillar-midpoint comparison pointer; no publication blocker; focused check complete for the bounded File_59 `AD 1445` crossed-corridor pointer; no publication blocker
-Register Agreement status: Checked against State_Vocabulary_Register v1.26 and Restart Capsule v11.25; bounded File_59 Jordan-crossing `AD 1445` corridor pointer only; no pre-existing arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Version: 3.4 Composite; de-truncated; v3.1 arithmetic + v3.3 Jacob-hinge framing; capsule-aligned
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Mirror; Deep Time; Prophetic; Theological; Regular; Comparative; Calendar
+
 Traditions: MT; Exodus / Mosaic; Noahic / Flood; Christological comparison; Temple-Time / Pillar coordinate framework
+
 Canonical source: Markdown
-Primary anchors: AD 29515; AD 535; AD 115; 1986 BC; 2006 BC; AD 1445; 1446 BC by Mirror source; 1526 BC; 2106 BC; 6 BC; AD 29395; 2456 BC; 4116 BC; 3656 BC; 1406 BC; 946 BC by Temple-completion dependency
-Related files: File_00; File_02; File_04; File_05; File_06; File_07; File_08; File_10; File_13; File_16; File_17; File_18; File_19; File_21; File_22; File_26; File_34; File_35 by header dependency; File_40 by header dependency; File_51a; File_54; File_59; Restart Capsule v11.25; State Vocabulary Register v1.26; 490d Repository Style Guide v2.5; Project Procedures v3.5
-Major operators: same-side AD subtraction; same-side BC subtraction; civil cross-axis span `BC + AD − 1`; Protocol 1-style Mirror counterpart; Key of 23; `23 × 1260`; `70/69`; `25/23`; `7 × 360`; `7 × 490`; `460`; `120`; `350`; `49 × 650`; local Jachin inside-skin operator `AD 29515 − 120 = AD 29395`; Temple-completion check `1406 − 946 = 460`; Flood-to-inside-skin check `2456 + 29395 − 1 = 31850`
-Major modal states: Jachin actual Pillar state; Restoration Mirror Anchor state; Jachin-to-Restoration span state; Key-of-23 Prophetic Expansion state; Key-of-23 Priestly Expansion state; Jacob-period hinge state; Exodus Mirror Link state; Mosaic 460 link state; Watcher / sanctuary 460 family state; Temple-completion endpoint state; Noahic hinge / MT Noah death-state; Mosaic carrier wave state; Christ block-start state; Jachin inside-skin state; Flood connection state; War-of-the-Seeds visualization state; File_59 32400 Pillar-midpoint comparison state; File_59 Jordan-crossing `AD 1445` crossed-corridor comparison state
-Major claim-status labels: source-retained status label; source-retained chronology datum; arithmetic fact; structural inference; theological note; providential synchronization; Projective Boundary; dependency-controlled; Machine Guard; argument-control result; audit note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.25; State Vocabulary Register v1.26; Project Procedures v3.5; prior finalized File_41 source; File_00; File_08; File_10; File_18; File_19; File_21; File_26; File_34; File_51a; File_54; Repository_Change_Archive (non-controlling history); File_59 Final post-final pressure tested; July 16 2026 bounded File_59 Pillar-midpoint comparison pointer; July 16 2026 bounded File_59 Jordan-crossing `AD 1445` reciprocal pointer
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.25, State_Vocabulary_Register v1.26, and Project Procedures v3.5. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive. Bounded File_59 Pillar-midpoint comparison pointer applied and focused pressure tested July 16 2026; no local proof-bearing arithmetic, anchor, modal-state logic, node-class, operator, sign convention, claim-status label, theological claim, or dependency boundary changed; Bounded File_59 Jordan-crossing `AD 1445` corridor pointer applied and focused checked July 16 2026; the Jachin Pillar and Restoration Anchor states remain unchanged
+
+Revision basis: Repository_Change_Archive · File_41
 
 # File_41 — The Jachin Mirror and the Restoration Anchor
+
+**Reading the study.** Sections 2–5 derive AD 115 and 1986 BC from the Jachin interval and test the latter against Jacob, Moses and Noah.
+
+In §§1 and 4.1 the earlier civil rendering of the reflected coordinates gives AD 535 from 536 BC and AD 1445 from 1446 BC. Section 5.3 measures from the G1 Flood opening in 2456 BC to AD 29395, the point 120 years before the Jachin boundary. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -81,9 +87,6 @@ Arithmetic facts carry the base layer of the file. Structural inferences, theolo
 
 Modal-state rule:
 A shared date-label, number, span, or harmonic value does not create identity unless the active state, node-class, tradition, and operator agree.
-
-Publication-cleanup note:
-This public-clean source preserves the Final and post-final pressure-tested status in the header. Detailed pass ledgers, pressure-test records, recommended update blocks already absorbed into the Register, and revision-log material are archived rather than repeated in the public body.
 
 ## 0.1 Working state register
 
@@ -206,8 +209,7 @@ The `120`-year subtraction to define the Jachin inside skin is a locked, unique 
 | §6 | Preserves the War-of-the-Seeds Mermaid visualization and argument synthesis. |
 | §7 | Records final audit notes. |
 | §8 | Records unresolved issues and dependency notes. |
-| §9 | Records recommended cross-file updates. |
-| §10 | Records revision history for the Final source. |
+| Scope of the argument | Limits on the claims in this file. |
 
 ## 0.8 Arithmetic-control register
 
@@ -572,6 +574,8 @@ Claim-status: source-retained chronology datum, structural inference, and theolo
 Argument-control note:
 The `2106 BC` Noahic hinge is preserved as a file-tradition datum. The `120`-year relation to `1986 BC` supports the War-of-the-Seeds structure but does not rederive the MT Noah chronology locally.
 
+On the full MT line without Terah +60 or second Cainan, G1 Noah at 3056 BC reaches 600 at the Flood in 2456 BC and 950 at death in 2106 BC. The same 350 years appear in §5.3.
+
 Arithmetic-control result:
 The Noahic hinge offset verifies both as `1986 + 120 = 2106 BC` and as the same-side BC span `2106 − 1986 = 120`.
 
@@ -717,6 +721,8 @@ The visualization is a retrieval and synthesis device. It summarizes the argumen
 Arithmetic-control result:
 The displayed edge labels verify as same-side BC spans.
 
+For this diagram 4116 BC opens Adam’s Year 6. Jared at 3656 BC uses the specific two-year comparison preserved in File_54 §4.3. With ordinary Jared at 3654 BC the adjacent spans would be 462 and 1198. The 2456 BC Flood and Noah’s death in 2106 BC belong to G1.
+
 | Edge | Calculation | Status |
 |---|---:|---|
 | Creation → Jared | `4116 − 3656 = 460` | Verifies. |
@@ -779,7 +785,6 @@ The evidential hierarchy is preserved: arithmetic facts carry the base layer; th
 
 | Issue | Final handling | Status |
 |---|---|---|
-| Prior undefined source label | Removed by author direction and confirmed absent in the finalized source. | Resolved. |
 | `AD 535` Restoration Mirror Anchor | Retained as the AD-side Restoration Mirror Anchor by `536 BC` / Protocol 1-style dependency. | Resolved as dependency-controlled state; no blocker. |
 | `AD 115` | Retained only as the local target of `AD 535 − 420`; not exported as independent terminology. | Resolved. |
 | `946 BC` endpoint for `Conquest → Temple completion = 460` | Inserted as dependency-controlled arithmetic: `1406 − 946 = 460`. | Resolved for `File_41`; remains dependency-controlled. |
@@ -792,20 +797,10 @@ The evidential hierarchy is preserved: arithmetic facts carry the base layer; th
 
 | Issue | Final status |
 |---|---|
-| Visible arithmetic | No unresolved arithmetic issue remains. |
-| Modal-state logic | No unresolved modal-state blocker remains. |
-| Argument structure | No unresolved argument-structure blocker remains. |
-| Author-decision items | No author-decision blocker remains after removal of the undefined source label and pressure-test confirmation. |
 | `File_35` derivation | Dependency-boundary note only; File_35-specific derivation is not opened in this Final source. |
 | `File_40` derivation | Dependency-boundary note only; File_40-specific derivation is not opened in this Final source. |
 | Future glossary / state-register updates | Absorbed into the State Vocabulary Register; no public-body recommendation block retained. |
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
+The expansions use the same 28980 in §3. They extend the interval by 420 and 2520 respectively, so only the second crosses the era boundary. The 120 years added on the Noah side cancel the 120 removed on the Jachin side in §5.3. That explains the repeated 31500 without making it independent evidence of the theological reading.

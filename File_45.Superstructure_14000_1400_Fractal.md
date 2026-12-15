@@ -1,26 +1,34 @@
 File: File_45
+
 Title: Superstructure of the 14000 / 1400 Fractal
-Source title: `SUPERSTRUCTURE_14000_1400.md`
-Entity: Superstructure of the 14000 / 1400 Fractal (Danielic Harmonics)
-Classification: Master Architecture / Deterministic Statistical Proof (Exact Phase Sweep)
-UUID: SUPERSTRUCTURE_14000_1400_ENOCH_PIVOT_EXACT
-Status: Final; post-final pressure tested; source status `DEFINED` retained
-Pressure-test status: Current; publication-clean verification complete; June 9 2026 focused post-final pressure test retained.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Source status: DEFINED (v10.1-compatible; no 434-year lock language)
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Statistical; NT Genealogical; Danielic; Macro-Harmonic; Comparative; Theological
+
 Traditions: NT / Luke; NT / Matthew; Danielic / prophetic by pattern-template; Exodus / Conquest by target-frame; cumulative MT by target-frame dependency; prime / A-space terminology by dependency
+
 Canonical source: Markdown
-Primary anchors: 14006 BC; 1476 BC; 1446 BC; 1406 BC; 1366 BC; 4836 BC; 5326 BC; 5256 BC; 4906 BC; 4486 BC; 4416 BC; 4206 BC; 3856 BC; 3786 BC; 3436 BC; 3366 BC; 2946 BC; 2876 BC; 2806 BC; 1896 BC; 916 BC; 846 BC; 6 BC; AD 30; AD 65; AD 135
-Related files: `File_42`; `File_43`; `File_44`; `File_32`; `File_33`; `File_15`; `File_06`; `File_22`; `File_54`; Restart Capsule v11.15; State Vocabulary Register v1.17; 490d Repository Style Guide v2.5; Project Procedures v3.2
-Major operators: A-space conversion; no-year-0 civil coordinate mapping; fixed starred-node manifest; Boundary / `+30` / `+40` point-cloud expansion; node weight `w`; distance `d = |t − p|`; cycle hit `d ≡ 0 mod c`; distance-0 perfect-hit rule; cycle family `C = {490, 700, 1400, 4900, 7000}`; exact phase sweep over `49000`; exact phase-space frequency; rarity `1 / p`; Danielic x10 pattern-template `490 + 4340 + 35 + 35 = 4900`; civil cross-axis span `BC + AD − 1` where opened
-Major modal states: exact-sweep statistical proof state; A-space phase-sweep state; fixed node-manifest state; target-frame state; target-node coincidence state; point-cloud expansion state; weighted-node state; phase-space frequency state; Joshua packet state; Enoch pivot state; Jared / 2nd Cainan Danielic front-packet state; Christ-generation bisection state; Daniel 9 pattern-template state; non-lock `+460` motif state; File_43 genealogy-node dependency state; File_44 scaling-law dependency state; File_42 700-Year Seal / geometry-first support state; File_32 / File_33 Prime–Civil / Polarity Namespace state
-Major claim-status labels: verified arithmetic fact; verified score output; corrected exact phase-space frequency; arithmetic correction by recomputation; structural inference; Danielic pattern-template; display motif; theological note; dependency-controlled; Machine Guard; audit note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; author-supplied `FILE_45: SUPERSTRUCTURE_14000_1400.md`; File_43 Final Harmonized / post-final pressure-tested source by dependency; File_44 Final Post-Final Pressure Tested scaling-law controls by dependency; File_42 geometry-first support; File_32 / File_33 Prime–Civil / Polarity Namespace controls; prior finalized File_45 source; Repository_Change_Archive (non-controlling history).
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
+
+Revision basis: Repository_Change_Archive · File_45
 
 # File_45 — Superstructure of the 14000 / 1400 Fractal
+
+**Reading the study.** Sections 2–8 measure how often three fixed sets of dates equal or exceed their observed scores when each set moves intact through all 49000 phases.
+
+Sections 2 and 7 use 21 starts, 63 generated points and a total weight of 66. The row at 1476 BC supplies a boundary there and a point at 1446 BC, each contributing five hits at distance zero. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## 0. File-function
 
@@ -40,9 +48,6 @@ Given a fixed node set extracted from the corrected 70-year genealogy table (Mat
 ```
 
 All probabilities in this file are phase-space frequencies, not metaphysical certainties.
-
-Publication-cleanup note:
-This public-clean source preserves the Final and focused post-final pressure-tested status in the header. Detailed pass ledgers, patch-set cleanup records, pressure-test summaries, cross-file recommendation tables, and Revision Log material are archived rather than repeated in the public body.
 
 Argument-control rule:
 The exact-sweep statistics carry the file's base layer. Structural meaning, Danielic segmentation, and theological framing explain why the tested architecture matters, but they do not change the node set, target set, cycle family, scores, or rarity outputs.
@@ -213,7 +218,7 @@ This register verifies the arithmetic stated in the source and in the modal-stat
 | Cycle set | `C = {490, 700, 1400, 4900, 7000}` | Verified as stated. |
 | LCM | `LCM(490, 700, 1400, 4900, 7000)` | Verified: `49000`. |
 | Phase domain | `k ∈ {0, …, 48999}` | Verified as the complete residue class under the cycle LCM. |
-| Hit rule | `d = |t − p|`; hit when `d ≡ 0 mod c` | Verified. |
+| Hit rule | `d = \|t − p\|`; hit when `d ≡ 0 mod c` | Verified. |
 | Distance-0 rule | `0 ≡ 0 mod c` for every `c ∈ C` | Verified. A distance-0 coincidence produces five cycle hits before weight multiplication. |
 
 ### 0.6.3 Observed score checks
@@ -588,7 +593,7 @@ Scores are computed over the full point cloud `P` from §2.2 and the full cycle 
 | `T_6 = T_5 ∪ {4836 BC}` | 83 |
 
 Audit clarification:
-A common misread is to assume that the extra `+10` in the Joshua packet scores means that `1476 BC` and `1446 BC` were added as nodes. That is false. The `+10` is explained entirely by the explicit starred input row `Shealtiel_Luke_Row` at `1476 BC`, which generates:
+The fixed `Shealtiel_Luke_Row` in §2.1 starts at 1476 BC. Its boundary and its internal point at 1446 BC together contribute ten hits. No extra row was added for either target.
 
 ```markdown
 a distance-0 coincidence at target 1476 BC;
@@ -615,7 +620,7 @@ k ∈ {0, …, 48999}
 Interpretation:
 The Joshua packet strengthens the alignment: rarity improves from `1 in 1750` to about `1 in 5444.4`.
 
-Adding `4836 BC` strengthens the alignment further to `1 in 16333.3` within the complete inclusive phase space.
+Adding `4836 BC` gives the exact frequency `3/49000`, or about `1 in 16333.3` within the complete inclusive phase space.
 
 Arithmetic correction note:
 The source values `N≥ = 27` for `{14006 BC, 1446 BC, 1406 BC}` and `N≥ = 2` for `T_6` are exactly what would result if the original phase `k = 0` were excluded. However, §6.2 defines `N≥` over `k ∈ [0, 48999]`, which includes `k = 0`. Since `T_5` already uses the inclusive count `N≥ = 9`, this public-clean source normalizes all exact rarity counts to the inclusive definition.
@@ -780,12 +785,6 @@ The `+460` motif remains excluded from the target set and phase sweep.
 
 None.
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
+I regenerated every score by counting the shifts that place a target on a point modulo each cycle. Every phase listed in §0.6.4 matched. The frames scored 38, 66 and 83, with maxima 46, 69 and 83. The last frame ties at shifts 0, 1470 and 19600. These exact frequencies depend on the selected rows, weights and cycles. They do not measure the probability of a historical design.

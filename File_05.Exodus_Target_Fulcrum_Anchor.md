@@ -1,24 +1,34 @@
 File: File_05
+
 Title: The Exodus as Target and Fulcrum Anchor
-Entity: The Exodus
-Classification: The Target / The Fulcrum
-UUID: EVENT_EXODUS_MOSES
-Status: Final; post-final pressure tested; Year-6 micro-patch applied; 1876 Cainan macro-vector cross-file update applied; bounded File_66 reciprocal pointer applied August 8 2026; bounded Final File_69 reciprocal pointer applied August 17 2026; bounded Final File_69 August 18 thematic reciprocal extension applied and focused verified August 18 2026.
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive; bounded File_69 reciprocal replacement incorporated into the Manifest v22 non-archive release package; no live deployment or external archival capture claimed; bounded File_69 August 18 reciprocal replacement incorporated into the Publication Manifest v23 release package; no live deployment or external archival capture claimed.
-Pressure-test status: Current; publication-clean verification complete; prior post-final pressure-tested status retained; focused reciprocal-routing verification complete August 17 2026 for the bounded File_69 pointer; no new full pressure test claimed; focused reciprocal-routing verification complete August 18 2026 for the bounded File_69 August 18 extension; no new full pressure test claimed.
-Reciprocal-routing verification status: Bounded Final File_69 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 17 2026; no new full pressure test was performed for this pointer-only update; bounded Final File_69 August 18 pointer applied and focused machine-diff, dependency, guard, Markdown-structure, and publication-clean checks completed August 18 2026; no new full pressure test.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed. Current bounded reciprocal routing is aligned to State_Vocabulary_Register v1.38 / Restart Capsule v11.37; no pre-existing proof-bearing arithmetic or Primary anchor is changed; File_69 reciprocal guard registered at State_Vocabulary_Register v1.41 Part D §D.33 and routed through Restart Capsule v11.40; no pre-existing proof-bearing state or Primary anchor changed; File_69 August 18 reciprocal guard registered at State_Vocabulary_Register v1.42 Part D §D.33 and routed through Restart Capsule v11.41; no pre-existing proof-bearing state or Primary anchor changed.
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Regular; Cumulative; Prophetic; Comparative; Calendar; Theological; Mirror
+
 Traditions: MT; SP; LXX
+
 Canonical source: Markdown
-Primary anchors: 1446 BC; 1231 BC; 1878 BC; 1876 BC; 586 BC; 14466 BC; 14465 BC; AD 586; AD 27; AD 30; AD 60
-Related files: `File_00`; `File_02`; `File_04`; `File_16`; `File_17`; `File_18`; Restart Capsule v11.15; 490d Repository Style Guide v2.5; File_66; File_69
-Major operators: same-side BC span; civil cross-axis span `BC + AD − 1`; Sojourn 215; Exodus 215; `430`; `432`; `645`; `1260`; `1290`; Cainan macro-vector B6 by dependency; `2520`; `25/23`; `10x` scaling; Mirror projection
-Major modal states: primary `1446 BC` Exodus state; subordinate `1231 BC` Ramesside Exodus state; MT `430` Egypt state; SP/LXX `215 + 215` Sojourn-division state; LXX `33 + 397` family-unit state; shared `1876 BC` year-label; Famine-window `1878/1876 BC` paired target field; Cainan / Famine envelope-to-envelope dependency state; standard precessional-day state `72`; alternate precessional-day state `71⅔ years = 215/3`; cumulative Creation-week / Year-6 full-year pair `14466–14465 BC`; cumulative `10x` civil-span verification endpoint `14465 BC`; AD-side Mirror-system Exile target `AD 586`; AD 27 ministry target; AD 30 Christ-death target; AD 60 Pauline target
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; prior finalized source; listed file dependencies; Repository_Change_Archive (non-controlling history); Final File_69; State Vocabulary Register v1.41; Restart Capsule v11.40; Publication Manifest v22 non-archive release package; Final File_69 August 18 thematic reopening; State Vocabulary Register v1.42; Restart Capsule v11.41; Repository Change Archive v1.51; Publication Manifest v23.
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive; Bounded File_69 reciprocal routing applied August 17 2026; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary; Bounded File_69 August 18 reciprocal routing applied; the registered guard changes no pre-existing arithmetic, anchor, source duration, node-class, operator, sign convention, calendar definition, Mirror protocol, claim-status label, theological claim, or dependency boundary.
+
+Revision basis: Repository_Change_Archive · File_05
 
 # File_05 — The Exodus as Target and Fulcrum Anchor
+
+**Reading the study.** File_05 §§1–5 tests the primary Exodus at 1446 BC against the subordinate 1231 BC comparison, the two precessional measures, the Cumulative decimal comparison and the ministry interval.
+
+In §1 changing the Exodus from 1446 to 1231 BC moves the comparison by 215 years. Dividing the 430-year Sojourn into two periods of 215 leaves the Exodus at 1446 BC and places Entry at 1661 BC. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 
 File_66 reciprocal Ramesside-origin note:
@@ -209,6 +219,8 @@ Calculation retained from source:
 
 $$966\text{ BC}+480=1446\text{ BC}.$$
 
+This calculation uses the 480 elapsed years of File_08’s historical ledger. The 480th year opens after 479 years, at the adjacent 967 BC boundary in the comparison with File_14.
+
 The `1231 BC` anchor accommodates scholars who prioritize Ramesside-period alignment, since Exodus 1:11 mentions building “Rameses,” over the literal “480th year” interpretation. Within this repository, `1446 BC` remains normative; `1231 BC` is tracked as a subordinate special case that produces valid prophetic patterns.
 
 Cross-reference:
@@ -303,7 +315,7 @@ cumulative Creation-week / Year-6 full-year pair with AD-side civil-span verific
 State note:
 This section preserves the paired cumulative Year-6 state. `14466–14465 BC` represents the full symbolic Year 6 in the restored-Cainan cumulative Creation-week field, whose full symbolic span is `14471–14464 BC`. The following `14465–14464 BC` pair represents the final Year 7. For the stated civil cross-axis verification to `AD 586`, the executable endpoint is the lower Year-6 member, `14465 BC`.
 
-The cumulative chronology projects the Exodus to deep time through `10x` scaling.
+File_25 compares the opening of Cumulative MT Year 6 with second Cainan restored with the Exodus by dividing `14466` by ten. This gives the decimal display `1446.6`, while the historical date remains 1446 BC.
 
 | Scale | Exodus anchor | Derivation | State |
 |---|---:|---|---|
@@ -387,7 +399,7 @@ The `1231 BC` pivot generates key prophetic spans.
 |---:|---:|---:|---|---|
 | 1231 BC | 1260 years | AD 30 | Christ’s death | subordinate Ramesside Christ-death target |
 | 1231 BC | 1290 years | AD 60 | Paul in Rome | subordinate Ramesside Pauline target |
-| 1231 BC | 645 years | 586 BC | Exile, backward | Ramesside radius endpoint |
+| 1231 BC | 645 years | 586 BC | Exile, 645 years later | Ramesside radius endpoint |
 
 Arithmetic check:
 
@@ -431,6 +443,8 @@ Calculation retained from source:
 
 $$1472\times25/23=1600.$$
 
+The ratio gives exactly 1600 in the Priestly calculation. The physical comparison between solar years and 336-day years remains approximate.
+
 Arithmetic verification retained from source:
 
 $$1472\times25=36800.$$
@@ -473,12 +487,6 @@ Cross-reference:
 Dependency note:
 The cross-reference index functions as dependency control. It does not import full proofs from other files into `File_05`.
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
+The 432 and 430 in §2 come from the different beginnings in 1878 and 1876 BC. Six units give either span only with the respective rates of 72 and 215/3. The 645-year equality in §4 fixes 1231 BC as a midpoint without deciding an Exodus date. In §5 the rational expansion is exact while the deliverance parallel depends on interpretation.

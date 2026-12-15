@@ -1,22 +1,34 @@
 File: File_23
+
 Title: The Tebah Protocol (The Source of the 3.5)
-Status: Final; sampled post-equalization pressure test complete; post-final pressure tested; post-pressure Shem / Peleg full-lifespan node clarification applied and focused pressure tested; post-pressure Peleg chiasm / AD 35 mod-120 cycle clarification applied and focused pressure tested; post-pressure 460-cycle / LXX-MT Mirror slot clarification applied and focused pressure tested; post-focused-pressure Shem-to-Eber + Cainan 480-class clarification applied and focused pressure tested; post-focused-pressure Adam 930 / Peleg 230-460 Mirror clarification applied with 230-only diagnostic restraint and focused pressure tested; minor 460-list amendment applied with pressure-test status retained; minor 16136 BC / 36 BC / AD 36 Christological mod-10 amendment applied and verified during trust-status equalization; File_24 cross-file dependency update applied and focused pressure tested; File_34 post-final citation-control update applied and focused pressure tested June 3 2026; bounded corrected-File_61 / Final-File_62 Tebah / Mosaic-phase reciprocal pointer applied July 23 2026
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; sampled post-equalization pressure test complete for File_23; focused pressure test complete for the File_24 cross-file dependency update, the minor 16136 BC / 36 BC / AD 36 Christological mod-10 amendment, and public-clean cleanup; File_34 post-final citation-control update focused pressure tested June 3 2026; prior focused pressure-test results retained.
-Reciprocal-routing verification status: Bounded corrected-File_61 / Final-File_62 Tebah / Mosaic-phase pointer applied and focused machine-diff checked July 23 2026; no new full pressure test was performed for this pointer-only update.
-Register Agreement status: Checked against State_Vocabulary_Register v1.31 and Restart Capsule v11.30; bounded corrected-File_61 / Final-File_62 dependency routing and one new non-collapse Machine Guard only; no File_23 arithmetic, anchors, source data, pre-existing modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, pre-existing Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
-Source-history status: Prior argument-control layer Argument base; lifespan-halving reprocessing integrated; intentionally incomplete before restart reprocessing
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: SKL; Comparative; Prophetic; Calendar; Theological; Mirror
+
 Traditions: MT; LXX by comparison; SKL; Hebrew Bible; Danielic / prophetic by dependency; NT / Christological by comparison
+
 Canonical source: Markdown
-Primary anchors: `tebah`; En-tarah-ana; `3 months`; `3.5 days`; `360`; `1260`; `3`; `3.5`; `7`; `12600`; `1/3600`; Adam `930`; Moses `120`; `1050`; `1/12`; `30 + 930 = 960`; approximate `960/480/240/120` lifespan-halving scaffold; Noah `950`; Noah age `480`; Genesis 6:3 `120`; Shem `600`; Arphaxad `438`; Shelah `433`; Eber `464`; Shem-to-Eber average `483.75`; Shem-to-Eber + Cainan average `479`; rounded Shem-to-Eber + Cainan average `480`; Peleg `239`; Reu `239`; Peleg/Reu `239/240`; 2nd Cainan `460`; `24` intervening generations; Shem death / Arphaxad birth `5606/6086 BC`; Peleg death / Reu boundary `3926 BC`; Peleg chiasm `2400 + 240 + 2400`; `10080`; `10800`; `11760`; `1680`; `2160`; `2520`; `3920`; `13 × 360`; AD 35 rounded Christ-death comparison; `12` mod-120 node slots; `11` distinct mod-120 date labels; `5` AD 35 mod-360 landings; 2nd Cainan Adam slot `16166/15206 BC`; Adam textual `930` schematic slot `16136/15206 BC`; MT Adam `930` mirror pair `4116/3186 BC/AD`; LXX Adam `930` mirror pair `5496/4566 BC/AD`; no-Cainan Adam slot `15686/14726 BC`; mod-10 Mirror display `BC + AD − 2`; `19320`; `20700`; `21000`; `21600`; `19044`; LXX Jared `960`; LXX Noah `1656`; Peleg / Adam / Moses `230/460` Mirror integration; `2760`; `5520`; `6000`; `9660`; `9800`; `6900`; `4600`; `8280`; `12650`; `7130`; `11730`; Moses age-40 failure / wedding `1486 BC`; Temple `966 BC`; `36 BC`; AD 36; cumulative Flood `4836 BC`; `9890`; `14720`; `16000`; `16100`; `16170`; `2300 × 7`; `35 × 460`; `33 × 490`; `36 BC → AD 36 = 70`
-Related files: File_00; File_02; File_07; File_08; File_10; File_12; File_13; File_14; File_15; File_16; File_17; File_18; File_19; File_20; File_21; File_22; File_24; File_34; File_51a; File_54; File_61; File_62; Restart Capsule v11.30; State Vocabulary Register v1.31; 490d Repository Style Guide v2.5; Project Procedures v3.5
-Major operators: Day-Year Scalar `1:360`; `3.5 × 360 = 1260`; ordinary Aaron/Moses `3`-year branch; Aaron/Moses phase-resolved `L = 3.5` branch; File_62 proposed Moses `1527t/1526n` phase pair, `90 + 90` birth rail, quarter-/half-scale `25/23` expansions, distinct dual-`490` routes, and `525 × 336 = 490 × 360 = 176400` day-volume closure by downstream dependency; `12600 = 10 × 1260`; `12600 ÷ 3600 = 3.5`; `930 + 120 = 1050`; `12600 ÷ 12 = 1050`; `30 + 930 = 960`; `960 = 8 × 120`; approximate halving scaffold `960 → 480 → 240 → 120`; `600 − 120 = 480`; `2843 − 480 = 2363 BC`; `2363 − 2243 = 120`; `(600 + 438 + 433 + 464) ÷ 4 = 483.75`; `(600 + 438 + 460 + 433 + 464) ÷ 5 = 479`; rounded comparison `(600 + 440 + 435 + 465) ÷ 4 = 485`; rounded MT + Cainan comparison `(600 + 440 + 460 + 435 + 465) ÷ 5 = 480`; Peleg `239 ≈ 240`; Reu `239 ≈ 240`; `15686 − 5606 = 10080`; `16166 − 6086 = 10080`; `14726 − 3926 = 10800`; `14006 − 3926 = 10080`; `3926 − 1406 = 2520`; `3926 − 6 = 3920`; `15686 − 3926 = 11760`; `5606 − 3926 = 1680`; `6086 − 3926 = 2160`; `2160 + 2520 = 4680 = 13 × 360 = 390 × 12`; `6566 − 4166 = 2400`; `4166 − 3926 = 240`; `3926 − 1526 = 2400`; `6 BC → AD 35 = 40`; `16166 BC → AD 35 = 16200 = 45 × 360`; `14726 BC → AD 35 = 14760 = 41 × 360`; `6086 BC → AD 35 = 6120 = 17 × 360`; `3926 BC → AD 35 = 3960 = 11 × 360`; `1406 BC → AD 35 = 1440 = 4 × 360`; `14006 BC → AD 35 = 14040 = 39 × 360`; mod-10 Mirror display `BC + AD − 2`; `15206 BC → AD 4116 = 19320 = 42 × 460`; `15206 BC → AD 5496 = 20700 = 45 × 460`; `19320 × 25/23 = 21000`; `20700 × 70/69 = 21000`; `16166 BC → AD 4836 = 21000`; `16166 BC → AD 5436 = 21600 = 60 × 360`; `20700 − 1656 = 19044`; `19044 × 25/23 = 20700`; `15686 − 966 = 14720 = 32 × 460`; `14726 − 6 = 14720 = 32 × 460`; `16136 − 36 = 16100 = 7 × 2300 = 35 × 460 = 230 × 70`; `16136 BC → AD 36 = 16170 = 33 × 490 = 33 × 7 × 70`; `36 BC → AD 36 = 70` under mod-10 Mirror display; `14720 × 25/23 = 16000`; `14726 − 4836 = 9890 = 23 × 430`; `16166 − 30 = 16136`; `16136 − 15206 = 930`; `4116 − 3186 = 930`; `5496 − 4566 = 930`; `16136 BC → AD 3186 = 19320`; `16136 BC → AD 4566 = 20700`; `4166 − 1406 = 2760 = 23 × 120 = 12 × 230 = 6 × 460`; `6086 − 1486 = 4600 = 10 × 460`; `4166 BC → AD 4116 = 8280 = 18 × 460`; `4116 BC → AD 1406 = 5520 = 24 × 230 = 12 × 460`; `5520 × 25/23 = 6000`; `5496 BC → AD 4166 = 9660 = 42 × 230 = 21 × 460`; `9660 × 70/69 = 9800 = 20 × 490`; `5496 BC → AD 1406 = 6900 = 30 × 230 = 15 × 460`; `6900 × 70/69 = 7000`; `6086 BC → AD 6566 = 12650 = 55 × 230`; `5606 BC → AD 1526 = 7130 = 31 × 230`; `15656 − 3926 = 11730 = 51 × 230`; `3.5 + 3.5 = 7`; `7 ÷ 2 = 3.5`
-Major modal states: file identity state; File_34 post-final citation-control state; File_61 / File_62 Mosaic phase / three-month downstream dependency state; Post-pressure Shem / Peleg full-lifespan node clarification state; Tebah / ark typological bridge state; source-retained lexical claim state; SKL appended fractional-datum state; En-tarah-ana fractional-tail state; SKL whole-year non-active dependency state; Day-Year Scalar state; prophetic half-week state; Priestly-Enochian comparison dependency state; Mosaic hiding state; Aaron/Moses ordinary three-year branch; Aaron/Moses `L = 3.5` phase-resolved branch; source-retained integer-floor display state; cumulative MT trunk state; `1/3600` half-week scale state; patriarchal boundary-lifespan state; `1/12` flank-sum state; Adam apparent-age `960` state; schematic halving-table state; no-Cainan / with-Cainan schematic overlay state; Shem halving-juncture state; Shem death / Arphaxad birth marker state; Cainan / LXX comparison state; Peleg division-hinge state; Peleg death / Reu boundary marker state; Priestly 336 / prophetic 360 comparison state; BJ / Fall-of-man 6+7 typological comparison state; Peleg-centered 2400 + 240 + 2400 chiasm state; AD 35 rounded Christ-death mod-120 culmination state; AD 35 mod-360 selected-subset state; double-6086 Shem node-class state; 12-node / 11-distinct-date mod-120 register state; Post-focused-pressure Shem-to-Eber + Cainan 480-class clarification state; 2nd Cainan 460-cycle comparison state; mod-10 Mirror display state; MT / LXX 21000 conversion state; Adam textual 930 mirror-pair comparison state; LXX Jared 960-slot comparison state; LXX Noah 1656 expansion state; no-Cainan Temple-switch comparison state; 16136 BC / 36 BC / AD 36 Christological mod-10 comparison state; Peleg / Adam / Moses 230-460 Mirror integration state; minor 460-list amendment state; 230-only diagnostic restraint state; cumulative Flood 9890 comparison state; Key-of-23 comparison state; Noah `480` warning / halving-forecast state; Genesis 6:3 dual-`120` state; Shem-to-Eber average-lifespan state; Shem-to-Eber + Cainan 480-class state; Peleg / Reu 239/240 transition state; MT-primary halving-tradition state; approximate lifespan-halving scaffold state; actual / rounded lifespan comparison state by `File_51a`; actual / rounded / schematic mod-120 firewall state; same-side schematic BC span state; bounded civil cross-axis comparison state; bounded anchor-corroboration state; bounded Mirror / Pillar comparison state; Projective Pillar coordinate comparison state; secondary Aaron-side check state; Aaron/Moses terminal age-pair state; halving-node judgment-transition state; Abrahamic-period cap note; progressive feebleness theological state; Creation-to-Aaron/Moses half-week symmetry state; Solar/Lunar Straddle comparison state; no-formal-Mirror local state; no-Residue local state; bounded Rounded Scaffold comparison state
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.30; State Vocabulary Register v1.31; Project Procedures v3.5; `File_00` foundation / archive-routing precedent; `File_51a`; `File_54`; corrected Final File_61; Final File_62 post-final pressure tested; bounded reciprocal-routing update of July 23 2026; prior finalized source; Repository_Change_Archive (non-controlling history)
-Current refresh note: Bounded corrected-File_61 / Final-File_62 reciprocal routing aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.30, State_Vocabulary_Register v1.31, and Project Procedures v3.5. Register Agreement status is recorded in the header; the downstream Tebah / Mosaic-phase pointer changes no File_23 arithmetic, anchors, source data, pre-existing modal-state logic, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, pre-existing Machine Guards, claim-status labels, theological claims, or dependency boundaries. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
+
+Revision basis: Repository_Change_Archive · File_23
 
 # File_23 — The Tebah Protocol (The Source of the 3.5)
+
+**Reading the study.** File_23 §§2–5.4 links the fractional part of an SKL reign to the Moses account, then tests a sequence of halved lifespans from Adam to Moses.
+
+In §4, 1529n BC to 1526n BC gives three years. Measuring from 1530t BC to 1526n BC gives three and a half. Section 5.1 reaches the same three and a half by dividing the Cumulative MT total of 12600 by 3600. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -52,7 +64,7 @@ File_34 post-final citation-control note:
 `File_34 Final; post-final pressure tested` now controls the full SKL / Berossus derivation, the SKL appended `3 months and 3.5 days` source state, En-tarah-ana source metadata, Appendix B phase-chain dependency, and the `2370` / `30 + 20 + 30` restoration-corridor vocabulary where explicitly opened. `File_23` opens only the Tebah / `3` / `3.5` fractional-source bridge and does not import File_34 Appendix B corridor or Pillar machinery into its local proof.
 
 LXX source-control note:
-LXX chronology is now materially referenced in the post-pressure 460-cycle comparison. Henry B. Smith Jr.'s reconstruction of the LXX Genesis 5 and 11 chronology is therefore an important external source-reconstruction witness for the LXX layer. Smith is not the source of `File_23`'s harmonic interpretation, Tebah Protocol, halving-node argument, Mirror display, SKL / Berossus integration, or providential synthesis.
+LXX chronology is now materially referenced in the 460-cycle comparison. Henry B. Smith Jr.'s reconstruction of the LXX Genesis 5 and 11 chronology is therefore an important external source-reconstruction witness for the LXX layer. Smith is not the source of `File_23`'s harmonic interpretation, Tebah Protocol, halving-node argument, Mirror display, SKL / Berossus integration, or providential synthesis.
 
 File_61 / File_62 Mosaic phase-routing note:
 Corrected Final File_61 and Final File_62 use File_23's textual `3 months`, ordinary Aaron/Moses `3`, and phase-resolved `L = 3.5` as upstream source-state controls. File_62 then develops the proposed Moses `1527t/1526n BC` phase pair, the `90 + 90` Tishri-to-Nisan birth rail, `40.25/80.5` quarter-/half-scale Key-of-23 calculations, the distinct Priestly and Prophetic routes to `490`, and the `525 × 336 = 490 × 360 = 176400` day-volume closure. These are downstream applications: they do not revise File_23's Primary anchors, identify the Exodus `3 months` with SKL textual tradition, collapse `3` into `3.5`, or establish the exact date of Moses' naming. Exodus 2:10 places the formal naming after the nursing period; the three-month horizon may therefore function as concealment / water-rescue / second-birth typology without becoming an exact naming equation.
@@ -69,9 +81,6 @@ The file functions as a short bridge between `File_22` and `File_24`:
 | Forward to `File_24` | Prepares the downstream First Dynasty of Kish cipher by isolating the fractional SKL payload. In the completed `File_24`, the `16560` harmonic is retained as a biblical-interplay example rather than the file's sole governing thesis. |
 | Downstream to `File_61` / `File_62` | Supplies the upstream textual `3 months`, ordinary `3`, and phase-resolved `3.5` controls. The proposed Mosaic phase dates, `90 + 90`, `40.25/80.5`, dual-`490`, Joseph, and Joshua applications remain controlled downstream. |
 
-Publication-cleanup note:
-This public-clean source preserves the file's Final, pressure-tested, post-final, focused-pressure-tested, current publication-clean, and dependency-controlled status labels in the header. Detailed pass ledgers, pressure-test records, post-final patch records, pointer-refresh history, and replacement-workflow notes are archived rather than repeated in the public body.
-
 Authorial clarification note:
 The prior arithmetic-control review audit item concerning the source phrase `12.6 / 3.5 harmonic` is resolved for the active `File_23` argument. The active expression is now the `1/3600` scale relation between the cumulative `12600`-year trunk and the prophetic half-week:
 
@@ -80,7 +89,7 @@ The prior arithmetic-control review audit item concerning the source phrase `12.
 3.5 years × 360 days/year = 1260 days
 ```
 
-The author further clarifies that this `1/3600` relation is included to demonstrate symmetrical design. The design argument now also includes the outer lifespan flank: Adam begins the 26-patriarch line with a lifespan of `930` years, Moses ends it with a lifespan of `120` years, and `24` generations stand between them. Their combined boundary lifespans are `930 + 120 = 1050`, which is `1/12` of the full `12600`-year cumulative trunk. When Adam's `+30 Apparent Age` state is included, Adam's boundary display becomes `30 + 930 = 960`, exactly `8 × 120`, yielding the approximate halving scaffold `960 → 480 → 240 → 120`. The intermediate values remain approximate as ideal halving stages, but the current post-pressure clarification makes the full lifespans of Shem and Peleg intentional node markers rather than incidental witnesses. Shem's death / Arphaxad birth at `5606/6086 BC` and Peleg's death / Reu boundary at `3926 BC` are therefore retained as accepted schematic nodes alongside Adam and Moses.
+The author further clarifies that this `1/3600` relation is included to demonstrate symmetrical design. The design argument now also includes the outer lifespan flank: Adam begins the 26-patriarch line with a lifespan of `930` years, Moses ends it with a lifespan of `120` years, and `24` generations stand between them. Their combined boundary lifespans are `930 + 120 = 1050`, which is `1/12` of the full `12600`-year cumulative trunk. When Adam's `+30 Apparent Age` state is included, Adam's boundary display becomes `30 + 930 = 960`, exactly `8 × 120`, yielding the approximate halving scaffold `960 → 480 → 240 → 120`. The intermediate values remain approximate as ideal halving stages, but the current clarification makes the full lifespans of Shem and Peleg intentional node markers rather than incidental witnesses. Shem's death / Arphaxad birth at `5606/6086 BC` and Peleg's death / Reu boundary at `3926 BC` are therefore retained as accepted schematic nodes alongside Adam and Moses.
 
 This is an author-resolved argument clarification. It adds symmetrical-design framing and exact local arithmetic checks, but it does not create a new chronology operator, silently regularize the approximate halving stages, or retroactively change arithmetic-control review arithmetic.
 
@@ -99,11 +108,11 @@ The following states are active in `File_23`. They are simultaneous, non-competi
 
 | State | Primary values / forms | Node-class / function | Handling in `File_23` |
 |---|---:|---|---|
-| File identity state | `File_23`; The Tebah Protocol; Final; post-final pressure tested; post-pressure clarifications applied | bridge file / source-state file | Preserved as a finalized bridge file. The current source is not `File_24` and does not execute the `16560` harmonic. |
-| Post-pressure Shem / Peleg full-lifespan node clarification state | Adam, Shem, Peleg, and Moses full lifespans; Shem death / Arphaxad birth `5606/6086 BC`; Peleg death / Reu boundary `3926 BC` | author-supplied node clarification / post-pressure patch state | Active in the current replacement source. It clarifies that full lifespans mark the halving structure, especially Shem and Peleg death-boundaries. It does not convert schematic coordinates into actual dates or Rounded Scaffold dates and remains preserved under the file header status. |
-| Post-pressure Peleg chiasm / AD 35 mod-120 cycle clarification state | `6566 → 4166 → 3926 → 1526`; AD 35; `12` node slots; `11` distinct date labels; `5` mod-360 landings | author-supplied cycle clarification / post-pressure patch state | Active in the current replacement source. It adds Peleg-centered chiasm and AD 35 cycle comparisons without changing the preserved final status. It does not open formal Mirror, Residue Protocol, or Rounded Scaffold retrojection. |
-| Post-pressure 460-cycle / LXX-MT Mirror slot clarification state | `16166–15206 BC`; `15686–14726 BC`; 2nd Cainan `460`; mod-10 Mirror display `BC + AD − 2`; `19320`; `20700`; `21000`; `21600`; `19044`; `14720`; `16000`; `9890` | author-supplied cycle clarification / post-pressure patch state | Active in the current replacement source. It adds 460-cycle, MT / LXX Mirror-display, LXX Jared / Noah, no-Cainan Temple-switch, and cumulative Flood comparison material without changing the preserved final status. It does not open formal Mirror protocol, Residue Protocol, or Rounded Scaffold retrojection. |
-| Post-focused-pressure Shem-to-Eber + Cainan 480-class clarification state | Shem `600`; Arphaxad `438`; 2nd Cainan `460`; Shelah `433`; Eber `464`; actual average `479`; rounded average `480`; Peleg / Reu `239/240` | author-supplied 480-class clarification / post-focused-pressure patch state | Active in the current replacement source. It clarifies that the MT Shem-to-Eber line, when restored 2nd Cainan is included as a `4+1` member, belongs to the `480` class by actual average `479` and rounded average `480`. It also clarifies that the switch to Peleg / Reu `239/240` marks the `480 → 240` division. This state is preserved under the file header status. |
+| File identity state | `File_23`; The Tebah Protocol | bridge file / source-state file | Preserved as a finalized bridge file. The current source is not `File_24` and does not execute the `16560` harmonic. |
+| Shem / Peleg full-lifespan node clarification state | Adam, Shem, Peleg, and Moses full lifespans; Shem death / Arphaxad birth `5606/6086 BC`; Peleg death / Reu boundary `3926 BC` | author-supplied node clarification / patch state | This clarification remains in force. It clarifies that full lifespans mark the halving structure, especially Shem and Peleg death-boundaries. It does not convert schematic coordinates into actual dates or Rounded Scaffold dates. |
+| Peleg chiasm / AD 35 mod-120 cycle clarification state | `6566 → 4166 → 3926 → 1526`; AD 35; `12` node slots; `11` distinct date labels; `5` mod-360 landings | author-supplied cycle clarification / patch state | This clarification remains in force. It adds Peleg-centered chiasm and AD 35 cycle comparisons without changing the preserved final status. It does not open formal Mirror, Residue Protocol, or Rounded Scaffold retrojection. |
+| 460-cycle / LXX-MT Mirror slot clarification state | `16166–15206 BC`; `15686–14726 BC`; 2nd Cainan `460`; mod-10 Mirror display `BC + AD − 2`; `19320`; `20700`; `21000`; `21600`; `19044`; `14720`; `16000`; `9890` | author-supplied cycle clarification / patch state | This clarification remains in force. It adds 460-cycle, MT / LXX Mirror-display, LXX Jared / Noah, no-Cainan Temple-switch, and cumulative Flood comparison material without changing the preserved final status. It does not open formal Mirror protocol, Residue Protocol, or Rounded Scaffold retrojection. |
+| Post-focused-pressure Shem-to-Eber + Cainan 480-class clarification state | Shem `600`; Arphaxad `438`; 2nd Cainan `460`; Shelah `433`; Eber `464`; actual average `479`; rounded average `480`; Peleg / Reu `239/240` | author-supplied 480-class clarification / post-focused-pressure patch state | This clarification remains in force. It clarifies that the MT Shem-to-Eber line, when restored 2nd Cainan is included as a `4+1` member, belongs to the `480` class by actual average `479` and rounded average `480`. It also clarifies that the switch to Peleg / Reu `239/240` marks the `480 → 240` division. |
 | 2nd Cainan 460-cycle comparison state | 2nd Cainan `460`; `32 × 460`; `30 × 460`; `42 × 460`; `45 × 460` | Cainan-lifespan / Key-of-23 comparison field | Active only in the bounded §5.9.3b–§5.9.3c comparison. The `460` value may compare actual LXX / Cainan lifespan and cumulative Cainan themes by dependency, but it does not replace regular `+130` begetting insertion or cumulative `+460` insertion states in other files. |
 | Mod-10 Mirror display state | `BC + AD − 2`; source display `6 BC → AD 6 = 10` | rounded / mod-10 Mirror display convention | Active only in §§5.9.3b–5.9.3d where the author explicitly invokes the mod-10 Mirror display. It is distinct from ordinary civil cross-axis span `BC + AD − 1`; it does not open Protocol 1, Protocol 2, inverse-number reversal, or proof-bearing Mirror target-generation. |
 | MT / LXX `21000` conversion state | `19320 × 25/23 = 21000`; `20700 × 70/69 = 21000`; `16166 BC → AD 4836 = 21000` by mod-10 Mirror display | Key-of-23 / cross-tradition comparison state | Retained as structural inference / providential synchronization. The MT and LXX rows converge by different exact-ratio operators and remain distinct witness states. |
@@ -272,21 +281,21 @@ The following states are active in `File_23`. They are simultaneous, non-competi
 | MT + Cainan Shem-to-Eber average | Active by post-focused-pressure author clarification | `(600 + 438 + 460 + 433 + 464) ÷ 5 = 479`, using the checked sum `2395`; this clarifies the `4+1` Shem-to-Eber + Cainan group as a `480`-class witness. |
 | Rounded MT + Cainan Shem-to-Eber average | Active only under File_51a rounded-lifespan comparison | `(600 + 440 + 460 + 435 + 465) ÷ 5 = 480`; this confirms the rounded `480` class while preserving actual lifespans and the actual / rounded / schematic firewall. |
 | Peleg / Reu rounding display | Active as actual / rounded comparison | Peleg `239` and Reu `239` each round to `240`, marking the transition from the Shem-to-Eber `480` class into the Peleg / Reu `240` class while preserving actual textual lifespans. |
-| Shem death / Arphaxad birth marker display | Active by post-pressure author clarification | Uses `15686 − 5606 = 10080 = 28 × 360 = 30 × 336` and `16166 − 6086 = 10080` to mark Shem death / Arphaxad birth as accepted schematic nodes. These are not actual or Rounded Scaffold dates. |
-| Peleg death / Reu boundary marker display | Active by post-pressure author clarification | Uses `14726 − 3926 = 10800 = 30 × 360`, `14006 − 3926 = 10080 = 30 × 336`, `3926 − 1406 = 2520 = 7 × 360`, `3926 − 6 = 3920 = 8 × 490`, and `15686 − 3926 = 11760 = 24 × 490 = 240 × 49`. |
-| Shem-to-Peleg-to-Moses decomposition | Active by post-pressure author clarification | Uses `5606 − 3926 = 1680 = 5 × 336`, `6086 − 3926 = 2160 = 6 × 360`, and `2160 + 2520 = 4680 = 13 × 360 = 390 × 12` to display the `6 + 7` decomposition. |
-| Peleg-centered `2400 + 240 + 2400` chiasm | Active by current post-pressure author clarification | Uses `6566 − 4166 = 2400`, `4166 − 3926 = 240`, and `3926 − 1526 = 2400`. Peleg's full schematic lifespan forms the central `240` span between equal `2400` wings from with-Cainan Shem birth to Moses birth. |
+| Shem death / Arphaxad birth marker display | Active by author clarification | Uses `15686 − 5606 = 10080 = 28 × 360 = 30 × 336` and `16166 − 6086 = 10080` to mark Shem death / Arphaxad birth as accepted schematic nodes. These are not actual or Rounded Scaffold dates. |
+| Peleg death / Reu boundary marker display | Active by author clarification | Uses `14726 − 3926 = 10800 = 30 × 360`, `14006 − 3926 = 10080 = 30 × 336`, `3926 − 1406 = 2520 = 7 × 360`, `3926 − 6 = 3920 = 8 × 490`, and `15686 − 3926 = 11760 = 24 × 490 = 240 × 49`. |
+| Shem-to-Peleg-to-Moses decomposition | Active by author clarification | Uses `5606 − 3926 = 1680 = 5 × 336`, `6086 − 3926 = 2160 = 6 × 360`, and `2160 + 2520 = 4680 = 13 × 360 = 390 × 12` to display the `6 + 7` decomposition. |
+| Peleg-centered `2400 + 240 + 2400` chiasm | Active by current author clarification | Uses `6566 − 4166 = 2400`, `4166 − 3926 = 240`, and `3926 − 1526 = 2400`. Peleg's full schematic lifespan forms the central `240` span between equal `2400` wings from with-Cainan Shem birth to Moses birth. |
 | AD 35 rounded Christ-death mod-120 culmination | Active as bounded Christological comparison | Uses civil cross-axis counting from `6 BC` to AD 35: `6 + 35 − 1 = 40`. AD 35 is a rounded Christ-death comparison label and does not replace actual Passion date-states. |
 | AD 35 mod-360 selected-subset display | Active as bounded diagnostic comparison | Uses civil cross-axis `BC + AD − 1`: `16166 + 35 − 1 = 16200 = 45 × 360`; `14726 + 35 − 1 = 14760 = 41 × 360`; `6086 + 35 − 1 = 6120 = 17 × 360`; `3926 + 35 − 1 = 3960 = 11 × 360`; `1406 + 35 − 1 = 1440 = 4 × 360`. The actual cumulative `14006 + 35 − 1 = 14040 = 39 × 360` is an auxiliary comparison, not a schematic node. |
 | 12-node / 11-distinct-date mod-120 register | Active as node-count display | Counts the double `6086 BC` as two node-class slots, giving `12` mod-120 nodes but `11` distinct date labels. The observation that `5` of the `11` distinct labels also land on AD 35 by `360`-year multiples is diagnostic, not formal statistical proof. |
-| 2nd Cainan 460-cycle comparison | Active by current post-pressure author clarification | Uses `16166 − 1446 = 14720 = 32 × 460`, `15206 − 1406 = 13800 = 30 × 460`, mod-10 Mirror displays of `42 × 460` and `45 × 460`, and no-Cainan Temple-switch displays. This is comparison-state material, not a table-generation operator. |
+| 2nd Cainan 460-cycle comparison | Active by current author clarification | Uses `16166 − 1446 = 14720 = 32 × 460`, `15206 − 1406 = 13800 = 30 × 460`, mod-10 Mirror displays of `42 × 460` and `45 × 460`, and no-Cainan Temple-switch displays. This is comparison-state material, not a table-generation operator. |
 | Mod-10 Mirror display `BC + AD − 2` | Active only in §§5.9.3b–5.9.3d | Used where the author invokes the rounded / mod-10 Mirror display in which `6 BC → AD 6 = 10`. Ordinary civil cross-axis counting remains `BC + AD − 1`. Do not use this display to silently recalculate bounded civil cross-axis rows in §§5.9.3, 5.9.3a, or §5.9.5. |
-| MT / LXX `21000` conversions | Active by current post-pressure author clarification | Uses `19320 × 25/23 = 21000`, `20700 × 70/69 = 21000`, and `16166 BC → AD 4836 = 21000` under the mod-10 Mirror display. Retain as structural inference / providential synchronization. |
-| LXX Jared / Noah comparison operators | Active by current post-pressure author clarification | Uses `5496 − 960 = 4536`, `16166 + 4536 − 2 = 20700`, `20700 − 1656 = 19044`, and `19044 × 25/23 = 20700`. LXX source-control remains dependency-controlled. |
-| No-Cainan Temple-switch display | Active by current post-pressure author clarification | Uses `15686 − 966 = 14720 = 32 × 460`, `14726 − 6 = 14720 = 32 × 460`, `966 − 6 = 960`, `14720 × 25/23 = 16000`, and `14726 − 4836 = 9890 = 23 × 430`. The Temple / body typology remains theological / typological support. |
+| MT / LXX `21000` conversions | Active by current author clarification | Uses `19320 × 25/23 = 21000`, `20700 × 70/69 = 21000`, and `16166 BC → AD 4836 = 21000` under the mod-10 Mirror display. Retain as structural inference / providential synchronization. |
+| LXX Jared / Noah comparison operators | Active by current author clarification | Uses `5496 − 960 = 4536`, `16166 + 4536 − 2 = 20700`, `20700 − 1656 = 19044`, and `19044 × 25/23 = 20700`. LXX source-control remains dependency-controlled. |
+| No-Cainan Temple-switch display | Active by current author clarification | Uses `15686 − 966 = 14720 = 32 × 460`, `14726 − 6 = 14720 = 32 × 460`, `966 − 6 = 960`, `14720 × 25/23 = 16000`, and `14726 − 4836 = 9890 = 23 × 430`. The Temple / body typology remains theological / typological support. |
 | `16136 BC` / `36 BC` / AD 36 Christological mod-10 comparison | Active by minor author amendment | Uses same-side BC display `16136 − 36 = 16100 = 7 × 2300 = 35 × 460 = 230 × 70`, same-side AD mirror display `AD 16136 → AD 36 = 16100`, mod-10 Mirror display `16136 + 36 − 2 = 16170 = 33 × 490 = 33 × 7 × 70`, and central mod-10 display `36 BC → AD 36 = 36 + 36 − 2 = 70`. This is bounded Christological / Creation-week comparison, not ordinary civil cross-axis arithmetic and not Protocol 1 target-generation. |
 | Adam `930` mirror-pair display | Active by current post-focused-pressure author clarification | Uses `16166 − 30 = 16136`, `16136 − 15206 = 930`, `4116 − 3186 = 930`, `5496 − 4566 = 930`, `16136 + 3186 − 2 = 19320`, and `16136 + 4566 − 2 = 20700`. This display clarifies that the schematic Adam textual `930` slot aligns directly with MT and LXX Adam `930` mirror pairs. |
-| Peleg / Adam / Moses `230/460` Mirror integration | Active by current post-focused-pressure author clarification, with 230-only diagnostic restraint and minor 460-list amendment | Uses `4166 − 1406 = 2760 = 23 × 120 = 12 × 230 = 6 × 460`, `6086 − 1486 = 4600 = 10 × 460`, `4166 + 4116 − 2 = 8280 = 18 × 460`, `4116 + 1406 − 2 = 5520`, `5520 × 25/23 = 6000`, `5496 + 4166 − 2 = 9660`, `9660 × 70/69 = 9800`, `5496 + 1406 − 2 = 6900`, `6900 × 70/69 = 7000`, `6086 + 6566 − 2 = 12650`, `5606 + 1526 − 2 = 7130`, and `15656 − 3926 = 11730`. Full `460` rows remain the high-value comparison examples; isolated `230` rows that are not also `460` multiples are diagnostic only. The foregrounded 460-list is not exhaustive. |
+| Peleg / Adam / Moses `230/460` Mirror integration | Active by current post-focused-pressure author clarification, with 230-only diagnostic restraint and minor 460-list amendment | Uses `4166 − 1406 = 2760 = 23 × 120 = 12 × 230 = 6 × 460`, `6086 − 1486 = 4600 = 10 × 460`, `4166 + 4116 − 2 = 8280 = 18 × 460`, `8280 × 25/23 = 9000`, `4116 + 1406 − 2 = 5520`, `5520 × 25/23 = 6000`, `5496 + 4166 − 2 = 9660`, `9660 × 70/69 = 9800`, `5496 + 1406 − 2 = 6900`, `6900 × 70/69 = 7000`, `6086 + 6566 − 2 = 12650`, `5606 + 1526 − 2 = 7130`, and `15656 − 3926 = 11730`. Full `460` rows remain the high-value comparison examples; isolated `230` rows that are not also `460` multiples are diagnostic only. The foregrounded 460-list is not exhaustive. |
 | Textual Adam half audit | Audit-controlled | Exact textual-lifespan half is `930 ÷ 2 = 465`. The ideal `480` stage comes from the active apparent-age state: `(30 + 930) ÷ 2 = 480`. |
 | Creation-to-half-week comparison | Active as design comparison | Uses `7 ÷ 2 = 3.5` to relate Creation's full week to the Aaron/Moses half-week spread. This is not formal Mirror arithmetic. |
 | Completion pair `3.5 + 3.5 = 7` | Comparison state | Preserved as Solar/Lunar Straddle comparison, not formal Mirror target-generation. |
@@ -312,7 +321,7 @@ The following states are active in `File_23`. They are simultaneous, non-competi
 8. The Adam/Moses boundary-lifespan state uses textual lifespan values `930` and `120` as the outer flank of the 26-patriarch display. The `24` intervening generations are retained as author-supplied table logic and not locally rederived in `File_23`.
 9. The Adam apparent-age display `30 + 930 = 960` uses the repository `+30 Apparent Age` vocabulary by dependency. It does not replace Adam's textual lifespan `930` and does not create a new regular chronology.
 10. The lifespan-halving scaffold is approximate except where ideal arithmetic is explicitly stated. Preserve the word “about” for `960/480/240/120` and for the Noah / Shem-to-Eber / Peleg staging.
-11. The full lifespans of Adam, Shem, Peleg, and Moses are now active node markers by post-pressure author clarification. In the schematic table, death-boundaries may function as markers as well as birth / start boundaries: Shem death / Arphaxad birth at `5606/6086 BC`, Peleg death / Reu boundary at `3926 BC`, and Moses death / Conquest at `1406 BC`. These are schematic coordinates unless a local row explicitly opens actual or rounded chronology.
+11. The full lifespans of Adam, Shem, Peleg, and Moses are now active node markers by author clarification. In the schematic table, death-boundaries may function as markers as well as birth / start boundaries: Shem death / Arphaxad birth at `5606/6086 BC`, Peleg death / Reu boundary at `3926 BC`, and Moses death / Conquest at `1406 BC`. These are schematic coordinates unless a local row explicitly opens actual or rounded chronology.
 11a. The Shem-to-Eber + Cainan `4+1` actual average belongs to the MT + Cainan 480-class state. The listed actual lifespans sum to `2395`, giving `2395 ÷ 5 = 479`; rounded lifespans sum to `2400`, giving `2400 ÷ 5 = 480`. Do not preserve the source phrase `2394/5=479` as executable arithmetic.
 11b. Peleg and Reu both display `239` actual years and rounded `240`; this supports the `480 → 240` transition but does not make Reu a separate halving head.
 11c. MT without restored Cainan and MT + restored 2nd Cainan are the primary tradition states for the File_23 halving pattern. LXX and SP remain subordinate comparison witnesses unless a local dependency explicitly opens them as controlling states.
@@ -360,7 +369,7 @@ The following states are active in `File_23`. They are simultaneous, non-competi
 | Section | Function | Active state / operator |
 |---|---|---|
 | Related Repository Files | Names controlling dependencies and forward companion file | dependency tracking |
-| §0 | Defines file function, working states, node-class register, operator register, arithmetic-control and argument-control ledgers, and retrieval controls | file-level modal states; source-history controls; post-pressure clarification controls; minor amendment controls |
+| §0 | Defines file function, working states, node-class register, operator register, arithmetic-control and argument-control ledgers, and retrieval controls | file-level modal states; source-history controls; clarification controls; minor amendment controls |
 | §1 | Identifies the Tebah narrative lock | `tebah`; Noah / Moses typological bridge |
 | §2 | Isolates the SKL fractional datum | `3 months and 3.5 days`; En-tarah-ana fractional-tail state |
 | §3 | Records the Day-Year Scalar | `3.5 × 360 = 1260`; prophetic half-week state |
@@ -368,7 +377,7 @@ The following states are active in `File_23`. They are simultaneous, non-competi
 | §5 | Preserves the cumulative echo and reprocessed lifespan-halving design around Adam/Moses brackets and the primary full-lifespan halving nodes Shem and Peleg | `12600`; `10 × 1260`; `1/3600`; `1/12`; Adam `930`; Adam apparent-age `960`; Moses `120`; schematic table `15686/16166 BC`; Shem birth/start `6086/6566 BC`; Shem death / Arphaxad birth `5606/6086 BC`; Peleg birth/start `4166 BC`; Peleg death / Reu boundary `3926 BC`; `2400 + 240 + 2400`; AD 35 mod-120 cycle; 460-cycle / LXX-MT Mirror slot comparison; `16136 BC → 36 BC / AD 36`; `10080`; `10800`; `2520`; Cainan `130/460`; Key-of-23 comparison; bounded Christ / Temple and Mirror / Pillar comparisons; actual / rounded File_51a comparison |
 | §6 | States the local synthesis | Micro-Flood typological / theological synthesis |
 | §7 | Preserves the cross-reference vector | `File_22`; `File_00`; source logic chain |
-| Audit / unresolved / cross-file controls | Records audit notes, unresolved issues, recommended cross-file updates, and archive-routing note | dependency tracking; publication cleanup |
+| Audit / unresolved / cross-file controls | Records audit notes and cross-file comparisons | Dependency tracking |
 
 ### 0.3 Claim-status control
 
@@ -378,7 +387,7 @@ This file uses claim-status language only where it prevents collapse between tex
 |---|---|
 | Textual datum | Biblical or SKL datum preserved from the source or dependency. |
 | Textual / lifespan datum | Adam `930`, Noah `950`, Shem `600`, Arphaxad `438`, Shelah `433`, Eber `464`, Peleg `239`, and Moses `120` where used as lifespan markers. |
-| Arithmetic fact | Direct calculation checked in arithmetic-control review, or added in the post-pressure patch arithmetic additions, under the active state and operator. |
+| Arithmetic fact | Direct calculation checked in arithmetic-control review, under the active state and operator. |
 | Structural inference | Pattern relation between the Tebah bridge, SKL fraction, Mosaic hiding period, Aaron/Moses straddle, cumulative `12600`, Adam/Moses boundary flank, Shem / Peleg full-lifespan halving nodes, and the Adam-to-Moses lifespan descent. |
 | Approximate structural display | The about `960/480/240/120` lifespan-halving scaffold and the Noah / Shem-to-Eber / Peleg staging where approximation remains active; full-lifespan marker status does not turn approximate stage values into exact table law. |
 | Bounded comparison | Major-anchor, Key-of-23, Christ / Temple, AD 35 rounded Christ-death, mod-10 Mirror display, MT / LXX 21000 conversion, Mirror / Pillar, or Rounded Scaffold comparison retained for corroboration without becoming the local proof protocol. |
@@ -462,7 +471,7 @@ Machine Guard [FILE_23 NO MIRROR / RESIDUE / ROUNDED RETROJECTION]:
 ### 0.5 Arithmetic-control ledger
 
 Arithmetic-control scope:
-This pass checks visible calculations and unit-state displays already active in `File_23` after modal-state review. It verifies arithmetic under the stated local operators only. It does not supply independent source provenance for the displayed anchors, does not open `File_24`, does not open whole-year SKL date-generation, does not open formal Mirror target-generation as a proof protocol, does not open Residue Protocol, and does not promote Rounded Scaffold logic beyond the bounded `File_51a` comparison layer.
+This ledger checks visible calculations and unit-state displays already active in `File_23` after modal-state review. It verifies arithmetic under the stated local operators only. It does not supply independent source provenance for the displayed anchors, does not open `File_24`, does not open whole-year SKL date-generation, does not open formal Mirror target-generation as a proof protocol, does not open Residue Protocol, and does not promote Rounded Scaffold logic beyond the bounded `File_51a` comparison layer.
 
 | Calculation / display | Active state / operator | Arithmetic-control result | Handling in `File_23` |
 |---|---|---|---|
@@ -510,9 +519,9 @@ This pass checks visible calculations and unit-state displays already active in 
 | Peleg actual `239`; Reu actual `239`; rounded `240` | Peleg / Reu transition / rounded comparison state | Checks as approximate display | Peleg and Reu each repeat the `239/240` class, marking the transition from the Shem-to-Eber `480` class to the Peleg / Reu `240` class. |
 | `7 ÷ 2 = 3.5`; `3.5 + 3.5 = 7` | Creation-to-Aaron/Moses half-week comparison | Checks | Completion-pair comparison only; not formal Mirror arithmetic. |
 
-Post-pressure arithmetic additions:
+Related calculations:
 
-| Calculation / display | Active state / operator | Patch result | Handling in `File_23` |
+| Calculation / display | Active state / operator | Result | Handling in `File_23` |
 |---|---|---|---|
 | `15686 − 5606 = 10080`; `10080 = 28 × 360 = 30 × 336` | Shem death / Arphaxad birth marker; Priestly 336 / prophetic 360 comparison | Checks | No-Cainan Shem death / Arphaxad birth is accepted as a schematic node. The `10080` span represents Adam's `+30` apparent-age component under the Priestly `336` register while also equaling `28 × 360`. |
 | `16166 − 6086 = 10080`; `10080 = 28 × 360 = 30 × 336` | with-Cainan Shem death / Arphaxad birth marker | Checks | With Cainan, `6086 BC` is also Shem death / Arphaxad birth. It remains a schematic display coordinate, not actual or Rounded Scaffold chronology. |
@@ -541,17 +550,17 @@ Post-pressure arithmetic additions:
 | `14726 − 4836 = 9890`; `9890 = 23 × 430` | cumulative Flood `9890` comparison | Checks | The no-Cainan Adam textual boundary / Seth start reaches the cumulative Flood label by a `23 × 430` span. This does not revise File_22 controls. |
 | `4166 − 1406 = 2760`; `2760 = 23 × 120 = 12 × 230 = 6 × 460`; `4116 + 1406 − 2 = 5520`; `5520 = 24 × 230 = 12 × 460`; `5520 × 25/23 = 6000` | Peleg / Adam / Moses `230/460` integration | Checks under same-side subtraction, mod-10 display, and exact ratio | Peleg's schematic birth / division label, MT Adam, and Moses form a `2760` / `5520` comparison field. The checked `25/23` expansion of `5520` is `6000`. |
 | `6086 − 1486 = 4600`; `4600 = 10 × 460` | Shem-to-Moses age-40 `460` companion | Checks by same-side BC subtraction | `1486 BC` is treated as Moses age-40 failure / wedding comparison label by dependency. This row is a full `460` multiple and therefore belongs to the high-weight `460` stream, not to the downweighted 230-only diagnostic set. |
-| `4166 BC → AD 4116 = 4166 + 4116 − 2 = 8280`; `8280 = 18 × 460` | Peleg-to-MT-Creation-Mirror companion under mod-10 display | Checks under mod-10 display | `AD 4116` is a mod-10 Mirror display label of the MT Adam / Creation coordinate, not an ordinary historical AD anchor and not a Protocol 1 target. |
+| `4166 BC → AD 4116 = 4166 + 4116 − 2 = 8280`; `8280 = 18 × 460`, `8280 × 25/23 = 9000`, `9000 − 8280 = 720` | Peleg-to-MT-Creation-Mirror companion under mod-10 display | Checks under mod-10 display and the exact ratio | `AD 4116` is a mod-10 Mirror display label of the MT Adam / Creation coordinate, not an ordinary historical AD anchor and not a Protocol 1 target. |
 | `5496 + 4166 − 2 = 9660`; `9660 = 42 × 230 = 21 × 460`; `9660 × 70/69 = 9800 = 20 × 490`; `5496 + 1406 − 2 = 6900`; `6900 = 30 × 230 = 15 × 460`; `6900 × 70/69 = 7000` | LXX Adam / Peleg / Moses mod-10 Mirror companion | Checks under mod-10 display and exact ratio | LXX Adam, Peleg, and Moses integrate by full-cycle `460` multiples, with the `230` factors visible only as subordinate half-cycle structure. LXX remains comparison-state material. |
 | `6086 + 6566 − 2 = 12650 = 55 × 230`; `5606 + 1526 − 2 = 7130 = 31 × 230`; `15656 − 3926 = 11730 = 51 × 230` | Shem / Adam / Peleg `230` half-cycle companion rows | Checks with audit note | The active File_23 label is `6086 BC`, not a new `6085 BC` node. These rows are `230`-only diagnostics and are downweighted because they do not attach to a known full-`460` path. |
 
-arithmetic-control review result:
-No arithmetic blocker was identified in the visible displays checked in arithmetic-control review. The pass verifies arithmetic only under the stated local displays and dependencies. Source provenance for `tebah`, En-tarah-ana, schematic table endpoints, LXX / Cainan comparison labels, Rounded Scaffold comparison labels, Protocol 1 target labels, and Projective Pillar coordinates remains dependency-controlled or source-control pending as already classified.
+Scope of the calculations
+The calculations depend on the stated local displays and sources. Source provenance for `tebah`, En-tarah-ana, schematic table endpoints, LXX / Cainan comparison labels, Rounded Scaffold comparison labels, Protocol 1 target labels, and Projective Pillar coordinates remains dependency-controlled or source-control pending as already classified.
 
 ### 0.6 Argument-control ledger
 
 argument-control layer argument-control layer scope:
-This pass clarifies evidential role and proof burden. It does not alter the checked arithmetic, add new anchors, open `File_24`, change dependency assignments, or perform pressure testing.
+This ledger clarifies evidential role and proof burden. It does not alter the checked arithmetic, add new anchors, open `File_24`, change dependency assignments, or perform pressure testing.
 
 | Claim / phrase | Claim-status | argument-control layer handling |
 |---|---|---|
@@ -571,7 +580,7 @@ This pass clarifies evidential role and proof burden. It does not alter the chec
 | Noah age `480`; Genesis 6:3 `120` | structural / theological interpretation | Preserved as Flood-warning / halving-forecast state. It remains source-control pending if later made proof-bearing. |
 | Shem halving juncture | structural inference with Cainan / judgment comparison | Preserved as the first visible `960 → 480` halving node. Cainan and Fall-of-Jerusalem rows are comparison-state support. |
 | Peleg division hinge | structural inference with typological / lexical note | Preserved as the `480 → 240` division node. The Peleg name clue is not proof-bearing without citation-control. |
-| Shem / Peleg full-lifespan node clarification | author-supplied structural inference | Integrated as a post-pressure patch. Adam, Shem, Peleg, and Moses are full-lifespan node markers; Shem and Peleg death-boundaries may function as markers, not only their birth / start positions. |
+| Shem / Peleg full-lifespan node clarification | author-supplied structural inference | Adam, Shem, Peleg, and Moses are full-lifespan node markers; Shem and Peleg death-boundaries may function as markers, not only their birth / start positions. |
 | Shem-to-Eber + Cainan 480-class clarification | author-supplied structural inference / arithmetic fact | Integrated as a post-focused-pressure patch. The MT + Cainan `4+1` group from Shem through Eber averages `479` actual and `480` rounded, confirming the Shem-to-Eber group as the `480` class under the local halving scaffold. |
 | Peleg / Reu `239/240` transition clarification | author-supplied structural inference / typological note | Integrated as a post-focused-pressure patch. Peleg and Reu repeat the `239` actual / `240` rounded lifespan, supporting the `480 → 240` division. Peleg's name and the phrase “in the days of Peleg” remain typological / lexical support requiring citation-control if made proof-bearing. |
 | MT-primary halving-tradition clarification | tradition-state guard | Integrated as a post-focused-pressure patch. MT without Cainan and MT + Cainan supply the primary local halving pattern; LXX and SP remain subordinate comparison witnesses in `File_23`. |
@@ -581,7 +590,7 @@ This pass clarifies evidential role and proof burden. It does not alter the chec
 | Peleg-centered `2400 + 240 + 2400` chiasm | structural inference / schematic comparison | Preserved as an author-supplied chiasm centered on Peleg's full schematic lifespan: Shem birth with Cainan → Peleg birth → Peleg death → Moses birth. It is not actual chronology and not formal Mirror protocol. |
 | AD 35 rounded Christ-death mod-120 culmination | bounded Christological / rounded comparison | Preserved as an author-supplied cycle terminal. AD 35 functions as a rounded Christ-death comparison label by dependency, not as an actual Passion-date replacement. |
 | `5` of `11` distinct mod-120 labels landing on AD 35 by `360`-year multiples | diagnostic observation | Preserved as structurally notable and slightly elevated over a simple `11 ÷ 3` expectation. It is not a formal statistical result unless a defined scan model is later supplied. |
-| 460-cycle / LXX-MT Mirror slot field | high-density structural inference / providential synchronization | Retained as author-supplied post-pressure comparison material. The source term “hyperactive” is normalized to high-density comparison-state language and is not treated as formal statistical proof. |
+| 460-cycle / LXX-MT Mirror slot field | high-density structural inference / providential synchronization | Retained as author-supplied comparison material. The source term “hyperactive” is normalized to high-density comparison-state language and is not treated as formal statistical proof. |
 | Mod-10 Mirror display `BC + AD − 2` | bounded display operator / audit-controlled Mirror comparison | Retained only in §5.9.3b. It does not replace ordinary civil cross-axis `BC + AD − 1`, does not open Protocol 1 / Protocol 2, and does not revise previous civil rows. |
 | MT / LXX `21000` conversions | arithmetic fact plus structural inference | Retained as cross-tradition comparison: MT-side `19320 × 25/23 = 21000`; LXX-side `20700 × 70/69 = 21000`; cumulative side `16166 BC → AD 4836 = 21000` by mod-10 display. |
 | LXX Jared `960` / Noah `1656` rows | dependency-controlled comparison | Retained with LXX source-control. Jared / Watcher and Noah offset claims require dependency control if made proof-bearing. |
@@ -660,6 +669,8 @@ The source value is normalized to `1260` under repository no-comma number format
 
 Unit-state note:
 The output `1260` is stated in the 360-day prophetic-year register. Locally this means `1260` prophetic days, or `3.5` prophetic years. This section does not open the Enochian `1274` register, the File_21 four-state SKL date-generation matrix, or Residue Protocol arithmetic.
+
+File_34 §4.5 uses 1260 years in its projection. Here 1260 counts the days in three and a half prophetic years. The two uses agree in number and differ in unit.
 
 ## 4. The Mosaic Output
 
@@ -856,7 +867,7 @@ Arithmetic checks:
 | Moses internal stages | `1526 → 1486 → 1446 → 1406` | `40 + 40 + 40 = 120` |
 
 Boundary-marker note:
-In cumulative-style schematic stacking, the death of one patriarch may function as the start boundary of the next row. The current post-pressure clarification therefore treats the following as intended schematic nodes: Adam death / Seth boundary `14726 BC`, Shem death / Arphaxad birth `5606 BC` in the no-Cainan column and `6086 BC` in the with-Cainan column, Peleg death / Reu boundary `3926 BC`, and Moses death / Conquest `1406 BC`. These are schematic display coordinates unless a local row explicitly opens actual or rounded chronology.
+In cumulative-style schematic stacking, the death of one patriarch may function as the start boundary of the next row. The current clarification therefore treats the following as intended schematic nodes: Adam death / Seth boundary `14726 BC`, Shem death / Arphaxad birth `5606 BC` in the no-Cainan column and `6086 BC` in the with-Cainan column, Peleg death / Reu boundary `3926 BC`, and Moses death / Conquest `1406 BC`. These are schematic display coordinates unless a local row explicitly opens actual or rounded chronology.
 
 Methodological restraint:
 The table generates many predictable `120`, `240`, `480`, and `360` relations. The main argument therefore uses only the Adam / Moses brackets and the full-lifespan halving nodes Shem and Peleg. The Arphaxad / Flood-correspondence point yields interesting secondary harmonics, but it is excluded from the main thread because Arphaxad is not the halving node in this schematic. Shem is the crossover from the pre-diluvian `960` stage into the post-diluvian `480` stage. These coordinates remain schematic mod-`120` spans and must not be identified with either actual dates or File_51a Rounded Scaffold dates.
@@ -900,7 +911,7 @@ The Noah warning node belongs to the same Flood-to-Moses typological field as th
 
 Active state: Adam apparent-age `960` state; Shem death / Arphaxad birth marker state; Peleg death / Reu boundary marker state; Mosaic `120` terminal state; actual / rounded / schematic mod-`120` firewall state.
 
-The outer brackets are not only schematic. Adam and Moses remain tied to actual textual data while also serving the symbolic halving overlay. The current post-pressure clarification adds that Shem and Peleg also function through their full lifespans, not only through their birth / start positions.
+The outer brackets are not only schematic. Adam and Moses remain tied to actual textual data while also serving the symbolic halving overlay. The current clarification adds that Shem and Peleg also function through their full lifespans, not only through their birth / start positions.
 
 | Marker | Actual / textual value | Schematic start / birth marker | Schematic death / boundary marker | Handling |
 |---|---:|---:|---:|---|
@@ -981,7 +992,7 @@ The association of 2nd Cainan with the recovery or transmission of forbidden Wat
 
 Active state: Shem death / Arphaxad birth marker state; Priestly 336 / prophetic 360 comparison state; actual / rounded / schematic mod-`120` firewall state.
 
-The current post-pressure clarification makes Shem's full lifespan active in the halving-node argument. In the schematic table, Shem's death is also the start boundary for Arphaxad. This yields two accepted display nodes:
+The current clarification makes Shem's full lifespan active in the halving-node argument. In the schematic table, Shem's death is also the start boundary for Arphaxad. This yields two accepted display nodes:
 
 ```markdown
 No Cainan: Shem death / Arphaxad birth = 5606 BC
@@ -1112,7 +1123,7 @@ The LXX / Cainan comparison shifts the analysis from the Mosaic `40/120` registe
 
 Active state: Peleg death / Reu boundary marker state; Shem death / Arphaxad birth marker state; Priestly 336 / prophetic 360 comparison state; BJ / Fall-of-man `6 + 7` typological comparison state.
 
-The current post-pressure clarification makes Peleg's full lifespan active in the halving-node argument. Peleg's death / Reu boundary at `3926 BC` is therefore an accepted division node, not merely a secondary coordinate. This fits the textual wording that the earth was divided “in the days of Peleg,” not necessarily only at Peleg's birth.
+The current clarification makes Peleg's full lifespan active in the halving-node argument. Peleg's death / Reu boundary at `3926 BC` is therefore an accepted division node, not merely a secondary coordinate. This fits the textual wording that the earth was divided “in the days of Peleg,” not necessarily only at Peleg's birth.
 
 The node connects to Adam, Shem, Moses, and the Christ anchor by several state-labeled displays:
 
@@ -1456,6 +1467,8 @@ The author-supplied LXX Noah birth offset is retained as a Gear 2 / Gear 3 displ
 Structural inference:
 The LXX Noah `1656` offset subtracts from the `20700` LXX mirror span and then expands by `25/23` back to `20700`. This preserves the author's claim that the with-Cainan `16166–15206 BC` slot integrates strongly with MT, LXX, Jared, Noah, cumulative Shem / Flood, and Key-of-23 comparison grammar.
 
+In the full LXX reckoning, the traditional date 5494 BC and G2 Noah at 3838 BC give 1656 years. The ordinary Year 6 opening at 5496 BC and G3 Noah at 3840 BC give the same interval. Only the choice of Noah’s date uses a Regular Gear here.
+
 Claim-status note:
 The source describes this field as “hyperactive.” `File_23` retains the substance of that observation but classifies it as high-density structural inference / providential synchronization. It is not a formal statistical proof and does not establish that the `16166–15206 BC` slot is the only possible 960-year placement without a defined exhaustive model.
 
@@ -1569,6 +1582,8 @@ Peleg to MT Creation Mirror companion:
 Dependency note:
 `1486 BC` is retained here as a Moses age-40 failure / wedding comparison label by dependency. `AD 4116` is a mod-10 Mirror display label under `BC + AD − 2`, not an ordinary historical AD anchor.
 
+The local display subtracts two from the sum of the labels 4166 and 4116. Civil time from 4166n BC to AD 4116n would be 8281 years. The separate 8280 years in File_51b §6B end at AD 4115n when measured from 4166n BC.
+
 Structural inference:
 The Peleg-to-Moses span `2760` is both `23 × 120` and `6 × 460`. Its doubled mod-10 Mirror companion `5520` reaches the MT Adam / Moses display and converts by `25/23` to `6000`. This ties Peleg, Adam, and Moses into the same `120`, `230`, and `460` register without changing the governing chronology state.
 
@@ -1605,16 +1620,15 @@ Shem and Adam `230` half-cycle diagnostic rows:
 Audit note:
 The author-supplied phrase uses `6085 BC` for the first Shem mirror row. The active File_23 schematic node label is `6086 BC`. Under the active mod-10 Mirror display, `6086 + 6566 − 2 = 12650`; under ordinary civil-style counting, `6085 + 6566 − 1 = 12650`. This file therefore treats `6085 BC` as audit-controlled shorthand and uses the active File_23 node label `6086 BC`.
 
-Audit note:
-The source phrase “expands by `240` or `720` years” is retained as source-intent language but not made executable without a specified operator. The checked local conversions are:
+**Which span gains 720 years?** The Peleg to MT Creation Mirror span of 8280 years is three times the 2760 from Peleg to Moses. The Key of 23 expands each 2760 by 240. The same ratio gives the intermediate gain of 480 on the doubled span.
 
-```markdown
-2760 × 25/23 = 3000
-3000 − 2760 = 240
+| Comparison | Input in years | Expansion by 25/23 | Gain in years |
+|---|---:|---:|---:|
+| Peleg to Moses | 2760 | 2760 × 25/23 = 3000 | 3000 − 2760 = 240 |
+| MT Adam and Moses on the local Mirror | 5520 | 5520 × 25/23 = 6000 | 6000 − 5520 = 480 |
+| Peleg and MT Adam on the local Mirror | 8280 | 8280 × 25/23 = 9000 | 9000 − 8280 = 720 |
 
-5520 × 25/23 = 6000
-6000 − 5520 = 480
-```
+The last row uses the mod-10 width calculated above. The 720 is the gain on that width. The calculation leaves both displayed dates in place.
 
 Structural inference:
 The full `460` rows carry the main evidential weight because they attach to the known 2nd-Cainan `460` cycle stream and recur along major Adam, Peleg, Moses, MT, and LXX comparison paths. The `230`-only rows that are not also multiples of `460` are retained as arithmetic facts / exploratory diagnostics but are explicitly downweighted. Given the number of available nodes and their mod-10 Mirror counterparts, isolated `230` half-cycle hits may be random unless they connect to a recognized `460` path. The foregrounded strongest rows include, but are not exhaustive of: `19320 = 42 × 460`, `20700 = 45 × 460`, `9660 = 21 × 460`, `6900 = 15 × 460`, `14720 = 32 × 460`, `13800 = 30 × 460`, `2760 = 6 × 460`, `4600 = 10 × 460`, and `8280 = 18 × 460`.
@@ -1937,10 +1951,10 @@ Audit note:
 Peleg and Reu both have actual lifespan `239` and rounded lifespan `240`. The repeated `239/240` supports the `480 → 240` transition, while Peleg remains the named division marker. Reu is not promoted into a separate halving head.
 
 Audit note:
-The post-pressure Shem / Peleg clarification adds full-lifespan marker status for Shem and Peleg. Shem death / Arphaxad birth `5606/6086 BC` and Peleg death / Reu boundary `3926 BC` are accepted schematic nodes, but they remain schematic display coordinates unless a local row explicitly opens actual or Rounded Scaffold chronology.
+The Shem / Peleg clarification adds full-lifespan marker status for Shem and Peleg. Shem death / Arphaxad birth `5606/6086 BC` and Peleg death / Reu boundary `3926 BC` are accepted schematic nodes, but they remain schematic display coordinates unless a local row explicitly opens actual or Rounded Scaffold chronology.
 
 Audit note:
-The `6566 → 4166 → 3926 → 1526` Peleg-centered chiasm is a schematic comparison. It has been arithmetically checked locally as `2400 + 240 + 2400` and included in the focused post-pressure patch pressure test.
+The `6566 → 4166 → 3926 → 1526` Peleg-centered chiasm is a schematic comparison. It has been arithmetically checked locally as `2400 + 240 + 2400`.
 
 Audit note:
 AD 35 is used as a rounded Christ-death comparison label. It does not replace actual Passion date-states and does not open formal Mirror target-generation.
@@ -1975,8 +1989,7 @@ The Peleg / Adam / Moses `230/460` integration extends the already opened bounde
 Audit note:
 The author-supplied `6085 BC` Shem display is audit-controlled. The active File_23 schematic label remains `6086 BC`, because `6086 + 6566 − 2 = 12650` under mod-10 Mirror display. The civil-style equivalent `6085 + 6566 − 1 = 12650` may explain the shorthand, but `6085 BC` is not promoted to a new node.
 
-Audit note:
-The phrase “expands by `240` or `720` years” remains source-intent language unless a later pass supplies the exact `720` operator. The checked local conversions are `2760 × 25/23 = 3000`, an expansion by `240`, and `5520 × 25/23 = 6000`, an expansion by `480`.
+**Expansion under 25/23.** In §5.9.3d the gains of 240, 480 and 720 belong respectively to the spans of 2760, 5520 and 8280 years. The largest gives `8280 × 25/23 = 9000`.
 
 Audit note:
 The cumulative Flood `9890 = 23 × 430` companion row is comparison-only. It does not revise File_22 Decimal Bridge controls or convert `4836 BC` into a new local File_23 anchor.
@@ -2015,8 +2028,8 @@ The minor 460-list amendment adds full `460` examples already governed by same-s
 | `tebah` lexical source-control | Preserved as source-retained textual / typological claim | Citation-control / final cleanup |
 | En-tarah-ana textual provenance | Dependency-controlled by `File_21` / `File_34` | Source-control review only if proof burden changes |
 | `3.5 × 360 = 1260` unit-state | Locally resolved as `1260` prophetic days / `3.5` prophetic years | Dependency review only if SKL deep-time scaling is opened |
-| “Integer floor” language | Classified as explanatory structural display; not a new operator | No author-decision blocker |
-| “Authorizes the overlay” wording | Classified as typological warrant / structural inference | No author-decision blocker |
+| “Integer floor” language | Classified as explanatory structural display; not a new operator | Keep within this scope |
+| “Authorizes the overlay” wording | Classified as typological warrant / structural inference | Keep within this scope |
 | Solar/Lunar Straddle comparison | `3.5 + 3.5 = 7` checks; formal Mirror remains inactive | Cross-file cleanup only if `File_00` section label is needed |
 | `File_22` section label | Preserved as dependency reference, not final section audit | Cross-reference cleanup |
 | `24` intervening generations and lifespan-halving table provenance | Integrated as author-supplied design logic; not locally rederived from the full table | Citation-control / final cleanup if needed |
@@ -2026,92 +2039,33 @@ The minor 460-list amendment adds full `460` examples already governed by same-s
 | Shem death / Arphaxad birth node provenance | Integrated as author-supplied schematic node clarification | Keep schematic; source-control only if promoted beyond local display state |
 | Peleg death / Reu boundary node provenance | Integrated as author-supplied schematic node clarification | Keep schematic; source-control only if promoted beyond local display state |
 | BJ / Fall-of-man `6 + 7` source-control | Integrated as typological / theological comparison | Source-control if proof-bearing |
-| Peleg chiasm source-control / pressure status | Integrated as author-supplied structural clarification and focused pressure tested | Keep schematic unless a later pass opens actual or rounded chronology |
+| Peleg chiasm source control | Author-supplied structural clarification | Keep schematic unless a later pass opens actual or rounded chronology |
 | AD 35 rounded Christ-death comparison | Integrated as bounded comparison | Dependency-control remains through `File_13` / `File_54` if proof burden increases |
 | AD 35 mod-360 subset frequency | Diagnostic only | Formal statistical treatment would require a defined scan model |
-| `16136 BC` / `36 BC` / AD 36 Christological mod-10 comparison | Integrated as bounded minor amendment; focused pressure tested during trust-status equalization | Keep mod-10 display distinct from civil cross-axis arithmetic; do not collapse `36 BC` with Luke's `36 BC` rail unless dependency opens it |
-| Adam `930` mirror-pair nuance | Integrated as bounded post-focused-pressure comparison and focused pressure tested | Keep comparison-only; do not revise MT or LXX actual chronology |
-| Peleg / Adam / Moses `230/460` Mirror integration | Integrated as bounded post-focused-pressure comparison and focused pressure tested with 230-only diagnostic restraint | Keep bounded to §§5.9.3b–5.9.3d; downweight 230-only rows unless they attach to a recognized `460` path |
+| `16136 BC` / `36 BC` / AD 36 Christological mod-10 comparison | Bounded comparison | Keep mod-10 display distinct from civil cross-axis arithmetic; do not collapse `36 BC` with Luke's `36 BC` rail unless dependency opens it |
+| Adam `930` mirror-pair nuance | Bounded comparison | Keep comparison-only; do not revise MT or LXX actual chronology |
+| Peleg / Adam / Moses `230/460` Mirror integration | Bounded comparison with limits on the 230-only diagnostic | Keep bounded to §§5.9.3b–5.9.3d; downweight 230-only rows unless they attach to a recognized `460` path |
 | `6085 BC` Shem shorthand | Audit-controlled; active File_23 schematic label remains `6086 BC` | Do not promote `6085 BC` to a new node unless a later state explicitly opens it |
-| `240` / `720` expansion phrase | Audit-controlled because no executable `720` operator is supplied | Retain checked conversions `2760 × 25/23 = 3000` and `5520 × 25/23 = 6000` |
-| 460-cycle / LXX-MT Mirror slot comparison | Integrated as bounded post-pressure comparison and focused pressure tested | Formal statistical or optimal-position claim would require a defined exhaustive model |
+| 460-cycle / LXX-MT Mirror slot comparison | Bounded comparison | Formal statistical or optimal-position claim would require a defined exhaustive model |
 | Mod-10 Mirror display `BC + AD − 2` | Integrated only for §§5.9.3b–5.9.3d | Keep distinct from civil cross-axis `BC + AD − 1`; source-control if generalized |
 | `21600 = 60 × 3600` source phrase | Audit-controlled; executable display is `21600 = 60 × 360` | Keep audit note unless author rewrites the phrase |
 | LXX Jared `960` / Noah `1656` source-control | Integrated as dependency-controlled comparison | Smith / LXX source-control review if proof-bearing |
 | No-Cainan Temple-switch comparison | Integrated as bounded Temple / Christ comparison | Keep `966 BC`, `6 BC`, and Temple-body typology dependency-controlled |
 | Cumulative Flood `9890 = 23 × 430` comparison | Integrated as dependency-controlled comparison | Keep File_22 controls unchanged |
-| Shem-to-Eber + Cainan `2395/5 = 479` average | Integrated as post-focused-pressure author clarification and focused pressure tested | Keep audit note for source shorthand `2394/5=479` |
+| Shem-to-Eber + Cainan `2395/5 = 479` average | Author clarification | Keep audit note for source shorthand `2394/5=479` |
 | Peleg / Reu `239/240` transition | Integrated as structural comparison | Keep Reu as transition witness, not as separate halving head |
 | MT-primary halving-tradition guard | Integrated as tradition-state control | Keep LXX and SP subordinate unless a local dependency explicitly promotes them |
 | Actual / rounded date integration | Bounded File_51a comparison state; visible averages and span checks verified in arithmetic-control review; claim-status reviewed in argument-control layer | Keep bounded; no Rounded Scaffold retrojection |
-| Actual / rounded / schematic mod-120 firewall | Added in finalization stage as finalization guard and pressure-tested post-final | Maintain as hard non-collapse rule in later cross-file indexing |
-| Bounded §§5.9.3 / 5.9.3a / 5.9.5 civil cross-axis displays | Reclassified in modal-state review where present; §5.9.3a added in current post-pressure patch; visible arithmetic checked locally; claim-status comparison-only | Keep comparison-only; do not open formal Mirror proof mechanics |
-| Later halving-node Key-of-23 displays | Classified in modal-state review, checked in arithmetic-control review, and retained in argument-control layer as comparison-state material | Keep as comparison-state; do not promote to Residue Protocol |
+| Actual / rounded / schematic mod-120 firewall | Required distinction | Maintain as hard non-collapse rule in later cross-file indexing |
+| Bounded §§5.9.3 / 5.9.3a / 5.9.5 civil cross-axis displays | Civil comparison only | Keep comparison-only; do not open formal Mirror proof mechanics |
+| Later halving-node Key-of-23 displays | Comparison only | Keep as comparison-state; do not promote to Residue Protocol |
 
-No additional author-decision process is required for the current post-focused-pressure patches. The three earlier post-pressure patches have received a focused pressure test, and the Shem-to-Eber + Cainan 480-class patch plus the Adam `930` / Peleg `230/460` Mirror patch are now focused pressure tested in §0.14. Further pressure testing is not required unless the source is reopened.
+## Cross-file controls
 
-## Recommended Cross-File Updates
+Files 21 and 34 control the king-list evidence. The three months and 3½ days carried by En-tarah-ana connect the Tebah comparison to the Kish study in File_24. For Aaron and Moses consult File_22. File_20 controls the BJ Fall comparison.
 
-| Target | Recommendation |
-|---|---|
-| Glossary / state register | Add provisional `Tebah Protocol state`: a typological / structural state linking Noah's Ark and Moses' basket through the Hebrew `tebah` lexical field and the SKL fractional datum. |
-| Glossary / operator register | Add provisional `SKL appended fractional-datum state`: `3 months and 3.5 days` as a textual payload distinct from SKL whole-year totals. |
-| Glossary / node-class register | Add provisional `3.5 node-class firewall`: distinguishes SKL `3.5` days, Priestly-Enochian `3.5` days, prophetic `3.5` years, Aaron/Moses `L = 3.5`, and Solar/Lunar comparison halves. |
-| Glossary / scale-state register | Add provisional `1/3600 half-week scale state`: `12600 ÷ 3600 = 3.5` years and `3.5 × 360 = 1260` days. |
-| Glossary / structural-design register | Add provisional `1/12 Adam/Moses boundary-flank state`: Adam `930` plus Moses `120` equals `1050 = 12600 ÷ 12`. |
-| Glossary / structural-design register | Add provisional `apparent-age lifespan-halving scaffold state`: Adam `30 + 930 = 960`, about `960/480/240/120`, with Shem / Arphaxad and Peleg as approximate stage witnesses. |
-| Glossary / structural-design register | Add provisional `Creation-to-Aaron/Moses half-week symmetry state`: Creation `7` reduced to the Aaron/Moses `3.5` spread under structural / theological comparison. |
-| Glossary / structural-design register | Add provisional `Noah 480 warning / halving-forecast state`: Noah age `480` as the midpoint forecast between Adam apparent-age `960` and Moses `120`. |
-| Glossary / theological interpretation register | Add provisional `Genesis 6:3 dual-120 state`: `120` as both Flood-warning span and terminal human lifespan cap represented by Moses. |
-| Glossary / structural-design register | Add provisional `Shem-to-Eber average half-stage`: `600/438/433/464` averaging `483.75`, with rounded comparison average `485`. |
-| Glossary / structural-design register | Add provisional `Shem-to-Eber + Cainan 480-class state`: Shem `600`, Arphaxad `438`, 2nd Cainan `460`, Shelah `433`, and Eber `464` averaging `479` actual and `480` rounded. |
-| Glossary / structural-design register | Add provisional `Peleg / Reu 239/240 transition state`: Peleg `239` and Reu `239`, each rounded to `240`, as the transition from the Shem-to-Eber `480` class to the lower `240` class. |
-| Glossary / tradition-state register | Add provisional `File_23 MT-primary halving-tradition state`: MT without Cainan and MT + restored Cainan control the local halving scaffold; LXX and SP are subordinate comparison witnesses unless locally promoted. |
-| Glossary / structural-design register | Add provisional `Peleg division-stage state`: Peleg `239` / rounded `240` as the division marker inside the approximate halving scaffold. |
-| Glossary / structural-design register | Add provisional `File_23 full-lifespan halving-node state`: Adam, Shem, Peleg, and Moses function through full-lifespan boundary logic, not only through birth / start markers. |
-| Glossary / structural-design register | Add provisional `Shem death / Arphaxad birth marker state`: `5606/6086 BC` as accepted schematic nodes representing Shem death and Arphaxad birth / start under the active no-Cainan or with-Cainan state. |
-| Glossary / structural-design register | Add provisional `Peleg death / Reu boundary marker state`: `3926 BC` as an accepted division node and full-lifespan marker inside the schematic halving table. |
-| Glossary / calendar-comparison register | Add provisional `File_23 Priestly 336 / Prophetic 360 comparison state`: spans such as `10080 = 30 × 336 = 28 × 360`, `10800 = 30 × 360`, `1680 = 5 × 336`, and `(6 + 7) × 360` are comparison displays, not new chronology operators. |
-| Glossary / typological-comparison register | Add provisional `File_23 BJ / Fall-of-man 6+7 typological comparison state`: the `6 × 360 + 7 × 360 = 13 × 360` decomposition is a typological note requiring source-control if made proof-bearing. |
-| Glossary / structural-design register | Add provisional `File_23 Peleg-centered 2400 + 240 + 2400 chiasm state`: `6566 → 4166 → 3926 → 1526` as a schematic chiasm centered on Peleg's full schematic lifespan. |
-| Glossary / display-state register | Add provisional `File_23 double-6086 Shem node-class state`: `6086 BC` as both no-Cainan Shem birth / start and with-Cainan Shem death / Arphaxad birth under distinct schematic states. |
-| Glossary / comparison-state register | Add provisional `File_23 AD 35 rounded Christ-death mod-120 culmination state`: AD 35 as a bounded rounded Christ-death comparison label, not an actual Passion-date replacement. |
-| Glossary / diagnostic register | Add provisional `File_23 AD 35 mod-360 selected-subset diagnostic state`: `5` of `11` distinct mod-120 labels landing on AD 35 by exact `360`-year multiples, diagnostic only unless a formal scan model is supplied. |
-| Glossary / comparison-state register | Add provisional `File_23 460-cycle / LXX-MT Mirror slot comparison state`: with-Cainan `16166–15206 BC` and no-Cainan `15686–14726 BC` operate as high-density 460-cycle comparison nodes. |
-| Glossary / operator register | Add provisional `File_23 mod-10 Mirror display state`: bounded use of `BC + AD − 2`, distinct from civil cross-axis `BC + AD − 1` and formal Mirror target-generation. |
-| Glossary / comparison-state register | Add provisional `File_23 MT / LXX 21000 conversion state`: `19320 × 25/23 = 21000`, `20700 × 70/69 = 21000`, and `16166 BC → AD 4836 = 21000` under mod-10 Mirror display. |
-| Glossary / comparison-state register | Add provisional `File_23 LXX Jared 960-slot comparison state` and `File_23 LXX Noah 1656 expansion state`. |
-| Glossary / comparison-state register | Add provisional `File_23 no-Cainan Temple-switch state`: `15686 → 966` and `14726 → 6` by `32 × 460`, with Temple-body typology dependency-controlled. |
-| `File_08` / `File_19` cross-reference index | Note that `File_23` uses the `966 BC` Temple construction anchor only as bounded no-Cainan Temple-switch comparison material. |
-| `File_10` / LXX source-control index | Note that `File_23` materially references LXX chronology in the 460-cycle comparison and requires Smith-style LXX reconstruction source-control if the rows become proof-bearing. |
-| `File_22` cross-reference index | Note that `File_23` uses `4836 BC` and `9890 = 23 × 430` as bounded cumulative Flood / Decimal Bridge comparison material without revising File_22. |
-| Glossary / comparison-state register | Add provisional `File_23 Adam 930 mirror-pair comparison state`: schematic Adam `16136–15206 BC` compared with MT `4116–3186 BC/AD` and LXX `5496–4566 BC/AD` under bounded mod-10 display. |
-| Glossary / comparison-state register | Add provisional `File_23 Peleg / Adam / Moses 230-460 Mirror integration state`: Peleg, Adam, Shem, and Moses linked primarily by `460` cycle rows under same-side and bounded mod-10 Mirror displays, with `230`-only rows marked diagnostic and downweighted unless tied to a known `460` path. |
-| Glossary / comparison-state register | Add provisional `File_23 non-exhaustive 460-cycle foregrounded-list state`: the §5.9.3d list highlights representative full `460` examples, including `2760`, `4600`, `8280`, `9660`, `6900`, `14720`, `13800`, `19320`, and `20700`, without claiming to exhaust all possible rows. |
-| Glossary / audit-control register | Add provisional `File_23 6085/6086 Shem shorthand audit state`: author shorthand `6085 BC` remains audit-controlled while the active File_23 schematic label remains `6086 BC`. |
-| `File_07` / Creation index | Note bounded MT Adam `4116–3186 BC/AD` mirror-pair comparison and the `16136 BC` Creation-of-Adam mod-10 companion if File_07 later indexes File_23 Adam `930` mirror material. |
-| `File_10` / LXX source-control index | Note bounded LXX Adam `5496–4566 BC/AD` mirror-pair comparison if File_10 later indexes File_23 LXX `930` material. |
-| `File_13` / Christological index | Note `36 BC` / AD 36 only as bounded File_23 mod-10 comparison material, not as a Passion-date replacement or Luke-rail revision. |
-| `File_54` / Luke-Rounded comparison index | Note that File_23's `36 BC` label is not automatically the File_54 / Luke `36 BC` rail unless a local dependency explicitly opens that state. |
-| Glossary / display-state register | Add provisional `File_23 no-Cainan / with-Cainan schematic overlay state`: paired schematic columns that must not replace actual MT, LXX, cumulative, or Rounded Scaffold chronology. |
-| Glossary / display-state register | Add provisional `File_23 actual / rounded / schematic mod-120 firewall state`: actual MT dates, File_51a Rounded Scaffold dates, and schematic mod-120-year span coordinates remain distinct even when clean multiples align. |
-| Glossary / comparison-state register | Add provisional `File_23 bounded civil cross-axis comparison state`: §§5.9.3 / 5.9.3a / 5.9.5 comparison-only use of `BC + AD − 1` without opening formal Mirror proof protocol. |
-| Glossary / comparison-state register | Add provisional `File_23 Key-of-23 halving-node comparison state`: later §5 displays using `25/23`, `70/69`, and `300/299`; visible arithmetic checked in arithmetic-control review and argument-control classification while preserving comparison-only status. |
-| Glossary / claim-status register | Add provisional `File_23 bounded anchor-corroboration state`: checked alignments at major repository anchors may support the argument but do not prove design by themselves. |
-| `File_51a` cross-reference index | Note that `File_23` now cites the actual / rounded lifespan comparison layer and should be reviewed later to ensure Rounded Scaffold non-retrojection. |
-| `File_13` cross-reference index | Note that `File_23` uses AD 35 only as a rounded Christ-death comparison label and does not replace File_13's actual Passion date-state controls. |
-| `File_54` cross-reference index | Note that `File_23` cites AD 35 rounded Christ-death / contraction vocabulary only as bounded comparison material. |
-| `File_20` cross-reference index | If the BJ / Fall-of-man `6 + 7` comparison remains recurring, add a dependency note that `File_23` uses it only as typological / theological comparison, not as local proof-bearing BJ chronology. |
-| `File_21` cross-reference index | Confirm that `File_23` is listed as the Mosaic Bookend / Tebah Protocol file for the `3 months and 3.5 days` fractional payload. |
-| `File_22` cross-reference index | Confirm that `File_23` supplies the upstream Tebah / SKL source-state for the Aaron/Moses `L = 3.5` branch, the `12600` echo, the `1/3600` scale expression, and the Adam/Moses `1/12` boundary-flank design. |
-| `File_24` completed source | Carry forward the En-tarah-ana fractional-tail state into the completed `File_24` First Dynasty of Kish cipher. The `16560` harmonic is retained there as a biblical-interplay example without requiring `File_23` to redefine the Kish cipher or execute whole-year SKL date-generation. |
+Use Files 07 and 10 for the MT and LXX Adam comparisons. Keep the File_51a rounded comparison distinct from the actual and schematic lifespans. In §§5.9.3b–5.9.3d, 36 BC and AD 36 have a local mod-10 role. Neither establishes a Passion date or identifies the Luke 36 BC position in File_54. AD 35 is a rounded comparison under Files 13 and 54.
 
-## Revision and archive note
+## Scope of the argument
 
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
+The Hebrew ark comparison supplies a narrative reason for the juxtaposition. It does not supply the factor 360. Both columns in §5.4 follow their stated durations. Only 960, which includes the apparent 30, halves to 480. In §5.11 the five lifespans average 479 as given and 480 with rounding. The second Cainan lives 460 in both averages. In §5.9.3a the twelve places contain eleven different dates and five multiples of 360 to AD 35. The repeated date 6086 BC describes two roles. The count alone gives no probability of design.

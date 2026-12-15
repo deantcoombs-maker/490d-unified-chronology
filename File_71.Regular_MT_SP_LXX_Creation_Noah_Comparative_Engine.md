@@ -1,21 +1,34 @@
 File: File_71
+
 Title: Regular MT–SP–LXX Creation-to-Noah Comparative Engine
+
 Status: Final
-Finalization date: October 7 2026, by explicit author instruction
-Pressure-test status: Not requested; source verification and focused Finalization checks complete
-Register Agreement status: Inherited source-state controls retained; File_71 local-guard registration prepared for Spot, pending installation
-Publication status: Final canonical source prepared for installation by Spot
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Regular; Comparative; Methodological; Cumulative bridge and external corroboration in appendices
+
 Traditions: MT; SP; LXX; selected SKL/Berossus comparisons; qualified Jubilee vocabulary
-Canonical source: Markdown; source tables and operators remain controlled by existing Repository files
-Primary anchors: MT Creation week 4121–4114 BC; MT Year-6 opening 4116 BC; G2 Flood start 2458 BC; fixed Arphaxad 2456 BC; Abram 2166 BC; Exodus 1446 BC; Conquest/Moses death 1406 BC; bounded targets 6 BC and 536 BC
-Related files: Files 00/01/02/05/06/07/09/11/12/13/14/16/17/18/20/21/22/24/34/46/53/54/60/63/68/69/70 and File_70 Supplement A; Reports II–V as supporting comparative studies
-Major operators: +60 Terah; regular Cainan +130; selected 215-position change; ordinary Gear and qualified cross-Gear comparison; midpoint; declared tuple translation; localized +30 Apparent Age; 25/23; 70/69; 300/299; distinct 10×/100×/360:1 scales; civil cross-axis count BC + AD − 1
-Major modal states: Regular Actual Nisan; Terah OFF/ON; native/restored/expunged Cainan comparison; selected full-430 position plane; SP primary and local person-companion; Year-1/Year-6/Year-7 marker classes; generated geometry; author-designated Covenant state; Actual cumulative week-head preview
-Revision basis: Original Report I, August 31 2026; October 7 source-preservation and arithmetic verification; author-invoked Finalization October 7 2026; Style Guide v2.5; Procedures v3.5; Restart Capsule v11.56; State Vocabulary Register v1.57; File_18 September 18 SP amendment
-Verification scope: Complete source-preservation/change-class audit of the substantive revision; all 84 source units and 549 source display occurrences reviewed; all 129 pre-Finalization changed ranges classified; eight Finalization edits logged and checked; 397 exact arithmetic checks passed; three source-preservation restorations applied; no unresolved editorial decision
+
+Canonical source: Markdown
+
+Revision basis: Repository_Change_Archive · File_71
 
 # Regular MT–SP–LXX Creation-to-Noah Comparative Engine
+
+**Reading the study.** File_71 holds the variant choices fixed to compare three Creation weeks (§1), eight distinct Noah rows and the three meanings of 1656 (§2), then asks how far a small set of intervals explains their relationships (§5).
+
+In §2.1 the shared 3708 → 3108 → 2758 BC row comes from native SP plus 215 or from LXX plus 215 with its native Cainan removed. Restoring that 130 to LXX recovers 3838 → 3238 → 2888 BC at the same Sojourn setting. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## 0. File-function and controls
 
@@ -62,7 +75,7 @@ All unsuffixed civil year labels in the local Regular tables are BC and use the 
 
 | Controller | Retained authority | Local use |
 |---|---|---|
-| [File_18](https://490d.com/source/490d-unified-chronology/File_18.Chronological_Data_Tables.md), §§2–4A and September 18 amendment | MT/SP/LXX rows, Noah/Shem/Flood bindings, fixed Arphaxad, native versus restored Cainan, Lamech hierarchy | Selected Creation and Noah tables |
+| [File_18](https://490d.com/source/490d-unified-chronology/File_18.Chronological_Data_Tables.md), §§2–4A | MT/SP/LXX rows, Noah/Shem/Flood bindings, fixed Arphaxad, native versus restored Cainan, Lamech hierarchy | Selected Creation and Noah tables |
 | Files 00/02/11 | Primary anchors, Gear topology, Flood/SKL and node-class discipline | Named local and cross-Gear constructions |
 | Files 07/14 | Creation markers and controlled boundary chains | Wrapper, 400/430 diagonal, double-1656 boundary chain |
 | File_13 | Christological hinge and Incarnation-node classifications | §4.2 typological reading of 6→1 BC |
@@ -73,7 +86,7 @@ All unsuffixed civil year labels in the local Regular tables are BC and use the 
 | Files 20/53 | Literal Jubilee and completion distinctions; BJ source arguments | Qualified 49/50 comparison |
 | Files 51a/54 | Rounded/controller and claim-status exemplars | State classification; century-clean Actual spans are not Rounded execution |
 
-Current Register §D.43 controls the LXX Lamech settlement; §D.44 controls the relevant Shem/Terah/week distinctions. File_18's September 18 SP amendment is published and author-authorized; its header records central Register/Capsule registration as pending. This file recognizes that source decision without closing the registration debt.
+Register §§D.43–D.44 govern the LXX Lamech reconstruction and the Shem, Terah and week distinctions. See Register §D.47 and Capsule §10.34 for this study. Register §D.50 and Capsule §10.37 cover the File_18 SP decision.
 
 The operative LXX combined biography is restored begetting 182 with attested lifespan 753 and calculated remainder 571. LXX 777 remains an appendix overlay; MT 777 is unchanged. This study's active Creation/Noah birth paths do not execute the obsolete LXX 777 lifespan.
 
@@ -159,6 +172,8 @@ Table members are Noah birth / Flood start / Noah death, all BC, in the same fir
 
 SP native G2 primary 3493→2893→2543 BC, translated +215, gives the bottom shared row. The native LXX Cainan-ON G2 tuple (3623,3023,2673) reaches that same row by +215−130=(+85): (3623,3023,2673)+85=(3708,3108,2758). Removing the native Cainan for this comparison is distinct from restoring it in the C and T+C rows. The table uses the primary person-station and Flood start, replacing the older ambiguous “SP-inclusive” caption. The primary Noah death retains File_18 §3.2.1's inclusive/harmonic qualification. The adjacent companion is a separate state: native Noah 3492→2542 and Flood close 2892. At T+C, fixed SP/LXX Arphaxad is 3296 BC, while MT Arphaxad is 2646 BC; ordinary Gear changes do not move these stations.
 
+For SP, the Flood still opens in 2893 BC and closes in 2892 BC on either personal reading. From 3492 BC, 599 years reach the opening and 600 reach the close. The companion belongs only to Noah and Shem.
+
 For either primary biography,
 
 $$
@@ -243,6 +258,8 @@ The adjacent 3396 BC Shem station is the G1/Arphaxad-bound comparison tied to Ge
 ### 2.7 Qualified 598 diagonals
 
 Noah G2 birth→G3 Flood and Shem G1 birth→G2 death supply separately named 598 diagonals. For example, MT 3058→2460 and 2556→1958 BC give 598, while matched Noah birth→Flood and matched Shem lifespan intervals each retain 600; Noah's full lifespan remains 950.
+
+The corresponding same-position checks are 3058 − 2458 = 600 for G2 Noah to his Flood and 2556 − 1956 = 600 for G1 Shem’s life. The two 598 comparisons change one endpoint each.
 
 $$
 1196=598+598,\qquad598=2\times299=26\times23,
@@ -748,6 +765,8 @@ $$
 
 Here `2021 BC` is the Terah base birth in the minimum plane, `1951 BC` is the adjusted Abraham birth, and `1891 BC` is the corresponding Gear-1 Noah death in that plane. The translated `2081 BC` comparison label co-registers with the author-designated Covenant `2081 BC`; shared labels do not merge their node classes. The lower rail does not replace the unshifted ordinary chronology.
 
+In the minimum frame a separate Terah +60 choice takes Noah’s G1 death from 1891 to 1951 BC. Abraham’s birth already occupies 1951 BC. File_00 §3.5.1 reflects this shared date to AD 1951 on the Mod5 grid. The width is `1950 − (−1950) = 3900`.
+
 The combined field is therefore:
 
 $$
@@ -829,6 +848,8 @@ Three scale relations remain distinct:
 | `648→64800` | A separate `100×` span comparison, with square sides enlarged `10×` |
 
 The full centered local wheel is `−2/0/+2`; its SKL dilation is `−720/0/+720`. A selected macro member may carry a separately declared local subrail under its parent controls. Apparent Mode `+30` is orthogonal to these wheels. The whole-year SKL durations and the appended fractional textual data retain separate roles; exact calendar-phase chains remain with File_34. The calculations here use the selected whole-year Nisan comparison coordinates.
+
+On the MT side, two years at 360 days per year give 720 literal days. The day-for-year comparison gives 720 literal years on the SKL side. The ruler’s local two-year variation remains separate.
 
 ### B.2. The decimal counterpart of `1656→1800`
 
@@ -1065,7 +1086,9 @@ $$
 
 This is a scalar relation among three spans with the same held target. The arrows do not turn those span values into new BC dates. The cumulative Shem `600` accepts the same `300+300` partition seen in the regular Noah/manuscript field; their chronological methods remain distinct.
 
-The continuation is the dated Report III, `Cumulative_MT-SP-LXX_Creation-Shem_Comparative_Engine_Report_III_20260902.md`, especially §§5–16 and §§20–38. That report compares the three cumulative systems and their declared regular endpoints. It remains a separate research source pending its own canonical intake; its regular Gear-1 bindings must not be imposed on this cumulative week-head object.
+File_73 (Report III) compares the three cumulative systems and their declared Regular endpoints. Do not impose its Regular Gear-1 bindings on this cumulative week-head object.
+
+The subsequent canonical study is File_73. Its §1 gives the Cumulative vectors and §5 specifies the separate Regular G1 comparisons. The dated report retains its own section numbers.
 
 The two Cainan operations remain:
 
@@ -1101,24 +1124,11 @@ The original dated report preserves the discussion history. This compact ledger 
 
 Source-counting controls: Genesis 7:4, 12, 17, 24 and 8:3–4 supply the Flood-duration sequence; `File_02.Flood_Sumerian_Integration.md` and `File_11.Three_Gear_Protocol_Harmonic_Engine.md` control its repository application. `File_18` supplies the Noah biographies and current Flood start/close bindings. `File_46` controls the distinct exact expansion operators. The main argument and Appendices A/B retain the operative equations above in their appropriate comparative settings.
 
-### C.3 Provenance and continuation boundary
+### C.3 Cumulative research questions
 
-The source is the August 31, 2026 discussion synthesis `Regular_MT-SP-LXX_Creation-to-Noah_Engine_Report_I_20260831.md`. Its original §§75–82 and final working formula set remain part of that dated research record. The revision routes that material as follows:
+Appendix C.1 gives the cumulative equations. The main synthesis contains the Regular formulas. Register §§D.43–D.44 distinguish the main LXX Lamech `182/753` reconstruction from the appendix-only LXX `777` and govern Terah, selected Regular Shem stations and cumulative weeks. File_18 controls the SP primary/lower Noah–Shem stations and ordinary cross-tradition Flood Gears.
 
-| Original material | Retained function |
-|---|---|
-| §74 cumulative preview | Appendix C.1; Actual week-head comparison and generated midpoint. |
-| §75 corrections | Appendix C.2 and the corrected equations at their point of use. |
-| §76 non-collapse rules | Current local state register and guards, with source-controller references. |
-| §§77–78 regular result and primary spine | Main comparative synthesis, preserving conditional compression and inherited source inputs. |
-| §79 geometric corroboration | Main hub comparison plus Appendix A square patterns; corroborative weight retained. |
-| §80 scale corroboration | Appendix B; decimal, `100×`, and `360:1` scales remain distinct. |
-| §81 anchor corroboration | Main anchored Exodus/Conquest applications; generated `1441` stays qualified. |
-| §82 and final restart formulas | Source archive; the unique cumulative equations remain in C.1 and the regular formulas in the main synthesis. |
-
-Later controls clarify the source states used in the revision: `State_Vocabulary_Register` §D.43 governs the common main LXX Lamech `182/753` reconstruction and appendix-only LXX `777`; §D.44 governs Terah state roles, selected regular Shem stations, and cumulative seven-year ontology. The September 18, 2026 File_18 amendment governs SP primary/lower Noah–Shem stations and ordinary cross-tradition Flood Gears. Its source header records outstanding central registration; this revision does not represent that registration as completed.
-
-The original §82 research programme is retained as historical scope:
+The cumulative questions include the following.
 
 1. The cumulative Shem 600 partition into 300+300.
 2. Cumulative Creation/Flood coordinates compared with the Regular 1250/650 manuscript field.
@@ -1128,18 +1138,10 @@ The original §82 research programme is retained as historical scope:
 6. Integration with Files 09/22/63/68/69/70 under each controller's authority.
 7. The source-bound objective of one master equation plus one Key-of-23 transformation.
 
-Historical research scope: The Regular result is the proposed base geometry for a cumulative continuation, which builds on that geometry without redefining it. Each system retains its distinct source data and modal states.
+The Regular result is the proposed base geometry for a cumulative continuation, which builds on that geometry without redefining it. Each system retains its distinct source data and modal states.
 
-The unresolved structural question is whether the cumulative systems can be expressed as a source-bound continuation of the same reduced comparison grammar. It is a research question, not a final master theorem. The original next-chat instructions are preserved as historical source material rather than issued as instructions in this edition.
+The unresolved structural question is whether the cumulative systems can be expressed as a source-bound continuation of the same reduced comparison grammar. It is a research question, not a final master theorem.
 
-## Revision Log
+## Scope of the argument
 
-October 7 2026 — First Final Repository edition, File_71, retaining the Report I study identity.
-
-- Authorization: explicit author instruction, “Make it final. Spot will add it to the website.”
-- Source basis: verified October 7 Report I revision; immediate pre-Finalization source SHA-256 `bb10b34c9fd7a421d771dd50a7199da639263c6e296fc8a5faba1fcf5f5259f2`.
-- Finalization: stable Repository identity, Final status, source/publication metadata, removal of temporary document-status wording, and this revision record. All 96 displayed mathematical blocks, all 21 tables' numerical data, and all six local guards are retained. Research hypotheses and interpretation ceilings remain unchanged.
-- Verification: the complete source-preservation/change-class review is retained as the trust basis; the Final file passes the exact arithmetic recheck and focused Finalization comparison. No full pressure-test certification is claimed.
-- Unresolved editorial decisions: none. Conditional compression, minimality, intentional architecture, and cumulative continuation remain qualified research questions.
-- Parent matters: existing caption-alignment recommendations and the File_18 September 18 SP central-registration debt remain with their owning controls. This Finalization introduces no new primary anchor or generic operator.
-- Cross-file installation: add File_71 to the raw-source index, Knowledge Catalog, and publication manifest; register its six local guards and source-owner boundaries in the State Vocabulary Register and Restart Capsule; preserve the change history. These additions are prepared for Spot and are not represented as installed here.
+At T+C the 1656 measures to Noah’s birth in LXX, the Flood in MT and Noah’s death in SP. The 1250 Creation and 650 Noah differences yield 950 and 300 by taking their mean and half-difference. The two mixed comparisons in §2.7 each give 598 and leave the matching 600 spans intact. Section 5.3 correctly limits the inference because translating every member by 25 preserves a difference by construction.

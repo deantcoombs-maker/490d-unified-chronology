@@ -1,23 +1,34 @@
 File: File_35
+
 Title: Secondary Solar Synchronization — The 17-Chain Subsystem, the Half-Step Expansion `$n+0.5$`, and the Geometric Unification of P17 and P34
-Status: Final; post-final pressure tested; Prime-Polarity Correction and P1–P100 polarity-date table integrated
-Publication-cleanup status: Public-clean Markdown source; archival amendment history routed to Repository_Change_Archive.
-Pressure-test status: Current; publication-clean verification complete; June 4 2026 final pressure test retained.
-Register Agreement status: Checked against State_Vocabulary_Register v1.17 and active companion controls; convergence / pointer update only; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries changed.
-Source-history status: `[ESTABLISHED] / [ARCHITECTURAL KERNEL]`; `[LOCKED]`; Version 2.0, finalized with Grand Sum Proof
-UUID: AXIOM_SOLAR_17
+
+Status: Final
+
+Edition: 15 December 2026 · Review 28a
+
 Primary domain: Prime; Calendar; Prophetic; Comparative; Theological; Deep Time
+
 Traditions: Prime-grid; MT / Exodus by dependency; Persian Restoration by dependency; SKL / Sumerian by `File_34` dependency
+
 Canonical source: Markdown
-Primary anchors: P2; P17; P34; P36; P51; P68; `6 BC`; `36 BC`; AD `25`; `17`; `17.5`; `34`; `34.5`; `35`; `36`; `68`; `69`; `2300`; `1150`; `3600`; `3360`; `3368`; `1440`; `1686 BC`; `536 BC`; `1716 BC`; AD `1685`; AD `1715`; AD `81025`; AD `81055`; `81026 BC`; `81056 BC`; `1661 BC`; `1700 BC`; `1936 BC`; `11`; `18041`; `18036`; `81041`; `81030`; `81036 BC`; `81066 BC`; `63000`; `80500`; `82800`
-Related files: `File_03`; `File_04`; `File_05`; `File_10`; `File_16`; `File_17`; `File_22`; `File_31`; `File_32`; `File_33`; `File_34`; `File_51a`; `File_54`; `490d Repository Style Guide v2.5`; `Restart Capsule v11.15`; `Project Procedures v3.2`
-Major operators: Near-Solar `69/68` gear; Prophetic Expansion `70/69`; Priestly / Key-of-23 expansion `25/23`; Half-Step modifier `n+0.5`; prime start value `Q`; positive-polarity base rail `B = Q − 5`; positive-polarity `M` rail `M = Q + 25`; P2 positive rail-window `6 BC / 36 BC`; P2 negative-polarity / signed A-space bridge `6 BC / AD 25`; P34-to-P2 prime-gap projection `81041 − 11 = 81030`; P34 negative-polarity AD pair generation; secondary Coordinate Mirror / Protocol 1 display where explicitly opened; secondary Mirror of negative-polarity AD dates; civil cross-axis span `BC + AD − 1`; same-side BC subtraction; Sanctuary cycle `2300`; Half-Sanctuary cycle `1150`; Sar `3600`; Prophetic Season offset `90`; local mirror residual component
-Major modal states: final source state; post-final pressure-test state; file identity state; source-history status state; Prime-Polarity Correction state; polarity-before-Mirror hierarchy state; P2 positive rail-window state; P2 negative-polarity / signed A-space bridge state; P34 positive-polarity date-output state; P34 negative-polarity AD date-output state; Mirror of negative-polarity dates state; Near-Solar exact gear state; Near-Solar approximation / cycle-lock state; Half-Step operator state; P34 Half-Step theorem state; P34 `Q/B/M` rail state; 17-chain prime-start geometry state; P17–P34 Sar bridge state; P17–P51 Priestly Step state; P51–P68 Prophetic Expansion state; P34 secondary Mirror Engine state; Base Mirror display state; Direct Mirror display state; P36 Creation Capstone span state; Joseph `−215` variant lock state; Joseph symbolic Mirror self-pair display state; Jacob P17 lock state; Grand Sum Proof state; local residual / non-Residue state; `File_34` Sumerian dependency state; theological synchronization state; Pass 4 argument-classification state retained; post-final pressure-test state
-Major claim-status labels: source-retained theorem-status label; source-title / local theorem language; author-corrected state logic; arithmetic fact; exact-ratio arithmetic fact; primary polarity-coordinate output; structural inference; dependency-controlled; secondary Mirror coordinate-completion; secondary Mirror corroboration; symbolic display / audit-controlled; theological note; providential synchronization; audit note
-Revision basis: 490d Repository Style Guide v2.5; Restart Capsule v11.15; State Vocabulary Register v1.17; Project Procedures v3.2; prior finalized source and listed dependencies; Repository_Change_Archive (non-controlling history).
-Current refresh note: Public-clean trust-status equalization aligns active control pointers to 490d Repository Style Guide v2.5, Restart Capsule v11.15, State_Vocabulary_Register v1.17, and Project Procedures v3.2. Register Agreement status is recorded in the header; no arithmetic, anchors, modal states, node-classes, operators, sign conventions, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed. Detailed pass logs, pressure-test records where applicable, pointer-refresh history, and replacement-workflow notes are preserved in Repository_Change_Archive.
+
+Revision basis: Repository_Change_Archive · File_35
 
 # File_35 — Secondary Solar Synchronization
+
+**Reading the study.** Sections 2–6 propose that applying half a unit to P17 and P34 before expansion relates the 63000 gap between their prime starts to the 80500 span ending at 536 BC.
+
+In §§2 and 4A, P34 remains the integer ordinal 34. Its starting prime 81041 supplies 81036 and 81066 BC and AD 81025 and 81055. The half-step acts on the multiplier 34.5 before the expansion. Nisan is the default unless the passage names another setting.
+
+> **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
+> **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
+> **Regular MT.** With 430 years in Egypt, Terah +60 OFF and second Cainan OFF, the G1/G2/G3 Flood starts are 2456/2458/2460 BC. Arphaxad stays at 2456 BC. Use the Regular Gears for Noah and Shem alone. Moving to a matched Flood row differs from changing Shem’s reference at a held Flood.  
+> **Shem’s 100.** Hold G2 Noah at 3058 and the G2 Flood at 2458 BC. Shem’s G2 birth reference (2558 BC) gives age 100 at the Flood and 102 at Arphaxad’s birth. His G1 elected station (2556 BC) gives 98 and 100 respectively. One man, two reckonings. From Noah to Arphaxad, 500 + 102 = 502 + 100 = 602.  
+> **Regular SP, native G2.** At the Flood opening (2893 BC) Noah is 600 reckoned from 3493 BC, or in his 600th year (599+) reckoned from 3492 BC. Count the distinction once per path. Only Noah and Shem have the one-year companion. The Flood closes in 2892 BC (File_18 §3.1).  
+> **Cumulative.** Carry the chosen position once through linked lifetimes, back to Adam and forward to Moses. Aaron’s 123 and Moses’ 120 supply the middle three in 2 + 3 + 2 = 7 years. Use 2 + 3.5 + 2 = 7.5 only for the explicit phase comparison. Never add two years per patriarch.  
+> **Scale.** In the MT, ±2 years at 360 days per year give ±720 **days**. Under the day-for-year comparison, the Sumerian King List (SKL) positions are −720, 0, +720 **years** about the primary. Each ruler’s local ±2 is separate. Keep any optional +30 distinct. The biblical three years do not transfer to the SKL. Choose the source positions before rounding (Files 78–79).
+
+In Regular chronology the author considers backward propagation likely intended. Use it only in a named side comparison such as Kenan and second Cainan (File_11 §4). The ordinary Year 6 openings at 4116 BC and 3901 BC already occupy the proposed earlier positions.
 
 ## Related Repository Files
 
@@ -31,7 +42,7 @@ Current refresh note: Public-clean trust-status equalization aligns active contr
 | `File_17` | Controls Prophetic Time Span Anatomy, including `2300`, `1150`, `1440`, `70/69`, `25/23`, prophetic `360`, and component-status restraint. |
 | `File_22` | Controls cumulative MT harmonic language and Jacob cumulative-death comparison context where `1936 BC` is used by dependency. |
 | `File_31` | Foundational companion for geometric / solar / theological synchronization language by dependency; it does not supply this file's Half-Step arithmetic. |
-| `File_32` | Controls Prime Quadruple scaffold vocabulary, prime start `Q`, positive rails-space `B/M`, P2 A-space bridge, Coordinate Mirror / Protocol 1, prime-space cross-polarity, and Prime–Civil Interface vocabulary. This correction pass records an upstream correction: positive and negative polarity date outputs are primary, while Mirror is secondary. |
+| `File_32` | Controls Prime Quadruple scaffold vocabulary, prime start `Q`, positive rails-space `B/M`, P2 A-space bridge, Coordinate Mirror / Protocol 1, prime-space cross-polarity, and Prime–Civil Interface vocabulary. Positive and negative polarity date outputs are primary, while Mirror is secondary. |
 | `File_33` | Controls Ordinal Lock / Ordinal Authentication vocabulary and inherited source `Mirror Date` / `M` rail alias handling. Its P23 / P34 rows require follow-up alignment with the corrected polarity-before-Mirror hierarchy; `File_35` opens the later Half-Step operator rather than importing File_33's full ordinal-authentication proof burden. |
 | `File_34` | Controls Sumerian / SKL / Berossus dependency language where `1440`, Restoration `536 BC`, Sumerian anchors, or Sanctuary-cycle deep-time links are invoked. |
 | `File_51a` | Provides pass-structure, state-register, File map, Machine Guard, and Rounded Scaffold non-retrojection precedent. |
@@ -40,8 +51,7 @@ Current refresh note: Public-clean trust-status equalization aligns active contr
 Dependency note:
 `File_35` may state the local P17/P34 Half-Step, Near-Solar, Sanctuary-cycle, polarity-coordinate, secondary Mirror Engine, Joseph, Jacob, and Grand Sum displays needed for its own argument. It does not replace `File_32` for the full Prime–Civil Interface, `File_33` for Ordinal Authentication, `File_34` for full SKL / Berossus derivation, `File_16` for the `1876 BC` Nexus and `1661 BC` variant field, or `File_17` for prophetic span-component grammar.
 
-Prime-polarity correction dependency note:
-The author has identified an upstream state error in the current File_32 / File_33 Prime–Civil Interface: the positive P2 rail-window is `6 BC / 36 BC`, while `AD 25` belongs to the negative-polarity / signed A-space bridge, not to the ordinary positive `M` rail. This correction pass uses that author-supplied state correction only where needed for `File_35` and records broader File_32 / File_33 repairs under Recommended cross-file updates.
+Files 32 and 33 distinguish the positive P2 rail-window `6 BC / 36 BC` from the negative-polarity signed A-space bridge `6 BC / AD 25`.
 
 ## 0. File-function
 
@@ -59,24 +69,21 @@ The file's core function is to show how the P17/P34 17-chain uses the Half-Step 
 | Patriarchal locks | Relates Joseph under the `−215 / 1661 BC` Entry state and Jacob through the P17 Half-Step target. |
 | Grand Sum Proof | States the source identity `63000 + 17500 = 80500 = 35 × 2300`. |
 
-Pass-state note:
-Pass 1 normalized structure and terminology. Pass 2 classified active modal states, node-classes, Mirror namespaces, rail states, operator boundaries, dependency states, and non-collapse controls. Pass 3 verified visible arithmetic under those already-classified states and operators. Pass 4 classified argument weight and claim-status. The Prime-Polarity Correction Integration Pass added the author-supplied correction that positive-polarity and negative-polarity date outputs are primary, while Coordinate Mirror is a secondary counterpart display. The P1–P100 table insertion added the polarity-date reference table with Mirror excluded. The Author-Decision Integration Pass resolved the remaining File_35-local audit items without changing arithmetic. The Finalization Pass marks the file Final. The Post-final Pressure Test is complete and recorded in §16.
-
 Source-history note:
-The source labels `[ESTABLISHED]`, `[ARCHITECTURAL KERNEL]`, `[LOCKED]`, `Version 2.0`, `Finalized with Grand Sum Proof`, and `[VERSION 2.0 – CONFIRMED]` are retained as source-history / theorem-status labels. They are retained as source-history labels and do not replace the current status field, which now marks this source as Final and post-final pressure tested.
+The source labels `[ESTABLISHED]`, `[ARCHITECTURAL KERNEL]`, `[LOCKED]`, `Version 2.0`, `Finalized with Grand Sum Proof`, and `[VERSION 2.0 – CONFIRMED]` are retained as source-history / theorem-status labels.
 
 Argument-control note:
 The file's argument now uses a polarity-before-Mirror hierarchy. Positive-polarity and negative-polarity date outputs carry the Prime–Civil Interface layer where that layer is opened. Arithmetic facts carry verified calculations. Structural inferences explain how the checked spans and ratios interlock. Coordinate Mirror supplies secondary counterpart displays or corroboration after a civil coordinate has already been generated. Dependency-controlled claims remain governed by their controlling files. Theological terms such as Divine Time, Cosmic Time, Sanctuary Time, and Architectural Verdict are preserved as theological note / providential synchronization language, not as substitutes for arithmetic proof.
 
 Arithmetic-control note:
-Pass 3 checked the visible formulas, span calculations, exact-ratio conversions, and civil cross-axis displays already present in the file. This correction pass adds the P34-to-P2 gap calculation `81041 − 11 = 81030`, the P34 negative-polarity AD pair `AD 81025 / AD 81055`, and the secondary Mirror counterparts `81026 BC / 81056 BC`. It does not recompute the prime-quadruple sequence, rederive `File_34`, open P36 prime-start data, alter the Half-Step operator, or resolve symbolic Mirror displays by author decision.
+The ledger covers the visible formulas, span calculations, exact-ratio conversions, and civil cross-axis displays already present in the file. It includes the P34-to-P2 gap `81041 − 11 = 81030`, the P34 negative-polarity AD pair `AD 81025 / AD 81055`, and the secondary Mirror counterparts `81026 BC / 81056 BC`. It does not recompute the prime-quadruple sequence, rederive `File_34`, open P36 prime-start data, alter the Half-Step operator, or resolve symbolic Mirror displays by author decision.
 
 Modal-state rule:
 A shared date-label, number, prime ordinal, span, Mirror term, theological phrase, or harmonic value does not create identity unless state, node-class, tradition, and operator agree.
 
 ### 0.1 Working state register
 
-The following states are active in `File_35`. They are simultaneous, non-competing states unless a local section explicitly narrows the working state. Passes 2–4 remain the base for modal-state, arithmetic, and argument classification. The correction and finalization passes add the polarity-before-Mirror hierarchy and the P34 negative-polarity / signed A-space coordinate state without treating Mirror as the primary proof layer.
+The following states are active in `File_35`. They are simultaneous, non-competing states unless a local section explicitly narrows the working state. Polarity precedes Mirror. For P34 this includes the negative-polarity / signed A-space coordinate state.
 
 | State | Primary values / forms | Node-class / function | Handling in `File_35` |
 |---|---:|---|---|
@@ -115,7 +122,7 @@ The following states are active in `File_35`. They are simultaneous, non-competi
 
 | Section | Function | Active state / operator |
 |---|---|---|
-| §0 | File-function, dependencies, state register, node-class register, Mirror namespace register, Machine Guards, claim-status controls, and final-source controls | file-level state controls; Prime–Mirror namespace; polarity-before-Mirror hierarchy; post-final pressure-test status |
+| §0 | File-function, dependencies, state register, node-class register, Mirror namespace register, Machine Guards, claim-status controls, and final-source controls | file-level state controls; Prime–Mirror namespace; polarity-before-Mirror hierarchy |
 | §1 | Near-Solar Gear and Half-Step Axiom | Near-Solar exact gear state; Solar / Julian approximation state; `n+0.5`; verified with precision audit |
 | §2 | P34 Half-Step theorem and chronological map | P34 `Q/B/M`; `34.5 × 70/69 = 35`; `2300`; `1150`; same-side BC subtraction; verified exact |
 | §3 | P17 to P68 17-chain geometry | prime start-value geometry; Half-Step divisors; Sar `3600`; Priestly `3360/3368`; Prophetic Season `90`; `1440` by dependency; verified exact where local |
@@ -123,13 +130,11 @@ The following states are active in `File_35`. They are simultaneous, non-competi
 | §4 | P34 secondary Mirror Engine and P36 capstone generation | source `M`-rail target; Base Mirror; Direct Mirror; civil span `BC + AD − 1`; local residual component; verified exact where local; Mirror secondary |
 | §5 | Joseph and Jacob patriarchal locks | `−215 / 1661 BC`; Joseph symbolic Mirror self-pair display; P17 base `18036`; `25/23`; verified exact except inherited Joseph civil-span display |
 | §6 | Grand Unification / Grand Sum Proof | arithmetic identity; structural synthesis; theological note / providential synchronization |
-| §7 | Source-history end marker | source provenance and prime-series placement |
-| §8 | Pass 3 arithmetic ledger retained | visible arithmetic verification and audit-controlled displays retained as arithmetic base |
-| §9 | Pass 4 argument-control ledger | claim-status and evidential-burden classification |
+| §7 | Prime series | Relationship to Files 31 and 32 |
+| §8 | Arithmetic ledger | visible arithmetic verification and audit-controlled displays retained as arithmetic base |
+| §9 | Argument-control ledger | claim-status and evidential-burden classification |
 | §10 | Final audit notes | resolved audit notes and non-blocking dependency notes after Author-Decision Integration |
-| §11 | Remaining issues | no unresolved File_35-local blocker; cross-file updates retained |
-| §12 | Recommended cross-file updates | glossary, Prime–Civil Interface, and dependency-routing recommendations |
-| Revision and archive note | Public-clean archive-routing statement | archive routing; final status preserved |
+| §11 | Remaining issues | Limits on use of other branches |
 
 ### 0.3 Node-class register
 
@@ -175,7 +180,7 @@ The following states are active in `File_35`. They are simultaneous, non-competi
 | Base Mirror display AD `1685` | secondary Coordinate Mirror / Protocol 1 display | associated with base-side `1686 BC` target | Classified as secondary Mirror coordinate-completion inside the local P34 Mirror Engine. |
 | Direct Mirror display AD `1715` | secondary Coordinate Mirror / Protocol 1 display | associated with `1716 BC` `M`-rail target | Classified as secondary Mirror coordinate-completion inside the local P34 Mirror Engine. |
 | Civil cross-axis span | elapsed span across BC/AD axis | `BC + AD − 1` | Used where spans such as `1716 BC → AD 1685` or `1716 BC → AD 1715` are stated. |
-| Joseph `1700 BC ↔ AD 1700` | source-labeled symbolic Mirror self-pair display | audit-controlled, non-promoted display | Pass 3 verifies that ordinary civil span is `3399`; preserve the inherited `3400` as a resolved symbolic source display, not an exact civil-span identity. |
+| Joseph `1700 BC ↔ AD 1700` | source-labeled symbolic Mirror self-pair display | audit-controlled, non-promoted display | The ledger verifies that ordinary civil span is `3399`; preserve the inherited `3400` as a resolved symbolic source display, not an exact civil-span identity. |
 | Prime-space cross-polarity | File_32 prime-grid namespace | signed reversed prime-lattice pairing | Corrected by author-supplied state logic: not a civil date by itself, but it can yield AD-side dates when the signed-polarity / A-space rendering state is explicitly opened. |
 | Rounded / mod-10 display | dependency-controlled display state | not active unless explicitly opened | Not active in this file's main argument. |
 | Formal Residue Protocol | repository residue namespace | not opened | `3450` remains local residual component only. |
@@ -183,7 +188,7 @@ The following states are active in `File_35`. They are simultaneous, non-competi
 ### 0.5 Machine Guards
 
 Machine Guard [PRIME-POLARITY CORRECTION BOUNDARY]:
-The Prime-Polarity Correction Integration Pass added the author-supplied polarity correction to `File_35` before finalization. The correction adds polarity states, Machine Guards, arithmetic checks, audit notes, and cross-file update recommendations. It does not authorize silent retrojection into `File_32` or `File_33`; those files require their own correction passes.
+Apply the author’s polarity distinction within `File_35`. For the relevant controls in `File_32` and `File_33`, use their own definitions.
 
 Machine Guard [HALF-STEP OPERATOR]:
 The Half-Step values `34.5`, `17.5`, and `52.5` are functional mathematical modifiers, not prime-array indices. When executing programmatic loops over Prime Ordinals, do not query the array at a float index such as `34.5`. Apply a `+0.5` modifier to the integer ordinal before executing the stated expansion operator.
@@ -213,7 +218,7 @@ Machine Guard [P36 CAPSTONE SPAN]:
 The P36 claim in this file is classified as a generated Creation Capstone span from `36 × 2300` and `72 × 1150`. Do not query or import P36 prime-start data unless a later section explicitly opens a P36 prime-start state.
 
 Machine Guard [JOSEPH SYMBOLIC MIRROR DISPLAY]:
-The source display `1700 BC ↔ AD 1700 = 3400 years` is retained as a symbolic Mirror self-pair display after Pass 3 arithmetic audit and Author-Decision Integration. Do not use it as an exact civil cross-axis span unless a later file explicitly opens a non-civil counting state.
+The source display `1700 BC ↔ AD 1700 = 3400 years` is retained as a symbolic Mirror self-pair display. Do not use it as an exact civil cross-axis span unless a later file explicitly opens a non-civil counting state.
 
 Machine Guard [LOCAL RESIDUAL / NON-RESIDUE]:
 The `3450` component in the P34 → P36 engine is retained as a local mirror residual component. Do not invoke the formal Residue Protocol unless a later pass explicitly opens physical residue, conceptual residual-display, or residual day-year logic.
@@ -226,13 +231,13 @@ The `1440` Sumerian-to-Exodus bridge and the Restoration target at `536 BC` may 
 
 ### 0.6 Claim-status control
 
-The following claim-status categories are active in `File_35` after the Prime-Polarity Correction Integration Pass.
+The following claim-status categories are active in `File_35`.
 
 | Claim-status | Function in `File_35` |
 |---|---|
 | Source-retained theorem-status label | Preserves source labels such as `[ESTABLISHED]`, `[LOCKED]`, `Theorem`, `Final Proof`, and `Grand Sum Proof` without converting them into current Final or pressure-tested status. |
 | Source-title / local theorem language | Preserves source theorem framing while keeping the arithmetic and argument burden explicit. |
-| Arithmetic fact | Verified formulas, products, quotients, factorization, and same-side or cross-axis spans from Pass 3. |
+| Arithmetic fact | Verified formulas, products, quotients, factorization, and same-side or cross-axis spans. |
 | Exact-ratio arithmetic fact | Exact `70/69` and `25/23` transformations where the visible calculation verifies. |
 | Structural inference | The claim that verified values interlock into the P17/P34 Half-Step subsystem, Near-Solar gear, Sar bridge, polarity-coordinate layer, secondary Mirror Engine, or Grand Sum synthesis. |
 | Secondary Mirror coordinate-completion | AD-side or BC-side counterpart displays that complete a generated civil coordinate without replacing positive or negative polarity-date generation. |
@@ -249,12 +254,10 @@ Arithmetic facts and exact-ratio arithmetic facts carry the calculation burden. 
 
 ### 0.7 Raw-source second-look result
 
-The original raw `File_35` was rechecked during this correction pass.
-
-| Raw-source area | Second-look result | Correction-pass handling |
+| Raw-source area | Second-look result | Handling |
 |---|---|---|
 | P34 Base Date / source Mirror Date | Source gives `81036 BC / 81066 BC` | Retained as the positive-polarity P34 `B/M` rail pair. |
-| P34 Half-Step theorem | Source uses `34.5 × 2300 = 79350` and `35 × 2300 = 80500` | No change. Arithmetic remains as verified in Pass 3. |
+| P34 Half-Step theorem | Source uses `34.5 × 2300 = 79350` and `35 × 2300 = 80500` | Both calculations check. |
 | P34 Mirror Engine | Source uses `1716 BC`, AD `1685`, AD `1715`, `3400`, `3430`, `3450`, and `82800` | Retained, but Mirror is explicitly secondary agreement rather than the primary Prime–Civil Interface. |
 | Negative-prime / signed A-space branch | Not explicitly opened in the raw source | Added by author correction as a missing primary polarity-coordinate state. |
 | Grand Sum Proof | Source uses `63000 + 17500 = 80500` | No change. The identity remains the strongest local synthesis. |
@@ -268,7 +271,7 @@ Active state:
 Near-Solar exact gear state; Near-Solar approximation / cycle-lock state; Prophetic Year `360`; Half-Step axiom state.
 
 State-control note:
-The executable operator in this section is the `69/68` gear. Pass 3 verifies the exact gear value and the Julian-cycle `3`-day difference, while preserving the source decimal display as precision-audit controlled.
+The executable operator in this section is the `69/68` gear. The ledger verifies the exact gear value and the Julian-cycle `3`-day difference, while preserving the source decimal display as precision-audit controlled.
 
 Claim-status note:
 The `69/68` calculation is an arithmetic fact. The solar / Julian comparison is a structural inference from an approximate calendar comparison. The Half-Step Axiom remains source-title / local axiom language for the subsystem, not a prime-array indexing rule.
@@ -287,7 +290,7 @@ Executable gear:
 Solar derivation:
 
 $$
-(69 \div 68) \times 360 = \mathbf{365.2941175 \text{ days}}
+(69 \div 68) \times 360 \approx \mathbf{365.2941175 \text{ days}}
 $$
 
 Observation:
@@ -443,7 +446,7 @@ $$
 $$
 
 Claim-status note:
-`3368` is the exact quotient and `3360` is the Priestly Decade comparison value. Pass 4 classifies this as near-Priestly Decade adjacency, not exact Priestly Decade identity.
+`3368` is the exact quotient and `3360` is the Priestly Decade comparison value. This study classifies this as near-Priestly Decade adjacency, not exact Priestly Decade identity.
 
 ### 3.3 P51 to P68 — The Prophetic Expansion
 
@@ -476,13 +479,13 @@ Active state:
 Prime-Polarity Correction state; polarity-before-Mirror hierarchy; P2 positive rail-window; P2 negative-polarity / signed A-space bridge; P34 positive-polarity date-output state; P34 negative-polarity AD date-output state; Mirror of negative-polarity dates state.
 
 State-control note:
-This section integrates the author-supplied correction discovered after Pass 4. The positive and negative polarity date outputs are primary. Coordinate Mirror is secondary agreement applied to a generated civil coordinate. The correction does not erase the source P34 positive `B/M` rail pair. It restores the missing negative-polarity / signed A-space P34 pair and prevents `AD 25` from being misread as the ordinary positive P2 `M` rail.
+This section integrates the author-supplied correction discovered. The positive and negative polarity date outputs are primary. Coordinate Mirror is secondary agreement applied to a generated civil coordinate. The correction does not erase the source P34 positive `B/M` rail pair. It restores the missing negative-polarity / signed A-space P34 pair and prevents `AD 25` from being misread as the ordinary positive P2 `M` rail.
 
 Raw-source review note:
 The original raw `File_35` opens P34 through Base Date `81036 BC`, source Mirror Date `81066 BC`, the Half-Step span `79350`, and the Mirror Engine. It does not explicitly open the negative-prime / signed A-space branch. The error therefore entered through the inherited File_32 / File_33 Prime–Civil Interface assumptions, not through a failed local P34 Half-Step multiplication.
 
 Claim-status note:
-The polarity-coordinate calculations below are arithmetic facts once the author-corrected polarity state is opened. The claim that positive and negative polarity outputs are primary is author-corrected state logic for this pass. Mirror counterparts are secondary Mirror coordinate-completion.
+The polarity-coordinate calculations below are arithmetic facts once the author-corrected polarity state is opened. The claim that positive and negative polarity outputs are primary is author-corrected state logic in this study. Mirror counterparts are secondary Mirror coordinate-completion.
 
 ### 4A.1 Corrected P2 baseline
 
@@ -583,7 +586,7 @@ The Mirror of negative-polarity dates is allowed because the negative-polarity A
 | Mirror of positive Half-Step targets | `1686 BC → AD 1685`; `1716 BC → AD 1715` | secondary Mirror agreement inside the local P34 Mirror Engine |
 
 Machine Guard [NEGATIVE-POLARITY HALF-STEP NON-IMPORT]:
-This correction pass registers the P34 negative-polarity date-output pair and its secondary Mirror counterparts. It does not yet apply the P34 Half-Step span `79350` to the negative-polarity AD pair as a new theorem. If the author later wants a negative-polarity Half-Step expansion, that branch should be opened in a separate bounded pass with explicit operator and claim-status labels.
+This section records the P34 negative-polarity date-output pair and its secondary Mirror counterparts. It does not yet apply the P34 Half-Step span `79350` to the negative-polarity AD pair as a new theorem. If the author later wants a negative-polarity Half-Step expansion, that branch should be opened in a separate bounded pass with explicit operator and claim-status labels.
 
 ### 4A.6 P1–P100 polarity-date reference table — Mirror excluded
 
@@ -712,7 +715,7 @@ State-control note:
 The source `Mirror Target` at `1716 BC` is classified as an `M`-rail target generated from the source P34 positive `M` rail. AD `1685` and AD `1715` are separate AD-side Mirror display states. Under the corrected hierarchy, these Mirror displays are secondary agreement, not the primary generator of P34 date outputs. The elapsed spans use the civil cross-axis operator `BC + AD − 1`.
 
 Claim-status note:
-The `1716 BC`, `3400`, `3430`, `3450`, and `82800` calculations are arithmetic facts where verified in Pass 3. The AD-side displays are secondary Mirror coordinate-completion inside the local P34 Mirror Engine. The P34 → P36 claim is structural inference / local theorem language, not a P36 prime-start lookup.
+The `1716 BC`, `3400`, `3430`, `3450`, and `82800` calculations are arithmetic facts where verified. The AD-side displays are secondary Mirror coordinate-completion inside the local P34 Mirror Engine. The P34 → P36 claim is structural inference / local theorem language, not a P36 prime-start lookup.
 
 Source theorem / local theorem language:
 P34 is not an isolated prime. The source presents it as the Fractal Generator for the P36 Creation Capstone through the Mirror Engine. Under the corrected hierarchy, the Mirror Engine is secondary agreement built on the primary polarity-coordinate layer.
@@ -872,7 +875,9 @@ Claim-status note:
 `1936 BC` is source-linked to Jacob's 70th Year in the Regular state and Jacob's Death in the Cumulative state. The P17 calculation is an arithmetic fact; the Jacob identification is dependency-controlled structural inference.
 
 State-control note:
-Pass 4 preserves these as two dependency-controlled Jacob node-classes sharing one date-label. The Regular Jacob 70th Year and the cumulative Jacob Death comparison state must not be collapsed.
+This study preserves these as two dependency-controlled Jacob node-classes sharing one date-label. The Regular Jacob 70th Year and the cumulative Jacob Death comparison state must not be collapsed.
+
+The Regular comparison counts 70 years from 2006 BC. On the Cumulative side the whole-year Aaron position is 1933 + 3 = 1936 BC at the opening of Levi’s life. The phase comparison uses 1936.5 BC.
 
 ## 6. The Grand Unification: P17 + Gap = P34
 
@@ -880,7 +885,7 @@ Active state:
 Grand Sum Proof; P17/P34 synthesis; Prophetic / Priestly expansion by dependency; theological synchronization state.
 
 State-control note:
-The Grand Sum Proof is preserved as the local synthesis state. The Architectural Verdict uses theological / providential synchronization language and is classified in Pass 4 as theological note / providential synchronization rather than arithmetic proof by itself.
+The Grand Sum Proof is preserved as the local synthesis state. The Architectural Verdict uses theological / providential synchronization language and is classified as theological note / providential synchronization rather than arithmetic proof by itself.
 
 Claim-status note:
 The Grand Sum identity is an arithmetic fact. The claim that P17 and P34 are geometrically unified is structural inference. The Divine Time / Cosmic Time / Sanctuary Time language in the verdict is theological interpretation of the checked structure.
@@ -919,25 +924,19 @@ The 17-chain is a single geometric object using the divisor `17.5` to unify Cosm
 Claim-status classification:
 This verdict is retained as theological note / providential synchronization grounded in the checked Grand Sum identity and the preceding structural inferences. It is not treated as a separate arithmetic proof.
 
-## 7. Source-history end marker
+## 7. Prime series
 
-Source end marker retained:
+File_31 provides the foundation for the prime series that includes File_32 and File_35.
 
-```markdown
-[END OF FILE 35] [VERSION 2.0 – CONFIRMED] [UUID: AXIOM_SOLAR_17]
-```
+## 8. Arithmetic ledger
 
-Source placement note:
-The source states that `File_35` is part of a prime-file series with `File_31` and `File_32`, and that `File_31` is foundational.
-
-## 8. Pass 3 arithmetic ledger retained
 
 Arithmetic-control note:
-This ledger is retained from Pass 3 as the arithmetic base for Pass 4. It checks visible calculations under the states and operators classified in Pass 2. Pass 4 does not recompute the prime sequence itself, rederive `File_34`, import P36 prime-start data, or resolve source symbolic-display states.
+The ledger checks visible calculations under the stated operators. Its scope excludes recomputing the prime sequence, rederiving `File_34`, importing P36 prime-start data and resolving source symbolic-display states.
 
 ### 8.1 Near-Solar gear
 
-| Display | Check | Pass 3 result |
+| Display | Check | Result |
 |---|---:|---|
 | `69 ÷ 68` | `69 ÷ 68 = 1.014705882352941...` | verified exact quotient |
 | `(69 ÷ 68) × 360` | `6210 ÷ 17 = 365.294117647058...` | verified; source `365.2941175` retained as close display, not full exact expansion |
@@ -950,7 +949,7 @@ The exact gear value is `365.294117647058...`. The inherited source display `365
 
 ### 8.2 P34 Half-Step theorem
 
-| Display | Check | Pass 3 result |
+| Display | Check | Result |
 |---|---:|---|
 | `34 = 17 × 2` | `17 × 2 = 34` | verified |
 | `34.5 = 69 ÷ 2` | `69 ÷ 2 = 34.5` | verified |
@@ -967,7 +966,7 @@ The P34 Half-Step expansion arithmetic checks exactly under the stated Half-Step
 
 ### 8.3 Bondage-hinge spans
 
-| Display | Check | Pass 3 result |
+| Display | Check | Result |
 |---|---:|---|
 | `1686 BC` after Entry | `1876 − 1686 = 190` | verified if Entry is `1876 BC` by dependency |
 | `1686 BC` before Exodus | `1686 − 1446 = 240` | verified if Exodus is `1446 BC` by dependency |
@@ -979,7 +978,7 @@ The two source spans `190` and `240` check, but they do not make `1686 BC` the l
 
 ### 8.4 17-chain prime-start geometry
 
-| Display | Check | Pass 3 result |
+| Display | Check | Result |
 |---|---:|---|
 | P17 → P34 gap | `81041 − 18041 = 63000` | verified |
 | Sar bridge quotient | `63000 ÷ 17.5 = 3600` | verified exact |
@@ -1012,7 +1011,7 @@ The corrected P34 polarity-coordinate layer preserves the source positive rail p
 
 ### 8.5 P34 Mirror Engine and P36 capstone
 
-| Display | Check | Pass 3 result |
+| Display | Check | Result |
 |---|---:|---|
 | P34 `M`-rail target | `81066 − 79350 = 1716` | verified same-side BC subtraction |
 | Base Mirror civil span | `1716 + 1685 − 1 = 3400` | verified under civil cross-axis span |
@@ -1026,11 +1025,11 @@ The corrected P34 polarity-coordinate layer preserves the source positive rail p
 | P36 Half-Sanctuary form | `72 × 1150 = 82800` | verified |
 
 Arithmetic note:
-The P34 → P36 visible arithmetic checks exactly. The `3450` value remains a local residual component / non-Residue state; this pass does not open formal Residue Protocol.
+The P34 → P36 visible arithmetic checks exactly. The `3450` value remains a local residual component / non-Residue state; this argument does not open formal Residue Protocol.
 
 ### 8.6 Joseph and Jacob locks
 
-| Display | Check | Pass 3 result |
+| Display | Check | Result |
 |---|---:|---|
 | Joseph birth under `−215` state | `1661 + 39 = 1700` | verified under BC reverse-time biography convention |
 | Joseph `17 × 100` display | `17 × 100 = 1700` | verified |
@@ -1045,7 +1044,7 @@ The Joseph birth calculation and `17 × 100` display check. The inherited displa
 
 ### 8.7 Grand Sum Proof
 
-| Display | Check | Pass 3 result |
+| Display | Check | Result |
 |---|---:|---|
 | Gap component | `17.5 × 3600 = 63000` | verified |
 | P17 expansion component | `16100 × 25/23 = 17500` | verified exact |
@@ -1059,14 +1058,15 @@ $$
 63000 + 17500 = 80500 = 35 \times 2300
 $$
 
-Pass 4 classifies this identity as the core local arithmetic fact supporting structural inference. The theological synchronization language that follows is preserved as theological note / providential synchronization.
+This study classifies this identity as the core local arithmetic fact supporting structural inference. The theological synchronization language that follows is preserved as theological note / providential synchronization.
 
-## 9. Pass 4 argument-control ledger
+## 9. Argument-control ledger
+
 
 Argument-control note:
 This ledger classifies the evidential role of the checked calculations after the polarity correction. It does not change the Half-Step arithmetic, Sanctuary-cycle arithmetic, Joseph/Jacob dependency anchors, or theological claims. It changes the Prime–Civil Interface hierarchy by author correction: polarity-date outputs are primary; Mirror is secondary.
 
-| Argument unit | Arithmetic / source base | Pass 4 claim-status classification | Burden-control result |
+| Argument unit | Arithmetic / source base | Claim-status classification | Burden-control result |
 |---|---|---|---|
 | Near-Solar gear | `69/68`; `(69 ÷ 68) × 360`; Julian comparison `365.25` | arithmetic fact for exact gear; structural inference for solar approximation | Supports Secondary Solar Synchronization language without converting `365.2941175` into a Solar-year identity. |
 | Half-Step Axiom | `n+0.5`; `34.5`; `17.5`; exact expansion `34.5 × 70/69 = 35` | source-title / local axiom language; structural inference | Controls `File_35` only where Half-Step logic is explicitly opened; it is not retrojected into `File_32` or `File_33` as their ordinary operator. |
@@ -1086,8 +1086,7 @@ This ledger classifies the evidential role of the checked calculations after the
 | Architectural Verdict | Divine Time; Cosmic Time; Sanctuary Time; Restoration path | theological note; providential synchronization | Preserve the theological meaning as interpretive synthesis grounded in checked arithmetic and structural inference. Do not use it as independent arithmetic proof. |
 | LXX / Smith source-control | no material LXX Genesis 5 / 11 chronology active in local argument | inactive / not opened | Smith source-control remains inactive unless a later pass materially opens LXX Genesis chronology. |
 
-Correction-pass result:
-`File_35` has a coherent argument stack after the polarity correction: exact arithmetic supports local structural inference; primary positive and negative polarity-coordinate outputs control the Prime–Civil Interface where opened; secondary Mirror coordinate-completion supports the P34 Mirror Engine and the negative-polarity counterpart display; dependency-controlled claims remain routed to their controlling files; theological language is preserved as theological note / providential synchronization. The Author-Decision Integration Pass resolves the two original File_35-local audit items: `1686 BC` remains a source-labeled Midpoint of Bondage / bondage-hinge label, not a literal midpoint claim; Joseph `1700 BC ↔ AD 1700 = 3400` remains a symbolic Mirror self-pair display, not exact civil-span arithmetic.
+`File_35` has a coherent argument stack after the polarity correction: exact arithmetic supports local structural inference; primary positive and negative polarity-coordinate outputs control the Prime–Civil Interface where opened; secondary Mirror coordinate-completion supports the P34 Mirror Engine and the negative-polarity counterpart display; dependency-controlled claims remain routed to their controlling files; theological language is preserved as theological note / providential synchronization. Two distinctions apply. `1686 BC` remains a source-labeled Midpoint of Bondage / bondage-hinge label, not a literal midpoint claim; Joseph `1700 BC ↔ AD 1700 = 3400` remains a symbolic Mirror self-pair display, not exact civil-span arithmetic.
 
 ## 10. Final audit notes
 
@@ -1104,7 +1103,7 @@ Audit note 4 — source `Mirror Date` and `M` rail:
 Final handling: source `Mirror Date` remains positive-polarity `M` rail / apparent rail, not Coordinate Mirror / Protocol 1.
 
 Audit note 4A — File_32 / File_33 upstream polarity correction:
-Final handling: `File_35` records the correction locally and recommends upstream correction for `File_32` and `File_33`. The positive P2 rail-window is `6 BC / 36 BC`; `6 BC / AD 25` is the negative-polarity / signed A-space bridge.
+Files 32 and 33 distinguish the positive P2 rail-window `6 BC / 36 BC` from the negative-polarity signed A-space bridge `6 BC / AD 25`.
 
 Audit note 4B — P34 negative-polarity date output:
 Final handling: AD `81025` / AD `81055` is retained as the primary P34 negative-polarity / signed A-space date-output pair. It is not Coordinate Mirror and not the positive P34 `B/M` rail pair.
@@ -1138,46 +1137,12 @@ Final handling: Smith source-control remains inactive because local `File_35` do
 
 ## 11. Remaining issues
 
-No unresolved issue remains blocking `File_35` finalization.
-
-The following items remain as cross-file or future-branch notes only.
-
 | Item | Final handling in `File_35` | Future handling |
 |---|---|---|
-| File_32 / File_33 upstream polarity correction | Recorded locally as a dependency correction note | Apply in dedicated File_32 and File_33 correction passes. |
 | Negative-polarity Half-Step branch | Not opened | Separate bounded pass only if requested. |
 | P36 prime-start node | Not opened | Separate bounded pass only if P36 prime-start logic is requested. |
 | Formal Residue Protocol | Not opened | Reopen only if a future section explicitly invokes formal Residue Protocol. |
 | LXX / Smith source-control | Inactive | Activate only if LXX Genesis chronology becomes material. |
-| P1–P100 table publication format | Markdown table inserted; human-friendly DOCX exists as derived study aid | No effect on canonical Markdown source. |
+## Scope of the argument
 
-## 12. Recommended cross-file updates
-
-1. Add a mandatory File_32 / File_33 correction note: the positive P2 rail-window is `6 BC / 36 BC`; the pair `6 BC / AD 25` is the negative-polarity / signed A-space bridge; `AD 25` must not be listed as the positive P2 `M` rail.
-2. Add a glossary entry for `polarity-before-Mirror hierarchy`: positive-polarity and negative-polarity date outputs are primary Prime–Civil Interface states; Coordinate Mirror is a secondary counterpart display.
-3. Add a glossary entry for `negative-polarity / signed A-space date-output state`, with P34 example AD `81025` / AD `81055` and P23 example AD `31705` / AD `31735`.
-4. Add a Machine Guard for `Mirror of negative polarity`: once negative-polarity AD dates are valid civil coordinates, Coordinate Mirror may be applied secondarily, e.g. AD `81025 → 81026 BC` and AD `81055 → 81056 BC`.
-5. Add a provisional glossary entry for `Half-Step operator state`: a prime-grid modifier `n+0.5` applied to integer ordinals before expansion, not a float index or independent prime ordinal.
-6. Add or confirm glossary handling for `Source Mirror Date / M rail alias` in later prime-grid files where inherited source tables use “Mirror Date” for File_32 `M = Q + 25`.
-7. Add a provisional glossary entry for `Base Mirror display` and `Direct Mirror display` in later Half-Step / prime-grid files where a source uses multiple AD-side Mirror displays from distinct BC-side rails.
-8. Add a provisional glossary entry for `local residual component / non-Residue state`, distinguishing local residual sums such as `3450` from formal Residue Protocol arithmetic.
-9. Add a provisional glossary entry for `P36 Creation Capstone span state`, clarifying that `82800 = 36 × 2300` is a capstone span state in `File_35`, not automatically a P36 prime-start node.
-10. Add a dependency-routing note that `File_35` controls P17/P34 Half-Step material where explicitly opened, while `File_32` remains the Prime–Civil Interface namespace controller and `File_33` remains the Ordinal Authentication controller after their polarity corrections are applied.
-11. Add a cross-reference from future `File_32` / `File_33` updates to the `File_35` Half-Step operator boundary, so that strict integer P34 Sanctuary Ennead logic is not collapsed with `File_35` P34 Half-Step logic.
-12. Add a glossary / Machine Guard option for `symbolic Mirror self-pair display`, using Joseph `1700 BC ↔ AD 1700` as a source-labeled display that remains distinct from exact civil cross-axis span unless a local operator is supplied.
-13. Add a cross-file audit note that `1700 BC ↔ AD 1700 = 3400` is not an exact civil-span identity under `BC + AD − 1`; if retained elsewhere, it requires symbolic-display or non-civil-counting classification.
-14. Add a dependency note that `File_35` cites the `File_34` Sumerian-to-Exodus `1440` bridge by dependency only and does not import the full SKL / Berossus derivation.
-15. Add a precision-display convention for exact decimal expansions such as `365.294117647...` versus inherited close displays such as `365.2941175`, so future files do not silently alter source decimals without audit note.
-16. Add a claim-status pattern for Half-Step subsystem files: exact arithmetic facts may support structural inference, while source theorem labels and providential synchronization language remain classified rather than converted into current pressure-tested status.
-17. Add a Mirror-role convention for `File_35`-style Base Mirror and Direct Mirror displays: where AD-side displays complete a local Mirror Engine, classify them as Mirror coordinate-completion unless a later file explicitly makes them merely corroborative or appendix-only.
-18. Add a Prime-Polarity reference-table convention for P1–P100 style outputs: positive columns use `Q − 5` / `Q + 25`; negative columns use signed A-space `Q − 16` / `Q + 14`; Mirror columns are excluded unless a local section explicitly requests them.
-
-## Revision and archive note
-
-This public-clean Markdown source removes only archival amendment history, pass logs, pressure-test repetition, pointer-refresh records, bounded update records, and obsolete replacement-workflow notes.
-
-Detailed revision history is preserved in the `Repository_Change_Archive`.
-
-Final pressure-test status is preserved in the file header. Detailed pressure-test records are archived rather than repeated in the public file body.
-
-No arithmetic, anchors, modal states, node-classes, sign conventions, operators, slash-pairs, ranges, envelopes, Mirror protocols, Machine Guards, claim-status labels, theological claims, or dependency boundaries are changed.
+Section 6 holds because 3600 × 17.5 and 1000 × 17.5 sum to 4600 × 17.5. The 1686 BC target splits 430 years into 190 and 240, placing it 25 years before the midpoint. Joseph’s 3400 in §5.1 is a symbolic double. The 3400 in §4.1 is an elapsed interval.
