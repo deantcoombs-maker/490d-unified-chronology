@@ -1,3 +1,56 @@
+File: Repository_Change_Archive_v1.66
+Title: 490d Unified Chronology · Change archive through Review 31
+Status: Non-controlling history
+Revision date: 15 December 2026
+Parent: v1.65 · 3162859 bytes · SHA-256 f31145fdd52ac939bfb3de54fcaa3460e5e9d8001b780a6d2fc40509b53162ea
+
+# Repository Change Archive · v1.66
+
+Use the [active collection](https://490d.com/source/490d-unified-chronology/) for current instructions. This archive records the history of earlier editions. The deposits have no authority over the chronology or vocabulary.
+
+- [Find the Final edition](#review-31-publication-history)
+- [Find earlier editions and companion works](#review-28a-publication-history)
+- [Find a control, numbered file or public page](#record-directory)
+
+## Update Record · Review 31
+
+**15 December 2026 · Dean Thomas Coombs · Independent preservation**
+
+Review 30 published and verified the Final edition on 15 December 2026. Review 31 records its preservation under Project Procedures §20.6. The deposited source contains Manifest v36, Restart Capsule v11.60 and Change Archive v1.65. Manifest v37, the preservation pointer in Capsule v11.61 and this v1.66 record follow that deposit. The research texts, chronology and vocabulary remain unchanged.
+
+## Review 31 publication history
+
+**490d Unified Chronology. Canonical Source Corpus, Final edition, 15 December 2026.** The [source revision](https://github.com/deantcoombs-maker/490d-unified-chronology/tree/4512d1090def8342d96f0fb5878d7c97b4f85080) supplies 144 original files including the 93 principal downloads. Those downloads comprise 85 active studies, the File_28 retirement notice, four controls, this archive at v1.65 and both formats of Manifest v36.
+
+- File `490d-canonical-source-corpus-2026-12-15.zip`
+- SHA-256 `136ec640956807693e077f80a753e542db502890327df8d08bd9f5003b25832d`
+- Source commit `4512d1090def8342d96f0fb5878d7c97b4f85080`
+
+| Preservation record | Reference |
+|---|---|
+| Internet Archive | [Corpus ZIP and descriptive record](https://archive.org/details/490d-unified-chronology-live-source-2026-12-15) · ARK `ark:/13960/s2cdxrshb3c` |
+| Zenodo dataset | [Version DOI 10.5281/zenodo.25259730](https://doi.org/10.5281/zenodo.25259730) · [All versions](https://doi.org/10.5281/zenodo.21250573) |
+| GitHub | [Dated release](https://github.com/deantcoombs-maker/490d-unified-chronology/releases/tag/v2026-12-15) |
+| Zenodo release | [GitHub release DOI 10.5281/zenodo.25260213](https://doi.org/10.5281/zenodo.25260213) |
+| Software Heritage | [swh:1:rev:4512d1090def8342d96f0fb5878d7c97b4f85080](https://archive.softwareheritage.org/swh:1:rev:4512d1090def8342d96f0fb5878d7c97b4f85080/) |
+| Source index | [Wayback](https://web.archive.org/web/20261215232210/https://490d.com/source/490d-unified-chronology/) · [archive.today](https://archive.ph/4Csv4) |
+| Knowledge Catalog | [Wayback](https://web.archive.org/web/20261215232436/https://490d.com/knowledge-catalog/) · [archive.today](https://archive.ph/f0rep) |
+| Manifest v36 CSV | [Wayback](https://web.archive.org/web/20261215232852/https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v36_archive_pointers.csv) |
+| Manifest v36 XLSX | [Wayback](https://web.archive.org/web/20261215232922/https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v36_archive_pointers.xlsx) |
+| Internet Archive item | [archive.today](https://archive.ph/8xySP) |
+
+[Manifest v37 CSV](https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v37_archive_pointers.csv) and [Excel](https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v37_archive_pointers.xlsx) give per-file captures in columns M and N and the deposit reference in O. A blank capture field means that this register lists no verified copy there for this edition. Manifest v36 retains the earlier pointers. The nine earlier deposit records remain intact.
+
+Wayback replays verified at registration cover 95 of 95 addresses. The bytes matched for 94 source files. The catalog comparison uses the article text and ordered links. Capture timestamps use UTC. The archive.today receipts cover 11 of the 11 addresses selected under §20.2.
+
+For the 2 December corpus, preceding editions and separate publications, see the [earlier publication history](#review-28a-publication-history).
+
+## Preserved Change Archive v1.65
+
+The text below reproduces the entire preceding edition.
+
+---
+
 File: Repository_Change_Archive_v1.65
 Title: 490d Unified Chronology · Change archive through Review 28a
 Status: Non-controlling history

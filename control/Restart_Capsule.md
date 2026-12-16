@@ -1,10 +1,10 @@
-File: Restart_Capsule_v11.60
+File: Restart_Capsule_v11.61
 
-Title: 490d Unified Chronology Restart Capsule v11.60 — Final Study Routes and Register
+Title: 490d Unified Chronology Restart Capsule v11.61 — Final Study Routes and Register
 
 Status: Final
 
-Edition: 15 December 2026 · Review 28a
+Edition: 15 December 2026 · Review 31
 
 Primary domain: Methodological; Regular; Cumulative; Rounded; Mirror; Prime; Comparative; Calendar; Theological
 
@@ -18,7 +18,7 @@ Revision basis: Repository_Change_Archive · Restart_Capsule
 
 **Reading routes.** For the SOR and BJ comparison use §§1.3a and 5.1. For SP Terah use §1.12. For the hybrid Mirror use §§1.19 and 1.20.3. File_78 and §1.11a distinguish the day-year principle from Mod0.5. Section 10.33 distinguishes Files 52c and 52f.
 
-# 490d Unified Chronology Restart Capsule v11.60 — Final Study Routes and Register
+# 490d Unified Chronology Restart Capsule v11.61 — Final Study Routes and Register
 
 > **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
 > **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
@@ -3769,4 +3769,4 @@ Sothic-adjacent `H=2923/2921` state; exact-`K` 365-day `G=1680/1679` state; Cain
 
 File_18 common Lamech `182/753` state; non-operative `188` transmission-hypothesis state; appendix-only LXX `777` state
 
-**Preservation.** The Publication Manifest and Repository Change Archive identify each source deposit, subsequent registration and companion edition.
+**Preservation.** Publication Manifest v37 and Repository Change Archive v1.66 identify the 15 December 2026 Final deposit (Capsule v11.60), earlier editions and companion works.

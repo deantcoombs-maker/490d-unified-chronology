@@ -11,7 +11,7 @@ The [490d Unified Chronology Knowledge Catalog](https://490d.com/knowledge-catal
 | `File_00` through `File_79`, including split studies and File_70 Supplement A | 86 numbered Markdown entries, comprising 85 active studies and the retired File_28 |
 | `control/` | Four current controls covering style, chronology, editorial procedures and vocabulary |
 | `archive/` | [Repository Change Archive](archive/Repository_Change_Archive.md) and earlier editions retained as history |
-| `manifest/` | Publication Manifest v36 in [CSV](manifest/490d_publication_manifest_v36_archive_pointers.csv) and [XLSX](manifest/490d_publication_manifest_v36_archive_pointers.xlsx) |
+| `manifest/` | Publication Manifest v37 in [CSV](manifest/490d_publication_manifest_v37_archive_pointers.csv) and [XLSX](manifest/490d_publication_manifest_v37_archive_pointers.xlsx) |
 | `index.html` and `sitemap.xml` | Source index and directory of publication URLs |
 | `preservation/` | Source inventories and checksums for earlier editions |
 
@@ -43,7 +43,7 @@ Begin with the [Restart Capsule](control/Restart_Capsule.md) and [File_00, the s
 
 ## Sources and earlier editions
 
-Use the [490d.com source index](https://490d.com/source/490d-unified-chronology/) to identify the current public edition. For the dates, citations and checksums of earlier editions, see the [publication history](archive/Repository_Change_Archive.md#review-28a-publication-history). The [supporting studies](supporting-studies/2026-09-30/) have their own rights notice.
+Use the [490d.com source index](https://490d.com/source/490d-unified-chronology/) to identify the current public edition. For the dates, citations and checksums of this and earlier editions, see the [publication history](archive/Repository_Change_Archive.md#review-31-publication-history). If GitHub omits the preview, open the [plain text archive](https://490d.com/source/490d-unified-chronology/archive/Repository_Change_Archive.md) and search for `Review 31 publication history`. The [supporting studies](supporting-studies/2026-09-30/) have their own rights notice.
 
 ## License
 
