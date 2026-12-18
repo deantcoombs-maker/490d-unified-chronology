@@ -4,7 +4,7 @@ Title: Chronological Data Tables
 
 Status: Final
 
-Edition: 15 December 2026 · Review 28a
+Edition: 17 December 2026 · Review 32
 
 Primary domain: Regular; Cumulative; Comparative; SKL; Calendar; Theological
 
@@ -606,12 +606,12 @@ Claim-status: structural inference / residue-display claim.
 The source interprets the gap as generating the Full Creation Week, `7` days plus `0.5` straddle, thereby supporting the 301-year distance once the active residue-display state is named.
 
 Arithmetic note:
-Arithmetic-control checking verified that the displayed source expression does not produce `7.5` days by ordinary arithmetic: `(299 × 365.24) − (300 × 364) = 6.76` days. Using the true-solar reference named by `File_12`, `(299 × 365.2422) − (300 × 364) = 7.4178` days. Current source-state control classifies the source's `≈ 7.5 days` as conceptual residual-display / calibration language rather than ordinary arithmetic from the abbreviated `365.24` display. Current dependency controls identify `File_17` for the exact `300/299` ratio, `File_12` for legacy `299/300` wording and true-solar display, and `File_11` for physical-residue versus conceptual residual-display distinctions. The supplied source also cites `File_28`, Section 1, which remains a legacy dependency not needed to proceed with the current File_18 revision.
+The abbreviated solar year gives `(299 × 365.24) − (300 × 364) = 6.76` days. The true-solar reference in `File_12` gives `(299 × 365.2422) − (300 × 364) = 7.4178` days. The source’s `≈ 7.5 days` names the conceptual residual display. The calculation below shows how calibration yields that display.
 
 **Residue check.** With the calibrated year `336023/920` days, the physical remainder is `299/40 = 7.475` days. Applying the Enochian ratio to that remainder gives the conceptual display `(299/40) × (300/299) = 7.5` days. The three solar-year inputs have different precision and functions. The displayed week does not adjust a birth date. See File_11 and Style Guide §§31.20–22.
 
 Cross-reference:
-Gear logic: `File_11`, §3. Exact ratio: `File_17`; legacy 299/300 wording and true-solar display: `File_12`; physical-residue / conceptual residual-display distinction: `File_11`, Appendix B; legacy source also cites `File_28`, §1.
+See `File_11` §3 for the Gear comparison and Appendix B for the distinction between physical residue and conceptual display. `File_17` supplies the exact `300/299` operator. `File_12` explains the inherited `299/300` caption and the true-solar display.
 
 ### 1.3 Epoch structure and Cainan / Funnel control module
 
@@ -2702,13 +2702,13 @@ Audit note 2 — Cainan cross-reference:
 The source says §6B contains the full Cumulative + Cainan tables but later cross-references §6C as “Cumulative + Cainan tables.” Current source-control applies the high-probability correction: §6B is MT Cumulative + 2nd Cainan; §§6C–6D are SP / LXX cumulative comparison. Author decision required only if §6C was intended to carry a different local meaning.
 
 Author clarification note 3 — 299 / 300 residue line:
-The source-retained line `(299 × 365.24) − (300 × 364) ≈ 7.5 days` remains preserved, but Current source-state control classifies it as dependency-controlled conceptual residual-display / calibration language. `File_17` defines the exact `300/299` operator; `File_12` preserves legacy `299/300` wording only as source-history / inverse-caption language and gives the true-solar display `7.4178`; `File_11` distinguishes physical residue from conceptual residual-display and gives physical `300/299` residue as `299/40 = 7.475` days. `File_28` remains optional legacy provenance rather than a current blocker.
+Retain the source’s `(299 × 365.24) − (300 × 364) ≈ 7.5 days` as conceptual calibration language. The abbreviated and true-solar inputs return `6.76` and `7.4178` days respectively. With the calibrated input the physical residue is `299/40 = 7.475` days and the conceptual display is `7.475 × (300/299) = 7.5` days (§1.2.1).
 
 Audit note 5 — Scope of the Lamech evidence:
 The main LXX reconstruction uses `182/753` in both chains. The transmitted `188` may inform a qualified hypothesis about transmission. It remains outside the calculation. Use `777` only in the appendix comparisons. No source reviewed here attests the pair `182/753` jointly. That finding is limited to the witnesses examined.
 
-Dependency note 4 — `File_28` dependency:
-The source cites `File_28`, §1 for physics. Current repository status treats `File_28` as a retired placeholder / legacy provenance pointer, not an active proof file. Current source-state control no longer treats `File_28` as blocking the residue-control issue because the active project controls now assign the exact ratio to `File_17`, legacy wording / true-solar display to `File_12`, and physical-residue / conceptual residual-display to `File_11`. Use `File_28` for archive / provenance review only unless a future author decision reactivates its material through another controlling file.
+**Dependency note 4 — Physical residue and source history**
+Use `File_17` for the exact ratio, `File_12` for the inherited inverse caption and solar display, and `File_11` Appendix B for the physical and conceptual quantities. See §1.2.1 for the arithmetic. The earlier source citation belongs to the dated change record.
 
 Audit note 5 — SKL / Berossus compression:
 §7 compresses SKL Short, SKL Long, Berossus, `+6480`, `+720`, `+30`, `+2`, and the appended `3 months and 3.5 days` datum. Visible arithmetic is checked only where locally executable. Full derivation remains dependency-controlled by `File_34`.
@@ -2761,9 +2761,8 @@ The §7.9 row `Total SKL span = 453600 = 1260 × 360` checks when the SKL Short 
 
 ## Unresolved Issues
 
-The following five items record inherited source and dependency limits.
+The four remaining items retain their earlier numbers. Dependency note 4 resolves the source question in item 1.
 
-1. `File_28` remains a retired placeholder / legacy physics provenance pointer. It is not blocking the current residue-control issue after current source-state control, but it may still be useful for archive / provenance review if a future author decision routes any former material through an active controlling file.
 2. Section 7's SKL / Berossus derivation remains dependency-controlled by `File_34`; Current source-state controls clarify rail labels but do not locally rederive SKL / Berossus.
 3. The appendix website-adjustment table was reconstructed from malformed source text. The reconstructed rows remain visible for later review.
 4. The chart resolves the role of 107286 BC as the Short midpoint (§7.6). The 129600 years to Abraham use the Long start supplied by File_21 §8.2. The underlying SKL derivation remains with File_34 (Register §31.89).

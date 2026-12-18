@@ -4,7 +4,7 @@ Title: 490d Repository Style Harmony — Project Procedures for File Revision
 
 Status: Final
 
-Edition: 15 December 2026 · Review 28a
+Edition: 17 December 2026 · Review 32
 
 Primary domain: Methodological
 
@@ -20,9 +20,9 @@ Use this file to revise one canonical Markdown text at a time. At the start of e
 
 The purpose of this file is procedural. It governs how a file is revised inside the Project. It does not replace the Style Guide, Restart Capsule, State Vocabulary Register, File_00, File_51a, File_54, or any file-specific source. Those files remain the controlling context for their own domains.
 
-**Reading this edition.** File_00 supplies the source map for the 90 Markdown entries. For review work begin with `START-REVIEW.md` in the transfer package. The checklist records the author’s decisions. A later clarification governs the passage it addresses. Earlier records give no authority to change a public file.
+**Reading this edition.** File_00 supplies the source map for the 90 Markdown texts. Begin with `START-HERE.md` in the reading package. For revision history see the Repository Change Archive. A later author clarification governs the passage it addresses. Earlier records give no authority to change a public file.
 
-**Scope of the Final designation.** The author designated the 85 active studies and four controls Final. File_28 remains a retired reference. Registration, publication and external deposit are separate actions (§§16, 19–20).
+**Scope of the Final designation.** The collection contains 86 Final studies and four Final controls. See the Repository Change Archive, Review 32, for the registration of File_28. Publication and external deposit are separate actions (§§16, 19–20).
 
 ## 0.1 Working state register
 

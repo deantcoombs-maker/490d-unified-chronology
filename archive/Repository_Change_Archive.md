@@ -1,3 +1,404 @@
+File: Repository_Change_Archive_v1.74
+Title: 490d Unified Chronology · Change archive through Review 39
+Status: Non-controlling history
+Revision date: 18 December 2026
+Parent: v1.73 · 3196085 bytes · SHA-256 6d42150683be2fe6fc2382cc31885b99d3a4f391d3072ef1c979e6e7402aff7f
+
+# Repository Change Archive · v1.74
+
+The 490d.com edition contains 86 Final studies and four controls. File_28 retains its title, filename and public address.
+
+- [Review 39 and the two beginnings of the fourth year](#update-record--review-39)
+- [Review 38 and the two weeks of Creation](#update-record--review-38)
+- [Review 37 and the fourth lamp](#update-record--review-37)
+- [Review 36 and the two eighties](#update-record--review-36)
+- [Review 35 and the Creation extension](#update-record--review-35)
+- [Review 34 and Levi’s 313 years](#update-record--review-34)
+- [Review 33 and the revision of File_28](#update-record--review-33)
+- [Review 32 and the registration of File_28](#update-record--review-32)
+- [15 December deposit](#review-31-publication-history)
+
+## Update Record · Review 39
+
+**18 December 2026 · Dean Thomas Coombs · File_28 · Final edition 1.10**
+
+### Revision Log · File_28, Restart Capsule and State Vocabulary Register
+
+| Field | Revision |
+|---|---|
+| Scope | The author approved publication of [the article](https://490d.com/1606-bc-covenant-of-the-pieces-shiloh/) at edition 1.31 and of [File_28](../File_28.1606_BC_Covenant_of_the_Pieces_and_Shiloh.md) at edition 1.10. The study retains its 195 headings and all eighteen Machine Guard positions. |
+| Sources | The citations distinguish Rashi’s direction from the figures supplied by Exodus. The two visits to Bethel have separate references. Numbers 33 supplies the order of the journey from Passover to the sea. For the calendar coordinates see State Vocabulary Register §D.46.2. |
+| Fourth lamp | Compare File_28 §§17.12.5a–c and B.13. Beginning at 1922n BC gives 1919n → 1919t → 1918n BC. Beginning at 1923t BC gives 1920t → 1919n → 1919t BC. The fourth years share the half from 1919n to 1919t BC. Advance both ends 1918 years to 1n and 1t BC. |
+| Editorial work | The family overlap retains its stated condition. Forming and filling pair the days in their order. In reflection Day 1 faces Day 6, Day 2 faces Day 5 and Day 3 faces Day 4. The article and study distinguish a civil AD label from the Nisan interval and identify both endpoints of the pregnancy count. |
+| Verification | 360 + 720 + 180 = 1260 days. On the 360-day scale, (6050/π − 1925) × 360 ≈ 278.93 days and (700π − 2199) × 360 ≈ 41.35 days. Inclusive day 278 follows 277 elapsed days. The two halves of the 313 pattern and the middle night remain 2191.5 years. |
+| Controls | Restart Capsule v11.68 §10.44 and State Vocabulary Register v1.67 §D.59 give the two beginnings. The index in §D.58 retains the same line numbers. Earlier controls remain available as [v11.67](Restart_Capsule_v11.67.md) and [v1.66](State_Vocabulary_Register_v1.66.md). |
+| Distribution | Manifest v45 revises four records from v44. Review 39 is the 490d.com edition. Previous deposits retain their identifiers. |
+
+SHA-256 checksums use UTF-8 Markdown with LF line endings.
+
+- File_28 edition 1.09 SHA-256 `a3933ba92c75155afb931f5de11d8d8fa1d2c0417a589538826a5f41981f7c0f`
+- File_28 edition 1.10 SHA-256 `a19ac9a6fae498ed4d14fead81cd1d46d86626bd973ef3f260ea1d47f8e296c1`
+
+## Preserved Change Archive v1.73
+
+The preceding archive follows in full. Its statements about current editions refer to the dates given there.
+
+---
+
+File: Repository_Change_Archive_v1.73
+Title: 490d Unified Chronology · Change archive through Review 38
+Status: Non-controlling history
+Revision date: 18 December 2026
+Parent: v1.72 · 3192672 bytes · SHA-256 49196c1b0636e054dc8d731df2fcd4df2c0b69ee802f644d32ab61a362f52e6a
+
+# Repository Change Archive · v1.73
+
+The 490d.com edition contains 86 Final studies and four controls. File_28 retains its title, filename and public address.
+
+- [Review 38 and the two weeks of Creation](#update-record--review-38)
+- [Review 37 and the fourth lamp](#update-record--review-37)
+- [Review 36 and the two eighties](#update-record--review-36)
+- [Review 35 and the Creation extension](#update-record--review-35)
+- [Review 34 and Levi’s 313 years](#update-record--review-34)
+- [Review 33 and the revision of File_28](#update-record--review-33)
+- [Review 32 and the registration of File_28](#update-record--review-32)
+- [15 December deposit](#review-31-publication-history)
+
+## Update Record · Review 38
+
+**18 December 2026 · Dean Thomas Coombs · File_28 · Final edition 1.09**
+
+### Revision Log · File_28, Restart Capsule and State Vocabulary Register
+
+| Field | Revision |
+|---|---|
+| Scope | File_28 §§0, 17.9, 17.12.5, 17.12.5d–g, 17.12.9a, A.5, A.17–19, B.15–18 and C. Earlier section numbers and study links stand. |
+| Sources | Article v1.30 on [the two weeks](https://490d.com/1606-bc-covenant-of-the-pieces-shiloh/#how-can-the-first-year-be-the-fourth) and [the night between the pieces](https://490d.com/1606-bc-covenant-of-the-pieces-shiloh/#how-long-was-the-night-between-the-pieces), with notes 5 and 17–19. See File_28 §C.1 for the underlying studies and §C.3 for the article. |
+| Authorial direction | Recover the first year of Rounded Creation from the second seven of Actual Regular MT. Read the two weeks with Jacob’s service, the three years on each side of the pieces, the birth of the tribes and the promise to Sarah. Relate Enoch’s fourth day to the square and the circle. |
+| Editorial work | Work back from 1606 BC, AD 1937n, AD 1944n, the Exodus and the two brothers. Distinguish the moving middle night from reflection about the original midnight. Separate the endpoint of the π calculation from the use of its fractional part as a length of pregnancy. |
+| Verification | 1606 + 8 × 313 = 4110. The opening of the same year is 2192 years before Levi. The two inner stretches and the middle night give 2191.5. Each 6050-year advance keeps the original season. The lives give 407 = 7 + 7 + 313 + 80. On a 360-day year the two remainders are about 278.93 and 41.35 days. |
+| Controls | Restart Capsule v11.67 §10.44 and State Vocabulary Register v1.66 §§D.58–D.59. Five additional instructions bring File_28 to eighteen. Prior editions remain as [v11.66](Restart_Capsule_v11.66.md) and [v1.65](State_Vocabulary_Register_v1.65.md). |
+| Distribution | Manifest v44 revises four records from v43. Earlier deposits remain unchanged. This edition is for 490d.com only. |
+
+SHA-256 checksums use UTF-8 Markdown with LF line endings.
+
+- File_28 edition 1.08 SHA-256 `cd387c52ba53d1feb63c72462647d5ee1b327d359cf894f43b551e76cbe78c8a`
+- File_28 edition 1.09 SHA-256 `a3933ba92c75155afb931f5de11d8d8fa1d2c0417a589538826a5f41981f7c0f`
+
+## Preserved Change Archive v1.72
+
+The preceding archive follows in full. Its statements about current editions refer to the dates given there.
+
+---
+
+File: Repository_Change_Archive_v1.72
+Title: 490d Unified Chronology · Change archive through Review 37
+Status: Non-controlling history
+Revision date: 18 December 2026
+Parent: v1.71 · 3189628 bytes · SHA-256 870cbe1f5966318a98fe696aba075d85be1b8d41d04f40e0bbb6fcf6050e2299
+
+# Repository Change Archive · v1.72
+
+The 490d.com edition contains 86 Final studies and four controls. File_28 retains its title, filename and public address.
+
+- [Review 37 and the fourth lamp](#update-record--review-37)
+- [Review 36 and the two eighties](#update-record--review-36)
+- [Review 35 and the Creation extension](#update-record--review-35)
+- [Review 34 and Levi’s 313 years](#update-record--review-34)
+- [Review 33 and the revision of File_28](#update-record--review-33)
+- [Review 32 and the registration of File_28](#update-record--review-32)
+- [15 December deposit](#review-31-publication-history)
+
+## Update Record · Review 37
+
+**18 December 2026 · Dean Thomas Coombs · File_28 · Final edition 1.08**
+
+### Revision Log · File_28, Restart Capsule and State Vocabulary Register
+
+| Field | Revision |
+|---|---|
+| Scope | File_28 §§0, 11, 13, 17.12, A.16, B.11, B.13–14 and C. Previous section numbers stand. |
+| Sources | Article v1.29 on [the fourth lamp](https://490d.com/1606-bc-covenant-of-the-pieces-shiloh/#where-does-the-fourth-lamp-divide-the-week) and [the same middle menorah](https://490d.com/1606-bc-covenant-of-the-pieces-shiloh/#the-same-middle-menorah), including the new diagram and note 16. Files 18, 51a, 51b, 62 and 78 supply the underlying counts. |
+| Authorial direction | Read the seven years as both 3 + 1 + 3 and two halves of 1260 days. Relate Levi and Judah to the night and day of the fourth lamp. Keep the proposed imagery of gold and tree distinct from the numerical checks. |
+| Editorial work | Count back from AD 4 and AD 14166. Distinguish the two symmetric extensions from redistribution of a single 160. Separate the order of the visions in Revelation from any claim that their durations follow each other. |
+| Verification | Each boundary of Jacob’s week moves 1918 years to the corresponding season in the week of Christ. AD 14086 less 12520 and AD 14166 less 12600 both give AD 1566. The common span is 3130 grid units or 3131 elapsed years. |
+| Controls | Restart Capsule v11.66 §10.44 and State Vocabulary Register v1.65 §§D.58–D.59. Their predecessors are preserved as [v11.65](Restart_Capsule_v11.65.md) and [v1.64](State_Vocabulary_Register_v1.64.md). |
+| Distribution | Manifest v43 revises four records from v42. Earlier deposits remain unchanged. This edition is for 490d.com only. |
+
+SHA-256 checksums use UTF-8 Markdown with LF line endings.
+
+- File_28 edition 1.07 SHA-256 `2616689a15d2b85f5cd83c5d7c0b72fc9c031ffbb4c0977d612460119a131d50`
+- File_28 edition 1.08 SHA-256 `cd387c52ba53d1feb63c72462647d5ee1b327d359cf894f43b551e76cbe78c8a`
+
+## Preserved Change Archive v1.71
+
+The preceding archive follows in full. Its statements about current editions refer to the dates given there.
+
+---
+
+File: Repository_Change_Archive_v1.71
+Title: 490d Unified Chronology · Change archive through Review 36
+Status: Non-controlling history
+Revision date: 17 December 2026
+Parent: v1.70 · 3186797 bytes · SHA-256 36753eeaa6c823636320f5934d332245e925b060787c5a79ea067862d9733f86
+
+# Repository Change Archive · v1.71
+
+The 490d.com edition contains 86 Final studies and four controls. File_28 retains its title, filename and public address.
+
+- [Review 36 and the two eighties](#update-record--review-36)
+- [Review 35 and the Creation extension](#update-record--review-35)
+- [Review 34 and Levi’s 313 years](#update-record--review-34)
+- [Review 33 and the revision of File_28](#update-record--review-33)
+- [Review 32 and the registration of File_28](#update-record--review-32)
+- [15 December deposit](#review-31-publication-history)
+
+## Update Record · Review 36
+
+**17 December 2026 · Dean Thomas Coombs · File_28 · Final edition 1.07**
+
+### Revision Log · File_28, Restart Capsule and State Vocabulary Register
+
+| Field | Revision |
+|---|---|
+| Scope | File_28 §§0, 11, 17.12, A.7, B.4, B.11–12 and the source references. |
+| Sources | [Article v1.27](https://490d.com/1606-bc-covenant-of-the-pieces-shiloh/#cumulative), including the diagrams, File_18 §6A and the conventions in Files 51a, 51b, 70, 74–76 and 78. |
+| Authorial direction | Give first place to the divided reading when joining the Cumulative and Regular reckonings. Retain the whole 160 as the outer measure. The limits on Kohath and Amram remain conditional. |
+| Editorial work | Follow the 80 years on each side of the passage from the covenant to the sea and the Jordan. Carry the comparison to Creation. Relate the 313 forties to the seven lamps, the shared fifth span, the nested menorahs and the year about Christ. |
+| Verification | With +60 Terah on the Regular side only, the two Rounded spans of 10000 have midpoints 9086 and 9166 BC. From civil AD 14086 and AD 14091 both calculations reach AD 1566. The shared 3130 units on the signed grid correspond to 3131 elapsed years. The five placements leave the calendar Mirror fixed. |
+| Controls | Restart Capsule v11.65 §10.44 and State Vocabulary Register v1.64 §§D.58–D.59. Their predecessors are preserved as [v11.64](Restart_Capsule_v11.64.md) and [v1.63](State_Vocabulary_Register_v1.63.md). |
+| Distribution | Manifest v42 revises four records from v41. The earlier deposits retain their identifiers. This revision is for 490d.com only. |
+
+- File_28 edition 1.06 SHA-256 `fe62b8dc46d573ffb1151f988e7d16957e731a6c39c18affbecd7e8bc80df9fe`
+- File_28 edition 1.07 SHA-256 `2616689a15d2b85f5cd83c5d7c0b72fc9c031ffbb4c0977d612460119a131d50`
+
+## Preserved Change Archive v1.70
+
+The preceding archive follows in full. Its statements about current editions refer to the dates given there.
+
+---
+
+File: Repository_Change_Archive_v1.70
+Title: 490d Unified Chronology · Change archive through Review 35
+Status: Non-controlling history
+Revision date: 17 December 2026
+Parent: v1.69 · 3183537 bytes · SHA-256 5a5129bc6499e24617b51d36f564b4dc5ce4a3f0ba4dc0c1e34b0a9e1579c3ad
+
+# Repository Change Archive · v1.70
+
+The 17 December edition for 490d.com includes 86 Final studies and four controls. Number 28 now belongs to *1606 BC, the Covenant of the Pieces and the Mystery of Shiloh*. References in the earlier records to the Remainder Protocol concern the previous use of the number.
+
+- [Review 35 and the Creation extension](#update-record--review-35)
+- [Review 34 and Levi’s 313 years](#update-record--review-34)
+- [Review 33 and the revision of File_28](#update-record--review-33)
+- [Review 32 and the registration of File_28](#update-record--review-32)
+- [15 December deposit](#review-31-publication-history)
+
+## Update Record · Review 35
+
+**17 December 2026 · Dean Thomas Coombs · File_28 · Final edition 1.06**
+
+### Revision Log · File_28, Restart Capsule and State Vocabulary Register
+
+| Field | Revision |
+|---|---|
+| Scope | File_28 §§17.9–17.12 and B.10 extend the count in §17.6 to the first year of Rounded Creation. |
+| Sources | Article v1.21, Files 07, 51a, 51b, 62 and the conventions of §A.4. The 1606 BC limit in File_61 remains conditional. |
+| Authorial direction | Bring the extension into the canonical style and make the public File_28 entry open the new Markdown. Keep this distribution at 490d.com. |
+| Editorial work | Distinguish the opening of Rounded Creation from the unshifted Regular family dates. Give the civil AD calculation in reverse. Relate Day 1 to the light before the luminaries, the divine glory, John 1 and the light of the city. |
+| Verification | The BC and AD paths through Judah and the two outside years account for 8221 years. The final calculation uses the center once. The numerical reading, Ezekiel’s divisions and the author’s theological comparison retain their separate premises. |
+| Controls | Restart Capsule v11.64 §10.44 and State Vocabulary Register v1.63 §§D.58–D.59. Project Procedures dates the first registration to Review 32. Style Guide v2.5 remains in effect. |
+| Distribution | Manifest v41 replaces v37 in the current source directory. The working inventories v38–v40 were internal. Previous deposits retain their original manifests and dates. No new deposit or GitHub release is attached to this edition. |
+
+Read from 4111 BC to AD 4111 by like seasons. The first year on either side surrounds two sets of thirteen intervals of 313 and a central 81 years. The outer years and the central 81 account for 83. The 26 intervals account for 8138. The order 7, 1 and 5 recalls the land, sanctuary and city in Ezekiel 48. The two halves of the year between the eras meet at the birth of Christ in the half-year reckoning.
+
+- File_28 edition 1.05 SHA-256 `bd8068c1b6656cc4b941fbb5a1478a3f02c1ea3a055b4c04b75390ec0c804e35`
+- File_28 edition 1.06 SHA-256 `fe62b8dc46d573ffb1151f988e7d16957e731a6c39c18affbecd7e8bc80df9fe`
+
+## Preserved Change Archive v1.69
+
+The preceding archive follows in full. Its statements about current editions refer to the dates given there.
+
+---
+
+File: Repository_Change_Archive_v1.69
+Title: 490d Unified Chronology · Change archive through Review 34
+Status: Non-controlling history
+Revision date: 17 December 2026
+Parent: v1.68 · 3178680 bytes · SHA-256 2193fd58ed663e675a0ba197534e1e23f8c3fa45d553918fbc8dff52d810a3d9
+
+# Repository Change Archive · v1.69
+
+For current work, read the studies and controls in the selected edition. Review 34 records the comparison with article v1.20. Review 33 records the private revision of File_28 after pressure testing. Review 32 records the original registration. Review 31 identifies the preceding public deposit.
+
+- [Review 34 and Levi’s 313 years](#update-record--review-34)
+- [Review 33 and the revision of File_28](#update-record--review-33)
+- [Review 32 and the registration of File_28](#update-record--review-32)
+- [15 December deposit](#review-31-publication-history)
+- [Earlier editions and companion works](#review-28a-publication-history)
+- [Directory of controls, numbered files and public pages](#record-directory)
+
+## Update Record · Review 34
+
+**17 December 2026 · Dean Thomas Coombs · File_28 · Final edition 1.05**
+
+The author directed a focused revision to bring the canonical study into agreement with the three additions to *1606 BC, the Covenant of the Pieces and the Mystery of Shiloh*. The source comparison used public drafts v1.19 and v1.20 and the article on 490d.com. The earlier File_28 edition was 1.04.
+
+### Revision Log · File_28, Restart Capsule and State Vocabulary Register
+
+| Field | Entry |
+|---|---|
+| Revision date and scope | 17 December 2026 · Review 34. File_28 §§17.6–17.8, B.9 and their reading and source notes. |
+| Controls | Restart Capsule v11.63 §10.44 and its directory. State Vocabulary Register v1.62 §§D.58–D.59. The nine local instructions include the civil AD reading of Levi’s years. |
+| Unchanged authorities | File_61 supplies the family limit. File_78 §3.2 infers the age of 87. File_63 §2.4 supplies the tribal distinction. Project Procedures still dates the original registration to Review 32. The Style Guide remains v2.5. |
+| Authorial direction | Preserve the numerical argument and its biblical context. Include the three new sections, pressure test them from the AD side and prepare the next release. |
+| Editorial work | The reverse calculation, the age-88 example and the local instruction state consequences of the author’s reasoning. The example tests dependence on an age and proposes no change to Levi’s birth year. |
+| Verification | The earlier 168 printed equality signs retain their values. The new text adds 14. The reading copy contains 78 tables, with 220 rows or selected columns independently checked in 64 numerical tables. All nine local instructions and 403 source-link occurrences were checked against the Markdown. |
+| Remaining limits | Conditional arithmetic cannot establish historical begetting ages or select between interpretations of Numbers 17. Search results depend on wording. Browser pagination varies with fonts and printers. |
+| Status | Final within the private collection. The study, controls and release proposal await coordinated publication. No new public identifier or deposit is asserted. |
+
+### The genealogy and the Mirror
+
+On the unshifted Regular MT line, Levi’s 43 years before Entry and the 133 and 137 years allotted to Kohath and Amram make 313. The conditional limit remains 1606 BC. With the two earlier labels moved by eighty years, 1839 and 1526 BC still differ by 313. The Mirror table reopens the gap. From civil AD 1919 the reader goes back to AD 1606, AD 41 and AD 1 before crossing to 1 BC. The two forties flank Year 6. Over the whole span the count is 12 × 313 + 81 = 3837 years.
+
+The two stones on the ephod, the blessing and curse, and the rod of Levi supply the narrative setting. Ramban includes Aaron’s rod in the twelve. Kehot counts it in addition to the twelve. Rashi places it in the middle. The author combines the latter count and placement in his reading of the sixes. The arithmetic holds under either count.
+
+### Registered copies and continuity
+
+Of 90 active Markdown texts, 87 retain their Review 33 bytes. Ten of the 90 differ from the public inventory of 15 December. Their fixed public links await the corresponding revision. The change archive remains outside the four controls. Manifest v40 supersedes private v39. Earlier readings, the original registration and the former calendar notice remain available in their dated records.
+
+- File_28 Final 1.04 SHA-256 `e11037a7e18a4c062c6e8782b5e354ad9763ae55488c476792eeaf7ecc9a9ac8`
+- File_28 Final 1.05 SHA-256 `bd8068c1b6656cc4b941fbb5a1478a3f02c1ea3a055b4c04b75390ec0c804e35`
+
+## Preserved Change Archive v1.68
+
+The preceding archive follows in full. Statements of current status in that archive refer to their respective editions.
+
+---
+
+File: Repository_Change_Archive_v1.68
+Title: 490d Unified Chronology · Change archive through Review 33
+Status: Non-controlling history
+Revision date: 17 December 2026
+Parent: v1.67 · 3172917 bytes · SHA-256 0b4ab3322377cd6ded37bbc1e8d2b9799d2ed161bb4fa5f795b45cb707e10221
+
+# Repository Change Archive · v1.68
+
+For current work, read the studies and controls in the selected edition. Review 33 records the private revision of File_28 after pressure testing. Review 32 records the original registration. Review 31 identifies the preceding public deposit.
+
+- [Review 33 and the revision of File_28](#update-record--review-33)
+- [Review 32 and the registration of File_28](#update-record--review-32)
+- [15 December deposit](#review-31-publication-history)
+- [Earlier editions and companion works](#review-28a-publication-history)
+- [Directory of controls, numbered files and public pages](#record-directory)
+
+## Update Record · Review 33
+
+**17 December 2026 · Dean Thomas Coombs · File_28 · Final edition 1.04**
+
+This revision follows the author’s direction to proceed with the focused amendment recommended after the Review 32 pressure test. The source is Final 1.03 of *1606 BC, the Covenant of the Pieces and the Mystery of Shiloh*. The changes are confined to that study, the conditional late-birth comparison in File_61 and the State Vocabulary Register. The introductory directions and reading aids reflect the same revision.
+
+### Revision Log · File_28, File_61 and Register
+
+| Field | Entry |
+|---|---|
+| Revision date | 17 December 2026 · Review 33 |
+| Scope | File_28 Final 1.03 to 1.04, File_61 §6.7 and State Vocabulary Register v1.60 to v1.61. |
+| Controls retained | Repository Style Guide v2.5, Restart Capsule v11.62 and Project Procedures Review 32. Its reference to Review 32 correctly dates the original registration. |
+| Work completed | Pressure test of 1.03, focused revision, independent reading, comparison to the registered Markdown, arithmetic and assumption tests, retrieval recheck and private registration. |
+| Author decisions | Proceed with the recommended revision. Keep the mathematical focus, explanatory narrative, biblical context and short exploratory prime comparison. |
+| Authorial-direction handling | Editorial wording, the table labels and worked consequences of existing premises are supplied under that direction. The new checks add no historical date or independent theological conclusion. |
+| Verification | The same 168 printed signs remain in the same 153 chains on the same lines. All 77 tables were parsed. The numerical check covered 213 rows or selected columns in 63 tables. The unchanged prime note retains both the approximate openings and the exact Base-90 relation. |
+| Remaining limits | Long or isolated excerpts still benefit from their immediate context. Selecting a search result alone cannot establish an answer. Earlier source-access limitations and the approximate Sinai month remain as recorded. The HTML was checked structurally. Browser rendering remains unverified. |
+| Status | Final in the private collection. No public deployment, archive deposit or change to an existing public identifier. |
+
+### File_28
+
+The four-century table distinguishes earlier and later BC years. The Matthew chart states the allotted scale and the repeated king in each column. Each row of the Sarah and Moses table gives both eras. It can be read by name or across the row. The seasonal reflection, whole-year Mirror and the civil year labels of the reversed column retain their separate meanings. Appendix B.7 shows why the five earlier dates must move by eighty for this comparison with fixed Moses and Exodus and the standard Terah setting.
+
+The two Hebrew forms in Jeremiah 34:18 share a root. The Luke variant retains Melea’s position and changes the midpoint. The revision also identifies the chronological setting of Joshua’s death, the length borrowed from Isaac, the boundary of David’s allotted centuries, the seventh-month flight in File_65’s seasonal count and the convention for Psalm 136. The references and scriptures supporting the argument remain in place.
+
+### File_61 and the Register
+
+File_61 §6.7 now gives the condition on the fourteen years at the latest possible start. If Amram lives four years beyond Moses’ birth, the overlap with Kohath is ten years. This belongs to the alternative in which Kohath is born after Entry. The limiting calculation in §§6.8–6.8G keeps Kohath present at Entry.
+
+Register §D.25.1 distinguishes three routes to the sequence 1796 → 1663 → 1526 BC and retains the separate Minimum-Regular boundary. Register §D.59 directs the reader to File_28 §§A.13 and B.7 as well as the Sarah table. The eight local instructions remain indexed in §D.58. The archive preserves the complete preceding edition, including the distinction between the historical calendar notice and the current subject.
+
+### Reproduction and provenance
+
+The private reading collection contains 86 Final studies and four controls. Of these, 87 texts are byte-identical to Review 32. Eighty have fixed public links for the exact text. Ten local revisions have no fixed public link in this collection. The previous 90-text archive and the original 1.03 Markdown survive in the Review 32 registration package.
+
+- File_28 Final 1.03 SHA-256 `7f3e3d4ec1c8de355a1a98e48e7c442ef99211259bb293fe32292f87e84cfa21`
+- File_28 Final 1.04 SHA-256 `e11037a7e18a4c062c6e8782b5e354ad9763ae55488c476792eeaf7ecc9a9ac8`
+- Fresh-session Review 33 SHA-256 `4abc1349918cfcedfaffea3b8dc7312e0a767f581589c94996843b342e1dc18a`
+
+## Preserved Change Archive v1.67
+
+The preceding archive follows in full. Statements of current status in that archive refer to their respective editions.
+
+---
+
+File: Repository_Change_Archive_v1.67
+Title: 490d Unified Chronology · Change archive through Review 32
+Status: Non-controlling history
+Revision date: 17 December 2026
+Parent: v1.66 · 3167323 bytes · SHA-256 de7bf7d3567734decbbfc6bb71ad8068aa0b054a3f0b10787b2ad1001a6a8fd5
+
+# Repository Change Archive · v1.67
+
+For the current research use the studies and controls of the edition being read. This archive preserves their history. Review 32 records a private registration. Review 31 identifies the preceding public deposit.
+
+- [Find the File_28 registration](#update-record--review-32)
+- [Find the 15 December deposit](#review-31-publication-history)
+- [Find earlier editions and companion works](#review-28a-publication-history)
+- [Find a control, numbered file or public page](#record-directory)
+
+## Update Record · Review 32
+
+**17 December 2026 · Dean Thomas Coombs · File_28 · Final edition 1.03**
+
+The number File_28 now identifies *1606 BC, the Covenant of the Pieces and the Mystery of Shiloh* in the private canonical collection. The author directed the work to proceed after the Pass 2 recommendation of Final designation, registration and companion cleanup. The subject of the earlier work was the Remainder Protocol. Its retirement notice remains in the history of 15 December and record 033. Earlier citations retain that meaning.
+
+The new study takes up the calculation in File_61 §§6.8–6.8G. On the full stay, with Kohath present at the Entry, two directly consecutive lives reach at most 1606 BC. The author relates the minimum 80 years to Moses’ birth and his own 80 to the Exodus to Israel’s birth as a people. The reading of Judah’s blessing follows the calculation. The temporary Regular shift of 80 years, the Cumulative insertion of 160 and the allotted centuries each retain their own starting conditions. The suggestion about prime quadruplets remains a single exploratory note in §A.15.
+
+### Revision Log · File_28
+
+| Field | Entry |
+|---|---|
+| File | File_28.1606_BC_Covenant_of_the_Pieces_and_Shiloh.md |
+| Revision date | 17 December 2026 · Review 32 · Edition 1.03 |
+| Style Guide | v2.5, unchanged |
+| Restart Capsule | v11.61 at verification, v11.62 on registration |
+| Other controls | State Vocabulary Register v1.59 to v1.60. Project Procedures from Review 28a to Review 32. |
+| Passes completed | Pass 0, v1.19 article intake. Pass 1A, structure and terminology, v1.00. Pass 1B, arithmetic and argument, v1.01. Pass 2, verification, v1.02. Final designation and coordinated registration, v1.03. |
+| Author decisions made | Retain numerical emphasis, the explanatory narrative and verses, and a brief exploratory prime comparison. Proceed with Final designation and the coordinated changes. |
+| Authorial-direction handling | The recommended descriptive filename and historical separation of the former address are used for this edition. No additional historical, numerical or interpretive ruling is attributed to the author. |
+| Verification | Only the status, edition and revision basis changed in File_28 after Pass 2. The study body, all 77 tables and all 168 printed equality signs are unchanged. The calculations were rerun using the new collection. |
+| Cross-file updates | Files 00, 18, 29, 30 and 32, Restart Capsule, State Vocabulary Register and Project Procedures were revised. File_61 remains the authority for the family calculation. Its text and the Style Guide remain unchanged. |
+| Unresolved issues | No numerical or textual decision remains open. Direct public access to two original PDF bookmarks and browser-specific layout remain release checks. The Sinai civil month remains approximate. A separate pressure test has not been performed. |
+| Status | Final in the private collection. The release inventory is a candidate. No public deployment or new deposit is recorded. |
+
+### Registration and source ownership
+
+File_00 directs the reader to File_61 for the conditional limit, File_28 for the Shiloh study and §3.24 for the Residue Protocol. File_18 gives the solar calculations and their sources. File_29 §0.8, File_30 and File_32 remove earlier calendar dependencies on the retired number. File_21 Theorem 35.7 gives 6480.25 days, displayed as 6480 days. File_27 supplies the separate 6480-year comparison. The corrections preserve the distinction between the two units.
+
+Capsule §10.44, Appendix AA and Register §D.59 supply the new routes. Register §D.58 indexes the eight local instructions by reference. The 86 studies contain 1693 bracketed guard declarations and 13 additional occurrences. There are four controls. The matching source, section and guard indexes accompany the private reading package.
+
+The new study uses a descriptive, version-free filename. The intended public landing page is the existing 1606 BC article. Keep the earlier calendar notice distinct for historical citations and out of the current source list. The earlier DOI, captures and checksums belong to the earlier edition.
+
+### Source identification
+
+- Earlier registered revision · `e3a3011ec32b05bb73df7c9e0f9e83e2cc01e46d`
+- Article v1.19 SHA-256 · `6d5ca1f74500578df62bb33a4fb36793310b48447a231d0162530378f672140f`
+- Pass 2 v1.02 Markdown SHA-256 · `f0e821fb369712f1ae3d8e44433666dcb3b75afde4b8482c385b017088366ed7`
+- Final v1.03 Markdown SHA-256 · `7f3e3d4ec1c8de355a1a98e48e7c442ef99211259bb293fe32292f87e84cfa21`
+
+## Preserved Change Archive v1.66
+
+The entire preceding archive follows in its original byte sequence. All statements of current status within the reproduced editions are dated to those editions.
+
+---
+
 File: Repository_Change_Archive_v1.66
 Title: 490d Unified Chronology · Change archive through Review 31
 Status: Non-controlling history

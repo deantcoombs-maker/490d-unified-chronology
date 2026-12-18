@@ -4,7 +4,7 @@ Title: The Alpha-Omega Link — The 4900/4300 Master Cycle
 
 Status: Final
 
-Edition: 15 December 2026 · Review 28a
+Edition: 17 December 2026 · Review 32
 
 Primary domain: Cumulative; Prophetic; Comparative; Theological; Mirror; Calendar
 
@@ -167,7 +167,7 @@ The following register classifies the main shared labels used in the file. It do
 | Protocol 1 / A-space Mirror | Not locally opened in the main body | Do not import from `File_51a` unless explicitly opened. |
 | SKL / Rounded mod-10 Mirror display | Not locally opened in the main body | Do not use `BC + AD − 2` for File_30 rows unless the SKL / Rounded display-state is explicitly opened. |
 | Inverse-number reversal | Not active | Do not treat Mirror rows as inverse-number rows. |
-| Residue Protocol | Not active in the main body; Appendix A only source-residue | Do not import former `File_28` residue logic or `File_31` prime residue into File_30 proof use. |
+| Residue Protocol | The main argument leaves this protocol inactive. Appendix A preserves the source residue only. | Exclude inherited calendar-remainder arguments and `File_31` prime residue from the proof in `File_30`. |
 | Rounded Scaffold | Comparison precedent only | Rounded Scaffold non-retrojection applies. Do not recast actual / cumulative File_30 rows as rounded roots. |
 
 Sign-convention note:

@@ -4,7 +4,7 @@ Title: Repository Foundation, Axiom Engine, and Source Map
 
 Status: Final
 
-Edition: 15 December 2026 · Review 28a
+Edition: 17 December 2026 · Review 32
 
 Primary domain: Methodological; Regular; Cumulative; Prime; Mirror; Comparative; Calendar; Theological; SKL; Berossus
 
@@ -36,12 +36,12 @@ Markdown is the source for the derived WordPress, HTML, PDF and DOCX editions.
 
 **Companion source.** [File_52c, The Inverse of the Inverse](https://490d.com/file_52c-the-inverse-of-the-inverse-second-order-closure-of-the-main-trunk/)
 
-**Research sources by branch.** The ranges summarize the collection. A range can include a retired position or two studies bound in one Markdown file. Read a particular state under the source that owns it.
+**Research sources by branch.** The ranges summarize the collection. One Markdown file can contain two studies. Consult the study that establishes each result. For the Residue Protocol see §3.24 here and the relevant study for each application.
 
 | Branch | Scope | Function in `File_00` |
 |---|---|---|
 | Part 1 | `File_00`–`File_30` | Legacy repository foundation and early chronology files |
-| Retired position | `File_28` | Placeholder. Use §3.24 here for the Residue Protocol and the relevant study for each application. |
+| The Covenant of the Pieces and Shiloh | `File_28` | For the conditional limit of 1606 BC begin with `File_61` §§6.8–6.8G. Follow the two births of Israel and the interpretation of Genesis 49:10 in `File_28` §§1–5, 18–19. See Capsule §10.44 and Register §D.59. |
 | Part 2a | `File_31`–`File_33` | Pi, primes, Berossus +50, and deep-time validators |
 | Part 2b | `File_34`–`File_46` | SKL/Berossus bridge and extended comparative structures |
 | Part 3 | `File_47` forward | Machine-reference layer. Files 47 and 48 open with patriarchal pairing and Cumulative prime harmonics. |
@@ -113,7 +113,7 @@ Use Nisan by default in all chronologies. An unsuffixed year does not by itself 
 
 Slash-pair convention: The source shorthand `13997/6 BC` is expanded in the revised display text as `13997/13996 BC`. The compressed source form is retained only as a source-history note. Future repository files should prefer the full form because the compressed shorthand is error-prone for AI parsing.
 
-**Routing.** Section 0.1 records the states used here. Read their terms and guards with the State Vocabulary Register v1.59 and the named study. The Restart Capsule v11.60 supplies chronology and cross-file scope.
+**Routing.** Section 0.1 records the states used here. Read their terms and guards with the State Vocabulary Register for this edition and the named study. Use the matching Restart Capsule for chronology and cross-file scope.
 
 ### 0.1 File-level modal-state register
 

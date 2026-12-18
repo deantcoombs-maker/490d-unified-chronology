@@ -4,7 +4,7 @@ Title: The Prime Harmonic
 
 Status: Final
 
-Edition: 15 December 2026 · Review 28a
+Edition: 17 December 2026 · Review 32
 
 Primary domain: Prime; Statistical; Comparative; Calendar; Prophetic; Theological
 
@@ -44,7 +44,7 @@ In Regular chronology the author considers backward propagation likely intended.
 | `File_21` | SKL Unified Protocol and deep-time state controls where SKL Short / Long, SKL rails, precessional scale, or `6480`-adjacent material is opened. |
 | `File_24` | Kish / SKL 23-kings arrangement, En-tarah-ana / Enmenduranan bridge, SKL terminal-pair anchors `2886/2856 BC`, `24510` post-Flood span, and Ubara-Tutu / Noah `18600` dependency where P19 and the Enoch-figure `46000` display are clarified. |
 | `File_25` | Decimal Invariance and `10x` scale-state vocabulary where the source invokes scale-shift or decimal-shadow display. |
-| `File_28` | Retired placeholder / source-history marker only. Former active File_28 proof use is replaced by active controls in File_00, File_11, File_12, File_17, File_21, File_22, File_23, File_27, and File_34 as relevant. |
+| `File_11`, `File_22`, `File_23`, `File_27` | `File_11` §§1–3 and Appendix B supply the Gears and solar residues. `File_22` distinguishes Cumulative residue. `File_23` and `File_34` preserve the SKL fraction. `File_27` gives `27366 − 20886 = 6480` years, or `90 × 72` years, in the abridged precessional comparison `6480 + 19440 = 25920` years. |
 | `File_29` | 7/13 harmonic weave and Beast / Curse / reconciliation language where `13`, `130`, `666`, `888`, or theological-physics claims appear. |
 | `File_31` | Rod of Enoch / Pi-geometric material by dependency only; does not replace File_13 for Passion-state vocabulary or File_17 for prophetic span grammar. |
 | `File_33` | Forward dependency for the Ordinal Authentication Protocol, Value Lock / Ordinal Lock distinction, P24 correction, and P26 symbolic / precise AD target clarification. `File_32` does not import the full File_33 ordinal system as local proof burden. |
@@ -65,7 +65,7 @@ Dependency note:
 LXX chronology is materially active in the P23 Creation-witness rows. Henry B. Smith Jr.'s reconstruction of the LXX Genesis 5 and 11 chronology is therefore an important external source-reconstruction witness for the LXX layer. Smith is not the source of this file's prime-grid interpretation, harmonic architecture, Mirror protocols, providential synthesis, SKL / Berossus integration, or theological reading.
 
 Dependency note:
-Former `File_28` language is preserved only as source-history where it appears in inherited text. Active residue, SKL fractional-datum, `1260`, `1290`, `6480`, `6480.25`, Spider / Pinion / Ring, and Key-of-23 remainder controls must be routed to the active replacement dependencies named above.
+For Spider, Pinion and Ring see `File_11` Appendix B. For Key-of-23 conversions and remainders use `File_00` §§3.1 and 3.24 with `File_11` Appendix B and `File_22`. For the prophetic half-week and the `1260` and `1290` day counts see `File_12` and `File_17`. Read the SKL fraction in `File_23` and `File_34` with `File_21` Theorem 35.7 for `11270 × 0.575 = 6480.25` days, displayed as `6480` days.
 
 Forward dependency note:
 Later `File_33` develops the Ordinal Authentication Protocol from the `File_32` Prime Harmonic foundation. `File_32` establishes the Prime Quadruple scaffold, P1 / P2 origin logic, Modulo 30 architecture, P23 trunk state, and initial P26 extension. `File_33` then tests historical targets through Value Lock and Ordinal Lock logic, especially `n² × Unit` and `n × Constant` formulas. This study may use `File_33` to clarify File_32 audit notes, but it does not import the full File_33 ordinal system into the local File_32 proof burden.
@@ -216,7 +216,7 @@ The following states are active in `File_32`. They are simultaneous, non-competi
 
 | Section | Function | Active state / operator |
 |---|---|---|
-| Related Repository Files | Dependency orientation and retired File_28 routing | dependency control; retired-placeholder routing |
+| Related Repository Files | Calendar, residue, Gear, SKL and prime sources | Scope of each dependency |
 | §0 | File-function, working state register, node-class register, rail-control register, File map, claim-status note, operator controls, and pass-scope guards | file-level modal states; no-collapse rule; Mirror namespace controls |
 | §1 | Prime–Civil Interface, Prime-Polarity Output, and Secondary Mirror Namespace | positive polarity; negative polarity / signed A-space; P2 positive / negative non-collapse; Coordinate Mirror secondary agreement; mod-10 display firewall; no-`+60` rail guard |
 | §2 | Prime scaffold and Modulo 30 / 210 law | Prime Quadruple scaffold; P1 exception; Modulo 30; Modulo 210 corridors |
@@ -339,8 +339,8 @@ The Formation Wobble is a localized statistical result specific to the Formation
 Machine Guard [File_37 DEPENDENCY]:
 The P23-P46-P69-P92 tetrad and ±2 variance mechanics are dependency-controlled by supplied later `File_37` source context. Do not treat the tetrad as locally rederived in `File_32`. When the `189000`, `125580` or `327600` claims are cited, state whether the active value is prime start, base rail, M rail, Coordinate Mirror, or P23 `k+8` end-value state.
 
-Machine Guard [File_28 RETIRED]:
-Former `File_28` is not an active proof dependency. Retain it only as source-history where inherited text names it; route active residue, gear, SKL fractional-datum, `1260`, `1290`, `6480`, and exact / rounded residue claims to active replacement dependencies.
+Machine Guard [FILE_32 CALENDAR AND SKL SOURCES]:
+Use the named sources in Related Repository Files for Gears, residue and prophetic intervals. Distinguish the exact SKL product in days, its rounded display in days and the separate precessional count in years. The 3.5 days of the SKL source require an explicit change of scale before comparison with 1260 days. A prime position supplies no calendar conversion by itself.
 
 Machine Guard [SYMBOLIC / PRECISE AD FIREWALL]:
 When the source preserves a symbolic AD label and a precise civil AD target, retain both state labels. Symbolic labels such as AD 666 may carry typological or Beast-network meaning without replacing exact civil-span arithmetic.
@@ -1677,7 +1677,7 @@ III. THE PRECESSION + ENOCH DECOMPOSITION (LXX)
 | --- | --- | --- |
 | Span | 26220 | 31746 BC → 5526 BC |
 | Precession Cycle | 25920 | 360° × 72 years/degree |
-| Enochian Gear | 300 | File_12 / File_17; former File_28 source-history only |
+| Enochian Gear | 300 | File_12 / File_17 |
 | Lock | 25920 + 300 = 26220 | ✓ |
 
 Significance: One Great Year (Precession) plus One Enochian Cycle.
@@ -1929,8 +1929,8 @@ The Tree of Time Architecture:
 
 Self-Consistency Check:
 Source-retained self-consistency statement: All calculations arithmetically verified.
-Source-retained cross-reference statement: Cross-references to File_17, File_18, File_21, File_28, File_31 confirmed.
-**Scope.** The arithmetic review did not endorse this statement wholesale. The arithmetic ledger records the visible arithmetic checks. Audit-controlled rows remain unresolved. File_28 is retired source-history only.
+The dated source record preserves the earlier claim of cross-reference confirmation.
+**Scope.** The arithmetic review did not endorse that cross-reference statement in full. Its ledger covers the visible arithmetic checks. Audit-controlled rows remain unresolved. Use Related Repository Files for the current dependencies.
 Source-retained statement: No axiom violations detected.
 Repository integrity: MAINTAINED.
 

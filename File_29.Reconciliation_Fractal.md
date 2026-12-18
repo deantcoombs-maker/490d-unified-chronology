@@ -4,7 +4,7 @@ Title: The Reconciliation Fractal
 
 Status: Final
 
-Edition: 15 December 2026 · Review 28a
+Edition: 17 December 2026 · Review 32
 
 Primary domain: Theological; Comparative; Regular; Cumulative; Calendar; SKL; Mirror; Statistical
 
@@ -53,7 +53,7 @@ In Regular chronology the author considers backward propagation likely intended.
 | `File_22` | Cumulative MT Harmonics, Minor Note `130`, Cumulative Creation `14006 BC`, `12558 × 70/69 = 12740`, Rounded Scaffold non-retrojection, and Aaron/Moses luminary controls. |
 | `File_60` | Supplies the chronological embodiment `1866 BC → 1567 BC → 1406 BC = 299 + 161 = 13 × 23 + 7 × 23`, joining File_29’s additive `13 + 7` reconciliation grammar to Levi as the priestly hinge. File_29 remains controlling for the theological meaning of the `7/13` weave. |
 | `File_25` | Decimal Invariance and 10x Mirror-scale reference file. Supplies the updated `91`, `910`, `9100`, `10920`, and x1 `70 + 840 = 910` corroboration rows. `File_29` remains the controlling file for the 7/13 harmonic meaning of those rows. |
-| `File_28` | Retired placeholder / source-history marker. Former `File_28` should not be cited as an active proof file. Calendar-resolution, residue, SKL fractional-datum, `1260`, `1290`, `6480`, or `6480.25` claims formerly associated with it must be routed to active control files, especially `File_00`, `File_11`, `File_12`, `File_17`, `File_21`, `File_22`, `File_23`, `File_27`, and `File_34` as relevant. |
+| `File_00`, `File_11`, `File_12`, `File_17`, `File_21`–`File_23`, `File_27`, `File_34` | See §0.8 for residue, Gears, prophetic spans and the distinction between exact and rounded SKL day counts. |
 | `File_31` | Final post-final pressure-tested control for Rod of Enoch / Pi-geometric material. `File_29` may cite `File_31` as a finalized dependency, while retaining local proof-burden boundaries for the Sumerian-Danielic Lock, Pi / watermark, and Biological Base material. |
 | `File_51a`; `File_54` | State-register, File map, Machine Guard, Rounded Scaffold non-retrojection, Mirror classification, appendix-only, and claim-status precedents. |
 | `File_65` | Final downstream application of the `7/13` grammar to the independently generated schematic `886n BC` node through `40 × 13` and `40 × 7`; File_29 remains the theological controller of the weave. |
@@ -66,7 +66,7 @@ File_60 chronological-embodiment note:
 `File_60` identifies the MT Minimum / `−215` Covenant-to-Conquest span as `299 + 161 = 460`, with `299 = 13 × 23` from the Covenant of Pieces to Levi’s death and `161 = 7 × 23` from Levi’s death to Aaron’s death / Conquest. This is downstream chronological evidence for File_29’s Rule-of-Atonement interpretation. It does not alter the Enochian `91 = 13 × 7`, the `7/13` theological axiom, or any File_29 source claim.
 
 Dependency note:
-`File_28` is now retired from the active proof chain and preserved only as a deleted-placeholder / source-history marker. Former `File_28` references in this file should not carry proof weight; route any calendar-resolution, residue, SKL fractional-datum, `1260`, `1290`, `6480`, or `6480.25` material to the active replacement controls named in the `File_28` placeholder. `File_31` is now Final and post-final pressure tested. File_29 may cite it as a finalized dependency, but File_29 does not import the full Rod of Enoch / Pi-geometric proof burden unless a local section explicitly opens that argument.
+Use §0.8 to identify the source for each calendar comparison. `File_31` is now Final and post-final pressure tested. File_29 may cite it as a finalized dependency, but File_29 does not import the full Rod of Enoch / Pi-geometric proof burden unless a local section explicitly opens that argument.
 
 File_25 cross-reference note:
 The updated `File_25` now cites `File_29` for the 7/13 meaning of its `910`-cycle material. `File_29` therefore registers `File_25` as a Decimal Invariance / 10x corroboration example for the atonement thread: `91 = 7 × 13`; `910 = 13 × 70 = 7 × 130`; `9100 = 10 × 910 = 100 × 91`; and `10920 = 910 × 12 = 30 × 364`. This is a cross-reference update, not a replacement of `File_29`'s master-axiom argument or §6 Exodus-Exile base row.
@@ -163,7 +163,7 @@ The following states are active in `File_29`. They are simultaneous, non-competi
 | Cainan Variation Matrix state | `3899 BC → 4304 BC = 405`; `60-70-60-25-60-70-60` | MT variant chiasm | Active in §10. Arithmetic verification completed. |
 | MT Max + Cainan `4304 BC` state | `4114 BC + 130 + 60 = 4304 BC` | MT Standard-Normal seven-day Creation endpoint + restored regular 2nd Cainan + `+60 Terah` | Author-supplied provenance classified. This is not `4176 BC` Year-6, not cumulative Creation, not Rounded Scaffold, and not Mirror. |
 | Proof-of-design diagnostic state | “no exceptions”; falsifiability; probability / watermark language | diagnostic / synthesis state | Active in §11. The study retains the source diagnostic while classifying it as structural inference, providential synchronization, and exploratory statistical diagnostic where appropriate. No formal probability model is supplied. |
-| Retired `File_28` source-history state | former calendar-resolution / residue-remainder material | deleted placeholder / source-history marker | Do not cite former `File_28` as active proof. Route calendar, residue, SKL fractional-datum, `1260`, `1290`, `6480`, and `6480.25` material to active controls such as `File_00`, `File_11`, `File_12`, `File_17`, `File_21`, `File_22`, `File_23`, `File_27`, and `File_34`. |
+| Calendar sources | Physical residue, conceptual display, prophetic intervals and the SKL fraction | Source history and current calculations | Use §0.8 to identify the source and the operation. Keep each comparison in its stated units. |
 | Final `File_31` dependency state | Sumerian-Danielic Lock; Pi / watermark; Biological Base | finalized dependency with local proof-burden boundary | Preserve references as dependency-controlled by `File_31 Final; post-final pressure tested`. Do not import File_31's full argument unless the local section explicitly opens that finalized dependency. |
 | Rounded Scaffold non-retrojection state | clean values; mod-10 values; 10x values; Mirror displays | firewall state | Active file-wide. Clean harmonic values are not Rounded Scaffold values unless the local state opens that layer. |
 
@@ -310,8 +310,8 @@ Arithmetic facts carry the chronological base layer of this file. Structural inf
 | Scientific analogy | Scientific language used as analogy rather than calibration | §7.4.3 `1/137` |
 | Mirror corroboration / source-labeled display | Mirror-language display supporting an already classified structure without opening civil-span proof | §§8–9; File_25 §4.4 cross-reference rows |
 | Decimal Invariance cross-reference | File_25 example used as cross-file corroboration of the 7/13 weave without replacing File_29's proof burden | §6.4; File_25 cross-reference |
-| Dependency-controlled | Claim retained because another file controls the full derivation | `File_31` finalized dependency references; File_18 table-source rows; former `File_28` references as retired source-history only |
-| Audit note | Issue or boundary requiring retention as a control note | §10.2 center group; retired / finalized dependency-boundary controls; probability-model absence |
+| Dependency-controlled | Claim retained because another file controls the full derivation | Final `File_31` references, `File_18` table rows and the calendar sources in §0.8 |
+| Audit note | Issue or boundary requiring retention as a control note | §10.2 center group, scope of calendar and `File_31` dependencies in §0.8, absence of a probability model |
 
 Machine Guard [PROOF / PROBABILITY RESTRAINT]:
 Terms such as `proof`, `diagnostic signature`, `watermark`, `cannot be chance`, and `vanishingly small` are preserved as source theorem language or theological / providential interpretation. They are not formal statistical conclusions unless a later file supplies a defined dataset, null model, selection rule, and probability calculation.
@@ -328,15 +328,19 @@ When `File_25` opens source-labeled mod-10 Mirror display `BC + AD − 2`, that 
 Machine Guard [FILE_29 FILE_65 `886n` APPLICATION / NON-OVERCOUNT]:
 Final File_65 may apply the File_29 `7/13` grammar to the independently generated schematic `886n BC` node through `1406 → 886n = 520 = 40 × 13` and `886n → 606 = 280 = 40 × 7`. The equations are arithmetic facts and the coordinated pivot is a strong structural inference; conscious scribal design remains plausible rather than proved. File_29 remains controlling for the theological meaning of `7`, `13`, `70`, and `130`. Do not count the companion `886n → 536 = 350`, `1016 → 886n → 586 = 130 + 300`, or thirds display as separate proofs of the node.
 
-### 0.8 File_28 retired-placeholder and File_31 finalized-dependency controls
+### 0.8 Calendar sources and the finalized File_31 dependency
 
 | File | Current dependency status | Handling in `File_29` |
 |---|---|---|
-| `File_28` | Deleted; retired placeholder | Preserve former references only as source-history markers. Do not use former `File_28` as active proof. Route any former calendar-resolution, residue, SKL fractional-datum, `1260`, `1290`, `6480`, or `6480.25` material to active controls such as `File_00`, `File_11`, `File_12`, `File_17`, `File_21`, `File_22`, `File_23`, `File_27`, and `File_34` as relevant. |
+| `File_00`, `File_11`, `File_22` | Key of 23 and residue | Use `File_00` §§3.1 and 3.24 for the conversion and Residue Protocol, `File_11` Appendix B for physical residue and conceptual display, and `File_22` for Cumulative residue. |
+| `File_11` | Gears | See §§1–3 for the Three Gears and their scope in Regular chronology. Appendix B distinguishes the Spider, Pinion and Ring ratios. |
+| `File_12`, `File_17` | Solar reference, ratios and prophetic half-week | Use `File_12` for the solar display and inherited `299/300` caption. Use `File_17` for the exact `300/299` operator and the `1260` and `1290` day counts. |
+| `File_23`, `File_34`, `File_21` | SKL fraction and day counts | Retain the source’s three months and `3.5` days. For `11270 × 0.575 = 6480.25` days, displayed as `6480` days, see `File_21` Theorem 35.7. |
+| `File_27` | Cosmic gestation | The Flood dates give `27366 − 20886 = 6480` years, or `90 × 72` years. The abridged precessional comparison gives `6480 + 19440 = 25920` years. |
 | `File_31` | Final; post-final pressure tested | Preserve references as finalized and dependency-controlled. Do not import Sumerian-Danielic Lock, Pi / watermark, or Biological Base proof burden unless the local section explicitly opens the finalized File_31 dependency. |
 
-Machine Guard [FILE_28 RETIRED PLACEHOLDER]:
-Do not cite former `File_28` as an active proof file. Preserve it only as a retired source-history marker. Where `File_29` formerly named `File_28` for calendar resolution, route the active claim to current control files with explicit state, node-class, operator, dependency, and claim-status labels.
+Machine Guard [FILE_29 CALENDAR SOURCES]:
+For each calendar claim identify its source, state, node class, operator and claim status. Use the exact residue for exact arithmetic. To compare the SKL’s 3.5 days with a prophetic half-week of 1260 days, state the change of scale and its warrant. A summary in this file supplies no such operation.
 
 Machine Guard [FILE_31 FINALIZED DEPENDENCY BOUNDARY]:
 `File_31` is now Final and post-final pressure tested. References to the Sumerian-Danielic Lock, Pi / watermark, and Biological Base may cite `File_31` as a finalized dependency, but File_29 does not import the full File_31 proof burden unless a local section explicitly opens that finalized dependency.
@@ -949,7 +953,7 @@ Significance:
 The LXX Mirror resolves the chronology into the perfect `364`-day Enochian calendar.
 
 Dependency note:
-The source cites `File_31`, §1, The Biological Base, for the “Living Calendar” mechanism, `364 → 365`, enacted by Enoch's biography. `File_31` is now Final and post-final pressure tested, so this reference is retained as a finalized dependency rather than local proof within File_29. The former `File_28`, §9, Calendar Resolution reference is now retired source-history only; do not use it as active proof. Route calendar-resolution or half-week claims to the active replacement controls named in the `File_28` placeholder, especially `File_12`, `File_17`, `File_21`, `File_23`, and `File_34` where relevant.
+The source cites `File_31`, §1, The Biological Base, for the “Living Calendar” mechanism, `364 → 365`, enacted by Enoch's biography. `File_31` is now Final and post-final pressure tested, so this reference is retained as a finalized dependency rather than local proof within File_29. For calendar resolution and the prophetic half-week use `File_12` and `File_17`. See §0.8 for the separate SKL calculation.
 
 Cross-reference:
 `File_00`, §3.5, The Noah-Shem Pivot.
@@ -1245,8 +1249,8 @@ The ordinary source integer row checks as `1529 − 1407 = 122`. The Tishri harm
 Audit note 6 — §10.2 repeating-pairs wording resolved:
 The edges echo `60 + 70 = 130`. The center remains `60 + 25 + 60 = 145`, preserving the `25` Grace pivot.
 
-Audit note 7 — `File_28` retired and `File_31` finalized:
-`File_28` is now a retired placeholder and source-history marker, not an active proof-chain dependency. Former `File_28` calendar-resolution or residue/remainder material must be routed to active controls named in the placeholder. `File_31` is now Final and post-final pressure tested; its Sumerian-Danielic Lock, Pi / watermark, and Biological Base claims remain dependency-controlled by File_31 rather than locally re-proved in File_29. This update does not import File_31's full proof burden into File_29.
+**Audit note 7 — Calendar sources and the finalized `File_31` dependency**
+For calendar and residue comparisons see §0.8. The Final `File_31` has passed post-final pressure testing. It supplies the Sumerian-Danielic Lock, Pi / watermark and Biological Base arguments. Their proofs remain with `File_31` unless a local section separately develops them.
 
 Audit note 8 — Proof / probability language classified:
 §11 proof-language is preserved as source theorem / diagnostic language. The study classifies the design claim as structural inference and providential synchronization. The phrases “no exceptions,” “cannot be chance,” “vanishingly small,” “watermark,” and “proof of intentional design” are retained in controlled form but do not function as formal statistical results without a formal probability model.
@@ -1267,7 +1271,6 @@ The File_25 source-slip rows involving `5486` in the `10920` rail and `586` / `A
 
 | Issue | Scope | Handling |
 |---|---|---|
-| `File_28` retired placeholder | Resolved as source-history only; not an active proof-chain dependency | Do not cite former `File_28` as active proof. Route calendar-resolution, residue, SKL fractional-datum, `1260`, `1290`, `6480`, or `6480.25` material to active replacement controls. |
 | `File_31` finalized | Final; post-final pressure tested; dependency-controlled by local proof-burden boundary | Preserve references; do not import Sumerian-Danielic Lock, Pi / watermark, or Biological Base arguments unless the local section explicitly opens the finalized File_31 dependency. |
 | Source-labeled Mirror displays in §§8–9 | Classified and argument-controlled | Treat as source-labeled Mirror display / corroboration unless the author later says they are intended as exact civil spans. |
 | §10.2 repeating-pairs phrasing | Interpretive scope | Wording now states edge-pair echoes and preserves the central `60 + 25 + 60 = 145` group. |

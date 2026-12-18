@@ -1,10 +1,10 @@
-File: Restart_Capsule_v11.61
+File: Restart_Capsule_v11.68
 
-Title: 490d Unified Chronology Restart Capsule v11.61 — Final Study Routes and Register
+Title: 490d Unified Chronology Restart Capsule v11.68 — Final Study Routes and Register
 
 Status: Final
 
-Edition: 15 December 2026 · Review 31
+Edition: 18 December 2026 · Review 39
 
 Primary domain: Methodological; Regular; Cumulative; Rounded; Mirror; Prime; Comparative; Calendar; Theological
 
@@ -18,7 +18,7 @@ Revision basis: Repository_Change_Archive · Restart_Capsule
 
 **Reading routes.** For the SOR and BJ comparison use §§1.3a and 5.1. For SP Terah use §1.12. For the hybrid Mirror use §§1.19 and 1.20.3. File_78 and §1.11a distinguish the day-year principle from Mod0.5. Section 10.33 distinguishes Files 52c and 52f.
 
-# 490d Unified Chronology Restart Capsule v11.61 — Final Study Routes and Register
+# 490d Unified Chronology Restart Capsule v11.68 — Final Study Routes and Register
 
 > **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
 > **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
@@ -63,14 +63,14 @@ For a missing dependency follow §0. The Primary anchors list is retained in ful
 | [§2](#2-regular-chronologies-and-core-tables) and [§3](#3-cumulative--accumulative-matrix) | Locate dates and compare rows | Regular or Cumulative, Actual or Rounded |
 | [§4](#4-rounded-scaffold-mirror-and-inverse) and [§5](#5-book-of-jubilees-witness) | Read the Scaffold and BJ | Mirror, Inverse or jubilee register |
 | [§7](#7-naturalized-grid-and-bipartite-grid-landing) to [§9](#9-file_50-series) | Land the prime grid and select the [king list](#8-skl-and-berossus) | Base-90, ±720 and dated source shifts |
-| [§10.1–6](#10-study-summaries-and-control-routes) and [§10.16–43](#1016-file_65-comparative-open-items-ledger) | Follow study summaries and corrections | Files 51–55, then §§D.29–D.56. Earlier routes in Appendix AA. |
+| [§10.1–6](#10-study-summaries-and-control-routes) and [§10.16–44](#1016-file_65-comparative-open-items-ledger) | Follow study summaries and corrections | Files 51–55, then §§D.29–D.56. For the two births see §10.44 and Register §D.59. Earlier routes in Appendix AA. |
 | [§11](#11-machine-guards) and [A](#appendix-a-core-constants)–[D](#appendix-d-file_54-source-map) | Check rules and constants | [Dependencies](#appendix-b-file_5155-dependency-map) and [claim status](#appendix-c-claim-status-ladder-for-bj-luke-and-comparative-material) |
 | [T](#appendix-t-samaria-node-vocabulary) and [AA](#appendix-aa-register-locations-by-file-and-subject) | Locate Samaria and per-file controls | Register and named source |
-| [State index](#index-of-major-modal-states) | Recover terms and locate their controlling source | Appendix AA and Register §D.58 |
+| [State index](#index-of-major-modal-states) | Recover terms and locate their controlling source | Appendix AA and Register §§D.58–59 |
 
 ### Finding a study
 
-Use the named Markdown file in this edition. For the File_50 summaries see §9. For Files 56–64 follow Register §§D.17–D.28 by subject. Files 65–69 begin at §10.16. File_70 and `file_70-supplement-a-key-of-23-fine-resolution-720-30-rail.md` have separate registrations. Continue through §10.37 for amendments, File_52f, Files 71–73 and SP. File_28 supplies retirement provenance only.
+Use the named Markdown file in this edition. For the File_50 summaries see §9. For Files 56–64 follow Register §§D.17–D.28 by subject. Files 65–69 begin at §10.16. File_70 and `file_70-supplement-a-key-of-23-fine-resolution-720-30-rail.md` have separate registrations. Continue through §10.37 for amendments, File_52f, Files 71–73 and SP. For the Covenant of the Pieces and Shiloh see File_28, [§10.44](#1044-file_28--1606-bc-the-covenant-of-the-pieces-and-the-mystery-of-shiloh) and Register §D.59.
 
 **Files 74–79.** Register §§D.51–56 correspond to Capsule §§10.38–43. File_00 §C.5 lists the six Final studies and their dependencies. For Book 1 see File_74 on the Cross. For Book 3 see File_75 on constants and prime tests, File_76 on geometry, File_77 on the MT Trunk and royal centers, File_78 on the four resolutions and File_79 on SKL and Berossus. Files 78 and 79 govern Mod50 and Mod500.
 
@@ -2523,7 +2523,7 @@ The File_55 methodological boundary is load-bearing: unique routing and several 
 
 **Numbering of the study summaries.** The sequence passes from §10.6 to §10.16. Keep existing citations. For the intervening subjects use Appendix AA and Register §§D.17–D.28. Sections 10.16–10.43 correspond in order to §§D.29–D.56.
 
-**File_61 and the missing ages.** File_18 §1.3.2 keeps Kohath’s and Amram’s ages at fatherhood unknown. File_61 §6 considers the 444-year calculation and its `444 − 430 = 7 + 7` separately from the limiting case that begins at Entry. In that case `1876 − 133 − 137 = 1606 BC` marks the end of Amram’s lifespan and leaves at least 80 years to Moses’ birth. In File_77 §8.1 the same date opens Amram’s schematic century. Neither reading dates his actual birth. From Jacob to Aaron, `77 + 323 + 77 = 477` gives two spans of 400 sharing 323 years. Jacob to Moses is 480 years. The separate Cumulative sum of four lifespans is 554.
+**File_61 and the missing ages.** File_18 §1.3.2 keeps Kohath’s and Amram’s ages at fatherhood unknown. File_61 §6 considers the 444-year calculation and its `444 − 430 = 7 + 7` separately from the limiting case that begins at Entry. In that case `1876 − 133 − 137 = 1606 BC` marks the latest end of Amram’s allotted years in that comparison and leaves at least 80 years to Moses’ birth. In File_77 §8.1 the same date opens Amram’s schematic century. Neither reading dates his actual birth. From Jacob to Aaron, `77 + 323 + 77 = 477` gives two spans of 400 sharing 323 years. Jacob to Moses is 480 years. The separate Cumulative sum of four lifespans is 554. See §10.44 for the two births of Israel and the separate experiments with 80 and 160 years.
 
 ### 10.16 File_65 Comparative Open-Items Ledger
 
@@ -3234,6 +3234,32 @@ The current Book 3 rules govern Mod50 and Mod500 wherever earlier wording confli
 
 Use File_79 §1.2 for Mod50 and Mod500 on the king lists. Begin with the unshifted primary. The 6480-year Short-to-Long difference applies through the Flood inclusive. Afterward use each list’s totals and anchors. Apply the source shifts before projection to fifties and then five hundreds. The ordinary 31 rows span 1500 between flanks. Test +30 separately. The middle 2886/2856 BC pair is the ordinary comparison. Retain the +2 companions (File_26 §8). File_79 §§1–4 and Appendix A preserve the list positions. In §5 a full 30000 from evening or morning gives +29500 or +30000. Sections 6–10 distinguish named kings, the Passion, the 15-generation difference and the 115-interval sum. In the paired comparison 919500 is calculated and the extra 500 is proposed.
 
+### 10.44 File_28 · 1606 BC, the Covenant of the Pieces and the Mystery of Shiloh
+
+Begin with “File_61 and the missing ages” at the end of §10.6 and File_61 §§6.8–6.8G. File_28 §§2–3 trace Abram’s birth, Jacob’s birth, the latest end of Amram’s life on the stated assumptions, Moses’ birth and the Exodus. The sequence `2166 → 2006 → 1606 → 1526 → 1446 BC` gives `160 + 400 + 80 + 80 = 720`. In the author’s reading the last 160 years lead from the unnamed interval to the deliverance of Israel, God’s firstborn (Exodus 4:22). Read Genesis 49:10 with File_28 §1.4 for the four readings of Shiloh and §§5, 18–19 for their development. For the two eighties read File_28 §§8 and 11 together with Register §D.59.
+
+**Starting from civil AD 1919, AD 1606 or AD 41.** Read File_28 §§17.6–17.8 and B.9. In reverse, the steps to AD 1 are 313, five times 313 and 40 years. Count one year to 1 BC. Use the unshifted Regular MT dates and like seasons on both sides. Levi’s birth in 1919 BC depends on the inferred age of 87 for Jacob (File_78 §3.2). The 313 years to the limit at 1606 BC comprise Levi’s 43 years to Entry and the full 133 and 137 of Kohath and Amram. The twelve or thirteen rods in Numbers 17 belong to the interpretation.
+
+**From civil AD 4111 to Christ.** File_28 §§17.9–17.12 and B.10 keep the first year of Rounded MT Creation whole on each side. Read down the civil AD column against the arrows. From AD 4111 go back one year, then seven spans of 313 to AD 1919. One more span brings us to AD 1606, five to AD 41 and forty years to AD 1. The single year to 1 BC is Year 6. The author compares the two orders of 7, 1 and 5 with the divisions of Ezekiel 48. See Register §D.59.
+
+**Where do the two eighties go?** Begin at Moses’ birth in 1526 BC. Count back 137 and 133 years to 1796 BC. Open the interval of 80 years before Moses on the Cumulative line and the two lives now begin at Entry in 1876 BC and end at the limit in 1606 BC. Close the same interval on the Regular line and the two limits agree with the ordinary Cumulative count. Neither proposal changes an age at fatherhood. See File_18 §6A and File_28 §§11.1, A.7 and B.4.
+
+**When the two reckonings are joined.** Give first place to Cumulative +80 and Regular −80 on the earlier BC labels through the end of Amram. Hold Moses fixed. With +60 Terah on the Regular side alone, the Rounded Year 6 boundaries move from 14006 and 4166 BC to 14086 and 4086 BC. The span grows from 9840 to 10000 years about the same center, 9086 BC. The whole 160 on the Cumulative side alone gives 14166 and 4166 BC with midpoint 9166 BC. Use this second comparison for the outer measure in §11.1.2.
+
+**From civil AD 14086 or AD 14091.** File_28 §§17.12.1–2 and B.11 now compare the Cumulative count with its reflection. From AD 14086 count back 313 forties to AD 1566. From AD 14091 pass through the outer year and count back four spans of 3131 to the same date. The central span to 1566 BC measures 3131 elapsed years. The signed Rounded grid gives 3130 units. Read §§17.12.8–11 and B.12 for the shared fifth span, the five positions of its center and the two menorahs. The equal division puts the middle of the civil interval at 1t BC. The calendar Mirror stays fixed.
+
+**From AD 4n to the fourth lamp.** Read File_28 §§17.12.5a–c and B.13. From AD 4n count back 360, 720 and 180 days to 1t BC. Begin at 4n BC and count forward by the same steps. Return 1918 years to Jacob’s second seven, 1922n–1915n BC. In the Nisan count Levi opens the fourth year at 1919n and Tishri divides it at 1919t. To read evening first, begin the week at 1923t. Its fourth year runs 1920t → 1919n → 1919t BC. Compare File_78 §1.3. The 1916n marker precedes Joseph by one year. Jeremiah 33:17–26 joins the promises to David and Levi to the covenant with day and night. The assignment of the two offices to night and day is the author’s interpretation.
+
+**From civil AD 14166 to the same middle menorah.** In §§17.12.11a–b and B.14, add 160 at each outer end in place of 80 at each end. Count back five spans of 2520 or 315 forties to AD 1566. From AD 14086 count back four spans of 3130 or 313 forties to AD 1566. The center and inner boundaries stay fixed. In §17.12.9 one total of 160 is divided between the two ends and the middle span moves. The order of the visions in Revelation 11–12 puts the Ark and the Son between the two mentions of 1260 days. Keep the gold and the tree (§A.16) as a proposal.
+
+**How can Year 1 also be Year 11?** In File_28 §§17.12.5 and B.15 begin with the limit in 1606 BC. Restore 137 + 133 + 43 years to reach Levi in 1919 BC. Seven more lengths of 313 bring us to 4110 BC. The year just recovered, 4111–4110 BC, opens Rounded Creation and occupies the fourth place in the second seven of Actual Regular MT. Keep the two weeks of years on either side of 4114 BC distinct from the two weeks of days (File_70 §§3.1–3.4).
+
+**From AD 1944n or AD 1937n.** Read §§17.12.5d–e, A.17 and B.16. From AD 1944n count back 6050 years to 4107n BC. Reflect AD 1944n at Christ and we reach 1944t BC. From AD 1937n the answers are 4114n and 1937t BC. The first operation preserves the season. The second exchanges it. To reach Jacob from Creation advance 2192 years in the same season. From the first morning to the last evening the span is 2191.5. The night in the middle supplies the half. Keep the initial midnight 3025 years before Christ fixed only for the two successive reflections.
+
+**Which seven does Moses divide?** From 1526n BC restore the three lives of 137, 133 and 137 years. The result, Levi in 1933n BC on the Cumulative line, divides the week from 1937t to 1930t BC. Advance seven years to 1926n and seven more to Regular Levi in 1919n BC. Read §§17.12.5f, B.17 and A.5 for the three mornings and the separate count of 483 years from Bethel. For Sarah, Shiloh and the 7 + 33 and 14 + 66 of Leviticus 12 see §17.12.9a.
+
+**From Levi and Judah to the fourth day.** Use §§17.12.5g, A.18–19 and B.18. From 1919n BC count back 2199 years, or from 1918n count back 2200. Both reach 4118n BC. From that opening 313 + 313 years reach Enoch’s birth. The symbolic diameter of 700 gives a circumference of 2200 at 22/7. In the other calculation 6050 is the circumference. At 22/7 its diameter is 1925. With π the additional fraction of a year is about 278.93 days on the 360-day calendar. Identify the point from which the days are counted before using them as a length of pregnancy. See Register §D.59.
+
 ## 11. Machine Guards
 
 Before using a result, retrace it to the source event, state and operator in §6. At a change of origin, resolution, event or phase, label both sides of the change. A shared numeral can name different events.
@@ -3561,6 +3587,7 @@ For repeated section numbers use the title as well. Register §31.91 occurs as �
 | SKL, Berossus and Gospel intervals | §10.43 | §D.56 | File_79 §0.1 and local guards |
 | Levitical comparisons and subsequent rulings | File_60 Appendix F and File_61 §§6.8–6.8G | §D.57 | File_60 §§2–4 and Appendix F for the 147 lattice, Joseph’s double 147, bilateral 175, outer patriarchal approach, Jacob’s 1470, Covenant–Babylon 1260 and 458640. File_61 controls the Mystery Shiloh Date. |
 | Local state vocabulary and guard index | All active studies | §D.58 | Read the named source at its own resolution. |
+| 1606 BC and the two births of Israel | §10.44 | §D.59 | File_61 §§6.8–6.8G for the bound. File_28 §§2–3, 5 and 18–19 for the two births and Shiloh. For the two eighties read §§11, A.7 and B.4. From the AD side use §§B.9–12 for Levi and Creation, B.13 for the fourth lamp and B.14 for the common middle span. For Actual Creation, AD 1937n or AD 1944n, the births of Levi and the two uses of 22/7 see §§A.17–19 and B.15–18. |
 
 Machine Guard [CAPSULE REGISTER POINTER]:
 Per-file vocabulary does not re-accrete in this capsule. When a file's states are needed, load the State_Vocabulary_Register entries and the named Final file. The former bounded exceptions (Appendix T capsule-held addenda; Appendix AB) were absorbed by Register v1.3 on June 10 2026; no capsule-held per-file exception now exists, and none may be created without author direction.

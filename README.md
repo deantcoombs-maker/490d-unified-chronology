@@ -1,6 +1,6 @@
 # 490d Unified Chronology — Canonical Markdown Corpus
 
-**Final edition · 15 December 2026**
+**Final edition · 18 December 2026 · Review 39**
 
 The [490d Unified Chronology Knowledge Catalog](https://490d.com/knowledge-catalog/) draws on approximately 40 years of research by Dean Thomas Coombs. It compares the Masoretic Text, Septuagint, Samaritan Pentateuch, the Book of Jubilees, the Sumerian King List and Berossus. The studies identify machine-checked arithmetic and distinguish calculations from interpretation.
 
@@ -8,14 +8,14 @@ The [490d Unified Chronology Knowledge Catalog](https://490d.com/knowledge-catal
 
 | Path | Contents |
 |---|---|
-| `File_00` through `File_79`, including split studies and File_70 Supplement A | 86 numbered Markdown entries, comprising 85 active studies and the retired File_28 |
+| `File_00` through `File_79`, including split studies and File_70 Supplement A | 86 Final numbered studies |
 | `control/` | Four current controls covering style, chronology, editorial procedures and vocabulary |
 | `archive/` | [Repository Change Archive](archive/Repository_Change_Archive.md) and earlier editions retained as history |
-| `manifest/` | Publication Manifest v37 in [CSV](manifest/490d_publication_manifest_v37_archive_pointers.csv) and [XLSX](manifest/490d_publication_manifest_v37_archive_pointers.xlsx) |
+| `manifest/` | Publication Manifest v45 in [CSV](manifest/490d_publication_manifest_v45_archive_pointers.csv) and [XLSX](manifest/490d_publication_manifest_v45_archive_pointers.xlsx) |
 | `index.html` and `sitemap.xml` | Source index and directory of publication URLs |
 | `preservation/` | Source inventories and checksums for earlier editions |
 
-The **90 Markdown entries** comprise the 86 numbered entries and four controls. The 85 active studies and four controls carry Final status. WordPress pages, PDFs and other formats at 490d.com derive from these texts. The change archive and illustrations are separate from the Markdown count.
+The **90 Final Markdown texts** comprise 86 studies and four controls. The change archive and illustrations are separate from this count.
 
 ## Published books and companion study
 
@@ -33,6 +33,10 @@ The [Public Studies collection](supporting-studies/2026-12-02-public-studies/) i
 
 Begin with the [Restart Capsule](control/Restart_Capsule.md) and [File_00, the source map](File_00.Repository_Foundation_Axiom_Engine_Source_Map.md). The [State Vocabulary Register](control/State_Vocabulary_Register.md) defines the terms used in each study. Consult the [Style Guide](control/490d_Repository_Style_Guide.md) and [Project Procedures](control/Project_Procedures.md) when editing or checking a file.
 
+In [File_61](File_61.Jacob_Moses_Cumulative_Regular_Root_System.md), §§6.8–6.8G explain how late Amram could have lived if Kohath entered Egypt with Jacob as a newborn.
+
+[File_28](File_28.1606_BC_Covenant_of_the_Pieces_and_Shiloh.md) follows the two births of Israel from the Covenant of the Pieces to the blessing of Shiloh. To count the 313 years from civil AD 1919 back to AD 1606, read §§17.6 and B.9. Sections 17.9 and B.10 extend the palindrome to Rounded Creation and check the 8,221 years from 4111 BC to AD 4111. For the two eighties see §§11, A.7 and B.4. For the fourth lamp, count back from AD 4n. Compare the Nisan and Tishri beginnings of Jacob’s second seven in §§17.12.5a–c and B.13. Both fourth years include 1919n to 1919t BC. From AD 14086, AD 14091 or AD 14166 see §§B.11–14 for the common boundary at AD 1566 and the middle menorah. Why is the first year of Rounded Creation fourth in the second seven? See §17.12.5 and work back from 1606 BC in §B.15. For the night between the pieces, Enoch and the two measures of a birth see §§A.17–19 and B.16–18. For civil and Rounded AD dates compare §§17.1–17.2, A.13 and B.7. For calendar residues see File_00 §3.24.
+
 [File_74](File_74.Cross_at_the_Center_of_Time.md) covers the Cross and Gospel calendars. [File_75](File_75.Constants_Prime_Quadruplets_and_Basel.md) and [File_76](File_76.Square_Circle_and_Rainbow_Geometry.md) take up the constants, prime quadruplets and geometry. Follow [File_77](File_77.Rounded_MT_Trunk_and_Branches.md) for the rounded MT trunk, [File_78](File_78.Four_Resolutions_Mod50_Mod500.md) for the four resolutions and [File_79](File_79.SKL_Berossus_Mod500_and_Gospel_Generations.md) for the king lists and Gospel generations at Mod500.
 
 ### Accompanying charts
@@ -43,7 +47,7 @@ Begin with the [Restart Capsule](control/Restart_Capsule.md) and [File_00, the s
 
 ## Sources and earlier editions
 
-Use the [490d.com source index](https://490d.com/source/490d-unified-chronology/) to identify the current public edition. For the dates, citations and checksums of this and earlier editions, see the [publication history](archive/Repository_Change_Archive.md#review-31-publication-history). If GitHub omits the preview, open the [plain text archive](https://490d.com/source/490d-unified-chronology/archive/Repository_Change_Archive.md) and search for `Review 31 publication history`. The [supporting studies](supporting-studies/2026-09-30/) have their own rights notice.
+Use the [490d.com source index](https://490d.com/source/490d-unified-chronology/) to identify the current public edition. For Review 39 see the [change archive](archive/Repository_Change_Archive.md). For the dates, citations and checksums of the 15 December edition, see the [publication history](archive/Repository_Change_Archive.md#review-31-publication-history). If GitHub omits the preview, open the [plain text archive](https://490d.com/source/490d-unified-chronology/archive/Repository_Change_Archive.md) and search for `Review 31 publication history`. The [supporting studies](supporting-studies/2026-09-30/) have their own rights notice.
 
 ## License
 

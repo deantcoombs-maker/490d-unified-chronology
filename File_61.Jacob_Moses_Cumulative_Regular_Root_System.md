@@ -4,7 +4,7 @@ Title: The Jacob–Moses Cumulative–Regular Root System
 
 Status: Final
 
-Edition: 15 December 2026 · Review 28a
+Edition: 17 December 2026 · Review 33
 
 Primary domain: Regular; Cumulative; Comparative; Calendar; Prophetic; Theological
 
@@ -1101,7 +1101,7 @@ From Entry to Moses’ birth there are `1876 − 1526 = 350` years. Kohath and A
 |---:|---:|---|
 | 80 | 1796 | Earliest possible start for Kohath. The full 270 years are needed to reach Moses’ birth. |
 | 87 | 1789 | Midpoint. The traditional date of Judah’s death falls here (§8.5). |
-| 94 | 1782 | Latest start, at Levi’s death. The remaining 256 years to Moses’ birth require 14 years of overlap. |
+| 94 | 1782 | Latest start, at Levi’s death. Only 256 years remain to Moses’ birth. Kohath and Amram share 14 years if Amram dies when Moses is born. Each year Amram lives beyond that birth reduces their overlap by one (File_28 §A.2). |
 
 Thus `94 = 80 + 7 + 7`. The same `14` that appears in `444 − 430` is visible between the two limits, with `1796 − 1789 = 1789 − 1782 = 7`. The calculation supplies the endpoints independently of the tradition about Judah. Neither endpoint fixes a Regular birth date for Kohath.
 
