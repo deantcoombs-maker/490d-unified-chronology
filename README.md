@@ -11,7 +11,7 @@ The [490d Unified Chronology Knowledge Catalog](https://490d.com/knowledge-catal
 | `File_00` through `File_79`, including split studies and File_70 Supplement A | 86 Final numbered studies |
 | `control/` | Four current controls covering style, chronology, editorial procedures and vocabulary |
 | `archive/` | [Repository Change Archive](archive/Repository_Change_Archive.md) and earlier editions retained as history |
-| `manifest/` | Publication Manifest v45 in [CSV](manifest/490d_publication_manifest_v45_archive_pointers.csv) and [XLSX](manifest/490d_publication_manifest_v45_archive_pointers.xlsx) |
+| `manifest/` | Publication Manifest v46 in [CSV](manifest/490d_publication_manifest_v46_archive_pointers.csv) and [XLSX](manifest/490d_publication_manifest_v46_archive_pointers.xlsx) |
 | `index.html` and `sitemap.xml` | Source index and directory of publication URLs |
 | `preservation/` | Source inventories and checksums for earlier editions |
 
@@ -47,7 +47,7 @@ In [File_61](File_61.Jacob_Moses_Cumulative_Regular_Root_System.md), §§6.8–6
 
 ## Sources and earlier editions
 
-Use the [490d.com source index](https://490d.com/source/490d-unified-chronology/) to identify the current public edition. For Review 39 see the [change archive](archive/Repository_Change_Archive.md). For the dates, citations and checksums of the 15 December edition, see the [publication history](archive/Repository_Change_Archive.md#review-31-publication-history). If GitHub omits the preview, open the [plain text archive](https://490d.com/source/490d-unified-chronology/archive/Repository_Change_Archive.md) and search for `Review 31 publication history`. The [supporting studies](supporting-studies/2026-09-30/) have their own rights notice.
+Use the [490d.com source index](https://490d.com/source/490d-unified-chronology/) to identify the current public edition. For the Review 39 dataset, GitHub release and other copies, see the [18 December publication history](archive/Repository_Change_Archive.md#review-39-publication-history). The deposit contains Manifest v45. Manifest v46 records its identifiers. For the dates, citations and checksums of the 15 December edition, see the [publication history](archive/Repository_Change_Archive.md#review-31-publication-history). If GitHub omits the preview, open the [plain text archive](https://490d.com/source/490d-unified-chronology/archive/Repository_Change_Archive.md) and search for `Review 39 publication history` or `Review 31 publication history`. The [supporting studies](supporting-studies/2026-09-30/) have their own rights notice.
 
 ## License
 

@@ -1,3 +1,57 @@
+File: Repository_Change_Archive_v1.75
+Title: 490d Unified Chronology · Review 39 publication history
+Status: Non-controlling history
+Revision date: 18 December 2026
+Parent: v1.74 · 3199649 bytes · SHA-256 22910eec3a121ba4a1dd08292ac4f780adac73597d80243468fbc946f3c50e1e
+
+# Repository Change Archive · v1.75
+
+- [18 December 2026 deposit](#review-39-publication-history)
+- [Review 39 and the two beginnings of the fourth year](#update-record--review-39)
+- [15 December 2026 deposit](#review-31-publication-history)
+- [Earlier editions](#review-28a-publication-history)
+
+## Review 39 publication history
+
+**Dean Thomas Coombs. 490d Unified Chronology. Canonical Source Corpus, Final edition, 18 December 2026.**
+
+The [source revision](https://github.com/deantcoombs-maker/490d-unified-chronology/tree/4f0213860eb072f358cfb71fbca4437fb16a5e1d) contains 86 active studies and four controls. The 93 principal downloads include the change archive at v1.74 and both formats of Manifest v45. The new File_28, edition 1.10, concerns the Covenant of the Pieces and Shiloh. The older File_28 notice preserves the retirement of the former subject. It is outside the active count. Compared with the 15 December deposit, six other studies and three controls changed. Eighty current texts retain the same bytes.
+
+| Preservation record | Reference |
+|---|---|
+| Internet Archive | [Corpus ZIP and descriptive record](https://archive.org/details/490d-unified-chronology-live-source-2026-12-18) · `ark:/13960/s25g4r48pkg` |
+| Zenodo dataset | [Version DOI 10.5281/zenodo.25399943](https://doi.org/10.5281/zenodo.25399943) · [All dataset versions](https://doi.org/10.5281/zenodo.21250573) |
+| GitHub | [Dated release](https://github.com/deantcoombs-maker/490d-unified-chronology/releases/tag/v2026-12-18) · [Dedicated corpus ZIP](https://github.com/deantcoombs-maker/490d-unified-chronology/releases/download/v2026-12-18/490d-canonical-source-corpus-2026-12-18.zip) |
+| Zenodo release | [Repository version DOI 10.5281/zenodo.25400104](https://doi.org/10.5281/zenodo.25400104) |
+| Software Heritage | [swh:1:rev:4f0213860eb072f358cfb71fbca4437fb16a5e1d](https://archive.softwareheritage.org/swh:1:rev:4f0213860eb072f358cfb71fbca4437fb16a5e1d/) |
+| Source index (index.html) | [Wayback](https://web.archive.org/web/20261219014106/https://490d.com/source/490d-unified-chronology/index.html) · [archive.today](https://archive.ph/jTaDG) |
+| Knowledge Catalog | [Wayback](https://web.archive.org/web/20261219014044/https://490d.com/knowledge-catalog/) · [archive.today](https://archive.ph/DWyHl) |
+| File_28 | [Wayback](https://web.archive.org/web/20261218224059/https://490d.com/source/490d-unified-chronology/File_28.1606_BC_Covenant_of_the_Pieces_and_Shiloh.md) |
+| Manifest v45 CSV | [Wayback](https://web.archive.org/web/20261218224639/https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v45_archive_pointers.csv) |
+| Manifest v45 XLSX | [Wayback](https://web.archive.org/web/20261218224700/https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v45_archive_pointers.xlsx) |
+| Internet Archive item | [archive.today](https://archive.ph/1T0uc) |
+
+The dedicated archive `490d-canonical-source-corpus-2026-12-18.zip` holds 175 source files at the Git revision above and five reading and verification files. The same ZIP was attached to the GitHub release and deposited at Internet Archive and Zenodo. The second Zenodo DOI describes GitHub’s wider repository snapshot.
+
+- Source commit `4f0213860eb072f358cfb71fbca4437fb16a5e1d`
+- ZIP size 15,366,962 bytes
+- ZIP SHA-256 `be7c9296ee2798a397ee8e1b96762e585dad9084b3dd450968e6813a5ffedb10`
+- ZIP MD5 `f24b7396b74ad267513282371fa480a5`
+
+[Manifest v46 CSV](https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v46_archive_pointers.csv) and [Excel](https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v46_archive_pointers.xlsx) register the deposit. Columns M and N give the recorded web captures. Column O identifies the deposited edition. The register retains earlier captures only where the corresponding file was identical. Capture times in Wayback URLs use UTC. The ZIP checksums identify the source bytes independently of the capture services.
+
+Wayback returned 95 capture links for the 95 sources. The SHA-256 values of the archived and deposited Markdown match for the seven new or revised studies, the three revised controls and Change Archive v1.74. For the other Markdown files and both manifest formats, the evidence records the capture links returned by the service.
+
+Archive.today preserved all 11 selected pages. Both services captured the source index at its explicit `index.html` address. An earlier capture at the shorter directory address described 15 December. The Wayback index matches the published text and all 108 links in order. The Knowledge Catalog replay matches the article text and all 40 links. The captures span 18 and 19 December in UTC. The edition date is 18 December 2026.
+
+This registration changes the preservation pointer in Restart Capsule v11.69, the archive, the manifest, the README, the source index and the sitemap. It leaves the studies and their governing rules unchanged. For the deposited texts consult Manifest v45, Capsule v11.68 and Archive v1.74. Older records describe their own editions.
+
+## Preserved Change Archive v1.74
+
+The previous archive follows in full.
+
+---
+
 File: Repository_Change_Archive_v1.74
 Title: 490d Unified Chronology · Change archive through Review 39
 Status: Non-controlling history
