@@ -4,7 +4,7 @@ Title: 1606 BC, the Covenant of the Pieces and the Mystery of Shiloh
 
 Status: Final
 
-Edition: 18 December 2026 · Review 39 · 1.10
+Edition: 20 December 2026 · Review 40a · 1.11
 
 Primary domain: Regular, Cumulative, Comparative, Rounded Scaffold, Mirror, Prophetic, Theological
 
@@ -16,7 +16,7 @@ Revision basis: Repository_Change_Archive · File_28 · Dean Thomas Coombs, arti
 
 # 1606 BC, the Covenant of the Pieces and the Mystery of Shiloh
 
-*Dean Thomas Coombs · 490d Unified Chronology*
+*Dean Thomas Coombs · 490d Unified Chronology · Part 1*  ·  [Part 2, Enoch’s Year and the Sierpiński Triangle](File_28a.Enochs_Year_and_the_Sierpinski_Triangle.md)
 
 How old was Moses when he stood before Pharaoh? Eighty. Now put the lives of Kohath and Amram end to end, beginning when Jacob enters Egypt. How many years are still missing when we reach the birth of Moses?
 

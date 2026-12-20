@@ -1,10 +1,10 @@
-File: State_Vocabulary_Register_v1.67
+File: State_Vocabulary_Register_v1.68
 
-Title: 490d State Vocabulary Register v1.67 — Final Study Vocabulary and Machine Guards
+Title: 490d State Vocabulary Register v1.68 — Final Study Vocabulary and Machine Guards
 
 Status: Final
 
-Edition: 18 December 2026 · Review 39
+Edition: 20 December 2026 · Review 40
 
 Primary domain: Methodological, Regular, Cumulative, Rounded, Calendar, Mirror and Comparative
 
@@ -16,7 +16,7 @@ Revision basis: Repository_Change_Archive · State_Vocabulary_Register
 
 For the distinction between tribal names and territorial shares, see §D.34.3.
 
-# 490d State Vocabulary Register v1.67
+# 490d State Vocabulary Register v1.68
 
 > **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
 > **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
@@ -9164,9 +9164,9 @@ For the Formation Wobble, exclude the exceptional P1. Scan the first `48` ordina
 
 This index registers each Final study’s working vocabulary and local instructions by reference to the named source. Use the indicated section together with its exceptions and the governing entries above. Source lines refer to the unwrapped Markdown in this edition. A range groups nearby starting lines. Read the entire instruction in that source. The same label can occur in different files or at different points within one file.
 
-The 86 studies contain 1703 plain bracketed declarations and 13 additional forms, including qualified headings and local instructions in prose. These are occurrences. Studies without a bracketed guard still control their own methods. Control-file instructions stay with the controls. For individual labels and locations see `Guard-index.csv` in the reading package.
+The 87 studies contain 1708 plain bracketed declarations and 13 additional forms, including qualified headings and local instructions in prose. These are occurrences. Studies without a bracketed guard still control their own methods. Control-file instructions stay with the controls. For individual labels and locations see `Guard-index.csv` in the reading package.
 
-| Study | State vocabulary starts at | Plain | Other | Guard starting lines in Review 39 |
+| Study | State vocabulary starts at | Plain | Other | Guard starting lines in Review 40 |
 |---|---|---:|---:|---|
 | File_00 | §0.1 | 65 | 0 | 278–465, 667–684, 1225, 1821, 2145, 2184, 2692, 2703, 3005 |
 | File_18 | §0.1 | 30 | 0 | 80–87, 95, 408–510, 702, 743 |
@@ -9223,6 +9223,7 @@ The 86 studies contain 1703 plain bracketed declarations and 13 additional forms
 | File_25 | §0.1 | 20 | 0 | 66–72, 145, 231–276, 397 |
 | File_27 | §0.1 | 7 | 0 | 135–153 |
 | File_28 | §0.1 | 18 | 0 | 99–102, 539, 769, 1018, 1097, 1536, 1707, 1837, 1902, 1958, 2091, 2106, 2197, 2408, 3146, 3188, 3467 |
+| File_28a | §0.1 | 5 | 0 | 50, 53, 56, 59, 62 |
 | File_29 | §0.1 | 15 | 0 | 80–93, 117–129, 316–328, 342–345 |
 | File_30 | §0.1 | 8 | 0 | 198–210, 220–226 |
 | File_31 | §0.1 | 8 | 0 | 225–246 |
@@ -9293,3 +9294,15 @@ Read File_61 §§6.8–6.8G and §§D.25.1, D.54.1 and D.57.3 here. File_18 §1.
 | Nested spans (§19, A.15) | From 160006 to 6 BC the three lengths give `144000 + 14400 + 1600 = 400²`. The comparison with the opening primes of P135 and P45 is exploratory. File_32 §1.8a supplies the separate Base-90 dates. P31 bisects the 144000 years from P45 to P4. |
 
 Use File_28 §0.1 with the eighteen local instructions indexed in §D.58. Read §§0.4, 6.3, 8, 10.4, 11.1, 16.6, 17.1, 17.6, 17.9, 17.12.1, 17.12.5, 17.12.5a, 17.12.5e, 17.12.11a, A.18, A.19 and B.17 for their complete wording. The theological identification and the numerical comparisons remain distinct. No date for the return of Christ follows.
+
+### D.60 File_28a · Enoch’s Year and the Sierpiński Triangle
+
+Read File_28a §0 with File_28 §0.1 and §D.59 above. File_28 keeps its identifier. The new companion carries five local guards in §0.2.
+
+| Expression | Reading |
+|---|---|
+| Opening, retained, sum, product | Keep the subdivision number with each count. At six, 729 − 364 = 365. At twelve, (729² − 1)/2 = 265,720. The outline is optional only where marked. |
+| Base and Mirror | At twelve, 4,096 intervals give 4,096 left endpoints or 4,097 points with both ends. The diamond joins the bases. The translated triangles give the star. Distinguish civil elapsed years from signed positions. |
+| Two years and eighty years | Use File_11 for Noah and Shem in Regular MT. Retain the conditions of File_28 for the missing eighty. Levi dies at 1782 BC and moves to 1702 in the comparison. |
+| Two lists and two units | In §22f exchange the outer ±720 choices. In §§36i–36k distinguish 720 × 364 schematic days, the same numeral in years and the extension by 64 to AD 59. |
+| The two fractions | 22/7 − 336/265,720 = 104,348/33,215. Half π and log₂ 3 share a closest fraction with denominator capped at eleven. In Note L, 19/12 also recovers the Adam row. Keep Note C’s distinct six-fraction test separate. |

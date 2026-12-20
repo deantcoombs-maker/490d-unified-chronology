@@ -1,3 +1,57 @@
+File: Repository_Change_Archive_v1.77
+Title: 490d Unified Chronology · Review 40a publication history
+Status: Non-controlling history
+Revision date: 20 December 2026
+Parent: v1.76 · 3207127 bytes · SHA-256 b1d911db8433e251a43ddc39bbbbf5d20659faf49c5486b39093b726a3877f10
+
+# Repository Change Archive · v1.77
+
+- [The two parts of Shiloh](#update-record--review-40a)
+- [File_28a and Part 2](#update-record--review-40)
+- [Review 39 deposit](#review-39-publication-history)
+
+## Update Record · Review 40a
+
+**20 December 2026 · Index and source references**
+
+[Part 1](../File_28.1606_BC_Covenant_of_the_Pieces_and_Shiloh.md) now directs the reader to [Part 2](../File_28a.Enochs_Year_and_the_Sierpinski_Triangle.md). The reverse link was already in Part 2. Only the edition line and byline of File_28 changed in 1.11. Its argument, section numbers and line references remain intact. File_28a stays at 1.00.
+
+[File_00](../File_00.Repository_Foundation_Axiom_Engine_Source_Map.md) lists both studies together. [Project Procedures](../control/Project_Procedures.md) §0 and the README count 87 Final studies and four Final controls, 91 texts in all. The [earlier Procedures](Project_Procedures_Review_32.md) preserve the Review 32 inventory. The Restart Capsule already supplies §§10.44–10.45 and the State Vocabulary Register supplies §§D.59–D.60. No chronological rule or Machine Guard changed.
+
+The [landing index](https://490d.com/file-index-landing-pages/) pairs each article with its Markdown source. [Control Documents](https://490d.com/control-documents/) gives the reading order. Publication Manifest v48 records four editorial revisions and the 20 December Wayback links for File_28a, the Capsule and the Register. The [capture list](https://490d.com/publication-manifest/#review-40-captures) identifies the versions captured before these corrections, including v1.76 below. The 18 December deposit covers Review 39.
+
+## Preserved Change Archive v1.76
+
+File: Repository_Change_Archive_v1.76
+Title: 490d Unified Chronology · Review 40 publication history
+Status: Non-controlling history
+Revision date: 20 December 2026
+Parent: v1.75 · 3205125 bytes · SHA-256 d3f5724d062aac10939e6d50c49f77c613fc90bcd59fe1b480cce9b284eafb0b
+
+# Repository Change Archive · v1.76
+
+- [File_28a and Part 2](#update-record--review-40)
+- [18 December deposit](#review-39-publication-history)
+- [File_28 at Review 39](#update-record--review-39)
+
+## Update Record · Review 40
+
+**20 December 2026. Dean Thomas Coombs. Enoch’s Year and the Sierpiński Triangle. Part 2, Edition 1.00.**
+
+The [article](https://490d.com/enochs-year-and-the-sierpinski-triangle/), [illustrated edition](https://490d.com/source/triangle/490d-Shiloh-Part-2.html) and [PDF](https://490d.com/wp-content/uploads/2026/12/490d-Shiloh-Part-2.pdf) accompany [File_28a](../File_28a.Enochs_Year_and_the_Sierpinski_Triangle.md). The four diagram pages are linked separately in the study. File_28 retains its name, version and text. The new companion supplies the count definitions and five local guards ahead of the author’s numbered sections.
+
+The 336 correction is in §24a. Notes K and L separate the reflected perimeter, growth dimension and rounded comparisons. For the King List see §22f. For the base counts see §§36b–36k. The final return to Enoch and Note J on Berossus are retained.
+
+The collection now lists 87 numbered studies and four controls. Restart Capsule v11.70 adds §10.45. State Vocabulary Register v1.68 adds §D.60 and updates §D.58. Publication Manifest v47 adds the study and preserves earlier deposit records. Earlier controls and the previous change archive retain their versioned filenames.
+
+The dataset DOI, release DOI and capture records in the next entry describe the 18 December deposit. They do not identify this addition. Register new external receipts separately after verification.
+
+## Preserved Change Archive v1.75
+
+The previous archive follows in full.
+
+---
+
 File: Repository_Change_Archive_v1.75
 Title: 490d Unified Chronology · Review 39 publication history
 Status: Non-controlling history

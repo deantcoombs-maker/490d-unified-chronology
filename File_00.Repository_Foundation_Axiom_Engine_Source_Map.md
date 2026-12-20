@@ -4,7 +4,7 @@ Title: Repository Foundation, Axiom Engine, and Source Map
 
 Status: Final
 
-Edition: 17 December 2026 · Review 32
+Edition: 20 December 2026 · Review 40a
 
 Primary domain: Methodological; Regular; Cumulative; Prime; Mirror; Comparative; Calendar; Theological; SKL; Berossus
 
@@ -41,7 +41,7 @@ Markdown is the source for the derived WordPress, HTML, PDF and DOCX editions.
 | Branch | Scope | Function in `File_00` |
 |---|---|---|
 | Part 1 | `File_00`–`File_30` | Legacy repository foundation and early chronology files |
-| The Covenant of the Pieces and Shiloh | `File_28` | For the conditional limit of 1606 BC begin with `File_61` §§6.8–6.8G. Follow the two births of Israel and the interpretation of Genesis 49:10 in `File_28` §§1–5, 18–19. See Capsule §10.44 and Register §D.59. |
+| Shiloh and Enoch’s year | `File_28` and `File_28a` | For the conditional limit of 1606 BC begin with `File_61` §§6.8–6.8G. Follow the two births of Israel and the interpretation of Genesis 49:10 in `File_28` §§1–5, 18–19. For Part 2, read `File_28a` §§0–4 for 364 and 365, §24a for 336 and §§31–36a for the return to the two eighties. For Part 1 see Capsule §10.44 and Register §D.59. For Part 2 see Capsule §10.45 and Register §D.60. |
 | Part 2a | `File_31`–`File_33` | Pi, primes, Berossus +50, and deep-time validators |
 | Part 2b | `File_34`–`File_46` | SKL/Berossus bridge and extended comparative structures |
 | Part 3 | `File_47` forward | Machine-reference layer. Files 47 and 48 open with patriarchal pairing and Cumulative prime harmonics. |

@@ -1,10 +1,10 @@
-File: Restart_Capsule_v11.69
+File: Restart_Capsule_v11.70
 
-Title: 490d Unified Chronology Restart Capsule v11.69 — Final Study Routes and Register
+Title: 490d Unified Chronology Restart Capsule v11.70 — Final Study Routes and Register
 
 Status: Final
 
-Edition: 18 December 2026 · Review 39 · Deposit registration
+Edition: 20 December 2026 · Review 40 · File_28a
 
 Primary domain: Methodological; Regular; Cumulative; Rounded; Mirror; Prime; Comparative; Calendar; Theological
 
@@ -18,7 +18,7 @@ Revision basis: Repository_Change_Archive · Restart_Capsule
 
 **Reading routes.** For the SOR and BJ comparison use §§1.3a and 5.1. For SP Terah use §1.12. For the hybrid Mirror use §§1.19 and 1.20.3. File_78 and §1.11a distinguish the day-year principle from Mod0.5. Section 10.33 distinguishes Files 52c and 52f.
 
-# 490d Unified Chronology Restart Capsule v11.69 — Final Study Routes and Register
+# 490d Unified Chronology Restart Capsule v11.70 — Final Study Routes and Register
 
 > **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
 > **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
@@ -63,14 +63,14 @@ For a missing dependency follow §0. The Primary anchors list is retained in ful
 | [§2](#2-regular-chronologies-and-core-tables) and [§3](#3-cumulative--accumulative-matrix) | Locate dates and compare rows | Regular or Cumulative, Actual or Rounded |
 | [§4](#4-rounded-scaffold-mirror-and-inverse) and [§5](#5-book-of-jubilees-witness) | Read the Scaffold and BJ | Mirror, Inverse or jubilee register |
 | [§7](#7-naturalized-grid-and-bipartite-grid-landing) to [§9](#9-file_50-series) | Land the prime grid and select the [king list](#8-skl-and-berossus) | Base-90, ±720 and dated source shifts |
-| [§10.1–6](#10-study-summaries-and-control-routes) and [§10.16–44](#1016-file_65-comparative-open-items-ledger) | Follow study summaries and corrections | Files 51–55, then §§D.29–D.56. For the two births see §10.44 and Register §D.59. Earlier routes in Appendix AA. |
+| [§10.1–6](#10-study-summaries-and-control-routes) and [§10.16–45](#1016-file_65-comparative-open-items-ledger) | Follow study summaries and corrections | Files 51–55, then §§D.29–D.56. For the two births see §10.44 and Register §D.59. For the triangle see §10.45 and Register §D.60. Earlier routes in Appendix AA. |
 | [§11](#11-machine-guards) and [A](#appendix-a-core-constants)–[D](#appendix-d-file_54-source-map) | Check rules and constants | [Dependencies](#appendix-b-file_5155-dependency-map) and [claim status](#appendix-c-claim-status-ladder-for-bj-luke-and-comparative-material) |
 | [T](#appendix-t-samaria-node-vocabulary) and [AA](#appendix-aa-register-locations-by-file-and-subject) | Locate Samaria and per-file controls | Register and named source |
 | [State index](#index-of-major-modal-states) | Recover terms and locate their controlling source | Appendix AA and Register §§D.58–59 |
 
 ### Finding a study
 
-Use the named Markdown file in this edition. For the File_50 summaries see §9. For Files 56–64 follow Register §§D.17–D.28 by subject. Files 65–69 begin at §10.16. File_70 and `file_70-supplement-a-key-of-23-fine-resolution-720-30-rail.md` have separate registrations. Continue through §10.37 for amendments, File_52f, Files 71–73 and SP. For the Covenant of the Pieces and Shiloh see File_28, [§10.44](#1044-file_28--1606-bc-the-covenant-of-the-pieces-and-the-mystery-of-shiloh) and Register §D.59.
+Use the named Markdown file in this edition. For the File_50 summaries see §9. For Files 56–64 follow Register §§D.17–D.28 by subject. Files 65–69 begin at §10.16. File_70 and `file_70-supplement-a-key-of-23-fine-resolution-720-30-rail.md` have separate registrations. Continue through §10.37 for amendments, File_52f, Files 71–73 and SP. For the Covenant of the Pieces and Shiloh see File_28, [§10.44](#1044-file_28--1606-bc-the-covenant-of-the-pieces-and-the-mystery-of-shiloh) and Register §D.59. For the triangle study see File_28a, §10.45 and Register §D.60.
 
 **Files 74–79.** Register §§D.51–56 correspond to Capsule §§10.38–43. File_00 §C.5 lists the six Final studies and their dependencies. For Book 1 see File_74 on the Cross. For Book 3 see File_75 on constants and prime tests, File_76 on geometry, File_77 on the MT Trunk and royal centers, File_78 on the four resolutions and File_79 on SKL and Berossus. Files 78 and 79 govern Mod50 and Mod500.
 
@@ -3260,6 +3260,12 @@ Begin with “File_61 and the missing ages” at the end of §10.6 and File_61 �
 
 **From Levi and Judah to the fourth day.** Use §§17.12.5g, A.18–19 and B.18. From 1919n BC count back 2199 years, or from 1918n count back 2200. Both reach 4118n BC. From that opening 313 + 313 years reach Enoch’s birth. The symbolic diameter of 700 gives a circumference of 2200 at 22/7. In the other calculation 6050 is the circumference. At 22/7 its diameter is 1925. With π the additional fraction of a year is about 278.93 days on the 360-day calendar. Identify the point from which the days are counted before using them as a length of pregnancy. See Register §D.59.
 
+### 10.45 File_28a · Enoch’s Year and the Sierpiński Triangle
+
+Start with File_28a §§0–2 and the six cuts of §§1–3. File_28 remains Part 1. Its §§2 and 11 give the condition behind the first eighty years. For Levi’s death see File_28a §32. For the Mirror begin with the shared base in §30a before moving to the hexagram and cube. Read §§36b–36i with File_11. For Solomon’s Temple and the 64 years to AD 59 see §§36j–36k and §42a.
+
+**From 265,720.** This is the sum at cut 11, the openings at cut 12 and the product 730 × 364 at cut 6. For the Short and Long lists see §§22a–22g. The outer 720-year positions exchange places in §22f. For the 336 correction read §§23–24a and Note L with File_31 §6. For the Trunk and the limits of 11/7 see Notes B, C and K–L. Distinguish testing successive fractions from testing one rounded multiplier. State Vocabulary Register §D.60 indexes the five guards.
+
 ## 11. Machine Guards
 
 Before using a result, retrace it to the source event, state and operator in §6. At a change of origin, resolution, event or phase, label both sides of the change. A shared numeral can name different events.
@@ -3588,6 +3594,7 @@ For repeated section numbers use the title as well. Register §31.91 occurs as �
 | Levitical comparisons and subsequent rulings | File_60 Appendix F and File_61 §§6.8–6.8G | §D.57 | File_60 §§2–4 and Appendix F for the 147 lattice, Joseph’s double 147, bilateral 175, outer patriarchal approach, Jacob’s 1470, Covenant–Babylon 1260 and 458640. File_61 controls the Mystery Shiloh Date. |
 | Local state vocabulary and guard index | All active studies | §D.58 | Read the named source at its own resolution. |
 | 1606 BC and the two births of Israel | §10.44 | §D.59 | File_61 §§6.8–6.8G for the bound. File_28 §§2–3, 5 and 18–19 for the two births and Shiloh. For the two eighties read §§11, A.7 and B.4. From the AD side use §§B.9–12 for Levi and Creation, B.13 for the fourth lamp and B.14 for the common middle span. For Actual Creation, AD 1937n or AD 1944n, the births of Levi and the two uses of 22/7 see §§A.17–19 and B.15–18. |
+| Enoch’s year and the triangle | §10.45 | §D.60 | File_28a §§0–4, 22f, 24a, 30a–e, 36b–k and Notes K–L |
 
 Machine Guard [CAPSULE REGISTER POINTER]:
 Per-file vocabulary does not re-accrete in this capsule. When a file's states are needed, load the State_Vocabulary_Register entries and the named Final file. The former bounded exceptions (Appendix T capsule-held addenda; Appendix AB) were absorbed by Register v1.3 on June 10 2026; no capsule-held per-file exception now exists, and none may be created without author direction.
@@ -3797,3 +3804,5 @@ Sothic-adjacent `H=2923/2921` state; exact-`K` 365-day `G=1680/1679` state; Cain
 File_18 common Lamech `182/753` state; non-operative `188` transmission-hypothesis state; appendix-only LXX `777` state
 
 **Preservation.** Publication Manifest v46 and Repository Change Archive v1.75 identify the 18 December 2026 Final deposit (Capsule v11.68, Manifest v45), earlier editions and companion works.
+
+**Review 40.** File_28a adds the triangle study to File_28. Publication Manifest v47 and Repository Change Archive v1.76 identify this edition. The deposit of 18 December covers Review 39. Consult the publication manifest for later receipts.
