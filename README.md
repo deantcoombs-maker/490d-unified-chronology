@@ -11,7 +11,7 @@ The [490d Unified Chronology Knowledge Catalog](https://490d.com/knowledge-catal
 | `File_00` through `File_79`, including File_28a, split studies and File_70 Supplement A | 87 Final numbered studies |
 | `control/` | Four current controls covering style, chronology, editorial procedures and vocabulary |
 | `archive/` | [Repository Change Archive](archive/Repository_Change_Archive.md) and earlier editions retained as history |
-| `manifest/` | Publication Manifest v48 in [CSV](manifest/490d_publication_manifest_v48_archive_pointers.csv) and [XLSX](manifest/490d_publication_manifest_v48_archive_pointers.xlsx) |
+| `manifest/` | Publication Manifest v49 in [CSV](manifest/490d_publication_manifest_v49_archive_pointers.csv) and [XLSX](manifest/490d_publication_manifest_v49_archive_pointers.xlsx) |
 | `index.html` and `sitemap.xml` | Source index and directory of publication URLs |
 | `preservation/` | Source inventories and checksums for earlier editions |
 
@@ -49,7 +49,11 @@ In [File_61](File_61.Jacob_Moses_Cumulative_Regular_Root_System.md), §§6.8–6
 
 ## Sources and earlier editions
 
-Use the [490d.com source index](https://490d.com/source/490d-unified-chronology/) to identify the current public edition. The change record covers [Part 2](archive/Repository_Change_Archive.md#update-record--review-40) and [the combined index](archive/Repository_Change_Archive.md#update-record--review-40a). For the Review 39 dataset, GitHub release and other copies, see the [18 December publication history](archive/Repository_Change_Archive.md#review-39-publication-history). The deposit contains Manifest v45. Manifest v48 records its identifiers. For the dates, citations and checksums of the 15 December edition, see the [publication history](archive/Repository_Change_Archive.md#review-31-publication-history). If GitHub omits the preview, open the [plain text archive](https://490d.com/source/490d-unified-chronology/archive/Repository_Change_Archive.md) and search for `Review 39 publication history` or `Review 31 publication history`. The [supporting studies](supporting-studies/2026-09-30/) have their own rights notice.
+The [20 December 2026 dataset](https://doi.org/10.5281/zenodo.25465968) holds the 87 studies, four controls and the illustrated Part 2 with four interactive diagrams. It includes Manifest v48, Restart Capsule v11.70 and Change Archive v1.77. The [Internet Archive item](https://archive.org/details/490d-unified-chronology-live-source-2026-12-20) and [GitHub release](https://github.com/deantcoombs-maker/490d-unified-chronology/releases/tag/v2026-12-20) carry the same dedicated ZIP. The [Zenodo release](https://doi.org/10.5281/zenodo.25465907) preserves the wider repository. [Software Heritage](https://archive.softwareheritage.org/swh:1:rev:ebdda90318c96fe6c4f72c73a61c514ecddce327/) archives the source revision.
+
+The [source index](https://490d.com/source/490d-unified-chronology/) and Manifest v49 identify the live registration. See the [20 December publication history](archive/Repository_Change_Archive.md#review-40a-publication-history) for the checksums and the [receipt list](https://github.com/deantcoombs-maker/490d-unified-chronology/tree/main/preservation/2026-12-20-registration) for archived pages.
+
+Use the [490d.com source index](https://490d.com/source/490d-unified-chronology/) to identify the current public edition. The change record covers [Part 2](archive/Repository_Change_Archive.md#update-record--review-40) and [the combined index](archive/Repository_Change_Archive.md#update-record--review-40a). For the Review 39 dataset, GitHub release and other copies, see the [18 December publication history](archive/Repository_Change_Archive.md#review-39-publication-history). The deposit contains Manifest v45. Manifest v46 recorded its identifiers. For the dates, citations and checksums of the 15 December edition, see the [publication history](archive/Repository_Change_Archive.md#review-31-publication-history). If GitHub omits the preview, open the [plain text archive](https://490d.com/source/490d-unified-chronology/archive/Repository_Change_Archive.md) and search for `Review 39 publication history` or `Review 31 publication history`. The [supporting studies](supporting-studies/2026-09-30/) have their own rights notice.
 
 ## License
 

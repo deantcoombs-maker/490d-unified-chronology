@@ -1,3 +1,52 @@
+File: Repository_Change_Archive_v1.78
+Title: 490d Unified Chronology · Review 40a publication history and deposits
+Status: Non-controlling history
+Revision date: 20 December 2026
+Parent: v1.77 · 3209096 bytes · SHA-256 02ca8e78e57ea561961fd1473592c0b5c24e6f3bf558ba90e9475bcd1eb1c879
+
+# Repository Change Archive · v1.78
+
+- [20 December deposit](#review-40a-publication-history)
+- [The two parts of Shiloh](#update-record--review-40a)
+- [File_28a and Part 2](#update-record--review-40)
+- [18 December deposit](#review-39-publication-history)
+
+## Review 40a publication history
+
+**Dean Thomas Coombs. 490d Unified Chronology. Canonical Source Corpus. Final edition of 20 December 2026.**
+
+[File_28](../File_28.1606_BC_Covenant_of_the_Pieces_and_Shiloh.md), edition 1.11, and [File_28a](../File_28a.Enochs_Year_and_the_Sierpinski_Triangle.md), edition 1.00, form the two parts of the study. The release preserves 87 studies, four controls, Manifest v48, Capsule v11.70 and Change Archive v1.77. The illustrated study includes the four interactive diagrams, the PDF and offline HTML. All 91 active Markdown texts agree with the [source revision](https://github.com/deantcoombs-maker/490d-unified-chronology/tree/ebdda90318c96fe6c4f72c73a61c514ecddce327).
+
+| Preservation record | Reference |
+|---|---|
+| Internet Archive | [Corpus and descriptive record](https://archive.org/details/490d-unified-chronology-live-source-2026-12-20) · ark:/13960/s252snbbcr2 · [ZIP](https://archive.org/download/490d-unified-chronology-live-source-2026-12-20/490d-canonical-source-corpus-2026-12-20-review-40a.zip) |
+| Zenodo dataset | [Version DOI 10.5281/zenodo.25465968](https://doi.org/10.5281/zenodo.25465968) · [All versions](https://doi.org/10.5281/zenodo.21250573) |
+| GitHub | [v2026-12-20](https://github.com/deantcoombs-maker/490d-unified-chronology/releases/tag/v2026-12-20) · [Canonical ZIP](https://github.com/deantcoombs-maker/490d-unified-chronology/releases/download/v2026-12-20/490d-canonical-source-corpus-2026-12-20-review-40a.zip) |
+| Zenodo release | [Repository version DOI 10.5281/zenodo.25465907](https://doi.org/10.5281/zenodo.25465907) |
+| Software Heritage | [swh:1:rev:ebdda90318c96fe6c4f72c73a61c514ecddce327](https://archive.softwareheritage.org/swh:1:rev:ebdda90318c96fe6c4f72c73a61c514ecddce327/) |
+| Source index | [Wayback](https://web.archive.org/web/20261220231816/https://490d.com/source/490d-unified-chronology/index.html) · [archive.today](https://archive.ph/9mcNU) |
+| Knowledge Catalog | [Wayback](https://web.archive.org/web/20261220231939/https://490d.com/knowledge-catalog/) |
+| File_28 and File_28a | [Part 1](https://web.archive.org/web/20261220232149/https://490d.com/source/490d-unified-chronology/File_28.1606_BC_Covenant_of_the_Pieces_and_Shiloh.md) · [Part 2](https://web.archive.org/web/20261220221754/https://490d.com/source/490d-unified-chronology/File_28a.Enochs_Year_and_the_Sierpinski_Triangle.md) |
+| Manifest v48 | [Wayback CSV](https://web.archive.org/web/20261220232726/https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v48_archive_pointers.csv) · [Wayback Excel](https://web.archive.org/web/20261220232726/https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v48_archive_pointers.xlsx) |
+| Change Archive v1.77 | [Wayback](https://web.archive.org/web/20261220232909/https://490d.com/source/490d-unified-chronology/archive/Repository_Change_Archive.md) · [archive.today](https://archive.ph/bpLmc) |
+| Internet Archive item | [archive.today](https://archive.ph/Zcyie) |
+
+Use the dataset DOI to cite the dedicated ZIP. The release DOI describes the larger repository snapshot. The GitHub release attachment, Internet Archive and the Zenodo dataset carry the same ZIP. Its 257 payload files are listed in PACKAGE-SHA256SUMS.txt. The archive contains 258 files including that list.
+
+- File `490d-canonical-source-corpus-2026-12-20-review-40a.zip`
+- ZIP size 27,752,798 bytes
+- ZIP SHA-256 `3bea243aa1f747ad2c4d517bea4e20e69f2ec630ddefa33d3c375d639bcb50da`
+- ZIP MD5 `40149498af2ba19686b0795203b33ade`
+- Source commit `ebdda90318c96fe6c4f72c73a61c514ecddce327`
+
+The GitHub attachment matched the local SHA-256. Internet Archive and Zenodo reported the matching MD5. Software Heritage resolved the full source revision after the save request succeeded.
+
+Wayback provided dated captures for 96 of 96 addresses in the source list. The list covers 87 studies, four controls, the Change Archive, two manifest formats, the explicit index.html and the Knowledge Catalog. The catalog replay shows 87 studies and File_28a. The archived index led to the 23:29 UTC capture of Change Archive v1.77. Its text matches the deposit. An earlier replay displayed v1.76 and is excluded. Wayback also captured the [versioned v1.77 file](https://web.archive.org/web/20261220235515/https://490d.com/source/490d-unified-chronology/archive/Repository_Change_Archive_v1.77.md). Archive.today captured 11 of the 11 selected pages. The [catalog with the edition parameter](https://archive.ph/2iLRd) shows all 87 studies. The [ordinary catalog capture](https://archive.ph/rXRJF) served an older 86-study page. It is retained only to identify that discrepancy.
+
+The [capture records](https://github.com/deantcoombs-maker/490d-unified-chronology/tree/main/preservation/2026-12-20-registration) distinguish service receipts from replay checks. The [CSV](https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v49_archive_pointers.csv) and [Excel](https://490d.com/source/490d-unified-chronology/manifest/490d_publication_manifest_v49_archive_pointers.xlsx) editions of Manifest v49 record the deposit. Use the deposit date and the file headers to distinguish these archived editions from the registration copies. The current Capsule adds a preservation reference. None of the 87 studies or their chronological rules changed in this registration.
+
+## Preserved Change Archive v1.77
+
 File: Repository_Change_Archive_v1.77
 Title: 490d Unified Chronology · Review 40a publication history
 Status: Non-controlling history

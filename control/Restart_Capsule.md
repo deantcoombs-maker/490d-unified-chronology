@@ -1,10 +1,10 @@
-File: Restart_Capsule_v11.70
+File: Restart_Capsule_v11.71
 
-Title: 490d Unified Chronology Restart Capsule v11.70 — Final Study Routes and Register
+Title: 490d Unified Chronology Restart Capsule v11.71 — Final Study Routes and Register
 
 Status: Final
 
-Edition: 20 December 2026 · Review 40 · File_28a
+Edition: 20 December 2026 · Review 40a · Archive registration
 
 Primary domain: Methodological; Regular; Cumulative; Rounded; Mirror; Prime; Comparative; Calendar; Theological
 
@@ -18,7 +18,7 @@ Revision basis: Repository_Change_Archive · Restart_Capsule
 
 **Reading routes.** For the SOR and BJ comparison use §§1.3a and 5.1. For SP Terah use §1.12. For the hybrid Mirror use §§1.19 and 1.20.3. File_78 and §1.11a distinguish the day-year principle from Mod0.5. Section 10.33 distinguishes Files 52c and 52f.
 
-# 490d Unified Chronology Restart Capsule v11.70 — Final Study Routes and Register
+# 490d Unified Chronology Restart Capsule v11.71 — Final Study Routes and Register
 
 > **Noah and Shem · Three-Gear reading key** · File_11 §§1.1–1.6  
 > **Order.** G1 Japheth, G2 Shem, G3 Ham. Count 0, +2, +4 years from G1 or −2, 0, +2 from G2. A larger BC numeral is earlier.  
@@ -3806,3 +3806,5 @@ File_18 common Lamech `182/753` state; non-operative `188` transmission-hypothes
 **Preservation.** Publication Manifest v46 and Repository Change Archive v1.75 identify the 18 December 2026 Final deposit (Capsule v11.68, Manifest v45), earlier editions and companion works.
 
 **Review 40.** File_28a adds the triangle study to File_28. Publication Manifest v47 and Repository Change Archive v1.76 identify this edition. The deposit of 18 December covers Review 39. Consult the publication manifest for later receipts.
+
+**Review 40a.** Manifest v49 and Repository Change Archive v1.78 identify the 20 December deposit of 87 studies and four controls (Capsule v11.70, Archive v1.77 and Manifest v48). Use the dataset DOI for the canonical ZIP and the separate release DOI for the wider GitHub repository.

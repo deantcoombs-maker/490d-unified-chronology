@@ -1,0 +1,10 @@
+﻿Record,Identifier,URL,Scope
+Internet Archive,ark:/13960/s252snbbcr2,https://archive.org/details/490d-unified-chronology-live-source-2026-12-20,Canonical ZIP
+Zenodo dataset,10.5281/zenodo.25465968,https://doi.org/10.5281/zenodo.25465968,Canonical ZIP
+Zenodo dataset series,10.5281/zenodo.21250573,https://doi.org/10.5281/zenodo.21250573,All dataset versions
+GitHub,v2026-12-20,https://github.com/deantcoombs-maker/490d-unified-chronology/releases/tag/v2026-12-20,Release with the canonical ZIP attached
+Source commit,ebdda90318c96fe6c4f72c73a61c514ecddce327,https://github.com/deantcoombs-maker/490d-unified-chronology/tree/ebdda90318c96fe6c4f72c73a61c514ecddce327,Repository tree at release
+Zenodo release,10.5281/zenodo.25465907,https://doi.org/10.5281/zenodo.25465907,Automatic snapshot of the wider GitHub repository
+Software Heritage,swh:1:rev:ebdda90318c96fe6c4f72c73a61c514ecddce327,https://archive.softwareheritage.org/swh:1:rev:ebdda90318c96fe6c4f72c73a61c514ecddce327/,Archived source revision
+ZIP checksum,SHA-256 3bea243aa1f747ad2c4d517bea4e20e69f2ec630ddefa33d3c375d639bcb50da,https://github.com/deantcoombs-maker/490d-unified-chronology/releases/download/v2026-12-20/490d-canonical-source-corpus-2026-12-20-review-40a.zip,GitHub attachment. 27752798 bytes
+ZIP checksum,MD5 40149498af2ba19686b0795203b33ade,https://archive.org/download/490d-unified-chronology-live-source-2026-12-20/490d-canonical-source-corpus-2026-12-20-review-40a.zip,The same digest appears in the published Zenodo dataset.
